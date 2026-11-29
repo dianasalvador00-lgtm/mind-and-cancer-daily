@@ -1,0 +1,728 @@
+{
+  "date": "2026-11-29",
+  "number": 14,
+  "title": "A TLS trial, a fat-driven colon cancer switch and a cholinergic marker in Parkinson's",
+  "dek": "A phase 2 trial in tumours with lymphoid structures, a fat-driven metastasis switch in colon cancer, a gut route to liver spread in pancreatic cancer, a cholinergic marker in Parkinson's, and a Learn card on TLS.",
+  "palette": "teal-amber",
+  "tldr": [
+    {
+      "text": "In mice, dietary fat raised ceramide and switched on YAP, a regrowth programme that seeded colon cancer metastases without changing the first tumour.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 34 assessable people with tumours that had lymphoid structures, regorafenib plus avelumab left 35.3 percent free of progression at 6 months.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 119 people with Parkinson's, a brain stimulation test of cholinergic function tracked with cognition, partly through a small basal forebrain region.",
+      "area": "mind"
+    },
+    {
+      "text": "Among 1,249 women whose labour was induced, 20.0 percent had depressive symptoms at 2 months, more often after long labour or repeated ripening methods.",
+      "area": "women"
+    },
+    {
+      "text": "Two oral cancer trials ended or began: Genmab stopped GEN1286, and a phase 3 of a KRAS G12D drug in pancreatic cancer was registered.",
+      "area": "cancer"
+    }
+  ],
+  "top": [
+    {
+      "id": "regomune-tls-regorafenib-avelumab",
+      "area": "cancer",
+      "title": "Regorafenib plus avelumab: 35.3 percent progression free at 6 months in tumours with TLS",
+      "gist": "In 34 assessable people with advanced solid tumours that had mature lymphoid structures, a phase 2 trial met its target. Grade 3 to 4 side effects hit 23 of 38 treated.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "2",
+        "status": "Reported, primary endpoint met",
+        "n": "38 treated, 34 assessable",
+        "limitation": "Single arm with no control group, and only 38 of 132 screened people were treated. Several tumour types were pooled."
+      },
+      "why": "It tests whether a tumour's immune structures can pick people who respond to a checkpoint drug combined with a targeted drug. The immune profiling results still need independent confirmation.",
+      "details": [
+        "REGOMUNE is a prospective, multicentre, open-label, single-arm phase 2 trial. People had advanced solid tumours with mature tertiary lymphoid structures (TLS), which were found in tissue before treatment. They received regorafenib, a targeted drug, plus avelumab, an antibody that blocks PD-L1.",
+        "The primary endpoint was the 6-month progression-free rate. Ten of the first 29 eligible people were progression free at 6 months, above the success boundary of 8. Across all 34 assessable people the rate was 35.3 percent (95 percent confidence interval 19.8 to 53.5) and the objective response rate was 26.5 percent.",
+        "Median progression-free survival was 3.6 months and median overall survival was 8.6 months. Grade 3 to 4 treatment-related adverse events occurred in 23 of 38 people, with no treatment-related deaths. Benefit was linked to antigen-presentation programmes, TCF1-positive T cell niches and early immune changes in the blood. The authors call these findings exploratory."
+      ],
+      "didNotShow": "It did not show that TLS cause the benefit. With no control arm, it cannot say how much the drug pair adds beyond TLS.",
+      "terms": [
+        {
+          "term": "tertiary lymphoid structures",
+          "def": "Clusters of immune cells that form inside or near a tumour and resemble lymph nodes."
+        },
+        {
+          "term": "regorafenib",
+          "def": "A drug taken by mouth that blocks several growth signals in tumours and their blood vessels."
+        },
+        {
+          "term": "avelumab",
+          "def": "An antibody drug that blocks PD-L1 so immune cells can attack tumour cells."
+        },
+        {
+          "term": "progression-free rate",
+          "def": "The share of people whose cancer has not grown or killed them by a set time."
+        },
+        {
+          "term": "single-arm",
+          "def": "Describing a trial in which everyone gets the same treatment and there is no control group."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Cancer: REGOMUNE phase 2 trial",
+          "url": "https://doi.org/10.1038/s43018-026-01275-3",
+          "doi": "10.1038/s43018-026-01275-3"
+        }
+      ],
+      "forYou": "Relevant to immune biomarkers for combination therapy and to antigen presentation in tumours."
+    },
+    {
+      "id": "ceramide-yap-colorectal-metastasis",
+      "area": "cancer",
+      "title": "Dietary fat drove colon cancer spread in mice through a ceramide and YAP switch",
+      "gist": "In mouse colorectal cancer, dietary fat raised ceramide, which switched on YAP and a regrowth-like programme that seeded metastases. Cutting ceramide synthesis reduced spread but not primary tumour growth.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse colorectal cancer models with dietary fat",
+        "limitation": "The abstract gives no sample sizes or effect sizes, and the work is in mice, so human diet effects are not shown."
+      },
+      "why": "Metastasis is what kills most people with cancer. This work separates the steps that start spread from those that grow the first tumour, which points to new targets.",
+      "details": [
+        "Dietary fat triggered a lasting rise in new ceramide production, which depends on the enzyme Degs1. Ceramide then activated YAP by way of the phosphatase PP2A, which removes a phosphate group from YAP.",
+        "This pushed cells into a YAP-driven regenerative programme marked by the gene Basp1. Removing Basp1-high cancer cells prevented metastasis from seeding. Losing Degs1 lowered ceramide, YAP activity and metastasis without changing primary tumour growth.",
+        "Blocking ceramide breakdown did the opposite and increased YAP activity and spread."
+      ],
+      "didNotShow": "It did not show that eating fat raises metastasis risk in people, or that a Degs1 drug is safe.",
+      "terms": [
+        {
+          "term": "ceramide",
+          "def": "A fat-based molecule that cells make and use as a signal."
+        },
+        {
+          "term": "YAP",
+          "def": "A protein that, once active, turns on genes for growth and tissue repair."
+        },
+        {
+          "term": "PP2A",
+          "def": "An enzyme that removes phosphate groups from proteins, which switches their activity."
+        },
+        {
+          "term": "metastasis",
+          "def": "The spread of cancer cells from the first tumour to other organs."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Science: ceramide synthesis and colorectal cancer metastasis",
+          "url": "https://doi.org/10.1126/science.adw8520",
+          "doi": "10.1126/science.adw8520"
+        },
+        {
+          "label": "ScienceDaily summary",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063326.htm"
+        }
+      ],
+      "forYou": "Relevant to metabolic drivers of metastasis and to tumour signalling in animal models."
+    },
+    {
+      "id": "pdac-gut-butyrate-liver-metastasis",
+      "area": "cancer",
+      "title": "Low butyrate from gut microbes primed the liver for pancreatic cancer spread in mice",
+      "gist": "In mice, gut microbes from pancreatic cancer lowered butyrate and prepared the liver for metastasis. Adding Lactobacillus johnsonii or sodium butyrate reduced liver metastases. Patient data fit the pattern.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse models with stool transplants, plus patient cohort correlations",
+        "limitation": "The abstract gives no sample sizes or effect sizes. Patient data are correlations, so they do not show cause."
+      },
+      "why": "Pancreatic cancer often spreads to the liver early. A gut-to-liver route that can be changed with a metabolite is a testable idea for slowing that spread.",
+      "details": [
+        "The team moved stool from pancreatic cancer models into mice, sequenced gut bacteria and measured metabolites. Pancreatic cancer mice had a changed microbiome with too little butyrate, a fatty acid that gut bacteria make.",
+        "That deficit went with a primed liver, where immune cells arrive and hepatic stellate cells become active. Both help metastases take hold.",
+        "Giving either Lactobacillus johnsonii or sodium butyrate lowered immune cell arrival, stellate cell activation and liver tumour burden. Analyses of patient cohorts matched these findings."
+      ],
+      "didNotShow": "It did not show that butyrate or a probiotic prevents liver metastasis in people.",
+      "terms": [
+        {
+          "term": "butyrate",
+          "def": "A short fatty acid made by gut bacteria that feeds gut cells and calms inflammation."
+        },
+        {
+          "term": "pre-metastatic niche",
+          "def": "A site in an organ that is changed before cancer cells arrive, which helps them settle."
+        },
+        {
+          "term": "dysbiosis",
+          "def": "A shifted mix of gut microbes linked to disease."
+        },
+        {
+          "term": "hepatic stellate cells",
+          "def": "Liver cells that, once active, build scar-like matrix and support tumour growth."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Advanced Science: gut microbes, butyrate and liver metastasis",
+          "url": "https://doi.org/10.1002/advs.79012",
+          "doi": "10.1002/advs.79012",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to the pancreatic cancer microenvironment and to routes of metastasis."
+    },
+    {
+      "id": "sai-basal-forebrain-parkinsons-cognition",
+      "area": "mind",
+      "title": "A brain stimulation marker of acetylcholine function tracked with cognition in Parkinson's",
+      "gist": "In 119 people with Parkinson's, weaker short-latency afferent inhibition went with worse cognition, and 42 percent of that link ran through the volume of the back of a basal forebrain region.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "119 with Parkinson's, 32 controls",
+        "limitation": "Cross-sectional, so it cannot show cause or change over time. The authors call for longitudinal validation."
+      },
+      "why": "Drugs that boost acetylcholine are used in Parkinson's dementia, but there is no easy way to track that system. A simple test tied to a brain region could help trials.",
+      "details": [
+        "Short-latency afferent inhibition (SAI) is measured by pairing a nerve pulse with magnetic stimulation of the motor cortex. A weaker drop in the motor response is thought to mean weaker acetylcholine circuits.",
+        "SAI was lower in patients than in controls. After adjustment, lower SAI went with lower total cognition (beta -0.19, P = 0.013) and lower posterior-cortical scores (beta -0.44, P < 0.001), but not frontal-subcortical scores (P = 0.103).",
+        "A mediation analysis found an indirect path through posterior basal forebrain volume, covering 42 percent of the link with global cognition and 15 percent with posterior-cortical scores."
+      ],
+      "didNotShow": "It did not show that low SAI predicts later decline, or that changing SAI would change cognition.",
+      "terms": [
+        {
+          "term": "short-latency afferent inhibition",
+          "def": "A test using magnetic stimulation whose result is thought to reflect acetylcholine circuits in the brain."
+        },
+        {
+          "term": "cholinergic",
+          "def": "Describing nerve cells and circuits that use the messenger acetylcholine."
+        },
+        {
+          "term": "basal forebrain",
+          "def": "A deep brain area at the front that supplies much of the cortex with acetylcholine."
+        },
+        {
+          "term": "mediation analysis",
+          "def": "A statistical method that tests how much of a link runs through a third factor."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Brain: basal forebrain atrophy, SAI and cognition in Parkinson's",
+          "url": "https://doi.org/10.1093/brain/awag281",
+          "doi": "10.1093/brain/awag281"
+        }
+      ],
+      "forYou": "Relevant to circuit-level biomarkers for neurodegeneration."
+    },
+    {
+      "id": "fezf2-inhibitory-synapses-nature-neuroscience",
+      "area": "mind",
+      "title": "A cell identity gene was reused after birth to set inhibitory wiring in mouse cortex",
+      "gist": "In mice, Fezf2, a gene that sets the identity of one cortical neuron type before birth, was switched by activity afterwards to set how many inhibitory synapses those neurons receive.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse cortex, layer 5 neurons",
+        "limitation": "The abstract gives no sample sizes. Mouse circuit development may differ in people, and no disease link was tested."
+      },
+      "why": "Balance between excitation and inhibition is disturbed in several psychiatric and developmental conditions. This shows one gene-level way each cell type gets its own level of inhibition.",
+      "details": [
+        "Fezf2 is a transcription factor that fixes the identity of extratelencephalic pyramidal cells in layer 5 before birth. After birth it is regulated by activity only in those neurons.",
+        "Activity-dependent FEZF2 controlled how many inhibitory synapses parvalbumin-expressing interneurons made onto the neurons, through the cell-surface protein Cadherin-22."
+      ],
+      "didNotShow": "It did not test whether this pathway is altered in any human condition.",
+      "terms": [
+        {
+          "term": "transcription factor",
+          "def": "A protein that switches other genes on or off."
+        },
+        {
+          "term": "pyramidal cells",
+          "def": "The main excitatory nerve cells of the cerebral cortex."
+        },
+        {
+          "term": "parvalbumin-expressing interneurons",
+          "def": "Fast-firing inhibitory nerve cells that damp the activity of nearby neurons."
+        },
+        {
+          "term": "Cadherin-22",
+          "def": "A protein on the cell surface that helps cells attach and form synapses."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Neuroscience: Fezf2 and inhibitory input",
+          "url": "https://doi.org/10.1038/s41593-026-02515-6",
+          "doi": "10.1038/s41593-026-02515-6"
+        }
+      ],
+      "forYou": "Relevant to how circuit balance is built, with links to neurodevelopmental conditions."
+    },
+    {
+      "id": "melanoma-liver-transplant-ipi-nivo",
+      "area": "cancer",
+      "title": "A liver transplant recipient with melanoma responded to ipilimumab plus nivolumab",
+      "gist": "One liver transplant recipient with metastatic melanoma had a complete metabolic response to ipilimumab plus nivolumab after progressing on nivolumab plus relatlimab. Graft rejection followed and responded to steroids.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "1 patient",
+        "limitation": "A single case report, with only the summary read. It cannot show how often this works or how risky it is."
+      },
+      "why": "People with transplants are usually left out of immunotherapy trials because the drugs can trigger rejection. A single case shows both the benefit and the risk of the trade.",
+      "details": [
+        "The report in the New England Journal of Medicine describes a patient with metastatic melanoma and a liver transplant who progressed on nivolumab plus relatlimab, an antibody to LAG-3.",
+        "Switching to ipilimumab (blocks CTLA-4) plus nivolumab (blocks PD-1) gave a complete metabolic tumour response on scan. Graft rejection followed and responded to glucocorticoids."
+      ],
+      "didNotShow": "It did not show that this approach is safe or effective in other transplant recipients.",
+      "terms": [
+        {
+          "term": "checkpoint blockade",
+          "def": "A drug approach that blocks brakes on T cells, such as PD-1, CTLA-4 or LAG-3."
+        },
+        {
+          "term": "graft rejection",
+          "def": "When the immune system attacks a transplanted organ."
+        },
+        {
+          "term": "glucocorticoids",
+          "def": "Steroid drugs that dampen the immune system."
+        }
+      ],
+      "sources": [
+        {
+          "label": "New England Journal of Medicine correspondence",
+          "url": "https://doi.org/10.1056/nejmc2610406",
+          "doi": "10.1056/nejmc2610406",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to immunotherapy in people with suppressed immunity."
+    }
+  ],
+  "bench": [
+    {
+      "id": "ip10-il15-claudin18-car-t-pdac",
+      "area": "cancer",
+      "title": "IP10 armoring enhances CLDN-18.2-directed CAR-T cell therapy in pancreatic cancer by promoting T cell infiltration and vascular remodeling, with additive benefits from IL-15 co-modification",
+      "headline": "In mice, CAR-T cells that also released the chemokine IP10 entered pancreatic tumours more easily, and adding IL-15 gave longer survival.",
+      "authors": "Xiaojin Hu, Hongchao Han, Huafeng Wei et al.",
+      "venue": "Frontiers in Immunology",
+      "published": "2026-11-27",
+      "evidence": {
+        "type": "animal",
+        "model": "Immunocompetent mice with Panc02-CLDN18.2 tumours under the skin",
+        "n": "5 mice per group",
+        "limitation": "Very small groups and subcutaneous tumours. The IP10-only survival gain was not significant (p = 0.24)."
+      },
+      "question": "Dense pancreatic tumours keep T cells out. Can CAR-T cells that carry their own recruitment signal reach and kill more tumour?",
+      "approach": "The team made mouse CAR-T cells aimed at claudin-18.2 that also secrete IP10 (a chemokine that recruits T cells), alone or with IL-15. They tested killing, migration and survival.",
+      "model": "Mouse CAR-T cells in cell culture, then immunocompetent mice with subcutaneous Panc02-CLDN18.2 tumours.",
+      "result": "IP10 did not change CAR expression or killing. IP10 cells migrated more. With IP10, 3 of 5 mice lived to day 47 (one tumour-free); all controls died by day 41. With IP10 plus IL-15, 3 of 5 were tumour-free at day 78, a 90 percent lower risk of death (p = 0.0069).",
+      "limitations": "Five mice per group. Tumours were under the skin, not in the pancreas, and the IP10-only survival gain was not significant. Claims on vessel remodelling rest on CD31 staining.",
+      "meaning": "A cell that brings its own chemokine could help CAR-T cells cross dense stroma. It needs tests in tumours grown in the pancreas before any human use.",
+      "terms": [
+        {
+          "term": "CAR-T cell",
+          "def": "A T cell engineered to carry a receptor that targets a protein on tumour cells."
+        },
+        {
+          "term": "claudin-18.2",
+          "def": "A cell-surface protein common on pancreatic tumour cells and used as a CAR-T target."
+        },
+        {
+          "term": "chemokine",
+          "def": "A small signalling protein that draws immune cells towards its source."
+        },
+        {
+          "term": "IL-15",
+          "def": "A signalling protein that helps T cells survive and grow."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "CAR-T cell releases IP10"
+          },
+          {
+            "label": "CXCR3 draws T cells"
+          },
+          {
+            "label": "More T cells enter"
+          },
+          {
+            "label": "Tumour growth slows"
+          }
+        ],
+        "links": [
+          "secretes",
+          "recruits",
+          "kill"
+        ],
+        "caption": "The route proposed in the paper: CAR-T cells recruit more T cells into the tumour through IP10."
+      },
+      "sources": [
+        {
+          "label": "Frontiers in Immunology: IP10 armored CLDN18.2 CAR-T",
+          "url": "https://doi.org/10.3389/fimmu.2026.1998845",
+          "doi": "10.3389/fimmu.2026.1998845"
+        }
+      ],
+      "forYou": "Relevant to T cell entry into dense-stroma tumours and to pancreatic cancer models."
+    },
+    {
+      "id": "psych-trap-15q13-3-social-interaction",
+      "area": "mind",
+      "title": "Neuronal assemblies activated by psychiatrically relevant behavior: from brain-wide labeling to regional assessment",
+      "headline": "A new mouse workflow labelled brain cells active during social interaction, and found altered inhibitory neurons in mice carrying a psychiatric risk deletion.",
+      "authors": "Meet Jariwala, Xhuliana Sula, Emma Kathrine Hjarding et al.",
+      "venue": "Molecular Psychiatry",
+      "published": "2026-11-26",
+      "evidence": {
+        "type": "animal",
+        "model": "15q13.3 microdeletion mouse model",
+        "limitation": "The abstract gives no sample sizes or effect sizes. It is a mouse model of one risk factor, and the markers do not show cause."
+      },
+      "question": "Gene changes raise the risk of psychiatric disorders. Which brain cells go wrong, and during which behaviour?",
+      "approach": "The authors built an end-to-end workflow, Psych-TRAP, that permanently labels cells active during a behaviour, here social interaction, and counts them across the whole brain.",
+      "model": "Mice with the 15q13.3 microdeletion, a severe psychiatric risk factor, compared with controls.",
+      "result": "The workflow found activation in areas known to be involved in social interaction. In the deletion mice, poor social interaction went with altered activated inhibitory neurons: reelin-positive cells in the prefrontal cortex and somatostatin-positive cells in the somatosensory cortex.",
+      "limitations": "The abstract gives no numbers. One mouse model was used, and the link between labelled cells and behaviour is correlational.",
+      "meaning": "It offers a way to find vulnerable cell types in risk-gene models before testing circuits directly. It does not yet point to a drug target.",
+      "terms": [
+        {
+          "term": "15q13.3 microdeletion",
+          "def": "A missing stretch of chromosome 15 that raises the risk of several psychiatric conditions."
+        },
+        {
+          "term": "GABAergic neurons",
+          "def": "Nerve cells that release GABA, the main inhibitory messenger in the brain."
+        },
+        {
+          "term": "reelin",
+          "def": "A protein used as a marker for one group of inhibitory neurons."
+        },
+        {
+          "term": "somatostatin",
+          "def": "A peptide used as a marker for another group of inhibitory neurons."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Molecular Psychiatry: Psych-TRAP workflow",
+          "url": "https://doi.org/10.1038/s41380-026-03971-z",
+          "doi": "10.1038/s41380-026-03971-z"
+        }
+      ],
+      "forYou": "Relevant to whole-brain activity mapping in disease models."
+    },
+    {
+      "id": "induction-of-labour-postpartum-depression-stopoxy",
+      "area": "women",
+      "title": "Intra Partum Factors Associated With Postpartum Depressive Symptoms After Induction of Labour: Secondary Analysis of a Multicentre Randomized Controlled Trial",
+      "headline": "Among 1,249 women whose labour was induced, one in five had depressive symptoms at 2 months, more often after long labour or two or more ripening methods.",
+      "authors": "Sophia Braund, François Goffinet, Babak Khoshnood et al.",
+      "venue": "BJOG",
+      "published": "2026-11-26",
+      "evidence": {
+        "type": "human-observational",
+        "n": "1,249 women, 21 French hospitals",
+        "limitation": "A secondary analysis of a randomised trial, so links are not causal. Depression was a questionnaire score, not a diagnosis."
+      },
+      "question": "Induction of labour is linked to postpartum depression. Which parts of an induced labour are tied to symptoms?",
+      "approach": "The team used data from the STOPOXY randomised trial in French hospitals. They asked which features of induction went with a high score on the Edinburgh Postnatal Depression Scale (EPDS) at 2 months.",
+      "model": "Women with a single baby head down who received oxytocin before 4 cm of cervical dilation and completed the EPDS.",
+      "result": "Symptoms (EPDS 11 or more) affected 20.0 percent (95 percent CI 17.7 to 22.4). After adjustment, two or more cervical ripening methods (aOR 1.79, 1.12 to 2.86) and prolonged labour (aOR 1.61, 1.06 to 2.45) went with more symptoms.",
+      "limitations": "Not causal. Operative delivery and lower empowerment seemed to sit on the path, so they may explain part of the link. The score is self-reported.",
+      "meaning": "Labour length and repeated ripening may flag women who need follow-up. It does not show that changing them would prevent depression.",
+      "terms": [
+        {
+          "term": "induction of labour",
+          "def": "Starting labour with medicines or other methods instead of waiting for it to begin."
+        },
+        {
+          "term": "cervical ripening",
+          "def": "Softening and opening the cervix with medicine or a device before labour."
+        },
+        {
+          "term": "Edinburgh Postnatal Depression Scale",
+          "def": "A ten-question form that screens for depression after birth."
+        },
+        {
+          "term": "aOR",
+          "def": "An adjusted odds ratio: how much more likely an outcome is after accounting for other factors."
+        }
+      ],
+      "sources": [
+        {
+          "label": "BJOG: intrapartum factors and postpartum depressive symptoms",
+          "url": "https://doi.org/10.1111/1471-0528.70386",
+          "doi": "10.1111/1471-0528.70386"
+        }
+      ],
+      "forYou": "Relevant to perinatal mental health and to how trial data are reused in secondary analyses."
+    }
+  ],
+  "method": {
+    "id": "kras-llps-condensate-protocol",
+    "title": "Testing whether modified KRAS forms condensates in vitro and in cells",
+    "gist": "A STAR Protocols method that purifies modified KRAS from human cells, makes condensates with PEG, then tests how fluid they are and whether the same behaviour shows up in cells.",
+    "field": "cancer",
+    "useWhen": "You want to test if a cancer protein forms liquid-like condensates, and check that in vitro results hold in living cells.",
+    "steps": [
+      {
+        "title": "Express and purify",
+        "text": "Express modified KRAS protein in HEK293F cells and purify it, as described in the protocol."
+      },
+      {
+        "title": "Make condensates",
+        "text": "Induce condensate formation in the purified protein with polyethylene glycol (PEG)."
+      },
+      {
+        "title": "Characterise in vitro",
+        "text": "Measure turbidity, then test mobility by fluorescence recovery after photobleaching (FRAP) and test fusion of condensates."
+      },
+      {
+        "title": "Detect in cells",
+        "text": "Detect endogenous condensates and run a solubility fractionation to check the same behaviour in cells."
+      },
+      {
+        "title": "Image live cells",
+        "text": "Follow condensates by live-cell dynamic imaging and apply pharmacological perturbation."
+      },
+      {
+        "title": "Quantify",
+        "text": "Count and measure condensates with the unified ImageJ workflow given in the protocol."
+      }
+    ],
+    "pitfalls": [
+      "Only the abstract was read, so reagent amounts, buffers and settings are not given here. Take them from the full protocol."
+    ],
+    "safety": "Follow your institution's rules for biosafety, cell culture and any chemicals used in these steps.",
+    "source": {
+      "label": "STAR Protocols: modified KRAS and phase separation",
+      "url": "https://doi.org/10.1016/j.xpro.2026.104967",
+      "doi": "10.1016/j.xpro.2026.104967",
+      "access": "paywall"
+    },
+    "terms": [
+      {
+        "term": "liquid-liquid phase separation",
+        "def": "When proteins gather into droplet-like condensates that behave like a liquid inside a cell."
+      },
+      {
+        "term": "FRAP",
+        "def": "A microscope test that bleaches a spot and times how fast fluorescence returns, showing mobility."
+      },
+      {
+        "term": "turbidity",
+        "def": "How cloudy a solution is, which rises when droplets or clumps form."
+      }
+    ],
+    "forYou": "Relevant to characterising protein assemblies and imaging quantification."
+  },
+  "learn": {
+    "question": "What is a tertiary lymphoid structure?",
+    "answer": "A tertiary lymphoid structure (TLS) is a cluster of T cells, B cells and helper cells that forms in a tumour and works like a small lymph node. Its presence often goes with better responses to immunotherapy.",
+    "analogy": "Think of a field office set up at the front line, so soldiers can be briefed on site instead of at headquarters.",
+    "body": [
+      "A normal lymph node is where immune cells meet antigen and learn what to attack. A TLS does the same job inside or beside a tumour, so the briefing happens next to the target.",
+      "A 2022 Science review says TLS are found in many cancers and, with few exceptions, go with better outcomes and immunotherapy response. It also says what triggers them and how they work is still not well understood.",
+      "REGOMUNE, covered today, only enrolled people whose tumours had mature TLS. Its results show benefit in some, but the single-arm design cannot say whether TLS caused it."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Immune cells gather"
+        },
+        {
+          "label": "TLS forms"
+        },
+        {
+          "label": "T and B cells meet"
+        },
+        {
+          "label": "Local attack begins"
+        }
+      ],
+      "links": [
+        "cluster",
+        "organise",
+        "prime"
+      ],
+      "caption": "A TLS lets immune cells be primed beside the tumour, like a lymph node on site."
+    },
+    "terms": [
+      {
+        "term": "lymph node",
+        "def": "A small organ where immune cells meet antigens and learn what to attack."
+      },
+      {
+        "term": "antigen",
+        "def": "A molecule that the immune system can recognise as foreign or abnormal."
+      },
+      {
+        "term": "immunotherapy",
+        "def": "Treatment that helps the immune system fight a disease such as cancer."
+      }
+    ],
+    "seenIn": [
+      "regomune-tls-regorafenib-avelumab"
+    ],
+    "sources": [
+      {
+        "label": "Science: Tertiary lymphoid structures in cancer",
+        "url": "https://doi.org/10.1126/science.abf9419",
+        "doi": "10.1126/science.abf9419"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "vs-7375-target-d-301-pdac",
+        "area": "cancer",
+        "title": "VS-7375 with cetuximab or chemotherapy versus chemotherapy in KRAS G12D pancreatic cancer (TARGET-D 301)",
+        "nct": "NCT07963059",
+        "phase": "3",
+        "status": "Not yet recruiting",
+        "change": "new",
+        "what": "Registered 27 November 2026. An oral KRAS G12D inhibitor plus cetuximab, or plus gemcitabine and nab-paclitaxel, is compared with standard chemotherapy. Primary outcomes are progression-free survival and response rate.",
+        "who": "People with newly diagnosed metastatic KRAS G12D pancreatic cancer (354 planned)",
+        "sponsor": "Verastem, Inc.",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07963059",
+            "url": "https://clinicaltrials.gov/study/NCT07963059"
+          }
+        ]
+      },
+      {
+        "id": "gen1286-phase-1-2-terminated",
+        "area": "cancer",
+        "title": "GEN1286 in advanced solid tumours",
+        "nct": "NCT06685068",
+        "phase": "1/2",
+        "status": "Terminated",
+        "change": "terminated",
+        "what": "Results posted 25 November 2026. The sponsor ended the programme because of an unfavourable benefit-risk profile that did not support further development.",
+        "who": "People with advanced solid tumours (23 enrolled)",
+        "sponsor": "Genmab",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT06685068",
+            "url": "https://clinicaltrials.gov/study/NCT06685068"
+          }
+        ]
+      },
+      {
+        "id": "nivo-ipi-mesothelioma-china-results",
+        "area": "cancer",
+        "title": "Nivolumab plus ipilimumab versus chemotherapy in Chinese people with pleural mesothelioma",
+        "nct": "NCT05136677",
+        "phase": "2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 27 November 2026. Median overall survival was not reached with nivolumab plus ipilimumab and was 19.48 months with chemotherapy. Objective response was 34.0 versus 32.7 percent.",
+        "who": "Chinese adults with unresectable pleural mesothelioma (102 enrolled)",
+        "sponsor": "Bristol-Myers Squibb",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05136677",
+            "url": "https://clinicaltrials.gov/study/NCT05136677"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "taylor-francis-editorial-fake-references",
+      "area": "other",
+      "kind": "retraction",
+      "title": "An editorial was retracted after its references could not be explained",
+      "where": "Retraction Watch",
+      "signal": "Retraction Watch report of 19 November 2026",
+      "gist": "Taylor and Francis retracted an editorial in the Journal of Further and Higher Education after editors could not explain how many fake references and citation errors got in.",
+      "sources": [
+        {
+          "label": "Retraction Watch",
+          "url": "https://retractionwatch.com/2026/11/19/journal-further-higher-education-taylor-francis-retraction-editors-fake-references/"
+        }
+      ]
+    },
+    {
+      "id": "retraction-report-rereleased-after-corrections",
+      "area": "other",
+      "kind": "correction",
+      "title": "A report on retractions was re-released after corrections",
+      "where": "Retraction Watch weekend reads",
+      "signal": "Retraction Watch weekend reads of 28 November 2026",
+      "gist": "The weekly round-up lists a report on retractions that was re-released after corrections, and notes the Hijacked Journal Checker has more than 450 entries and the database over 68,000 retractions.",
+      "sources": [
+        {
+          "label": "Retraction Watch weekend reads",
+          "url": "https://retractionwatch.com/2026/11/28/weekend-reads-hallucinated-references-may-be-a-thing-of-the-past-ada-opens-eic-applications-after-boycott-report-on-retractions-re-released-after-corrections/"
+        }
+      ]
+    },
+    {
+      "id": "lancet-psmaddition-correspondence",
+      "area": "cancer",
+      "kind": "debate",
+      "title": "A Lancet letter discusses the PSMAddition trial of 177Lu-PSMA-617 in prostate cancer",
+      "where": "The Lancet correspondence",
+      "signal": "Lancet correspondence listed in the journal feed on 28 November 2026",
+      "gist": "The letter responds to the phase 3 PSMAddition report on adding 177Lu-PSMA-617 to hormone therapy and an androgen receptor drug in metastatic prostate cancer. Only the opening was read.",
+      "sources": [
+        {
+          "label": "The Lancet correspondence",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02002-7",
+          "doi": "10.1016/S0140-6736(26)02002-7"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "caffeine-sleep-deprived-mice-social-memory",
+    "area": "curiosity",
+    "title": "Caffeine restored social memory in sleep-deprived mice through adenosine signalling",
+    "gist": "After 5 hours without sleep, mice could not tell a new mouse from a familiar one. Caffeine in their supply reversed the memory loss and the weaker hippocampal synapses.",
+    "body": [
+      "Researchers kept male mice awake for 5 hours by gentle handling. Recordings from the hippocampal CA2 region showed weaker long-term potentiation, a cellular sign of learning, and the mice failed to tell new from familiar mice.",
+      "The tissue showed more adenosine A1 receptors and PDE4A5, and less PKM-zeta, ERK and BDNF. Caffeine supplementation reversed both the synaptic and the behavioural deficits."
+    ],
+    "evidence": {
+      "type": "animal",
+      "model": "Male mice, hippocampal CA2 region",
+      "limitation": "Male mice only, a 5 hour deprivation and no sample sizes in the abstract. It says nothing about caffeine and sleep loss in people."
+    },
+    "terms": [
+      {
+        "term": "adenosine",
+        "def": "A molecule that builds up while awake and promotes sleepiness; caffeine blocks its receptors."
+      },
+      {
+        "term": "long-term potentiation",
+        "def": "A lasting strengthening of a connection between nerve cells, linked to learning."
+      },
+      {
+        "term": "hippocampal CA2",
+        "def": "A small region of the hippocampus involved in remembering other individuals."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Neuropsychopharmacology: caffeine and sleep deprivation in mouse CA2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41667635/"
+      },
+      {
+        "label": "PsyPost report",
+        "url": "https://www.psypost.org/caffeine-restores-social-memory-in-sleep-deprived-mice/"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first. Europe PMC returned errors, so abstracts came from PubMed. No jobs could be verified and no helpers were used."
+}
