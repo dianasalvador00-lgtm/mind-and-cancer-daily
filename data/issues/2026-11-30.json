@@ -1,0 +1,471 @@
+{
+  "date": "2026-11-30",
+  "number": 15,
+  "title": "An oral HIF-2 blocker for kidney cancer, a slow-breathing state and tau in vesicles",
+  "dek": "A first-in-human kidney cancer pill, the largest ipilimumab-nivolumab cohort so far, a nanocarrier that silences CD200 in mouse tumours and a meta-analysis on early-onset pancreatic cancer.",
+  "palette": "berry-green",
+  "tldr": [
+    { "text": "Oral HIF-2 alpha inhibitor NKT2152 shrank kidney tumours in 22 percent of heavily treated people, with responses lasting a median 28.6 months.", "area": "cancer" },
+    { "text": "In mice, a slow-breathing immobile state after danger was tied to hippocampal replay of the threat, and blocking that replay raised stress.", "area": "mind" },
+    { "text": "Early-onset pancreatic cancer had fewer KRAS mutations than later-onset disease in a meta-analysis of 25 studies, but definitions varied widely.", "area": "cancer" },
+    { "text": "Men whose sperm DNA damage normalised after varicocele surgery had a 47.6 percent pregnancy rate over months 6 to 12, versus 22.8 percent when it stayed high.", "area": "women" }
+  ],
+  "top": [
+    {
+      "id": "nkt2152-hif2a-ccrcc-phase12",
+      "area": "cancer",
+      "title": "Oral HIF-2 alpha inhibitor NKT2152 gave a 22 percent response rate in kidney cancer",
+      "gist": "In a phase 1/2 study of 60 people with advanced clear cell kidney cancer, a pill gave responses in 22 percent overall, lasting a median 28.6 months.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "1/2",
+        "status": "Reported, primary endpoints met",
+        "n": "60 in dose escalation",
+        "limitation": "Open label and single arm, so there is no control group. Patients were heavily pretreated and the median progression free survival was 9.2 months."
+      },
+      "why": "HIF-2 alpha drives clear cell kidney cancer when the VHL gene is lost. A long-acting pill that suppresses it, with a possible blood marker for response, adds to a small class of drugs.",
+      "details": [
+        "NKT2152 (imdatifan) is an oral inhibitor of HIF-2 alpha, a protein that builds up when the VHL gene is lost and drives clear cell renal cell carcinoma. The study had a phase 1 dose-finding part, a phase 2 expansion and pharmacology substudies. It enrolled heavily pretreated people, and 93 percent had intermediate or poor risk disease.",
+        "Sixty people received eight dose-escalation regimens. The long half-life of the drug led to loading and maintenance schedules. The maximum tolerated dose was not reached. Two regimens went into randomised expansion in 40 people.",
+        "Anaemia, tiredness and low blood oxygen were the most common adverse events. The pooled objective response rate was 22 percent, the median duration of response was 28.6 months and the median progression free survival was 9.2 months. Lower baseline circulating kidney injury molecule-1 and early drops in it went with more responses and longer survival."
+      ],
+      "didNotShow": "It did not compare the drug with another treatment, so it cannot say how it ranks against existing options. The KIM-1 link is a candidate marker, not a proven test.",
+      "terms": [
+        { "term": "HIF-2 alpha", "def": "A protein that switches on genes for growth and blood vessels, and builds up in some kidney cancer cells." },
+        { "term": "objective response rate", "def": "The share of patients whose tumours shrink by a set amount." },
+        { "term": "kidney injury molecule-1", "def": "A protein shed into blood and urine when kidney tissue is damaged, tested here as a response marker." },
+        { "term": "dose-limiting toxicity", "def": "A side effect severe enough to stop raising the dose in a dose-finding study." }
+      ],
+      "sources": [
+        { "label": "Nature Cancer: NKT2152 first-in-human phase 1/2", "url": "https://doi.org/10.1038/s43018-026-01282-4", "doi": "10.1038/s43018-026-01282-4", "access": "paywall" },
+        { "label": "ClinicalTrials.gov NCT05119335", "url": "https://clinicaltrials.gov/study/NCT05119335" }
+      ],
+      "forYou": "Relevant to oral targeted agents and response biomarkers in solid tumours."
+    },
+    {
+      "id": "pdigree-ipi-nivo-safety",
+      "area": "cancer",
+      "title": "PDIGREE enrolled 1111 people on ipilimumab plus nivolumab with no new safety signals",
+      "gist": "In 1093 people with advanced kidney cancer, a US phase 3 trial reported its first step: grade 3 or worse diarrhoea in 4.8 percent and no new safety signals.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "3",
+        "status": "Ongoing, step 1 report",
+        "n": "1111 enrolled, 1093 treated",
+        "limitation": "This report covers demographics, withdrawals and adverse events in step 1 only. The survival result is not yet reported."
+      },
+      "why": "Kidney cancer is treated first with ipilimumab plus nivolumab, and PDIGREE tests whether a second step can be chosen by how the tumour responds. This report shows the first step is tolerable in a real-world population.",
+      "details": [
+        "PDIGREE (A031704) is an adaptive, randomised, open-label phase 3 trial at 258 US sites. People with intermediate or poor risk metastatic clear cell kidney cancer first got up to four cycles of ipilimumab plus nivolumab. At 12 weeks, response decided step 2.",
+        "In step 1, the median age was 64 years and 73.7 percent were male. In total, 365 people stopped treatment during step 1 and 746 went on to step 2. Among them, 596 with partial response or stable disease were randomly assigned to nivolumab alone (298) or nivolumab plus cabozantinib (298).",
+        "The most common grade 3 or worse treatment-related events were diarrhoea (53 of 1093) and raised ALT, a liver enzyme (39). There were 44 deaths, 15 of them judged possibly related to treatment. The trial's primary outcome, 3-year overall survival, is still to come."
+      ],
+      "didNotShow": "It did not show whether the response-adapted second step improves survival. That is the question the trial is built to answer later.",
+      "terms": [
+        { "term": "response-adapted", "def": "A treatment plan in which the next step depends on how the tumour responded to the first." },
+        { "term": "ipilimumab", "def": "An antibody drug that blocks CTLA-4 on T cells to boost the immune attack on tumours." },
+        { "term": "nivolumab", "def": "An antibody drug that blocks PD-1 on T cells so they can attack tumour cells." },
+        { "term": "cabozantinib", "def": "A tablet that blocks several growth signals in tumours and their blood vessels." }
+      ],
+      "sources": [
+        { "label": "Lancet Oncology: PDIGREE step 1 report", "url": "https://doi.org/10.1016/S1470-2045(26)00431-6", "doi": "10.1016/S1470-2045(26)00431-6", "access": "paywall" },
+        { "label": "ClinicalTrials.gov NCT03793166", "url": "https://clinicaltrials.gov/study/NCT03793166" }
+      ],
+      "forYou": "Relevant to adaptive trial designs and immunotherapy safety reporting."
+    },
+    {
+      "id": "ev-tau-fibrils-glypican4",
+      "area": "mind",
+      "title": "Extracellular vesicles help tau fibrils form and mature in Alzheimer's brain tissue",
+      "gist": "In human brain tissue and cell models, tau fibrils matured inside extracellular vesicles, helped by the protein glypican-4. Vesicles from cognitively vulnerable people seeded more tau.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "Human Braak VI brain tissue and cell models",
+        "n": "Not stated in abstract",
+        "limitation": "Mostly correlational in post-mortem tissue, and the sample size was not in the abstract. Cell models may not match the living brain."
+      },
+      "why": "Tau spreads through the brain as Alzheimer's progresses. If vesicles are sites where tau is cut and assembled, they become a possible target to slow its spread.",
+      "details": [
+        "The team compared regions of the brain in people with Braak stage VI Alzheimer's. Tau pathology in the prefrontal cortex, but not the temporal or parietal regions, tracked with how cognitively vulnerable a person was.",
+        "Vesicles from vulnerable people had more tau seeding activity than vesicles from resilient people. The vesicles held fragmented core tau fibrils cut by the enzyme cathepsin D. Tau assemblies formed and matured over time inside the vesicles. Glypican-4 promoted this, and knocking it down reduced tau clumping."
+      ],
+      "didNotShow": "It did not show that blocking glypican-4 slows disease in living animals or people.",
+      "terms": [
+        { "term": "extracellular vesicles", "def": "Tiny membrane bubbles that cells release and that carry proteins and other molecules to other cells." },
+        { "term": "tau", "def": "A protein in nerve cells that forms tangled clumps in Alzheimer's disease." },
+        { "term": "cathepsin D", "def": "An enzyme that cuts proteins into fragments." },
+        { "term": "glypican-4", "def": "A sugar-coated cell surface protein that here helped clumps form inside vesicles." }
+      ],
+      "sources": [
+        { "label": "Molecular Psychiatry: vesicles and tau fibril maturation", "url": "https://doi.org/10.1038/s41380-026-03967-9", "doi": "10.1038/s41380-026-03967-9", "access": "paywall" }
+      ],
+      "forYou": "Relevant to vesicle biology and protein aggregation."
+    },
+    {
+      "id": "logic-gated-car-t-review",
+      "area": "cancer",
+      "title": "Logic-gated CAR T cells use AND, OR and NOT rules to spare healthy tissue",
+      "gist": "A Nature Reviews Cancer article explains how CAR T cells can act only when two tumour signals are present. The aim is fewer toxic effects and better results in solid tumours.",
+      "evidence": {
+        "type": "review",
+        "n": "Not applicable",
+        "limitation": "A review, so it summarises designs and early data rather than testing them. Manufacturing, immunogenicity and circuit stability remain open problems."
+      },
+      "why": "A single target protein is often found on healthy cells too. Requiring two cues is one way to make cell therapies safer and to extend them to solid tumours.",
+      "details": [
+        "The review covers receptor-level, transcriptional and genome-integrated designs. The cell weighs several inputs from the tumour and its surroundings, and then decides whether to kill, persist or release a payload.",
+        "The authors discuss how these designs shift the balance of safety and efficacy, and they list barriers: manufacturing, immune reactions to the engineered parts and the stability of the circuits."
+      ],
+      "didNotShow": "As a review, it presents no new patient data on whether gated designs beat single-target CAR T cells.",
+      "terms": [
+        { "term": "CAR T cell", "def": "A T cell engineered to carry a receptor that recognises a protein on tumour cells." },
+        { "term": "logic gate", "def": "A rule that makes a cell act only when set conditions are met, such as both of two signals." },
+        { "term": "Boolean computation", "def": "Decision making from yes or no inputs, such as AND, OR and NOT." }
+      ],
+      "sources": [
+        { "label": "Nature Reviews Cancer: Programmable immunity", "url": "https://doi.org/10.1038/s41568-026-00994-0", "doi": "10.1038/s41568-026-00994-0", "access": "paywall" }
+      ],
+      "forYou": "Relevant to engineered cell therapy design and targeting selectivity."
+    },
+    {
+      "id": "ovarian-hybrid-exosome-liposome-sirna",
+      "area": "cancer",
+      "title": "Hybrid exosome-liposome nanoparticles carrying doxorubicin and siRNA target ovarian cancer models",
+      "gist": "A nanoparticle that fuses liposomes with CD47-bearing exosomes and targets EpCAM and folate receptor alpha delivered doxorubicin and siUSP43 in ovarian cancer cells, mice and patient-derived organoids.",
+      "evidence": {
+        "type": "animal",
+        "model": "Cell lines, mice and patient-derived organoids",
+        "n": "Not stated in abstract",
+        "limitation": "Preclinical only, and group sizes and effect sizes are not in the abstract."
+      },
+      "why": "Doxorubicin is limited by heart toxicity and fast clearance. A carrier that dodges immune clearance and homes in on two tumour markers is a design worth tracking for nanomedicine.",
+      "details": [
+        "The particles combine the high drug load of liposomes with the immune-evading surface of exosomes that overexpress CD47. They carry doxorubicin and an siRNA against USP43. The authors report precise delivery, reduced clearance by mononuclear phagocytes, less immune toxicity and more immune infiltration."
+      ],
+      "didNotShow": "It did not show benefit in people, and the abstract gives no survival or tumour size numbers.",
+      "terms": [
+        { "term": "exosome", "def": "A small membrane bubble released by cells that carries proteins and nucleic acids." },
+        { "term": "siRNA", "def": "A short RNA molecule that switches off a specific gene." },
+        { "term": "EpCAM", "def": "A protein on the surface of many epithelial tumour cells, used here as a docking target." },
+        { "term": "organoid", "def": "A small three-dimensional culture grown from cells that mimics part of an organ or tumour." }
+      ],
+      "sources": [
+        { "label": "Advanced Science: dual-targeted hybrid nanoparticles in ovarian cancer", "url": "https://doi.org/10.1002/advs.79007", "doi": "10.1002/advs.79007", "access": "open" }
+      ],
+      "forYou": "Relevant to hybrid biological and synthetic nanocarriers and immune evasion."
+    },
+    {
+      "id": "trophoblast-organoids-placenta-fidelity",
+      "area": "women",
+      "title": "Trophoblast organoids are getting closer to real placenta, with new models of the maternal-fetal interface",
+      "gist": "A Human Reproduction review says placental organoids now include correctly oriented syncytium, and that endometrial organoids and assembloids may soon rebuild the maternal-fetal interface.",
+      "evidence": {
+        "type": "review",
+        "n": "Not applicable",
+        "limitation": "A directions article that summarises the field. It does not report new experiments."
+      },
+      "why": "The human placenta is hard to study directly. Better organoid models could help explain pregnancy complications, but fidelity to the real tissue is still the open question.",
+      "details": [
+        "The authors update their earlier mini-review. They note progress in trophoblast architecture, including organoids with the syncytium facing the right way, and in adding cell variety and genetic differences.",
+        "They also describe advances in endometrial organoids and assembloids, and challenges in design, implementation and translation."
+      ],
+      "didNotShow": "It did not test whether organoid findings predict outcomes in pregnancy.",
+      "terms": [
+        { "term": "trophoblast", "def": "A cell type of the early placenta that attaches the embryo to the uterus." },
+        { "term": "syncytium", "def": "A layer of fused cells that forms the outer surface of the placenta." },
+        { "term": "assembloid", "def": "A culture that joins several cell types or mini tissues to model how they interact." }
+      ],
+      "sources": [
+        { "label": "Human Reproduction: trophoblast organoids directions article", "url": "https://doi.org/10.1093/humrep/deag177", "doi": "10.1093/humrep/deag177", "access": "paywall" }
+      ],
+      "forYou": "Relevant to organoid fidelity and model validation."
+    }
+  ],
+  "bench": [
+    {
+      "id": "cd200-nucleoside-nanocarrier-pd1",
+      "area": "cancer",
+      "title": "Targeting chemotherapy-induced CD200 via a nucleoside-enhanced nanocarrier for cancer immunochemotherapy",
+      "headline": "Chemotherapy raised CD200 on tumour cells. A nanocarrier that silenced it in the tumour improved the effect of PD-1 blockade in mouse models.",
+      "authors": "Authors listed in the paper",
+      "venue": "Nature Communications",
+      "published": "2026-11-26",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse tumour models and a DSS colitis model",
+        "n": "Not stated in abstract",
+        "limitation": "Preclinical. Group sizes and effect sizes were not in the abstract, which is all that was read.",
+        "conflicts": "The authors declare no competing interests. Funding was from the US National Institutes of Health."
+      },
+      "question": "Can silencing a resistance protein only inside the tumour boost immunotherapy without the gut inflammation that blocking it everywhere can cause?",
+      "approach": "The team found that chemotherapy upregulated CD200 in tumour cells. They built a tumour-restricted nanocarrier enhanced with a nucleoside to silence CD200 inside tumour cells and combined it with PD-1 blockade.",
+      "model": "Mouse tumour models, plus a DSS-induced colitis susceptibility model to test immune toxicity.",
+      "result": "Silencing tumour CD200 reprogrammed the immune microenvironment and improved antitumour efficacy with PD-1 blockade. It avoided the worse colitis seen with systemic CD200 and PD-1 dual blockade. Numbers were not in the abstract.",
+      "limitations": "Abstract only was read. Tumour types, group sizes and effect sizes are not stated here, and mouse results may not carry over to people.",
+      "meaning": "If it holds, local silencing of checkpoint-like genes could allow combinations that are too toxic when given systemically.",
+      "terms": [
+        { "term": "CD200", "def": "A cell surface protein that signals immune cells to hold back, and that tumours can use to hide." },
+        { "term": "PD-1 blockade", "def": "Treatment with an antibody that frees T cells to attack tumour cells." },
+        { "term": "nanocarrier", "def": "A particle a few tens of nanometres across that carries a drug or RNA to target cells." },
+        { "term": "nucleoside", "def": "A small building block of RNA and DNA, used here to enhance the carrier." }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          { "label": "Chemotherapy" },
+          { "label": "CD200 rises" },
+          { "label": "Carrier silences it" },
+          { "label": "PD-1 drug works better" }
+        ],
+        "links": ["induces", "targeted by", "enables"],
+        "caption": "The route described in the abstract: chemotherapy raises CD200, and silencing it in the tumour helps PD-1 blockade."
+      },
+      "sources": [
+        { "label": "Nature Communications: CD200 nanocarrier", "url": "https://doi.org/10.1038/s41467-026-79655-7", "doi": "10.1038/s41467-026-79655-7", "access": "open" }
+      ],
+      "forYou": "Relevant to nanocarrier delivery of RNA into tumours and combination with checkpoint drugs."
+    },
+    {
+      "id": "early-onset-pancreatic-meta-analysis",
+      "area": "cancer",
+      "title": "Early-onset pancreatic cancer: evidence for a distinct tumor subtype-a systematic review and meta-analysis",
+      "headline": "Across 25 studies, pancreatic cancer in people aged 55 or younger had fewer KRAS mutations than in older people, but the studies defined it differently.",
+      "authors": "M F Stauffer, K Narbekovas, C Kuemmerli et al.",
+      "venue": "ESMO Gastrointestinal Oncology",
+      "published": "2026-12-01",
+      "evidence": {
+        "type": "meta-analysis",
+        "n": "18,366 early onset, 295,317 later onset",
+        "limitation": "Mostly small observational studies at high risk of bias, with varied age cut-offs and definitions."
+      },
+      "question": "Is pancreatic cancer in young people biologically different from the disease in older people?",
+      "approach": "The team searched MEDLINE, Embase and Cochrane, found 3392 abstracts and included 39 studies. A random-effects meta-analysis covered 25 case-control studies comparing patients aged 55 or under with older patients.",
+      "model": "Human data pooled from 25 observational case-control studies.",
+      "result": "Early onset disease was more common among males (odds ratio 1.38, 95 percent CI 1.20 to 1.58) and smokers (1.52, 1.23 to 1.89). KRAS mutation was less frequent (0.54, 0.46 to 0.65). TP53, CDKN2A and SMAD4 mutations were also less frequent. Certainty of evidence was low to moderate.",
+      "limitations": "Median 84 early onset cases per study, high risk of bias and varied definitions. Survival, BRCA status and family history could not be pooled.",
+      "meaning": "The authors call for standard definitions of early onset disease, so that later studies can test whether it is a distinct subtype.",
+      "terms": [
+        { "term": "meta-analysis", "def": "A study that pools results from several earlier studies to give one overall estimate." },
+        { "term": "odds ratio", "def": "A number comparing how likely something is in one group versus another; 1 means no difference." },
+        { "term": "KRAS", "def": "A gene that is mutated in most pancreatic cancers and drives tumour growth." },
+        { "term": "case-control study", "def": "A study that compares people with a disease to people without it, looking back at exposures." }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          { "label": "0.54", "note": "KRAS mutation odds, early vs later onset", "key": true },
+          { "label": "1.38", "note": "Male sex odds, early vs later onset" },
+          { "label": "1.52", "note": "Smoking odds, early vs later onset" }
+        ],
+        "caption": "Odds ratios for early onset against later onset pancreatic cancer; a value below 1 means less likely in the early group."
+      },
+      "sources": [
+        { "label": "ESMO Gastrointestinal Oncology: early-onset pancreatic cancer meta-analysis", "url": "https://doi.org/10.1016/j.esmogo.2026.100432", "doi": "10.1016/j.esmogo.2026.100432", "access": "paywall" }
+      ],
+      "forYou": "Relevant to pancreatic cancer biology and defining patient subgroups."
+    },
+    {
+      "id": "slow-breathing-recovery-state-mice",
+      "area": "mind",
+      "title": "Hippocampal reactivation of aversive experience promotes a slow-breathing recovery state",
+      "headline": "After escaping a threat, male mice entered a still, slow-breathing state. It went with hippocampal replay of the fear and lower stress.",
+      "authors": "Baptiste Mahéo, Sophie Bagur, Chloé Hayhurst et al.",
+      "venue": "Nature Neuroscience",
+      "published": "2026-11-27",
+      "evidence": {
+        "type": "animal",
+        "model": "Male mice, two-location fear conditioning",
+        "n": "Not stated in abstract",
+        "limitation": "Male mice only, and the number of animals was not in the abstract. Whether it applies to people is untested."
+      },
+      "question": "How do animals recover physiologically after a threat has passed, and what does the brain do during that recovery?",
+      "approach": "Mice learned two locations in a fear conditioning task, and the team tracked a still state in the safe area with breathing and hippocampal recordings.",
+      "model": "Male mice in a two-location fear conditioning paradigm.",
+      "result": "The state showed 2 to 4 Hz breathing and hippocampal replay of the aversive experience during sharp-wave ripples. Stress after the task was predicted by the balance of freezing and this recovery state, not by the number of shocks. Disrupting ripples reduced the state and raised stress. Diazepam increased it while suppressing ripples.",
+      "limitations": "Only male mice were studied and counts are not given in the abstract. A mouse breathing state may not map onto human stress recovery.",
+      "meaning": "The work links a body signal, slow breathing, to a memory process, hippocampal replay, which may help explain how resilience is built.",
+      "terms": [
+        { "term": "hippocampus", "def": "A brain region that forms and replays memories of events." },
+        { "term": "sharp-wave ripple", "def": "A brief burst of hippocampal activity linked to replaying recent experience." },
+        { "term": "fear conditioning", "def": "A test in which an animal learns to link a place or cue with a mild shock." },
+        { "term": "diazepam", "def": "A sedative drug that calms anxiety and acts on GABA receptors." }
+      ],
+      "sources": [
+        { "label": "Nature Neuroscience: slow-breathing recovery state", "url": "https://doi.org/10.1038/s41593-026-02519-2", "doi": "10.1038/s41593-026-02519-2", "access": "paywall" }
+      ],
+      "forYou": "Relevant to brain and body coupling and the methods for studying stress recovery."
+    },
+    {
+      "id": "sdf-normalisation-varicocelectomy-pregnancy",
+      "area": "women",
+      "title": "Six-month sperm DNA fragmentation normalization predicts clinical pregnancy during months 6-12 after microsurgical varicocelectomy in infertile men",
+      "headline": "In 208 men after varicocele surgery, those whose sperm DNA damage fell below 30 percent by month 6 had higher pregnancy rates in the next 6 months.",
+      "authors": "Authors listed in the paper",
+      "venue": "Scientific Reports",
+      "published": "2026-11-26",
+      "evidence": {
+        "type": "human-observational",
+        "n": "208 in fixed-start analysis",
+        "limitation": "A single-center cohort. Normalisation predicts pregnancy but does not show that it caused it."
+      },
+      "question": "Can a 6-month sperm DNA test after varicocele surgery tell which couples are more likely to conceive in the next 6 months?",
+      "approach": "A single-center prospective cohort followed 263 infertile men with a baseline sperm DNA fragmentation index of 30 percent or more after surgery. A fixed-start analysis at month 6 compared 96 men whose index fell under 30 percent with 112 whose index stayed high.",
+      "model": "Human single-center prospective cohort.",
+      "result": "From month 6 to 12, cumulative clinical pregnancy was 47.57 percent with normalisation versus 22.81 percent without (log-rank p = 0.001). The adjusted hazard ratio was 2.31. Adding the marker raised the C-index from 0.668 to 0.724. The 12-month rate in the whole cohort was 33.08 percent.",
+      "limitations": "Single center, no randomisation, and partner factors were not described in the abstract.",
+      "meaning": "A simple retest could help counsel couples after surgery, once other centres confirm it.",
+      "terms": [
+        { "term": "varicocele", "def": "A swelling of veins in the scrotum that can reduce sperm quality." },
+        { "term": "sperm DNA fragmentation", "def": "The share of sperm with broken DNA strands, a marker of sperm quality." },
+        { "term": "fixed-start analysis", "def": "A method that starts follow-up at a fixed time, so later outcomes are compared fairly." },
+        { "term": "hazard ratio", "def": "A number comparing how fast an event happens in one group versus another; above 1 means faster." }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          { "label": "47.6%", "note": "Pregnancy, DNA damage normalised", "key": true },
+          { "label": "22.8%", "note": "Pregnancy, DNA damage stayed high" }
+        ],
+        "caption": "Cumulative clinical pregnancy from month 6 to month 12 after varicocele surgery."
+      },
+      "sources": [
+        { "label": "Scientific Reports: sperm DNA fragmentation after varicocelectomy", "url": "https://www.nature.com/articles/s41598-026-78132-x", "access": "open" }
+      ],
+      "forYou": "Relevant to predictive markers in fertility and time-to-event analysis."
+    }
+  ],
+  "method": {
+    "id": "aged-mouse-brain-vascular-cells-scrna",
+    "title": "Isolating vascular and perivascular cells from aged mouse brain regions",
+    "gist": "A STAR Protocols method that dissects four brain regions from aged mice and enriches vascular and perivascular cells for single-cell RNA sequencing with high viability.",
+    "field": "mind",
+    "useWhen": "You want region-specific vascular cell populations from aged mouse brain for single-cell transcriptomics.",
+    "steps": [
+      { "title": "Microdissect regions", "text": "Dissect four defined brain regions from aged mouse brains, as described in the protocol." },
+      { "title": "Dissociate the tissue", "text": "Apply optimised enzymatic and mechanical dissociation to the tissue." },
+      { "title": "Enrich the cells", "text": "Use density gradient separation to enrich vascular and perivascular cell populations." },
+      { "title": "Prepare for sequencing", "text": "Collect the single-cell suspensions, which the authors report as highly viable, for single-cell RNA sequencing." }
+    ],
+    "pitfalls": ["Only the abstract was read, so enzyme mixes, times, speeds and gradient settings are not given here. Take them from the full protocol."],
+    "safety": "Follow your institution's rules for animal work, biosafety and any chemicals or enzymes used in these steps.",
+    "source": { "label": "STAR Protocols: vascular and perivascular cells from aged mouse brain", "url": "https://doi.org/10.1016/j.xpro.2026.104998", "doi": "10.1016/j.xpro.2026.104998", "access": "paywall" },
+    "terms": [
+      { "term": "perivascular cells", "def": "Cells that sit around blood vessels, such as pericytes, and support them." },
+      { "term": "density gradient", "def": "A liquid layered by density so that spinning it separates cell types." },
+      { "term": "single-cell RNA sequencing", "def": "A method that reads which genes are active in each single cell." }
+    ],
+    "forYou": "Relevant to preparing viable single-cell suspensions from fragile tissue."
+  },
+  "learn": {
+    "question": "Why is HIF-2 alpha a drug target in kidney cancer?",
+    "answer": "HIF-2 alpha is a protein that switches on genes for growth and blood vessels. In most clear cell kidney cancers the VHL gene is lost, so HIF-2 alpha is not cleared and keeps driving the tumour.",
+    "analogy": "Think of a car with a stuck accelerator. Losing VHL removes the brake that normally clears HIF-2 alpha, so a drug that blocks the protein takes the foot off the pedal.",
+    "body": [
+      "Cells use HIF proteins to respond to low oxygen. When oxygen is normal, VHL helps tag HIF for removal. When VHL is lost, HIF-2 alpha accumulates and keeps switching on genes that help the tumour grow.",
+      "NKT2152, covered today, blocks HIF-2 alpha. The study confirmed it was working by showing sustained suppression of erythropoietin, a hormone controlled by HIF-2 alpha."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        { "label": "VHL is lost" },
+        { "label": "HIF-2 alpha builds up" },
+        { "label": "Growth genes switch on" },
+        { "label": "Inhibitor blocks it" }
+      ],
+      "links": ["removes brake", "drives", "targeted by"],
+      "caption": "Losing VHL lets HIF-2 alpha build up and drive tumour genes, and an inhibitor blocks that step."
+    },
+    "terms": [
+      { "term": "VHL", "def": "A gene whose protein helps tag HIF proteins for removal; it is lost in most clear cell kidney cancers." },
+      { "term": "erythropoietin", "def": "A hormone that tells the body to make red blood cells." }
+    ],
+    "seenIn": ["nkt2152-hif2a-ccrcc-phase12"],
+    "sources": [
+      { "label": "Nature Cancer: NKT2152 first-in-human phase 1/2", "url": "https://doi.org/10.1038/s43018-026-01282-4", "doi": "10.1038/s43018-026-01282-4" }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "nimotuzumab-serplulimab-gnp-lapc",
+        "area": "cancer",
+        "title": "Nimotuzumab plus serplulimab and chemotherapy versus chemotherapy in locally advanced pancreatic cancer",
+        "nct": "NCT07961447",
+        "phase": "2",
+        "status": "Not yet recruiting",
+        "change": "new",
+        "what": "Registered 27 November 2026. Adding an EGFR antibody and a PD-1 antibody to gemcitabine plus nab-paclitaxel is compared with chemotherapy alone. The primary outcome is 1-year overall survival.",
+        "who": "People with locally advanced pancreatic ductal adenocarcinoma (116 planned)",
+        "sponsor": "West China Hospital",
+        "sources": [ { "label": "ClinicalTrials.gov NCT07961447", "url": "https://clinicaltrials.gov/study/NCT07961447" } ]
+      },
+      {
+        "id": "mama-perinatal-depression-prevention-results",
+        "area": "women",
+        "title": "Maternal Mental Health Access (MaMa): web-based prevention of perinatal depression",
+        "nct": "NCT06049433",
+        "phase": "n/a",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 27 November 2026. The project tested how feasible, acceptable and satisfying a web-based prevention program is for at-risk pregnant and postpartum women, with staff and provider input.",
+        "who": "At-risk pregnant and postpartum women (156 enrolled)",
+        "sponsor": "University of Utah",
+        "sources": [ { "label": "ClinicalTrials.gov NCT06049433", "url": "https://clinicaltrials.gov/study/NCT06049433" } ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "ema-glp1-use-obesity-europe",
+      "area": "other",
+      "kind": "dataset",
+      "title": "EMA: GLP-1 medicine use in Europe shifts towards obesity treatment",
+      "where": "European Medicines Agency",
+      "signal": "EMA news item of 27 November 2026 on data from 1.6 million people",
+      "gist": "A study of 12 databases in 10 countries found that from 2022 obesity became the most common recorded reason to start a GLP-1 medicine in several populations. Semaglutide was the most used.",
+      "sources": [ { "label": "EMA news", "url": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows" } ]
+    },
+    {
+      "id": "lancet-psychiatry-youth-mental-health-demand",
+      "area": "mind",
+      "kind": "debate",
+      "title": "Do rising youth mental health rates mean more need or more medicalisation?",
+      "where": "The Lancet Psychiatry",
+      "signal": "Comment in The Lancet Psychiatry, December 2026 issue",
+      "gist": "A comment frames a contested question: whether rising rates of mental health problems in young people reflect real need or the medicalisation of ordinary distress. Only the opening summary was read.",
+      "sources": [ { "label": "Lancet Psychiatry comment", "url": "https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(26)00346-9/fulltext" } ]
+    },
+    {
+      "id": "lancet-izalontamab-brengitecan-comment",
+      "area": "cancer",
+      "kind": "debate",
+      "title": "A Lancet comment asks if izalontamab brengitecan is a real step forward in metastatic breast cancer",
+      "where": "The Lancet",
+      "signal": "Comment published in The Lancet on 28 November 2026",
+      "gist": "The comment questions how innovative izalontamab brengitecan is for hormone receptor positive, HER2 negative metastatic breast cancer, where chemotherapy follows endocrine options. Only the opening was read.",
+      "sources": [ { "label": "The Lancet comment", "url": "https://doi.org/10.1016/S0140-6736(26)02160-4", "doi": "10.1016/S0140-6736(26)02160-4" } ]
+    }
+  ],
+  "curiosity": {
+    "id": "two-process-sleep-model-personalised",
+    "area": "curiosity",
+    "title": "A 1980s sleep model is being reworked to predict night owls and early birds",
+    "gist": "A researcher says the classic two-process model of sleep can simulate night owls and early birds. A second model was rearranged to show more REM sleep late in the night.",
+    "body": [
+      "The two-process model says sleep timing comes from two forces. A body clock sets the rhythm, and sleep pressure builds the longer we stay awake. The author writes that the model's variables map onto measurable features such as sleep onset and duration.",
+      "In an article in The Conversation, the author says the first model had the building blocks to simulate night owls and early birds, and that rearranging the second let it show REM sleep lengthening across the night. The team is building digital tools to calibrate such models to a person's own sleep."
+    ],
+    "evidence": {
+      "type": "commentary",
+      "limitation": "An author's account of their own modelling work in a magazine piece. No data, sample sizes or trial results were read, and no health benefit has been shown."
+    },
+    "terms": [
+      { "term": "two-process model", "def": "A model that explains sleep timing from a body clock plus a pressure to sleep that builds while awake." },
+      { "term": "REM sleep", "def": "A stage of sleep with vivid dreams, which lengthens towards the end of the night." }
+    ],
+    "sources": [ { "label": "The Conversation: personalised mathematical modelling for sleep", "url": "https://theconversation.com/dreaming-of-better-sleep-personalised-mathematical-modelling-may-help-turn-that-dream-into-reality-296324" } ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first. Abstracts came from PubMed and Nature pages. Several bench cards rest on abstracts only, no jobs could be verified and no helpers were used."
+}
