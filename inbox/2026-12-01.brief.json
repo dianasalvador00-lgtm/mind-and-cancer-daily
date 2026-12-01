@@ -1,11 +1,11 @@
 {
  "date": "2026-12-01",
- "generatedAt": "2026-12-01T07:05:26.149Z",
+ "generatedAt": "2026-12-01T09:10:30.041Z",
  "note": "Shortlist for the daily run. Scores are deterministic (see scripts/sweep.mjs). area is a keyword guess.",
  "areaMix": {
-  "cancer": 22,
-  "mind": 11,
-  "women": 4,
+  "cancer": 25,
+  "mind": 7,
+  "women": 5,
   "other": 5,
   "rare": 2,
   "curiosity": 1
@@ -13,7 +13,7 @@
  "failedSources": [
   {
    "source": "Reddit: labs and biology",
-   "error": "HTTP 403"
+   "error": "HTTP 404"
   },
   {
    "source": "Pancreas",
@@ -24,20 +24,12 @@
    "error": "returned no items"
   },
   {
-   "source": "Fierce Biotech",
-   "error": "HTTP 403"
-  },
-  {
-   "source": "New Scientist",
-   "error": "HTTP 403"
-  },
-  {
    "source": "Reddit: neuroscience and psychology",
-   "error": "HTTP 403"
+   "error": "HTTP 404"
   },
   {
    "source": "Reddit: cancer and rare disease",
-   "error": "HTTP 403"
+   "error": "HTTP 404"
   }
  ],
  "items": [
@@ -50,7 +42,7 @@
    "doi": "10.1186/s12929-026-01299-y",
    "source": "Journal of biomedical science",
    "published": "2026-11-30",
-   "score": 13.47,
+   "score": 13.45,
    "niche": true,
    "alsoIn": [
     "Europe PMC: nano and phototherapy"
@@ -58,20 +50,20 @@
    "summary": "Triple-negative breast cancer (TNBC) represents the most aggressive subtype of breast cancer, driven by apparent molecular heterogeneity, limited therapeutic targets, and a highly immunosuppressive tumor microenvironment (TME). Although immune checkpoint blockade has reshaped the TNBC treatment lan..."
   },
   {
-   "id": "r003",
+   "id": "r005",
    "section": "research",
    "area": "cancer",
-   "title": "Beyond the tumour genome: does HLA shape pancreatic cancer?",
-   "url": "https://doi.org/10.1016/S1470-2045(26)00438-9",
-   "doi": "10.1016/S1470-2045(26)00438-9",
+   "title": "Association of germline HLA variation with risk and survival of pancreatic ductal adenocarcinoma and interaction with KRAS: a multi-cohort evaluation and meta-analysis of several cohorts.",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00345-1",
+   "doi": "10.1016/S1470-2045(26)00345-1",
    "source": "The Lancet. Oncology",
    "published": "2026-11-30",
-   "score": 12.71,
+   "score": 12.02,
    "niche": true,
    "alsoIn": [
     "Lancet Oncology (journal feed)"
    ],
-   "summary": "Pancreatic cancer remains one of the greatest challenges in oncology, representing the sixth leading cause of cancer-related mortality worldwide.1 Despite increased awareness and research efforts over the past few decades, advances in the management of this disease have been marginal overall, and p..."
+   "summary": "The aetiology of sporadic pancreatic ductal adenocarcinoma is complex, involving interactions between genetic and non-genetic risk factors over time. Several genetic susceptibility loci have been identified through genome-wide association studies; however, the role of germline variation in the HLA..."
   },
   {
    "id": "r009",
@@ -82,7 +74,7 @@
    "doi": "10.1016/S1470-2045(26)00594-2",
    "source": "The Lancet. Oncology",
    "published": "2026-11-30",
-   "score": 11.67,
+   "score": 11.66,
    "alsoIn": [
     "Lancet Oncology (journal feed)"
    ],
@@ -97,24 +89,11 @@
    "doi": "10.1016/S2215-0366(26)00346-9",
    "source": "Lancet Psychiatry (journal feed)",
    "published": "2026-12-01",
-   "score": 10.21,
+   "score": 10.2,
    "summary": "As rising rates of mental health problems among young people are reported across health systems worldwide,1 a contentious debate has emerged: do such rates indicate a bona fide increase in the need for mental health care or do these trends reflect an increasing medicalisation of ordinary distress?..."
   },
   {
    "id": "r014",
-   "section": "research",
-   "area": "cancer",
-   "title": "[Comment] Mastering the role of radiotherapy in pancreatic ductal adenocarcinoma: who and why?",
-   "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00582-6/fulltext?rss=yes",
-   "doi": "10.1016/S1470-2045(26)00582-6",
-   "source": "Lancet Oncology (journal feed)",
-   "published": "2026-11-06",
-   "score": 9.97,
-   "niche": true,
-   "summary": "For the past decade, radiotherapy in pancreatic ductal adenocarcinoma (PDAC) has been evaluated in randomised trials1–5 with mixed results. Over that same period, radiotherapy delivery techniques have improved substantially.6 Radiotherapy today is materially better than it was 10 years ago. It is m..."
-  },
-  {
-   "id": "r015",
    "section": "research",
    "area": "mind",
    "title": "Adiponectin deficiency protects against acute inflammation-induced behavioral and synaptic impairments by suppressing endoplasmic reticulum stress",
@@ -123,14 +102,14 @@
    "source": "Molecular Psychiatry",
    "authors": "Qichao Gong, Xiaoli Jia, Yue Hu",
    "published": "2026-11-25",
-   "score": 9.87,
+   "score": 9.85,
    "alsoIn": [
     "Molecular psychiatry"
    ],
    "summary": "Adiponectin (APN), an adipokine with established metabolic benefits, harbors a complex and often contradictory role in the central nervous system, particularly concerning neuropsychiatric disorders. Here, we investigated the role of APN in the acute pathological context of systemic inflammation usi..."
   },
   {
-   "id": "r017",
+   "id": "r016",
    "section": "research",
    "area": "cancer",
    "title": "The PSMAddition trial in metastatic prostate cancer - Authors' reply.",
@@ -138,14 +117,14 @@
    "doi": "10.1016/S0140-6736(26)02150-1",
    "source": "Lancet (London, England)",
    "published": "2026-11-26",
-   "score": 9.75,
+   "score": 9.73,
    "alsoIn": [
     "The Lancet (journal feed)"
    ],
    "summary": "We appreciate the interest in the PSMAddition study.1 Paolo Zaurito and colleagues discuss the study's control arm, toxicity of the triplet, and financial implications. We acknowledge that several triplets are now proven to enhance efficacy by adding a third drug to the androgen-deprivation therapy..."
   },
   {
-   "id": "r018",
+   "id": "r017",
    "section": "research",
    "area": "cancer",
    "title": "Dynamic nomogram and risk stratification for prediction of distant metastasis in pancreatic adenosquamous carcinoma: a SEER-based retrospective study",
@@ -153,25 +132,13 @@
    "doi": "10.21203/rs.3.rs-11449478/v1",
    "source": "Preprint",
    "published": "2026-11-30",
-   "score": 9.71,
+   "score": 9.69,
    "preprint": true,
    "niche": true,
    "summary": "Abstract Background Pancreatic adenosquamous carcinoma (PASC) is characterized by aggressive behavior and poor survival compared with pancreatic ductal adenocarcinoma (PDAC). Accurate prediction of distant metastasis at initial diagnosis is important for clinical management; however, PASC-specific..."
   },
   {
-   "id": "r019",
-   "section": "research",
-   "area": "mind",
-   "title": "A cold-responsive hypothalamic-adrenal circuit restores sympathetic tone to alleviate depressive symptoms in mice and human patients.",
-   "url": "https://doi.org/10.1016/j.neuron.2026.11.001",
-   "doi": "10.1016/j.neuron.2026.11.001",
-   "source": "Neuron",
-   "published": "2026-11-30",
-   "score": 9.7,
-   "summary": "Cold exposure (CE) alleviates negative emotions; however, its effects on depression and the mechanisms remain unclear. Here, we found a positive correlation between body temperature and severity in major depressive disorder patients, and CE ameliorated depressive-like behaviors in chronic unpredict..."
-  },
-  {
-   "id": "r020",
+   "id": "r018",
    "section": "research",
    "area": "cancer",
    "title": "Targeting Mitochondria with Nanomedicines: A Promising Strategy for Breast Cancer Immunotherapy.",
@@ -179,53 +146,25 @@
    "doi": "10.2147/OTT.S654066",
    "source": "OncoTargets and therapy",
    "published": "2026-11-28",
-   "score": 9.68,
+   "score": 9.67,
    "niche": true,
    "summary": "Breast cancer remains the most frequently diagnosed malignancy among women worldwide, with its increasing incidence posing a significant threat to female health. Although immunotherapy has revolutionized cancer treatment, its efficacy in breast cancer is often limited by low tumor immunogenicity, i..."
   },
   {
-   "id": "r022",
+   "id": "r019",
    "section": "research",
    "area": "cancer",
-   "title": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
-   "url": "https://doi.org/10.1056/nejmoa2608669",
-   "doi": "10.1056/nejmoa2608669",
-   "source": "NEJM",
-   "authors": "Charles E. Geyer, Aditya Bardia, Sara Alsterlind Hurvitz",
+   "title": "Rewiring cancer: peripheral nerves control tumours.",
+   "url": "https://doi.org/10.1038/s41583-026-01105-6",
+   "doi": "10.1038/s41583-026-01105-6",
+   "source": "Nature reviews. Neuroscience",
    "published": "2026-11-25",
-   "score": 9.64,
-   "alsoIn": [
-    "The New England journal of medicine"
-   ],
-   "summary": "Background Adjuvant endocrine therapy remains the cornerstone of treatment for patients with estrogen receptor (ER)–positive early breast cancer. However, recurrence develops in up to one quarter of patients within 5 years after diagnosis, and a continuous risk persists for decades. Methods In this..."
+   "score": 9.63,
+   "niche": true,
+   "summary": "The peripheral nervous system has emerged as an important regulator of cancer biology. Once considered passive bystanders, tumour-infiltrating neurites are now recognized as active components of the tumour microenvironment that influence tumour progression through direct and indirect interactions w..."
   },
   {
    "id": "r026",
-   "section": "research",
-   "area": "cancer",
-   "title": "Fully Synthetic Extracellular Vesicle-like Lipid Nanoparticles Recapitulate the Tumor Accumulation of Native Vesicles in NRAS-Mutant Melanoma.",
-   "url": "https://doi.org/10.1021/acsami.6c17259",
-   "doi": "10.1021/acsami.6c17259",
-   "source": "ACS applied materials & interfaces",
-   "published": "2026-11-27",
-   "score": 9.47,
-   "niche": true,
-   "summary": "NRAS-mutant melanoma is an aggressive skin cancer for which early detection and tumor targeting remain major clinical challenges. Although liposome-based nanotechnologies have been widely explored for cancer diagnosis and therapy, their tumor accumulation still largely relies on the enhanced permea..."
-  },
-  {
-   "id": "r027",
-   "section": "research",
-   "area": "women",
-   "title": "Perinatal outcomes after ovulation induction and assisted reproductive techniques in women with WHO type II anovulation.",
-   "url": "https://doi.org/10.1016/j.fertnstert.2026.11.026",
-   "doi": "10.1016/j.fertnstert.2026.11.026",
-   "source": "Fertility and sterility",
-   "published": "2026-11-30",
-   "score": 9.46,
-   "summary": "Women with WHO type II anovulation often require fertility treatment, including ovulation induction and assisted reproductive technology. Although fertility treatment may influence perinatal outcomes, evidence in this population remains limited. We therefore evaluated the association between differ..."
-  },
-  {
-   "id": "r031",
    "section": "research",
    "area": "cancer",
    "title": "A pincer attack to take down cancer",
@@ -233,12 +172,36 @@
    "doi": "10.1016/j.cell.2026.10.037",
    "source": "Cell (journal feed)",
    "published": "2026-11-25",
-   "score": 9.26,
+   "score": 9.24,
    "niche": true,
    "summary": "In this issue of Cell, Qiang et al. explore a new combination therapy that attacks pancreatic cancer from two angles. The therapy uses a KRAS inhibitor to target cancer cells, along with an AI-designed interleukin-21 mimetic to amplify an antitumor immune response mediated by effector CD4 T cells."
   },
   {
-   "id": "r039",
+   "id": "r027",
+   "section": "research",
+   "area": "cancer",
+   "title": "[Comment] Co-targeting angiogenesis and immune checkpoints in breast cancer",
+   "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00526-7/fulltext?rss=yes",
+   "doi": "10.1016/S1470-2045(26)00526-7",
+   "source": "Lancet Oncology (journal feed)",
+   "published": "2026-11-05",
+   "score": 9.23,
+   "summary": "The advent of immune checkpoint inhibitors has revolutionised the treatment options for patients with metastatic triple-negative breast cancer whose median overall survival remains less than 2 years.1 The addition of pembrolizumab, an anti-PD-1 monoclonal antibody, to first-line chemotherapy has sh..."
+  },
+  {
+   "id": "r029",
+   "section": "research",
+   "area": "women",
+   "title": "Hypertensive Disorders of Pregnancy as Risk Factors for Aortic Valve Calcification and Thoracic Aortic Dilatation in Middle Age: A Swedish Cohort Study.",
+   "url": "https://doi.org/10.1111/1471-0528.70393",
+   "doi": "10.1111/1471-0528.70393",
+   "source": "BJOG : an international journal of obstetrics and gynaecology",
+   "published": "2026-11-30",
+   "score": 9.12,
+   "summary": "To assess aortic valve calcification and thoracic aortic dilatation in middle-aged women (50-64 years of age) with and without prior hypertensive disorders of pregnancy (HDP). Population-based cross-sectional study. Swedish register data. All women in the Swedish CArdioPulmonary bioImage Study (SCA..."
+  },
+  {
+   "id": "r034",
    "section": "research",
    "area": "cancer",
    "title": "Protective Effects of PD-L1-Overexpressing MSCs and Their Derived Extracellular Vesicles in Type 1 Diabetes.",
@@ -246,12 +209,24 @@
    "doi": "10.2337/db25-0732",
    "source": "Europe PMC: nano and phototherapy",
    "published": "2026-12-01",
-   "score": 8.97,
+   "score": 8.95,
    "niche": true,
    "summary": "Type 1 diabetes (T1D) is an autoimmune disorder characterized by T cell-mediated destruction of pancreatic β-cells that leads to lifelong dependence on insulin therapy. This study explores the therapeutic potential and mechanistic insights of human mesenchymal stromal/stem cells (MSCs) engineered t..."
   },
   {
-   "id": "r041",
+   "id": "r037",
+   "section": "research",
+   "area": "cancer",
+   "title": "Multimodal cfDNA analysis reveals genomic heterogeneity and chromatin accessibility changes during acquired resistance to anti-EGFR therapy in metastatic colorectal cancer.",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-26-1889",
+   "doi": "10.1158/1078-0432.CCR-26-1889",
+   "source": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "published": "2026-11-30",
+   "score": 8.7,
+   "summary": "EGFR blockade combined with chemotherapy remains the standard of care for most colorectal cancers (CRCs), but resistance frequently arises through poorly understood mechanisms. In the VALENTINO trial, patients with RAS wild-type metastatic CRC received panitumumab plus FOLFOX-4, followed by mainten..."
+  },
+  {
+   "id": "r038",
    "section": "research",
    "area": "women",
    "title": "Associations of Follicular Fluid Heavy Metals and Trace Elements with IVF Outcomes in Women with Diminished Ovarian Reserve, Polycystic Ovary Syndrome, and Normal Ovarian Function.",
@@ -259,11 +234,11 @@
    "doi": "10.1007/s12011-026-05391-0",
    "source": "Biological trace element research",
    "published": "2026-11-30",
-   "score": 8.72,
+   "score": 8.7,
    "summary": "This retrospective study compared follicular fluid concentrations of 17 elements among 275 women undergoing in vitro fertilization-embryo transfer or intracytoplasmic sperm injection with diminished ovarian reserve (DOR, n = 84), polycystic ovary syndrome (PCOS, n = 68), and normal ovarian function..."
   },
   {
-   "id": "r045",
+   "id": "r042",
    "section": "research",
    "area": "mind",
    "title": "Redox-Responsive Amphiphilic Peptide-Conjugated Mesoporous Silica Nanoparticles for Modulating Mutant Huntingtin Aggregation and Toxicity.",
@@ -271,12 +246,12 @@
    "doi": "10.1002/smll.76959",
    "source": "Small (Weinheim an der Bergstrasse, Germany)",
    "published": "2026-11-30",
-   "score": 8.67,
+   "score": 8.65,
    "niche": true,
    "summary": "Protein misfolding and aggregation are central pathological hallmarks of many neurodegenerative diseases, yet effective disease-modifying therapies remain limited. In Huntington's disease (HD), mutant huntingtin (mHTT) forms toxic aggregates that disrupt cellular homeostasis and neuronal function...."
   },
   {
-   "id": "r048",
+   "id": "r045",
    "section": "research",
    "area": "cancer",
    "title": "Neutrophil‐Targeting Zinc Doped Layered Double Hydroxide for Immunotherapy of Peritoneal Ovarian Cancer Metastasis via Reprogramming Tumor‐Associated Neutrophils",
@@ -285,28 +260,14 @@
    "source": "Advanced Science",
    "authors": "Yi Gao, Jie Shen, Hong Wang",
    "published": "2026-11-28",
-   "score": 8.51,
+   "score": 8.49,
    "alsoIn": [
     "Advanced science (Weinheim, Baden-Wurttemberg, Germany)"
    ],
    "summary": "Peritoneal metastasis remains the leading cause of mortality in ovarian cancer. The significant infiltration of tumorassociated neutrophils (TANs) plays a crucial role in poor prognosis and peritoneal metastasis in this disease. Reversing the immunosuppressive phenotype of TANs is essential for com..."
   },
   {
-   "id": "r049",
-   "section": "research",
-   "area": "other",
-   "title": "Priming of AGO2 by type I interferons balances inflammation and antiviral immunity",
-   "url": "https://doi.org/10.1126/science.adx9551",
-   "doi": "10.1126/science.adx9551",
-   "source": "Science",
-   "authors": "Yujie Ren, Xiao-Xu Zhu, Yaxin Wang",
-   "published": "2026-11-26",
-   "score": 8.35,
-   "niche": true,
-   "summary": "Argonaute-2 (AGO2)-mediated RNA silencing contributes to antiviral defenses in plants and insects and may contribute to mammalian immunity, too. However, it is unknown whether AGO2 is modified upon infection or inflammation in mammals. We identified that the ubiquitin ligase RING-finger protein 126..."
-  },
-  {
-   "id": "r050",
+   "id": "r048",
    "section": "research",
    "area": "other",
    "title": "Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus evolution and transmission",
@@ -315,30 +276,30 @@
    "source": "Nature Medicine",
    "authors": "Sipho Gwala, Joshua I. Levy, Victor Vusi Mabasa",
    "published": "2026-11-26",
-   "score": 8.28,
+   "score": 8.26,
    "alsoIn": [
     "Nature medicine"
    ],
    "summary": "Measles outbreaks have surged globally, challenging surveillance and control efforts. In South Africa, the 2024-2025 measles outbreak led to nearly 4,000 reported cases, triggering a nationwide vaccination campaign. However, tracking measles virus (MeV; species Morbillivirus hominis) transmission a..."
   },
   {
-   "id": "r060",
+   "id": "r055",
    "section": "research",
-   "area": "mind",
-   "title": "Rethinking Covariate Adjustment in Psychiatric Biomarker Research",
-   "url": "https://doi.org/10.1001/jamapsychiatry.2026.3932",
-   "doi": "10.1001/jamapsychiatry.2026.3932",
-   "source": "JAMA Psychiatry",
-   "authors": "Mirim Shin, Jacob J. Crouse, Ian Bernard Hickie",
-   "published": "2026-11-25",
-   "score": 8.09,
+   "area": "other",
+   "title": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
+   "url": "https://doi.org/10.1056/nejmp2612982",
+   "doi": "10.1056/nejmp2612982",
+   "source": "NEJM",
+   "authors": "Hannah Posner, Kevin G. M. Volpp",
+   "published": "2026-11-28",
+   "score": 8.18,
    "alsoIn": [
-    "JAMA psychiatry"
+    "The New England journal of medicine"
    ],
-   "summary": "Importance: Blood-based biomarkers hold promise for psychiatric diagnosis and prognosis, yet clinical translation is limited by poor reproducibility and inconsistent handling of technical, demographic, behavioral, and temporal covariates. Objective: To determine how technical, population-structure,..."
+   "summary": "In recent years, the “food is medicine” movement has gained momentum. Although this paradigm is often viewed as a new concept, food has long been recognized as a core clinical tool."
   },
   {
-   "id": "r061",
+   "id": "r059",
    "section": "research",
    "area": "mind",
    "title": "Exposure matters more than persuasiveness for digital mass persuasion",
@@ -347,27 +308,14 @@
    "source": "Nature Human Behaviour",
    "authors": "Ben M Tappin",
    "published": "2026-11-26",
-   "score": 8.08,
+   "score": 8.06,
    "alsoIn": [
     "Nature human behaviour"
    ],
    "summary": ""
   },
   {
-   "id": "r066",
-   "section": "research",
-   "area": "mind",
-   "title": "Multiplex proteomics of cerebrospinal fluid reveals markers of clinical and neuropathological heterogeneity in Lewy body dementia",
-   "url": "https://doi.org/10.1126/scitranslmed.adz7369",
-   "doi": "10.1126/scitranslmed.adz7369",
-   "source": "Science Translational Medicine",
-   "authors": "Lenora A. Higginbotham, Saima Rathore, Anantharaman Shantaraman",
-   "published": "2026-11-25",
-   "score": 7.99,
-   "summary": "Lewy body dementia (LBD), which encompasses Parkinson's disease dementia (PDD) and dementia with Lewy bodies (DLB), lacks established biofluid markers of its complex clinical and neuropathological heterogeneity. Multiplex proteomic tools, such as the recently developed nucleic acid-linked immunosan..."
-  },
-  {
-   "id": "r068",
+   "id": "r065",
    "section": "research",
    "area": "cancer",
    "title": "Spiny mice as a model for uncovering tumour-resistance mechanisms",
@@ -376,14 +324,14 @@
    "source": "Nature Reviews Cancer",
    "authors": "Gustavo Tiscórnia, Ashley W. Seifert, Wolfgang Link",
    "published": "2026-11-25",
-   "score": 7.87,
+   "score": 7.85,
    "alsoIn": [
     "Nature reviews. Cancer"
    ],
    "summary": ""
   },
   {
-   "id": "r069",
+   "id": "r066",
    "section": "research",
    "area": "mind",
    "title": "From heterogeneous to identical burst suppression: a continuum of network simplification",
@@ -392,11 +340,54 @@
    "source": "Brain",
    "authors": "David  Raphael Schreier, Matteo Fecchio",
    "published": "2026-11-26",
-   "score": 7.87,
+   "score": 7.85,
    "alsoIn": [
     "Brain : a journal of neurology"
    ],
    "summary": "This scientific commentary refers to ‘Burst suppression: a default brain state associated with loss of network complexity’ by Doorn et al. (https://doi.org/10.1093/brain/awag163). Burst suppression (BS) is a distinct and highly recognizable pattern in the EEG. It is characterized by alternating per..."
+  },
+  {
+   "id": "r071",
+   "section": "research",
+   "area": "cancer",
+   "title": "Restoration of Rb Tumor Suppressor Function in Retinoblastoma with Intravitreal GPC2-Targeted RB1 mRNA Lipid Nanoparticles",
+   "url": "https://doi.org/10.1021/acsnano.6c05619",
+   "doi": "10.1021/acsnano.6c05619",
+   "source": "ACS Nano",
+   "authors": "Grant P. Grothusen, Hooda Said, Kendra Sierra McDaid",
+   "published": "2026-11-27",
+   "score": 7.74,
+   "niche": true,
+   "summary": "Loss of RB1, the first identified tumor suppressor gene, is an oncogenic hallmark of retinoblastoma, a malignant pediatric tumor of the developing retina. Restoration of RB1 and consequent reactivation of the Rb tumor suppressor protein represent an ideal gene therapy against the disease. Here, we..."
+  },
+  {
+   "id": "r073",
+   "section": "research",
+   "area": "cancer",
+   "title": "Submillimetre hot-electron transport in manganese-doped quantum dot solids",
+   "url": "https://doi.org/10.1038/s41586-026-11279-9",
+   "doi": "10.1038/s41586-026-11279-9",
+   "source": "Nature",
+   "authors": "Whi Dong Kim, Clément Livache, Ho Jin",
+   "published": "2026-11-25",
+   "score": 7.63,
+   "niche": true,
+   "summary": "Colloidal quantum dot solids are promising for photoconversion and photochemistry, but their performance is fundamentally limited by rapid hot-carrier cooling, low carrier mobility and short transport ranges1. Here we demonstrate a spin-exchange-driven phototransport regime in manganese-doped quant..."
+  },
+  {
+   "id": "r074",
+   "section": "research",
+   "area": "cancer",
+   "title": "Longitudinal Data Reveal Clinical and Molecular Correlates of Cancer Cachexia",
+   "url": "https://doi.org/10.1158/2159-8290.cd-rw2026-106",
+   "doi": "10.1158/2159-8290.cd-rw2026-106",
+   "source": "Cancer Discovery",
+   "published": "2026-11-25",
+   "score": 7.63,
+   "alsoIn": [
+    "Cancer discovery"
+   ],
+   "summary": "Cancer cachexia, a condition characterized by systemic metabolic dysregulation, unintentional weight loss, and muscle wasting, affects nearly half of all patients with cancer. However, a mechanistic understanding of the manifestation and molecular underpinnings of cachexia in patients remains limit..."
   },
   {
    "id": "n001",
@@ -406,7 +397,7 @@
    "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
    "source": "STAT",
    "published": "2026-11-30",
-   "score": 9.08,
+   "score": 9.02,
    "summary": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer."
   },
   {
@@ -417,7 +408,7 @@
    "url": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
    "source": "STAT",
    "published": "2026-11-30",
-   "score": 8.11,
+   "score": 8.04,
    "summary": "Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?"
   },
   {
@@ -428,7 +419,7 @@
    "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
    "source": "STAT",
    "published": "2026-11-30",
-   "score": 8.05,
+   "score": 7.98,
    "summary": "Welcome to STAT's newsletter from Radiological Society of North America's 2026 annual meeting in Chicago."
   },
   {
@@ -439,7 +430,7 @@
    "url": "https://www.nature.com/articles/s41598-026-80197-7",
    "source": "Nature news in medicine",
    "published": "2026-12-01",
-   "score": 7.84,
+   "score": 7.77,
    "summary": ""
   },
   {
@@ -450,7 +441,7 @@
    "url": "https://medicalxpress.com/news/2026-11-ai-routine-tumor-benefit-ovarian.html",
    "source": "Medical Xpress",
    "published": "2026-11-30",
-   "score": 7.53,
+   "score": 7.46,
    "alsoIn": [
     "Medical Xpress: obstetrics and gynaecology"
    ],
@@ -464,7 +455,7 @@
    "url": "https://medicalxpress.com/news/2026-11-women-followup-emotional-miscarriage.html",
    "source": "Medical Xpress",
    "published": "2026-11-30",
-   "score": 7.33,
+   "score": 7.27,
    "alsoIn": [
     "The Conversation: health",
     "Medical Xpress: obstetrics and gynaecology"
@@ -479,7 +470,7 @@
    "url": "https://www.aacr.org/blog/2026/11/30/unboxing-cancer-news-november-2026-rising-iowan-cancer-rates-alcohols-impact-on-immunotherapy-worldwide-cancer-costs-and-more/",
    "source": "AACR news",
    "published": "2026-11-30",
-   "score": 6.87,
+   "score": 6.81,
    "summary": "In this month's edition of Unboxing Cancer News, read about the latest updates from the wide world of cancer research, including an analysis of how alcohol impacts immunotherapy’s effectiveness, an assessment of Iowa’s rising cancer rates, a look at next-generation KRAS inhibitors for lung cancer,..."
   },
   {
@@ -490,64 +481,53 @@
    "url": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/",
    "source": "Endpoints News",
    "published": "2026-11-30",
-   "score": 6.53,
+   "score": 6.47,
    "niche": true,
    "summary": "Plus news about Vertex, Johnson & Johnson, Simcere Pharmaceutical, Almirall, Phathom Pharmaceuticals, Legend Biotech, Valneva and Allink Biotherapeutics. Biogen and METiS TechBio strike LNP research deal: The Chinese AI drug delivery company will receive “up ..."
   },
   {
    "id": "n013",
    "section": "news",
-   "area": "mind",
-   "title": "'Pregnancy brain' effects may continue 2 years after delivery",
-   "url": "https://medicalxpress.com/news/2026-11-pregnancy-brain-effects-years-delivery.html",
-   "source": "Medical Xpress: obstetrics and gynaecology",
-   "published": "2026-11-30",
-   "score": 6.44,
-   "summary": "Pregnancy can reroute the way fluid flows around the brain, and changes to the brain's \"waste clearance\" system can last long after the baby is born. Results from a new study, presented at the annual meeting of the Radiological Society of North America (RSNA), reveal the first MRI maps of these cha..."
-  },
-  {
-   "id": "n014",
-   "section": "news",
    "area": "rare",
    "title": "Help shape the future of rare disease training: Have your say in a new ERDERA and EURORDIS survey",
    "url": "https://www.eurordis.org/shape-the-future-of-open-academy-survey/",
    "source": "EURORDIS",
    "published": "2026-11-30",
-   "score": 6.32,
+   "score": 6.3,
    "summary": "We want the community’s input to inform what comes next for our Open Academy. The post Help shape the future of rare disease training: Have your say in a new ERDERA and EURORDIS survey appeared first on EURORDIS-Rare Diseases Europe ."
   },
   {
-   "id": "n015",
+   "id": "n014",
    "section": "news",
    "area": "cancer",
    "title": "Revolutionary multi-organ chip reveals how cancer spreads through the human body",
    "url": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm",
    "source": "ScienceDaily: women's health",
    "published": "2026-12-01",
-   "score": 6.31,
+   "score": 6.24,
    "summary": "Scientists at Columbia University have developed a groundbreaking multi-organ chip that recreates how cancer spreads through the bloodstream and invades distant organs. Using miniature human bone and lung tissues connected by a simulated circulatory system, the researchers observed how breast cance..."
   },
   {
-   "id": "n016",
+   "id": "n015",
    "section": "news",
    "area": "other",
    "title": "Association study between traditional Chinese medicine pathological factors and thrombus composition in patients with acute ischemic stroke due to large vessel occlusion",
    "url": "https://www.nature.com/articles/s41598-026-82263-6",
    "source": "Nature news in medicine",
    "published": "2026-11-30",
-   "score": 6.29,
+   "score": 6.22,
    "summary": ""
   },
   {
-   "id": "n018",
+   "id": "n016",
    "section": "news",
-   "area": "cancer",
-   "title": "In a first, Summit says ivonescimab beat Keytruda in global lung cancer trial",
-   "url": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
-   "source": "Endpoints News",
+   "area": "women",
+   "title": "Association of regional endometrial and junctional zone shear wave elastography parameters with clinical pregnancy after frozen-thawed embryo transfer",
+   "url": "https://www.nature.com/articles/s41598-026-82848-1",
+   "source": "Nature news in medicine",
    "published": "2026-11-30",
-   "score": 6.07,
-   "summary": "Summit Therapeutics’ experimental cancer treatment ivonescimab beat Merck’s Keytruda in a global head-to-head study for the first time, Summit said Monday morning, likely answering a key question about the drug’s viability outside of China. When ..."
+   "score": 6.06,
+   "summary": ""
   },
   {
    "id": "n019",
@@ -557,7 +537,7 @@
    "url": "https://medicalxpress.com/news/2026-11-deaf-women-higher-barriers-menstrual.html",
    "source": "Medical Xpress: obstetrics and gynaecology",
    "published": "2026-11-30",
-   "score": 5.93,
+   "score": 5.86,
    "summary": "Deaf women who use British Sign Language (BSL) face significant barriers to accessing information and support about menstrual health in U.K. universities, according to what researchers believe is the first study of its kind."
   },
   {
@@ -568,7 +548,7 @@
    "url": "https://www.psypost.org/poor-sleep-isnt-just-leaving-you-foggy-neuroscientists-found-its-linked-to-a-surprising-slowdown-in-your-brains-fluid-drainage/",
    "source": "PsyPost",
    "published": "2026-11-30",
-   "score": 5.9,
+   "score": 5.84,
    "summary": "Poor sleep may do more than leave your mind feeling foggy — it also tracks with how slowly fluid drains from your brain into the spongy bone marrow of your skull. New imaging research suggests that drainage speed accounts for roughly 38 percent of the link between rough nights and weaker memory sco..."
   },
   {
@@ -579,51 +559,62 @@
    "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
    "source": "ScienceDaily: women's health",
    "published": "2026-11-30",
-   "score": 5.87,
+   "score": 5.81,
    "summary": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works b..."
   },
   {
-   "id": "n025",
+   "id": "n022",
+   "section": "news",
+   "area": "cancer",
+   "title": "Candel plunges as FDA flags 'incomplete' data for prostate cancer drug",
+   "url": "https://endpoints.news/candel-plunges-as-fda-flags-incomplete-data-for-prostate-cancer-drug/",
+   "source": "Endpoints News",
+   "published": "2026-11-30",
+   "score": 5.78,
+   "summary": "The FDA warned Candel Therapeutics that data the company plans to submit for a prostate cancer drug review are “incomplete,” providing feedback that took some Wall Street analysts by surprise and triggered a stock slide. ..."
+  },
+  {
+   "id": "n024",
    "section": "news",
    "area": "rare",
    "title": "European HNRNPH2 Conference and Family Meeting",
    "url": "https://www.eurordis.org/european-hnrnph2-conference-and-family-meeting/",
    "source": "EURORDIS",
    "published": "2026-11-26",
-   "score": 5.45,
+   "score": 5.43,
    "summary": "The post European HNRNPH2 Conference and Family Meeting appeared first on EURORDIS-Rare Diseases Europe ."
   },
   {
-   "id": "n031",
+   "id": "n030",
    "section": "news",
    "area": "other",
    "title": "Executive Director speech at European media workshop on vaccines",
    "url": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines",
    "source": "EMA news",
    "published": "2026-11-27",
-   "score": 5.18,
+   "score": 5.17,
    "summary": "Amsterdam, 28 October 2026Check against delivery (The published text is based on the prepared speech. Minor differences may have occurred during delivery)Thank you for joining…"
   },
   {
-   "id": "n044",
+   "id": "n041",
    "section": "news",
    "area": "other",
    "title": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 23-26 November 2026",
    "url": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-november-2026",
    "source": "EMA news",
    "published": "2026-11-27",
-   "score": 4.92,
+   "score": 4.9,
    "summary": "At its monthly meeting, EMA’s safety committee (PRAC) carried out its broad range of responsibilities to manage the safety of medicines, including the assessment of safety…, Agenda Agenda of PRAC meeting 23-26 November 2026Draft Reference number:EMA/PRAC/251552/2026…, PRAC statistics: December 2026..."
   },
   {
-   "id": "n045",
+   "id": "n042",
    "section": "news",
    "area": "mind",
    "title": "Experimental copper drug restores brain waste pumps and improves memory in animal model of Alzheimer’s",
    "url": "https://www.psypost.org/experimental-copper-drug-restores-brain-waste-pumps-and-improves-memory-in-alzhe/",
    "source": "PsyPost",
    "published": "2026-11-29",
-   "score": 4.84,
+   "score": 4.77,
    "summary": "A compound that delivers copper to cells may help flush toxic proteins from the brain. In a mouse model of Alzheimer's disease, the treatment increased protective blood vessel pumps and restored long-term spatial memory."
   },
   {
@@ -635,7 +626,7 @@
    "nct": "NCT04151277",
    "source": "ClinicalTrials.gov: pancreatic cancer",
    "published": "2026-11-30",
-   "score": 11.6,
+   "score": 11.58,
    "phase": "2",
    "status": "completed",
    "sponsor": "Judith Dixon-Hughes",
@@ -653,7 +644,7 @@
    "nct": "NCT06338683",
    "source": "ClinicalTrials.gov: nanoparticles and phototherapy",
    "published": "2026-11-30",
-   "score": 11.2,
+   "score": 11.18,
    "phase": "3",
    "status": "active not recruiting",
    "sponsor": "Qinghai Red Cross Hospital",
@@ -671,7 +662,7 @@
    "nct": "NCT07135882",
    "source": "ClinicalTrials.gov: cancer immunotherapy phase 3",
    "published": "2026-11-30",
-   "score": 8.22,
+   "score": 8.2,
    "phase": "3",
    "status": "recruiting",
    "sponsor": "Trans Tasman Radiation Oncology Group",
@@ -688,7 +679,7 @@
    "nct": "NCT07365566",
    "source": "ClinicalTrials.gov: neurodegeneration",
    "published": "2026-11-30",
-   "score": 8.22,
+   "score": 8.2,
    "phase": "n/a",
    "status": "recruiting",
    "sponsor": "University Hospital, Toulouse",
@@ -727,18 +718,18 @@
   {
    "id": "m003",
    "section": "methods",
-   "area": "cancer",
-   "title": "Protocol for investigating extracellular matrix-dependent mitochondrial remodeling in breast cancer spheroids",
-   "url": "https://doi.org/10.1016/j.xpro.2026.104972",
-   "doi": "10.1016/j.xpro.2026.104972",
+   "area": "rare",
+   "title": "Protocol for generation, immunophenotyping, and live-cell cytotoxicity analysis of primary human CAR-NK cells using CRISPR-SaCas9 and AAV6",
+   "url": "https://doi.org/10.1016/j.xpro.2026.104989",
+   "doi": "10.1016/j.xpro.2026.104989",
    "source": "STAR Protocols",
-   "authors": "Priya Gatti, Priyanka Dey Talukdar, Urmi Chatterji",
-   "published": "2026-11-18",
-   "score": 8.17,
-   "summary": "Conventional suspension-grown spheroids lack sustained interactions with extracellular matrix (ECM) components. This limits their utility for studying matrix-dependent regulation of tumor cell behavior. Here, we present a protocol to interrogate ECM-driven mitochondrial remodeling in a three-dimens..."
+   "authors": "Meric Birben, Nicky A. Beelen, Hardikkumar Jetani",
+   "published": "2026-11-20",
+   "score": 8.02,
+   "summary": "Targeted gene editing enables controlled integration and consistent expression of a chimeric antigen receptor (CAR) in natural killer (NK) cells. We present a protocol for homology-directed repair-mediated CAR knockin into the AAVS1 safe-harbor locus of expanded human NK cells using CRISPR-SaCas9 r..."
   },
   {
-   "id": "m006",
+   "id": "m005",
    "section": "methods",
    "area": "other",
    "title": "Assaying the myosin super-relaxed state",
@@ -754,93 +745,71 @@
    "id": "c001",
    "section": "chatter",
    "area": "cancer",
-   "title": "‘Electrophoresis porn’: Images from erectile dysfunction study appear in 23 unrelated papers",
-   "url": "https://retractionwatch.com/2026/11/30/electrophoresis-porn-images-from-erectile-dysfunction-study-appear-in-23-unrelated-papers/",
-   "source": "Retraction Watch",
-   "published": "2026-11-30",
-   "score": 8.39,
-   "summary": "The Journal of Cellular Biochemistry has retracted a 2019 study on erectile dysfunction in diabetic rats for using images that appear in “many different articles by different author groups.” And 19 of those 23 different articles – in 10 journals, on subjects including breast cancer, osteoporosis, l..."
-  },
-  {
-   "id": "c002",
-   "section": "chatter",
-   "area": "cancer",
-   "title": "Springer Nature journal retracts error-ridden cancer biology paper cited nearly 200 times",
-   "url": "https://retractionwatch.com/2026/11/30/springer-nature-journal-retracts-error-ridden-cancer-biology-paper-cited-nearly-200-times/",
-   "source": "Retraction Watch",
-   "published": "2026-11-30",
-   "score": 8.15,
-   "summary": "When Jennifer Byrne looked at a recently retracted paper on a common form of liver cancer, SMMC-7721, the main cell line used in the study, jumped out at her. As a cancer biologist, Byrne is deeply familiar with contaminated and faulty cancer cell lines, and this one is widely known to be erroneous..."
-  },
-  {
-   "id": "c003",
-   "section": "chatter",
-   "area": "cancer",
    "title": "A really great article on respectful medical approaches for people, based not on age, but appropriate to their circumstances. #ageism #oncology #RanjanaSrivast...",
    "url": "https://aus.social/@AngelikaHeurich/117708200810432289",
    "source": "Mastodon #oncology",
    "published": "2026-12-01",
-   "score": 6.16,
+   "score": 6.09,
    "signal": "2 favourites and 2 boosts on Mastodon (#oncology)",
    "summary": "A really great article on respectful medical approaches for people, based not on age, but appropriate to their circumstances. #ageism #oncology #RanjanaSrivastava https://www.theguardian.com/commentisfree/2026/dec/01/daughters-revelation-stunned-me-elderly-patient-old-age-health Link: A patient’s d..."
   },
   {
-   "id": "c004",
+   "id": "c002",
    "section": "chatter",
    "area": "cancer",
    "title": "Researchers from the University of Bern and the University of Geneva have discovered that the protein high mobility group box 1 (HMGB1) helps tumor cells evade...",
    "url": "https://mastodon.social/@sflorg/117705414995911634",
    "source": "Mastodon #oncology",
    "published": "2026-11-30",
-   "score": 5.24,
+   "score": 5.17,
    "signal": "4 favourites and 4 boosts on Mastodon (#oncology)",
    "summary": "Researchers from the University of Bern and the University of Geneva have discovered that the protein high mobility group box 1 (HMGB1) helps tumor cells evade immune detection and sustain tumor growth. #Immunology #Oncology #Pharmacology #MolecularBiology #sflorg https://www.sflorg.com/2026/11/img..."
   },
   {
-   "id": "c005",
+   "id": "c003",
    "section": "chatter",
    "area": "cancer",
    "title": "#ThreeGoodThings 1. Vegetables! The boarder made us fried mushrooms and zucchini (courgette) with garlic, and my husband ate three bites. 🎉 2. His hand and fo...",
    "url": "https://kind.social/@PKYo/117704724682036487",
    "source": "Mastodon #cancer",
    "published": "2026-11-30",
-   "score": 4.84,
+   "score": 4.77,
    "signal": "11 favourites and 2 boosts on Mastodon (#cancer)",
    "summary": "#ThreeGoodThings 1. Vegetables! The boarder made us fried mushrooms and zucchini (courgette) with garlic, and my husband ate three bites. 🎉 2. His hand and foot syndrome is being managed, not getting worse, as long as we apply Lanoline repeatedly throughout the day. 3. The oncology appointment is..."
   },
   {
-   "id": "c006",
+   "id": "c004",
    "section": "chatter",
    "area": "cancer",
    "title": "How can the target engagement of kinase inhibitors be studied in complex biological systems? We are very happy to have Joel Rüegger as a speaker at #ABPP2027 t...",
    "url": "https://mstdn.science/@Stephanhacker2/117704643761952184",
    "source": "Mastodon #cancer",
    "published": "2026-11-30",
-   "score": 4.12,
+   "score": 4.06,
    "signal": "3 favourites and 2 boosts on Mastodon (#cancer)",
    "summary": "How can the target engagement of kinase inhibitors be studied in complex biological systems? We are very happy to have Joel Rüegger as a speaker at #ABPP2027 to talk about, how Omivera is tackling this question using the CellEKT platform. Submit your abstract (deadline December 31st) and join us in..."
   },
   {
-   "id": "c007",
+   "id": "c005",
    "section": "chatter",
    "area": "cancer",
    "title": "« Cette histoire montre bien à quel point il est difficile de se débarrasser des terrains synthétiques en fin de vie : personne ne sait plus quoi en faire. C'e...",
    "url": "https://mastodon.social/@jknodlseder/117703861789386267",
    "source": "Mastodon #cancer",
    "published": "2026-11-30",
-   "score": 4.07,
+   "score": 4.01,
    "signal": "0 favourites and 4 boosts on Mastodon (#cancer)",
    "summary": "« Cette histoire montre bien à quel point il est difficile de se débarrasser des terrains synthétiques en fin de vie : personne ne sait plus quoi en faire. C'est un vrai problème, et il n'est pas seulement local. » #TerrainSynthetique #Microplastique #Santé #Cancer https://france3-regions.franceinf..."
   },
   {
-   "id": "c008",
+   "id": "c006",
    "section": "chatter",
    "area": "cancer",
    "title": "Ces enfants ont grandi sous rationnement strict du sucre : 70 ans plus tard, les effets sur la santé sont surprenants https://trustmyscience.com/ces-enfants-on...",
    "url": "https://mastodon.social/@frenchhope/117701148881286323",
    "source": "Mastodon #cancer",
    "published": "2026-11-29",
-   "score": 3.66,
+   "score": 3.6,
    "signal": "1 favourites and 3 boosts on Mastodon (#cancer)",
    "summary": "Ces enfants ont grandi sous rationnement strict du sucre : 70 ans plus tard, les effets sur la santé sont surprenants https://trustmyscience.com/ces-enfants-ont-grandi-sous-rationnement-du-sucre-70-ans-plus-tard-les-effets-sur-la-sante-sont-surprenants #santé #alimentation #sucre #cancer #enfance L..."
   },
@@ -889,7 +858,7 @@
    "url": "https://mastodon.online/@jtmuehlberg/117682280390864468",
    "source": "Mastodon #hiring",
    "published": "2026-11-26",
-   "score": 4.73,
+   "score": 4.72,
    "signal": "0 favourites and 8 boosts on Mastodon (#hiring)",
    "summary": "We are looking for a new colleague: Full-Time Academic Position in #Design for #Sustainability @ École Polytechnique de Bruxelles, Université libre de Bruxelles, Belgium Looking for an academic career with #teaching and #research in sustainable design and manufacturing of products and systems, pref..."
   },
@@ -901,7 +870,7 @@
    "url": "https://professionalmoron.com/2026/11/26/snailhire-clumsy-hiring-for-indecisive-startups-sponsored-post/",
    "source": "Mastodon #hiring",
    "published": "2026-11-26",
-   "score": 1.52,
+   "score": 1.51,
    "signal": "2 favourites and 2 boosts on Mastodon (#hiring)",
    "summary": "SnailHire: Clumsy Hiring for Indecisive Startups 🐌 [Sponsored Post] At SnailHire our business recruitment philosophy is, “Why bother recruiting in two weeks when you can turn your hiring strategy into an incoherent psychological maze dragging on for many months?” (leading to huge, drawn-out senten..."
   },
@@ -913,41 +882,75 @@
    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
    "source": "Quanta Magazine",
    "published": "2026-11-30",
-   "score": 6.05,
+   "score": 6.02,
    "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine"
   },
   {
    "id": "u002",
-   "section": "curiosity",
-   "area": "mind",
-   "title": "The woman who almost hibernated: could we awaken nature’s sleeping survival machinery?",
-   "url": "https://theconversation.com/the-woman-who-almost-hibernated-could-we-awaken-natures-sleeping-survival-machinery-297327",
-   "source": "The Conversation: health",
-   "published": "2026-11-30",
-   "score": 5.97,
-   "summary": "Could understanding human hibernation help doctors protect the body during serious illness?"
-  },
-  {
-   "id": "u003",
    "section": "curiosity",
    "area": "rare",
    "title": "Gene therapy for blindness moves closer to patients",
    "url": "https://theconversation.com/gene-therapy-for-blindness-moves-closer-to-patients-296433",
    "source": "The Conversation: health",
    "published": "2026-11-27",
-   "score": 5.33,
+   "score": 5.3,
    "summary": "Optogenetics might one day help millions with macular degeneration. For now, it gives a small group of blind people a sliver of sight."
   },
   {
-   "id": "u004",
+   "id": "u003",
    "section": "curiosity",
    "area": "curiosity",
    "title": "GTA 6 and the growing influence of unhealthy food marketing in gaming",
    "url": "https://theconversation.com/gta-6-and-the-growing-influence-of-unhealthy-food-marketing-in-gaming-297597",
    "source": "The Conversation: health",
    "published": "2026-11-30",
-   "score": 5.27,
+   "score": 5.23,
    "summary": "Research suggests that food marketing in digital entertainment can influence children’s food preferences and eating habits."
+  },
+  {
+   "id": "u004",
+   "section": "curiosity",
+   "area": "curiosity",
+   "title": "Flu cases are rising sharply in the UK – what this means for the winter ahead",
+   "url": "https://theconversation.com/flu-cases-are-rising-sharply-in-the-uk-what-this-means-for-the-winter-ahead-297763",
+   "source": "The Conversation: health",
+   "published": "2026-11-30",
+   "score": 5.2,
+   "summary": "A virologist explains why vaccination remains the best protection."
+  },
+  {
+   "id": "u005",
+   "section": "curiosity",
+   "area": "cancer",
+   "title": "Vagus nerve stimulation slows growth and spread of pancreatic cancer",
+   "url": "https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "published": "2026-11-27",
+   "score": 5.18,
+   "niche": true,
+   "summary": "An electrical implant around the oesophagus that stimulates the vagus nerve improved outcomes in mice with pancreatic cancer by making their tumours more susceptible to immunotherapy"
+  },
+  {
+   "id": "u007",
+   "section": "curiosity",
+   "area": "mind",
+   "title": "Cooling the head may reduce inflammation and help treat depression",
+   "url": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "published": "2026-11-30",
+   "score": 4.44,
+   "summary": "A cold cap reduced the severity of symptoms among people with moderate-to-severe depression, supporting the idea that exposure to low temperatures can boost mental health"
+  },
+  {
+   "id": "u008",
+   "section": "curiosity",
+   "area": "curiosity",
+   "title": "The most enduring mysteries of human evolution and how we’ll crack them",
+   "url": "https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "published": "2026-11-30",
+   "score": 4.11,
+   "summary": "Despite incredible progress, there’s much we still don’t know about our human story, from the identity of Ancestor X to why our brains grew so absurdly big"
   }
  ]
 }
