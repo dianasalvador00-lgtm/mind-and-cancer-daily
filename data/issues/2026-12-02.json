@@ -1,0 +1,540 @@
+{
+  "date": "2026-12-02",
+  "number": 17,
+  "title": "HLA and pancreatic cancer, an injected skin cancer drug, microglia and latent virus",
+  "dek": "An immune gene variant tied to pancreatic cancer risk, a tumour injection for hard to treat skin cancer, tumour DNA in blood for prostate radioligand therapy, rare gene variants and schooling, and Agatha Christie's missing days.",
+  "palette": "indigo-coral",
+  "tldr": [
+    { "text": "A common immune gene variant, HLA-A*02:01, went with 14 percent lower odds of pancreatic cancer in a pooled analysis.", "area": "cancer" },
+    { "text": "Injecting daromun into basal cell carcinoma gave a complete response in 25 of 57 people in a phase 2 trial.", "area": "cancer" },
+    { "text": "In mice, brain immune cells kept a latent virus in check but removed too many synapses and impaired learning.", "area": "mind" },
+    { "text": "Ultra-rare variants in 722,803 people implicated 41 genes in educational attainment, 19 of them known psychiatric risk genes.", "area": "mind" },
+    { "text": "In 904 pregnancies with type 2 diabetes, continuous glucose monitors went with more newborn low blood sugar.", "area": "women" }
+  ],
+  "top": [
+    {
+      "id": "hla-a0201-pancreatic-cancer-kras",
+      "area": "cancer",
+      "title": "A common immune gene variant, HLA-A*02:01, went with lower pancreatic cancer risk",
+      "gist": "In five pooled cohorts, carriers of one HLA allele had 14 percent lower odds of pancreatic cancer. In early stage disease, carriers with a common KRAS mutation lived longer.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "1,282 patients (survival meta-analysis)",
+        "limitation": "Only one allele passed multiple testing correction. The survival link was borderline (p=0.054) and the KRAS result rests on small stage subgroups."
+      },
+      "why": "Pancreatic cancer is usually found late and treatment options are few. If immune gene variants shape risk and survival, they could inform risk models and vaccine design, once confirmed.",
+      "details": [
+        "The team tested HLA class I and II alleles in the PanGenEU case-control study. They then checked the findings in UK Biobank, The Cancer Genome Atlas, the Erasmus MC cohort and the Caris clinical trial dataset.",
+        "Four alleles showed risk signals before multiple testing correction. HLA-A*02:01 had an odds ratio of 0.86 (95 percent CI 0.78 to 0.95), and it was the only one that stayed significant afterwards (adjusted p=0.025).",
+        "Across 1,282 patients the pooled hazard ratio for death with HLA-A*02:01 was 0.89 (95 percent CI 0.79 to 1.00; p=0.054). In stage I to II tumours with KRAS G12V, carriers had a hazard ratio of 0.25 (0.08 to 0.78). In stage III to IV it was 0.93 (0.36 to 2.37)."
+      ],
+      "didNotShow": "It did not show that the variant causes the lower risk or changes treatment response. The survival link did not reach the usual p below 0.05 line.",
+      "terms": [
+        { "term": "HLA", "def": "A group of genes whose proteins show fragments of cell proteins to the immune system." },
+        { "term": "allele", "def": "One version of a gene." },
+        { "term": "KRAS", "def": "A gene that is often mutated in pancreatic cancer and drives cell growth." },
+        { "term": "odds ratio", "def": "A number comparing the odds of an outcome in two groups; below 1 means lower odds in the first group." },
+        { "term": "hazard ratio", "def": "A number comparing how fast events happen in two groups; below 1 means fewer or later events in the first group." },
+        { "term": "multiple testing correction", "def": "A statistical adjustment that makes a result harder to call significant when many things were tested." }
+      ],
+      "sources": [
+        { "label": "The Lancet Oncology: HLA variation and pancreatic cancer", "url": "https://doi.org/10.1016/S1470-2045(26)00345-1", "doi": "10.1016/S1470-2045(26)00345-1", "access": "paywall" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43112852/" }
+      ],
+      "forYou": "Relevant to immune surveillance and antigen presentation in pancreatic cancer."
+    },
+    {
+      "id": "daromun-basal-cell-carcinoma-phase2",
+      "area": "cancer",
+      "title": "Daromun injected into basal cell carcinoma gave complete responses in 44 percent",
+      "gist": "In 57 people with basal cell carcinoma unsuited to surgery or radiotherapy, tumour injections gave a response in 33 and a complete response in 25. No control group.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "2",
+        "status": "Reported, data cutoff June 2025",
+        "n": "71 enrolled, 57 evaluable",
+        "limitation": "Open-label, single-arm phase 2 with median follow-up of only 32 weeks. Central review confirmed fewer pathologic complete responses than local assessment."
+      },
+      "why": "Some people with basal cell carcinoma cannot have surgery or radiotherapy. A treatment injected into the tumour with mostly mild, short lived side effects may fill that gap if longer follow-up holds.",
+      "details": [
+        "The DUNCAN trial (NCT04362722) was an open-label multicentre phase 2 study. Daromun, two immune proteins called L19IL2 and L19TNF, was injected into the tumours. This report covers the basal cell carcinoma cohort: 12 patients in an exploratory cohort and 59 in an expanded cohort.",
+        "Best overall response by RECIST v1.1 was 57.9 percent (33 of 57), with complete response in 43.8 percent (25 of 57) and partial response in 14.0 percent (8 of 57). Disease control was 87.7 percent. Median time to response was 7.14 weeks, and 6 of 33 responders progressed. Median progression-free survival was 12 months (95 percent CI 11.7 to not estimable).",
+        "A pathologic complete response was seen in 8 of 12 exploratory patients and 30 of 57 (52.6 percent) in the expanded cohort by local assessment. Central review confirmed 22 of 57 (38.6 percent). Of those with a pathologic complete response, 96 percent had no recurrence at a median of 36 weeks. Treatment-related adverse events were mostly transient and grade 1 to 2, with no treatment-related deaths."
+      ],
+      "didNotShow": "It did not compare daromun with surgery, radiotherapy or no treatment, and 32 weeks of follow-up cannot show long term control.",
+      "terms": [
+        { "term": "daromun", "def": "A pair of immune proteins, L19IL2 and L19TNF, injected straight into a tumour." },
+        { "term": "basal cell carcinoma", "def": "The most common skin cancer. It grows slowly and rarely spreads." },
+        { "term": "RECIST", "def": "A standard rule for measuring whether tumours shrink or grow on scans." },
+        { "term": "pathologic complete response", "def": "No living tumour cells are found when the removed tissue is examined." },
+        { "term": "progression-free survival", "def": "The time until a tumour grows or the person dies." }
+      ],
+      "sources": [
+        { "label": "Journal of Clinical Oncology: daromun phase 2 in basal cell carcinoma", "url": "https://doi.org/10.1200/jco-26-00413", "doi": "10.1200/jco-26-00413", "access": "paywall" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43112535/" }
+      ],
+      "forYou": "Relevant to intratumoral delivery of immune agents."
+    },
+    {
+      "id": "microglia-latent-cmv-synapses",
+      "area": "mind",
+      "title": "Brain immune cells in mice held a latent virus in check but trimmed synapses",
+      "gist": "In mice carrying a latent herpesvirus in the brain, primed microglia controlled the virus better. They also removed too many synapses in the hippocampus, and the mice learned spatial tasks worse.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse cytomegalovirus latency in mouse brain",
+        "limitation": "Mouse model only. The abstract gives no group sizes, and the same synapse loss in people is untested."
+      },
+      "why": "Latent herpesviruses are common in people. This work offers one mechanism by which immune cells that guard the brain could harm memory circuits, a hypothesis that human studies can now test.",
+      "details": [
+        "The team used mouse cytomegalovirus to model a persistent viral infection of the brain. Latency was linked to chronic microglial priming, activation that depended on interferon gamma and wide changes in gene activity. A subset of microglia linked to latent infection expanded.",
+        "The primed microglia controlled latent infection better and gave a stronger recall response, both depending on interferon gamma. They also eliminated too many dendritic spines in the hippocampal CA1 region, and this did not depend on interferon gamma. The infected mice had impaired spatial learning."
+      ],
+      "didNotShow": "It did not show the same synapse loss in people, or that blocking microglial priming would protect memory.",
+      "terms": [
+        { "term": "microglia", "def": "The immune cells of the brain, which also prune connections between nerve cells." },
+        { "term": "latent infection", "def": "A virus that stays dormant in the body and can reactivate later." },
+        { "term": "interferon gamma", "def": "A signalling protein from immune cells that activates other immune cells." },
+        { "term": "dendritic spine", "def": "A small bump on a nerve cell where it receives a signal from another cell." },
+        { "term": "hippocampus", "def": "A brain region that is important for forming memories and finding your way." }
+      ],
+      "sources": [
+        { "label": "Nature Neuroscience: microglia and latent viral infection", "url": "https://doi.org/10.1038/s41593-026-02508-5", "doi": "10.1038/s41593-026-02508-5", "access": "paywall" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43113790/" }
+      ],
+      "forYou": "Relevant to neuroimmune interactions and synaptic pruning."
+    },
+    {
+      "id": "ultra-rare-variants-educational-attainment",
+      "area": "mind",
+      "title": "Ultra-rare gene variants in 722,803 people point to 41 genes linked to educational attainment",
+      "gist": "A sequencing study of 722,803 people found 41 genes where very rare protein-changing variants relate to educational attainment. 19 of them are already known psychiatric or developmental risk genes.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "n": "722,803 people",
+        "limitation": "Years of schooling is a social and behavioural trait, not a direct measure of cognition. Only the abstract was read."
+      },
+      "why": "It links milder variants found across a whole population to the severe ones seen in rare disorders. This suggests a continuum between cognition and psychiatric risk rather than separate causes.",
+      "details": [
+        "The authors ran a multi-ancestry meta-analysis of sequence data from biobanks. They found 41 genes at Bonferroni significance and 144 at a false discovery rate below 5 percent. Most had not been tied to educational attainment or cognition before.",
+        "Of the 41 genes, 19 overlap with known neuropsychiatric or neurodevelopmental risk genes, and ultra-rare variants in these genes broadly lowered educational attainment even in people without a diagnosis. The genes show moderate evolutionary constraint, meaning they tolerate change more than severe disorder genes do."
+      ],
+      "didNotShow": "It did not show what any single gene does in the brain, or that years of schooling reflect cognitive ability itself.",
+      "terms": [
+        { "term": "ultra-rare variant", "def": "A change in a gene's DNA that is found in only a handful of people." },
+        { "term": "educational attainment", "def": "Years of schooling completed, a measurable and heritable stand-in for cognitive and behavioural traits." },
+        { "term": "false discovery rate", "def": "The expected share of false alarms among results called significant." },
+        { "term": "evolutionary constraint", "def": "A gene's resistance to change over evolution, which suggests damaging changes are harmful." }
+      ],
+      "sources": [
+        { "label": "Cell: ultra-rare coding variants and educational attainment", "url": "https://doi.org/10.1016/j.cell.2026.11.022", "doi": "10.1016/j.cell.2026.11.022" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43118932/" }
+      ],
+      "forYou": "Relevant to genetic architecture of cognition and psychiatric risk."
+    },
+    {
+      "id": "ctdna-quantity-lu-psma-prostate",
+      "area": "cancer",
+      "title": "Tumour DNA in blood predicted outcome of radioligand therapy in 158 prostate cancer patients",
+      "gist": "In 158 patients, the amount of tumour DNA in blood (ctDNA) predicted outcome of 177Lu-PSMA-617 better than changes in PSA or PSMA-PET scans.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "158 patients",
+        "limitation": "A real-world cohort, not randomised. The abstract does not describe validation in an independent cohort."
+      },
+      "why": "Outcomes of this radioligand therapy range from fast progression to years of control. A blood test that sorts patients before and during treatment could guide care, once it is tested prospectively.",
+      "details": [
+        "The authors sequenced whole genomes from circulating tumour DNA in a real-world cohort meeting guidelines for 177Lu-PSMA-617. The amount of ctDNA was a prognostic marker before and during treatment, and it improved risk grouping over PSA or imaging changes.",
+        "Focal MYC and RAD21 amplification and chromosome 8 entropy were adverse features. Fragmentomics signatures of proliferation and glycolysis at baseline went with poorer outcomes. In paired samples, progression generally kept the androgen receptor lineage identity and the targets KLK2 and STEAP1."
+      ],
+      "didNotShow": "It did not show that choosing treatment by ctDNA improves survival. That needs a prospective trial.",
+      "terms": [
+        { "term": "177Lu-PSMA-617", "def": "A radioactive drug that binds a protein on prostate cancer cells and irradiates them." },
+        { "term": "ctDNA", "def": "Fragments of tumour DNA floating in the blood." },
+        { "term": "PSA", "def": "A blood protein used to monitor prostate cancer." },
+        { "term": "PSMA-PET", "def": "A scan that uses a tracer to show where prostate cancer cells carry the target protein." },
+        { "term": "fragmentomics", "def": "Reading the size and position of DNA fragments in blood to infer which genes were active in the tumour." }
+      ],
+      "sources": [
+        { "label": "Cancer Research: ctDNA phenotypes and 177Lu-PSMA-617 outcome", "url": "https://doi.org/10.1158/0008-5472.CAN-26-3081", "doi": "10.1158/0008-5472.CAN-26-3081" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43118349/" }
+      ],
+      "forYou": "Relevant to ctDNA monitoring and targeted radiotherapy."
+    },
+    {
+      "id": "cgm-type2-diabetes-pregnancy",
+      "area": "women",
+      "title": "Glucose monitors were linked to more newborn low blood sugar in type 2 diabetes pregnancies",
+      "gist": "In 904 pregnancies with type 2 diabetes, a continuous glucose monitor went with more neonatal hypoglycaemia than finger-prick testing (33.7 versus 20.0 percent). It was a retrospective cohort.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "904 pregnancies, 167 on monitors",
+        "limitation": "Retrospective study in two health systems. Monitor users may differ in ways the weighting missed, and that group was small."
+      },
+      "why": "Monitors are spreading in pregnancy, but evidence in type 2 diabetes is thin. More newborn low blood sugar and more insulin use argue for trials, not for dropping monitors.",
+      "details": [
+        "Of 973 pregnancies with type 2 diabetes in 2018 to 2024, 904 had complete data. 167 (18.5 percent) used a continuous glucose monitor and 737 used self-monitored blood glucose. Inverse probability weighting balanced the groups.",
+        "Hyperglycaemia-related preterm birth was 9.0 versus 1.4 percent (adjusted odds ratio 6.34, 95 percent CI 2.08 to 19.28). Neonatal composite morbidity was 51.2 versus 39.6 percent (1.50, 1.01 to 2.21), driven by neonatal hypoglycaemia, 33.7 versus 20.0 percent (1.77, 1.14 to 2.75).",
+        "Insulin use at delivery was 77.2 versus 55.9 percent and the median dose was 120 versus 90 units a day. Mean HbA1c did not differ, and other outcomes did not differ."
+      ],
+      "didNotShow": "It did not show that monitors cause these outcomes, and mean HbA1c did not differ between the groups.",
+      "terms": [
+        { "term": "continuous glucose monitor", "def": "A wearable sensor that reads sugar levels in tissue fluid every few minutes." },
+        { "term": "neonatal hypoglycaemia", "def": "Low blood sugar in a newborn baby." },
+        { "term": "inverse probability weighting", "def": "A method that weights people so that two groups look alike on measured traits." },
+        { "term": "HbA1c", "def": "A blood test showing average blood sugar over about three months." }
+      ],
+      "sources": [
+        { "label": "Obstetrics and Gynecology: antenatal continuous glucose monitoring", "url": "https://doi.org/10.1097/AOG.0000000000006491", "doi": "10.1097/AOG.0000000000006491" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43118370/" }
+      ],
+      "forYou": "Relevant to pregnancy outcome research and monitoring technology."
+    },
+    {
+      "id": "clozapine-cell-type-transcriptomics",
+      "area": "mind",
+      "title": "Clozapine and risperidone changed gene activity differently in mouse brain cell types",
+      "gist": "In mouse cortex, clozapine switched on synapse and myelin programs in microglia, while risperidone turned down signalling pathways. A subset of clozapine programs overlapped with schizophrenia genetics.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse frontal cortex, sorted cell types, bulk RNA sequencing",
+        "limitation": "Mouse study with no test that these changes explain the drug's effect in people. Larger genetic studies of treatment resistance are still needed."
+      },
+      "why": "Clozapine is the only antipsychotic with consistent benefit in treatment-resistant schizophrenia, and nobody knows why. Cell type maps give researchers candidate pathways to test.",
+      "details": [
+        "The team used immunopanning to isolate microglia, astrocytes and neurons from mouse frontal cortex after clozapine or risperidone. They read gene activity by RNA sequencing and compared the programs with schizophrenia genetics.",
+        "In microglia, clozapine raised programs for synaptic remodelling, myelination and growth, while risperidone lowered signalling, neurodevelopment and metabolism pathways. In astrocytes, clozapine strengthened glutamate signalling and protein quality control. In neurons, it raised mitochondrial and synaptic programs."
+      ],
+      "didNotShow": "It did not show that these gene programs drive clozapine's benefit in people.",
+      "terms": [
+        { "term": "treatment-resistant schizophrenia", "def": "Schizophrenia that does not improve enough with usual antipsychotic drugs." },
+        { "term": "immunopanning", "def": "A way to separate cell types from tissue by letting them stick to antibody-coated dishes." },
+        { "term": "RNA sequencing", "def": "A method that reads which genes are active in a sample." },
+        { "term": "astrocyte", "def": "A star-shaped support cell of the brain." }
+      ],
+      "sources": [
+        { "label": "Molecular Psychiatry: cell-type transcriptomics of clozapine", "url": "https://doi.org/10.1038/s41380-026-03959-9", "doi": "10.1038/s41380-026-03959-9", "access": "paywall" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43113774/" }
+      ],
+      "forYou": "Relevant to cell type specific drug response in the brain."
+    },
+    {
+      "id": "biotin-intake-depression-uk-biobank",
+      "area": "mind",
+      "title": "Moderate dietary biotin went with lower depression risk in UK Biobank, with mouse data",
+      "gist": "In UK Biobank, people in the second quartile of biotin intake had 15 percent lower risk of major depression. The link was not linear, and mouse experiments hinted at possible pathways.",
+      "evidence": {
+        "type": "human-observational",
+        "limitation": "Observational, so diet may travel with other habits. The mouse work shows possible pathways only, and the abstract gives no cohort size."
+      },
+      "why": "Diet and mood studies are often noisy. Lowest risk near 40 to 50 micrograms a day means more is not simply better, and the idea needs trials before it means anything for practice.",
+      "details": [
+        "Using UK Biobank data, the second quartile of dietary biotin intake went with 15 percent lower risk of major depression, and the third quartile with 14 percent lower risk of an anxiety disorder, against the lowest quartile. Risk was lowest at about 40 to 50 micrograms. Higher intake also tracked with fractional anisotropy in the cingulum-hippocampus tract.",
+        "In mice, 9 weeks of biotin changed protein biotinylation, lowered nNOS and raised BDNF in the hippocampus. It also raised gut microbial diversity and Akkermansia muciniphila, which tracked with brain 5-HT."
+      ],
+      "didNotShow": "It did not show that biotin supplements lower depression risk, and no trial of biotin was run in people.",
+      "terms": [
+        { "term": "biotin", "def": "A B vitamin the body uses to process fats, sugars and amino acids." },
+        { "term": "quartile", "def": "One of four equal-sized groups of people ranked from lowest to highest." },
+        { "term": "fractional anisotropy", "def": "An MRI measure of how directed water movement is along nerve fibres, used as a sign of white matter structure." },
+        { "term": "nNOS", "def": "An enzyme in neurons that makes nitric oxide, a signalling gas." },
+        { "term": "BDNF", "def": "A protein that supports the growth and survival of nerve cells." },
+        { "term": "5-HT", "def": "Serotonin, a chemical messenger in the brain that affects mood." }
+      ],
+      "sources": [
+        { "label": "Molecular Psychiatry: biotin intake and mental health", "url": "https://doi.org/10.1038/s41380-026-03968-8", "doi": "10.1038/s41380-026-03968-8" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43086325/" }
+      ],
+      "forYou": "Relevant to nutrition and gut-brain axis studies in mood disorders."
+    }
+  ],
+  "bench": [
+    {
+      "id": "tcm-msn-in-situ-car-t-glioblastoma",
+      "area": "cancer",
+      "title": "T-Cell Membrane-Coated Biomimetic Nanoparticles Enable Systemic In Situ Generation of Brain-Penetrating CAR-T Cells for Glioblastoma Immunotherapy",
+      "headline": "Silica nanoparticles wrapped in T cell membrane delivered a CAR gene to T cells inside mice and lengthened survival by 68.3 percent in glioblastoma.",
+      "authors": "Li, Jiang, Nie et al.",
+      "venue": "Advanced Science",
+      "published": "2026-11-30",
+      "evidence": {
+        "type": "animal",
+        "model": "Orthotopic glioblastoma mouse model",
+        "limitation": "Mouse model, one tumour type. Only the abstract was read, so group sizes and safety data are not reported here."
+      },
+      "question": "Can a nanoparticle build CAR-T cells inside the body and get them across the blood-brain barrier, skipping the costly lab manufacturing step?",
+      "approach": "Mesoporous silica nanoparticles carried a CAR plasmid with a nuclear localisation signal. A coat of T cell membrane steered them to T cells, and the CAR carried a rabies virus glycoprotein segment for crossing the blood-brain barrier.",
+      "model": "An orthotopic glioblastoma mouse model, with repeated injections on days 4, 11 and 18.",
+      "result": "86.2 percent of the plasmid was encapsulated. The membrane coat raised T cell uptake 3.74-fold and transfection 4.18-fold compared with uncoated particles. Treated mice had slower tumour growth and a median survival of 50.5 days, 68.3 percent longer than saline.",
+      "limitations": "Mouse data only. The abstract does not state off-target gene delivery, safety or how long the engineered cells persist.",
+      "meaning": "If it holds up, gene delivery inside the body could replace cell manufacturing for brain tumours. Whether human T cells take up the particles this way is untested.",
+      "terms": [
+        { "term": "CAR-T cell", "def": "A T cell engineered to carry a receptor that recognises tumour cells." },
+        { "term": "blood-brain barrier", "def": "A tight lining of blood vessels that keeps most drugs out of the brain." },
+        { "term": "mesoporous silica nanoparticle", "def": "A tiny glass-like particle full of pores that can carry DNA or drugs." },
+        { "term": "plasmid", "def": "A small circle of DNA used to carry a gene into cells." },
+        { "term": "glioblastoma", "def": "A fast-growing and aggressive brain tumour." }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          { "label": "Silica carries CAR gene" },
+          { "label": "T cell membrane coat" },
+          { "label": "T cells take it up" },
+          { "label": "Tumour growth slows", "key": true }
+        ],
+        "links": ["wrapped by", "targets", "builds CAR-T"],
+        "caption": "The coated particle delivers the CAR gene to T cells, which then attack the glioblastoma in mice."
+      },
+      "sources": [
+        { "label": "Advanced Science: in situ CAR-T generation for glioblastoma", "url": "https://doi.org/10.1002/advs.79051", "doi": "10.1002/advs.79051" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43113609/" }
+      ],
+      "forYou": "Relevant to nanoparticle gene delivery across the blood-brain barrier."
+    },
+    {
+      "id": "nir-ii-photothermal-ferroptosis-bone-metastasis",
+      "area": "cancer",
+      "title": "A Dual-Targeting Biomimetic Nanoplatform Disrupts Bone Metastasis Vicious Cycle via NIR-II Photothermal-Amplified Ferroptosis and Synergistic Immunotherapy",
+      "headline": "A particle coated with hybrid tumour and osteoclast membranes used NIR-II light heat to boost iron-driven cell death and slowed bone metastasis in a model.",
+      "authors": "Liu, Zeng, Wang et al.",
+      "venue": "Advanced Science",
+      "published": "2026-11-28",
+      "evidence": {
+        "type": "animal",
+        "model": "Bone metastasis model (species not stated in abstract)",
+        "limitation": "Preclinical. The abstract gives no effect sizes, group sizes or safety data."
+      },
+      "question": "Can one particle treat a bone metastasis and also break the loop between tumour cells and the osteoclasts that destroy bone?",
+      "approach": "The particle has a core of iron oxide for MRI and a semiconducting polymer that turns NIR-II light into heat. A coat made from fused tumour cell and osteoclast membranes aims it at both cell types, and it carries an IDO1 inhibitor, NLG919.",
+      "model": "A bone metastasis model, with MRI used to follow the lesions.",
+      "result": "Heat from NIR-II light boosted the iron oxide's catalytic activity, driving oxidative stress, ferroptosis, apoptosis and immunogenic cell death. In the model the particle allowed MRI assessment of lesions, significantly slowed tumour progression, prolonged survival and reduced bone destruction.",
+      "limitations": "No numbers are given in the abstract, and it is a single preclinical system. Delivery, dosing and safety in larger animals are not stated.",
+      "meaning": "The design combines imaging, light-triggered chemistry and immune modulation in one particle. It shows a pattern others could test, but clinical use is far off.",
+      "terms": [
+        { "term": "NIR-II", "def": "The second near-infrared window, light that reaches deeper into tissue than visible light." },
+        { "term": "photothermal", "def": "Describes heat made when a material absorbs light." },
+        { "term": "ferroptosis", "def": "A form of cell death driven by iron and damage to membrane fats." },
+        { "term": "osteoclast", "def": "A cell that breaks down bone." },
+        { "term": "immunogenic cell death", "def": "Cell death that alerts the immune system to the dying tumour cells." },
+        { "term": "IDO1", "def": "An enzyme that tumours use to switch off immune cells by breaking down tryptophan." }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          { "label": "Hybrid membrane coat" },
+          { "label": "Homes to metastasis" },
+          { "label": "NIR-II light heats" },
+          { "label": "Ferroptosis and immune attack", "key": true }
+        ],
+        "links": ["targets", "then", "triggers"],
+        "caption": "The membrane coat targets tumour cells and osteoclasts, and light heat then amplifies cell death and the immune response."
+      },
+      "sources": [
+        { "label": "Advanced Science: NIR-II nanoplatform for bone metastasis", "url": "https://doi.org/10.1002/advs.79004", "doi": "10.1002/advs.79004", "access": "open" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43106557/" }
+      ],
+      "forYou": "Relevant to NIR-II photothermal design and light-amplified catalytic therapy."
+    },
+    {
+      "id": "lcn2-mast-cells-lymph-node-metastasis",
+      "area": "cancer",
+      "title": "Lipocalin 2+ mast cells in lymph nodes promote tumor metastasis through mitochondrial peptide MOTS-c-induced TFCP2L1 activation",
+      "headline": "Mast cells in lymph nodes release lipocalin 2, which pushes cancer cells that reach the node to become stem-like and spread on, in mice.",
+      "authors": "Liang, Wang, Xia et al.",
+      "venue": "Nature Cancer",
+      "published": "2026-11-30",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse tumour models and tumour cell lines",
+        "limitation": "Only the abstract was read. It describes mouse and cell line work and no human outcome data."
+      },
+      "question": "Do immune cells sitting in lymph nodes help cancer cells that arrive there to spread further?",
+      "approach": "The team used single cell RNA sequencing, tumour cell lines that change colour under light so cells leaving a node can be tracked, and mice lacking mast cells or lipocalin 2.",
+      "model": "Mice and tumour cell lines, with mast cell deficient and lipocalin 2 deficient mice.",
+      "result": "Mast cells in lymph nodes raised the stemness of arriving tumour cells and their further spread. Lipocalin 2 drove production of the mitochondrial peptide MOTS-c, which raised activity of the transcription factor TFCP2L1. Aptamers against MOTS-c or antibodies against lipocalin 2 reduced stem-like traits and spread.",
+      "limitations": "The abstract gives no numbers or group sizes, and no human data. Whether the pathway matters in patients is unknown.",
+      "meaning": "It points to the lymph node as an active site where tumour cells are reprogrammed, and to two blockable steps. Those steps need testing beyond mouse models.",
+      "terms": [
+        { "term": "mast cell", "def": "An immune cell known for allergic reactions that also sits in tissues such as lymph nodes." },
+        { "term": "lipocalin 2", "def": "A secreted protein made by some immune cells." },
+        { "term": "MOTS-c", "def": "A short peptide made by mitochondria that can act as a signal." },
+        { "term": "aptamer", "def": "A short strand of DNA or RNA that binds a specific target, like an antibody." },
+        { "term": "photoconvertible", "def": "Describes a protein that changes colour under light, which lets cells be tracked." },
+        { "term": "stemness", "def": "The ability of a cancer cell to renew itself and seed new tumours." }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          { "label": "Node mast cell" },
+          { "label": "Lipocalin 2" },
+          { "label": "MOTS-c peptide" },
+          { "label": "TFCP2L1 active" },
+          { "label": "Stem-like spread", "key": true }
+        ],
+        "links": ["releases", "drives", "switches on", "promotes"],
+        "caption": "In mice, a lipocalin 2 and MOTS-c chain in lymph node mast cells makes arriving cancer cells more stem-like."
+      },
+      "sources": [
+        { "label": "Nature Cancer: lipocalin 2 mast cells and metastasis", "url": "https://doi.org/10.1038/s43018-026-01278-0", "doi": "10.1038/s43018-026-01278-0", "access": "paywall" },
+        { "label": "PubMed record", "url": "https://pubmed.ncbi.nlm.nih.gov/43113722/" }
+      ],
+      "forYou": "Relevant to tumour microenvironment and metastatic niches."
+    }
+  ],
+  "method": {
+    "id": "car-nk-aavs1-knockin-protocol",
+    "title": "Knock a CAR gene into human NK cells with SaCas9 and AAV6",
+    "gist": "A STAR Protocols method that inserts a CAR gene at a chosen genome site in expanded human NK cells, then tests the cells by flow cytometry and live imaging.",
+    "field": "cancer",
+    "useWhen": "When you want controlled CAR expression in primary human NK cells and need a step-by-step gene editing workflow.",
+    "steps": [
+      { "title": "Make the RNP complex", "text": "Dilute sgRNA to 20 μM and SaCas9 to 20 μM, mix 12.5 μL of each and incubate 20 min at 20°C to 25°C. This gives 10 μM RNP in 25 μL." },
+      { "title": "Harvest and count the NK cells", "text": "Pellet the expanded NK cells at 300 × g for 8 min and keep the conditioned medium. Resuspend in PBS at 2 × 10^6 cells/mL or more and count. Stop if viability is below 90 percent." },
+      { "title": "Electroporate", "text": "Pellet 2 × 10^6 cells, resuspend in 74 μL Opti-MEM, add 25 μL RNP and 1 μL enhancer (100 μM). Pulse in a 0.2 cm cuvette at 250 V and 75 μF, one exponential decay pulse." },
+      { "title": "Recover the cells", "text": "Add 100 μL pre-warmed SCGM medium at once and incubate 5 min at 37°C. Plate in a 12-well plate with 400 μL conditioned medium and fresh medium to 2 mL." },
+      { "title": "Favour repair from the donor", "text": "Add the DNA-PK inhibitor NU7441 to 1 μM to tilt repair toward homology-directed repair, then incubate 10 min at 37°C." },
+      { "title": "Add the AAV6 donor", "text": "30 min after electroporation, add AAV6 carrying the CAR donor at an MOI of 10,000. Keep the added volume under 10 percent of the culture, then incubate 24 h at 37°C." },
+      { "title": "Keep an unedited control", "text": "Culture 2 × 10^6 unedited NK cells in the same plate as the comparison for phenotyping and cytotoxicity assays." },
+      { "title": "Read out the cells", "text": "Use the protocol's 23-marker flow cytometry panel, including CAR detection, and the live-cell imaging assay for killing kinetics." }
+    ],
+    "pitfalls": [
+      "Do not leave NK cells as a pellet, and do not continue below 90 percent viability.",
+      "Air bubbles in the cuvette cause arcing and cell death. Tap them out before the pulse.",
+      "AAV6 titre matters: at MOI 10,000 for 2 × 10^6 cells you need at least 1 × 10^11 vg/mL to stay under 10 percent of the volume."
+    ],
+    "safety": "Follow your institution's rules for human cells, viral vectors, electroporation equipment and gene editing. The protocol decontaminates AAV6 stocks and surfaces with sodium hypochlorite.",
+    "source": { "label": "STAR Protocols: CAR-NK knockin with SaCas9 and AAV6", "url": "https://doi.org/10.1016/j.xpro.2026.104989", "doi": "10.1016/j.xpro.2026.104989", "access": "open" },
+    "terms": [
+      { "term": "NK cell", "def": "An immune cell that kills infected or tumour cells without needing prior training." },
+      { "term": "SaCas9", "def": "A compact DNA-cutting enzyme from a bacterium, used for gene editing." },
+      { "term": "AAV6", "def": "A harmless virus type used to deliver DNA into cells." },
+      { "term": "homology-directed repair", "def": "A repair path that copies a supplied template into a DNA cut, used to insert genes." },
+      { "term": "electroporation", "def": "Using a short electric pulse to open cell membranes so molecules can enter." },
+      { "term": "MOI", "def": "The number of virus particles added per cell." }
+    ],
+    "forYou": "Relevant to engineering immune cells for solid tumour therapy."
+  },
+  "learn": {
+    "question": "Why do scientists correct for testing many things at once?",
+    "answer": "Test 20 unrelated things and one will look significant by chance at p below 0.05. A correction raises the bar so a result is believed only if it survives the number of tests.",
+    "analogy": "Buying 20 lottery tickets gives better odds of one win than buying a single ticket, so a win after 20 tickets means less.",
+    "body": [
+      "The usual cut-off, p below 0.05, accepts a 1 in 20 chance of a false alarm for each test. Genetics studies test thousands of variants or genes, so without a correction many false alarms would appear.",
+      "A Bonferroni correction divides the cut-off by the number of tests, which is strict. A false discovery rate approach accepts that a small share of the findings are false and lets more through. The rare variant study reported 41 genes at Bonferroni significance and 144 at a false discovery rate below 5 percent.",
+      "In the pancreatic cancer study, four HLA alleles looked tied to risk before correction. Only HLA-A*02:01 survived it. This is why corrected results should be read first."
+    ],
+    "diagram": {
+      "layout": "compare",
+      "nodes": [
+        { "label": "4", "note": "HLA alleles with risk signals before correction" },
+        { "label": "1", "note": "HLA allele still significant after correction", "key": true },
+        { "label": "41", "note": "Genes at the strict Bonferroni cut-off" },
+        { "label": "144", "note": "Genes at a 5 percent false discovery rate" }
+      ],
+      "caption": "A stricter correction keeps fewer findings: 4 became 1 in the HLA study, and 41 against 144 in the rare variant study."
+    },
+    "terms": [
+      { "term": "p-value", "def": "The chance of seeing a result at least this extreme if nothing real were going on." },
+      { "term": "Bonferroni correction", "def": "A strict adjustment that divides the p-value cut-off by the number of tests run." }
+    ],
+    "seenIn": ["hla-a0201-pancreatic-cancer-kras", "ultra-rare-variants-educational-attainment"],
+    "sources": [
+      { "label": "The Lancet Oncology: HLA study with corrected and uncorrected results", "url": "https://doi.org/10.1016/S1470-2045(26)00345-1", "doi": "10.1016/S1470-2045(26)00345-1" },
+      { "label": "Cell: Bonferroni and false discovery rate gene counts", "url": "https://doi.org/10.1016/j.cell.2026.11.022", "doi": "10.1016/j.cell.2026.11.022" }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "alliance-duloxetine-oxaliplatin-neuropathy",
+        "area": "cancer",
+        "title": "Duloxetine to prevent oxaliplatin-induced peripheral neuropathy in stage II to III colorectal cancer",
+        "nct": "NCT04137107",
+        "phase": "2/3",
+        "status": "Terminated",
+        "change": "results-posted",
+        "what": "Results were posted on 27 November 2026. The registry says the data monitoring committee closed the trial early, based on findings in phase 2, after 220 people were enrolled.",
+        "who": "People with stage II to III colorectal cancer receiving oxaliplatin (220 enrolled)",
+        "sponsor": "Alliance for Clinical Trials in Oncology",
+        "sources": [{ "label": "ClinicalTrials.gov NCT04137107", "url": "https://clinicaltrials.gov/study/NCT04137107" }]
+      },
+      {
+        "id": "valbenazine-adjunct-schizophrenia-ats3020",
+        "area": "mind",
+        "title": "Valbenazine as adjunctive treatment for schizophrenia",
+        "nct": "NCT05654870",
+        "phase": "3",
+        "status": "Terminated",
+        "change": "results-posted",
+        "what": "Results were posted on 27 November 2026. The registry says the study closed for business reasons with 8 people enrolled, and that the sponsor kept running a sister study, NCT05110157.",
+        "who": "People with schizophrenia and an inadequate response to antipsychotic treatment (8 enrolled)",
+        "sponsor": "Neurocrine Biosciences",
+        "sources": [{ "label": "ClinicalTrials.gov NCT05654870", "url": "https://clinicaltrials.gov/study/NCT05654870" }]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "rw-history-of-peer-review",
+      "area": "other",
+      "kind": "debate",
+      "title": "A historian says peer review as we know it is younger than many researchers think",
+      "where": "Retraction Watch",
+      "signal": "Retraction Watch Q&A of 1 December 2026 on a book from MIT Press",
+      "gist": "Retraction Watch interviewed historian Melinda Baldwin about her book In Referees We Trust?. The introduction says peer review feels as old as science, but the history is more complicated.",
+      "sources": [{ "label": "Retraction Watch", "url": "https://retractionwatch.com/2026/12/01/in-referees-we-trust-history-peer-review-baldwin/" }]
+    },
+    {
+      "id": "abpp2027-abstract-call",
+      "area": "cancer",
+      "kind": "conference",
+      "title": "The ABPP2027 meeting is taking abstracts until 31 December",
+      "where": "Mastodon",
+      "signal": "3 favourites and 2 boosts on Mastodon (#cancer)",
+      "gist": "A post invites abstracts for ABPP2027 by 31 December. It names a talk on how a company studies kinase inhibitor target engagement in complex biological systems.",
+      "sources": [{ "label": "Mastodon post", "url": "https://mstdn.science/@Stephanhacker2/117704643761952184" }]
+    },
+    {
+      "id": "animals-understand-language-debate",
+      "area": "curiosity",
+      "kind": "debate",
+      "title": "Can bonobos, parrots, dogs and cats understand human language?",
+      "where": "Mastodon",
+      "signal": "4 favourites and 1 boost on Mastodon (#psychology)",
+      "gist": "A post shares a Conversation article on animals and language. It says some animals learn vocabulary, link symbols to concepts and use fast mapping to pick up new words. The article itself was not read.",
+      "sources": [{ "label": "Mastodon post", "url": "https://fediscience.org/@tksst/117713417084767744" }]
+    },
+    {
+      "id": "ageism-oncology-guardian-comment",
+      "area": "cancer",
+      "kind": "debate",
+      "title": "A comment piece asks for cancer care based on circumstances, not age",
+      "where": "Mastodon",
+      "signal": "2 favourites and 2 boosts on Mastodon (#oncology)",
+      "gist": "A post praises a Guardian comment piece arguing that medical approaches for older people should follow their circumstances, not their age. The article itself could not be opened.",
+      "sources": [{ "label": "Mastodon post", "url": "https://aus.social/@AngelikaHeurich/117708200810432289" }]
+    }
+  ],
+  "curiosity": {
+    "id": "agatha-christie-fugue-state",
+    "area": "curiosity",
+    "title": "A psychiatrist weighs whether Agatha Christie's 11 missing days in 1926 were a fugue state",
+    "gist": "A neuropsychiatrist says her circumstances match those that usually come before a fugue. A friend's later account suggests she planned the disappearance, so it cannot be settled.",
+    "body": [
+      "One hundred years ago, on 3 December 1926, the novelist Agatha Christie vanished. Her car was found at the edge of a chalk pit, and 11 days later she was found in a Harrogate hotel registered under another name. Her husband and doctors said she had lost her memory.",
+      "Michael Kopelman of King's College London writes that fugues usually follow severe stress, with depression and suicidal thoughts beforehand, and often a past minor head injury. Brain scans of people blocking memories show more frontal activity and less hippocampus activity. Against this, a friend's daughter said Christie planned the disappearance, which Christie never mentioned. We cannot know which is true."
+    ],
+    "evidence": {
+      "type": "commentary",
+      "limitation": "An expert opinion piece on one historical case. No medical records are examined, and the planned disappearance claim is second hand."
+    },
+    "terms": [
+      { "term": "fugue state", "def": "A sudden loss of memory for one's identity and past, often with wandering, lasting hours to weeks." }
+    ],
+    "sources": [{ "label": "The Conversation: Did Agatha Christie have a fugue state?", "url": "https://theconversation.com/did-agatha-christie-have-a-fugue-state-a-neuropsychiatrist-examines-her-11-missing-days-in-1926-297452" }]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first. Abstracts came from PubMed and a STAR Protocols full text gave the method. No jobs or funding calls were verified, and no helpers were used."
+}
