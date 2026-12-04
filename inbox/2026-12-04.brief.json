@@ -1,26 +1,22 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T07:05:00.879Z",
+ "generatedAt": "2026-12-04T08:04:39.957Z",
  "note": "Shortlist for the daily run. Scores are deterministic (see scripts/sweep.mjs). area is a keyword guess.",
  "areaMix": {
-  "cancer": 22,
-  "mind": 12,
-  "women": 4,
-  "other": 4,
-  "rare": 3
+  "cancer": 18,
+  "mind": 15,
+  "women": 5,
+  "rare": 4,
+  "other": 3
  },
  "failedSources": [
   {
    "source": "Reddit: labs and biology",
-   "error": "HTTP 403"
+   "error": "HTTP 404"
   },
   {
    "source": "Science",
    "error": "returned no items"
-  },
-  {
-   "source": "PubMed: pancreatic cancer",
-   "error": "HTTP 429"
   },
   {
    "source": "Pancreas",
@@ -31,24 +27,20 @@
    "error": "returned no items"
   },
   {
-   "source": "Fierce Biotech",
-   "error": "HTTP 403"
-  },
-  {
-   "source": "New Scientist",
-   "error": "HTTP 403"
-  },
-  {
    "source": "arXiv q-bio.TO",
    "error": "HTTP 429"
   },
   {
    "source": "Reddit: neuroscience and psychology",
-   "error": "HTTP 403"
+   "error": "HTTP 404"
+  },
+  {
+   "source": "Europe PMC: women's health preprints",
+   "error": "The operation was aborted due to timeout"
   },
   {
    "source": "Reddit: cancer and rare disease",
-   "error": "HTTP 403"
+   "error": "HTTP 404"
   }
  ],
  "items": [
@@ -56,20 +48,37 @@
    "id": "r001",
    "section": "research",
    "area": "cancer",
-   "title": "NIR-II Cyanine Probes for Wash-Free Labeling of Biomimetic Nanovesicles With Image-Guided Mild Photothermal-Immunotherapy of Glioblastoma.",
-   "url": "https://doi.org/10.1002/adhm.72057",
-   "doi": "10.1002/adhm.72057",
-   "source": "Advanced healthcare materials",
+   "title": "Combined molecular recognition enabled by AS1411/JHIT2 dual aptamers for gold nanoparticle-based detection of hepatocellular carcinoma cells.",
+   "url": "https://doi.org/10.1039/d6ay02099b",
+   "doi": "10.1039/d6ay02099b",
+   "source": "Analytical methods : advancing methods and applications",
    "published": "2026-12-03",
-   "score": 12.97,
+   "score": 12.84,
    "niche": true,
    "alsoIn": [
     "Europe PMC: nano and phototherapy"
    ],
-   "summary": "Biomimetic nanovesicles that can cross the blood-brain barrier (BBB) and modulate immunosuppressive tumor microenvironment are promising for glioblastoma treatment. Although visible/NIR-I cyanine-based membrane probes (MPs) are popular for tracing nanovesicles to deliver drugs to various diseases,..."
+   "summary": "Hepatocellular carcinoma (HCC) continues to be a highly lethal malignancy, making early diagnosis crucial for improving patient outcomes. However, existing imaging techniques and serum biomarker-based methods exhibit limitations in sensitivity and early detection. Circulating tumor cells (CTCs) rep..."
   },
   {
-   "id": "r005",
+   "id": "r003",
+   "section": "research",
+   "area": "cancer",
+   "title": "Beyond the Signal: KRAS Reprograms Fate of Cancer mRNAs.",
+   "url": "https://doi.org/10.1158/0008-5472.CAN-26-4260",
+   "doi": "10.1158/0008-5472.CAN-26-4260",
+   "source": "Cancer research",
+   "authors": "Kamini Singh",
+   "published": "2026-12-02",
+   "score": 12.33,
+   "niche": true,
+   "alsoIn": [
+    "Cancer Research"
+   ],
+   "summary": "Oncogenic KRAS is classically viewed as a signaling hub that drives cancer through pathways including RAF-MEK-ERK and PI3K-AKT. Increasing evidence, however, indicates that KRAS also controls gene expression after transcription, providing an additional mechanism through which a single oncogene can..."
+  },
+  {
+   "id": "r009",
    "section": "research",
    "area": "cancer",
    "title": "Q&A: Howard Fine on Glioma Cerebral Organoids",
@@ -77,12 +86,12 @@
    "doi": "10.1158/2159-8290.cd-nw2026-0109",
    "source": "Cancer Discovery",
    "published": "2026-11-30",
-   "score": 10.72,
+   "score": 10.71,
    "niche": true,
    "summary": "Models of the disease are getting better at recapitulating what oncologists see in patients; could improved treatments follow? When neuro-oncologist Howard Fine, MD, entered the field 38 years ago, “glioblastoma [GBM] was a wasteland as far as clinical trials, therapies, and our scientific understa..."
   },
   {
-   "id": "r007",
+   "id": "r011",
    "section": "research",
    "area": "cancer",
    "title": "STAR-TREC trial: early findings in context.",
@@ -90,14 +99,14 @@
    "doi": "10.1016/S1470-2045(26)00595-4",
    "source": "The Lancet. Oncology",
    "published": "2026-11-30",
-   "score": 10.52,
+   "score": 10.51,
    "alsoIn": [
     "Lancet Oncology (journal feed)"
    ],
    "summary": "Simon P Bach and colleagues report the 12-month results of STAR-TREC trial, the first randomised trial to directly compare long-course chemoradiotherapy-based organ preservation (LCCRT-OP) with short-course radiotherapy-based organ preservation (SCRT-OP) in early-stage and intermediate-stage rectal..."
   },
   {
-   "id": "r008",
+   "id": "r012",
    "section": "research",
    "area": "cancer",
    "title": "Determinants and strategies for enhancing CAR T cell persistence in cancer",
@@ -114,7 +123,7 @@
    "summary": "Chimeric antigen receptor (CAR) T cell therapy has redefined the treatment landscape of haematological cancers; however, relapse remains common and efficacy against solid tumours is limited. Durable clinical responses in patients with B cell acute lymphoblastic leukaemia and multiple myeloma depend..."
   },
   {
-   "id": "r009",
+   "id": "r013",
    "section": "research",
    "area": "mind",
    "title": "[Comment] Rising demand for youth mental health care: between diagnoses and needs",
@@ -122,28 +131,11 @@
    "doi": "10.1016/S2215-0366(26)00346-9",
    "source": "Lancet Psychiatry (journal feed)",
    "published": "2026-12-01",
-   "score": 10.06,
+   "score": 10.05,
    "summary": "As rising rates of mental health problems among young people are reported across health systems worldwide,1 a contentious debate has emerged: do such rates indicate a bona fide increase in the need for mental health care or do these trends reflect an increasing medicalisation of ordinary distress?..."
   },
   {
-   "id": "r011",
-   "section": "research",
-   "area": "cancer",
-   "title": "Beyond the Signal: KRAS Reprograms Fate of Cancer mRNAs",
-   "url": "https://doi.org/10.1158/0008-5472.can-26-4260",
-   "doi": "10.1158/0008-5472.can-26-4260",
-   "source": "Cancer Research",
-   "authors": "Kamini Singh",
-   "published": "2026-12-02",
-   "score": 9.84,
-   "niche": true,
-   "alsoIn": [
-    "Cancer research"
-   ],
-   "summary": "Oncogenic KRAS is classically viewed as a signaling hub that drives cancer through pathways including RAF-MEK-ERK and PI3K-AKT. Increasing evidence, however, indicates that KRAS also controls gene expression after transcription, providing an additional mechanism through which a single oncogene can..."
-  },
-  {
-   "id": "r014",
+   "id": "r017",
    "section": "research",
    "area": "cancer",
    "title": "Patients’ experiences of participation in a randomized placebo controlled clinical trial with mistletoe extract in the context of pancreatic cancer: a qualitative study",
@@ -157,68 +149,23 @@
    "summary": "Abstract Background Despite the importance of clinical trials in cancer care, less than 10% of patients are offered study participation and existing trials suffer from problems with participant accrual. Factors influencing trial participation include sociodemographic aspects, personal attitudes, an..."
   },
   {
-   "id": "r015",
-   "section": "research",
-   "area": "cancer",
-   "title": "Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial",
-   "url": "https://doi.org/10.1038/s41591-026-04727-6",
-   "doi": "10.1038/s41591-026-04727-6",
-   "source": "Nature Medicine",
-   "authors": "Maria Pia Morelli, Rafet Başar, Ana Karen Nunez Cortes",
-   "published": "2026-12-02",
-   "score": 9.75,
-   "alsoIn": [
-    "Nature medicine"
-   ],
-   "summary": "Colorectal cancer remains a major cause of cancer death. Relapse after therapy is driven by occult micrometastatic disease. Tumor-informed circulating tumor DNA (ctDNA) assays identify molecular residual disease before radiographic recurrence but no standard treatment exists for these patients. We..."
-  },
-  {
-   "id": "r016",
-   "section": "research",
-   "area": "mind",
-   "title": "Sodium channel blockers are associated with reduced dementia risk in late-onset unexplained epilepsy",
-   "url": "https://doi.org/10.1126/scitranslmed.aeh1371",
-   "doi": "10.1126/scitranslmed.aeh1371",
-   "source": "Science Translational Medicine",
-   "authors": "Carolina Ferreira‐Atuesta, K Schubert, Xin You Tai",
-   "published": "2026-12-02",
-   "score": 9.75,
-   "alsoIn": [
-    "Science translational medicine"
-   ],
-   "summary": "Late-onset unexplained epilepsy is a potential precursor of dementia, likely driven by network hyperexcitability that facilitates amyloid-β release and tau propagation. Dampening this activity with antiseizure medications offers a potential disease-modifying strategy, yet whether specific agents di..."
-  },
-  {
-   "id": "r018",
-   "section": "research",
-   "area": "women",
-   "title": "Oral contraceptive and menopausal hormone therapy use and risk of pancreatic cancer: a systematic review, meta-analysis, and dose-response analysis.",
-   "url": "https://doi.org/10.1186/s12885-026-16902-6",
-   "doi": "10.1186/s12885-026-16902-6",
-   "source": "BMC cancer",
-   "published": "2026-12-03",
-   "score": 9.72,
-   "niche": true,
-   "summary": "Pancreatic cancer has a poor prognosis, and hormonal factors have been proposed as potential modifiers of risk. However, the association between exogenous female hormone use and pancreatic cancer remains uncertain. We conducted a comprehensive systematic review and meta-analysis to evaluate the rel..."
-  },
-  {
    "id": "r019",
    "section": "research",
-   "area": "cancer",
-   "title": "Impact of Fasting on Cortical Excitability and Affective Symptoms: A Randomized Clinical Trial",
-   "url": "https://doi.org/10.1001/jamapsychiatry.2026.4020",
-   "doi": "10.1001/jamapsychiatry.2026.4020",
+   "area": "mind",
+   "title": "Mitochondrial Complex I in Schizophrenia",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2026.4038",
+   "doi": "10.1001/jamapsychiatry.2026.4038",
    "source": "JAMA Psychiatry",
-   "authors": "Susanne Meinert, Nikos Chalas, Kathleen Thume",
+   "authors": "Ekaterina Shatalina, Thomas Whitehurst, Ellis Chika Onwordi",
    "published": "2026-12-02",
-   "score": 9.59,
+   "score": 9.58,
    "alsoIn": [
     "JAMA psychiatry"
    ],
-   "summary": "Importance Mental disorders are highly disabling, yet pharmacological innovation remains limited, with existing drugs targeting excitation-inhibition (E/I) balance, a core feature of many psychiatric conditions, often being associated with serious adverse effects. Objective To investigate whether m..."
+   "summary": "Importance Cognitive impairment in schizophrenia has no licensed treatment. Mitochondrial complex I dysfunction is implicated in cognitive impairment in schizophrenia, but complex I levels have never been measured in the brain in vivo, and their relationship to altered neural responses in schizophr..."
   },
   {
-   "id": "r021",
+   "id": "r020",
    "section": "research",
    "area": "cancer",
    "title": "A Review of Nanotechnology-Based Drug Delivery Systems and Regenerative Medicine Approaches in Cancer Therapy.",
@@ -226,24 +173,12 @@
    "doi": "10.1007/s12010-026-05952-y",
    "source": "Applied biochemistry and biotechnology",
    "published": "2026-12-03",
-   "score": 9.44,
+   "score": 9.43,
    "niche": true,
    "summary": "Tumor removal surgery, chemotherapy, and radiation therapy are central components of cancer treatment. However, these conventional approaches often cause significant side effects and toxicity, reducing patient quality of life. Recent advancements in nanotechnology offer promising strategies to enha..."
   },
   {
-   "id": "r022",
-   "section": "research",
-   "area": "mind",
-   "title": "How measles virus causes subacute sclerosing panencephalitis: resolving a long-standing mystery.",
-   "url": "https://doi.org/10.1093/brain/awag415",
-   "doi": "10.1093/brain/awag415",
-   "source": "Brain : a journal of neurology",
-   "published": "2026-12-03",
-   "score": 9.38,
-   "summary": "Subacute sclerosing panencephalitis (SSPE) is a fatal neurodegenerative disorder caused by persistent measles virus (MeV) infection. For decades, the mechanism by which initially non-neurotropic MeV spreads within the brain to cause SSPE has remained poorly understood. Recent breakthroughs have elu..."
-  },
-  {
-   "id": "r025",
+   "id": "r023",
    "section": "research",
    "area": "cancer",
    "title": "Sex-Associated Differences in Colorectal Cancer Cell Mechanics and Lipid Organization Influence Nanoparticle Uptake and Chemotherapeutic Response",
@@ -252,7 +187,7 @@
    "source": "ACS Nano",
    "authors": "Sarah Krikor, Adriana L. Ponton-Almodovar, Samuel Sanderson",
    "published": "2026-11-30",
-   "score": 9.36,
+   "score": 9.35,
    "niche": true,
    "alsoIn": [
     "ACS nano"
@@ -260,19 +195,7 @@
    "summary": "Biological sex may influence cancer biology and nanomedicine responses, but comparisons between individual sex-annotated cancer cell lines cannot isolate sex from genetic background. We characterized four colorectal cancer (CRC) cell lines comprising female-derived SW948 (colon) and HT55 (rectum) a..."
   },
   {
-   "id": "r026",
-   "section": "research",
-   "area": "cancer",
-   "title": "Value of Levonorgestrel-Releasing Intrauterine System as Fertility-Sparing Treatment of Atypical Endometrial Hyperplasia and Endometrial Cancer: A Randomized Controlled Trial.",
-   "url": "https://doi.org/10.1016/j.ajog.2026.11.027",
-   "doi": "10.1016/j.ajog.2026.11.027",
-   "source": "American journal of obstetrics and gynecology",
-   "published": "2026-12-03",
-   "score": 9.3,
-   "summary": "High-dose oral progestins have long been used for fertility-sparing treatment of atypical endometrial hyperplasia and early-stage endometrial cancer but may cause substantial systemic adverse events. Whether oral progestin therapy can be reduced or replaced with a levonorgestrel-releasing intrauter..."
-  },
-  {
-   "id": "r027",
+   "id": "r024",
    "section": "research",
    "area": "mind",
    "title": "Symmetry-Breaking in Bimetallic Metal–Organic Frameworks Enables Piezoelectric Nose-to-Brain Epilepsy Therapy",
@@ -281,12 +204,12 @@
    "source": "Nano Letters",
    "authors": "Zhenlin Fan, Xingyu Ren, Wenhui Qin",
    "published": "2026-12-02",
-   "score": 9.26,
+   "score": 9.25,
    "niche": true,
    "summary": "Epilepsy remains difficult to treat because effective drug delivery and control of neuronal hyperexcitability remain challenging. Ultrasound-driven piezoelectric materials motivate implant-free strategies combining neuromodulation and drug delivery. Guided by a local symmetry-breaking design ration..."
   },
   {
-   "id": "r029",
+   "id": "r026",
    "section": "research",
    "area": "cancer",
    "title": "Did CAR T cell therapies for blood cancer teach the wrong lesson?",
@@ -294,27 +217,11 @@
    "doi": "10.1126/science.aem9861",
    "source": "Science (New York, N.Y.)",
    "published": "2026-12-03",
-   "score": 9.22,
+   "score": 9.21,
    "summary": "Treating solid tumors with CAR T cells requires engineering the ecosystem, not just the cell."
   },
   {
-   "id": "r031",
-   "section": "research",
-   "area": "mind",
-   "title": "Early life adversity and pregenual ACC glucose metabolism in depression: a longitudinal J-resolved MRS and psychotherapy study",
-   "url": "https://doi.org/10.1038/s41380-026-03960-2",
-   "doi": "10.1038/s41380-026-03960-2",
-   "source": "Molecular Psychiatry",
-   "authors": "Eleonora Fadel, Niklaus Zoelch, Simone Grimm",
-   "published": "2026-12-02",
-   "score": 9.16,
-   "alsoIn": [
-    "Molecular psychiatry"
-   ],
-   "summary": "Major depressive disorder (MDD) has been linked to prefrontal metabolic alterations, but it remains unclear how these relate to early life adversity (ELA). We investigated whether ELA and MDD show distinct and interactive associations with in vivo cortical glucose (Glc) and lactate (Lac), and wheth..."
-  },
-  {
-   "id": "r033",
+   "id": "r028",
    "section": "research",
    "area": "mind",
    "title": "Brain-targeted polymeric nanomedicine of multitarget inhibitor SRX3305 for medulloblastoma",
@@ -331,7 +238,39 @@
    "summary": "Medulloblastoma (MB), the most common malignant pediatric brain tumor, remains challenging to treat because of therapeutic resistance, persistence of cancer stem cells (CSCs), and limited drug delivery across the blood-brain barrier (BBB). Aberrant activation of Sonic hedgehog (SHH), MYC, and PI3K/..."
   },
   {
-   "id": "r037",
+   "id": "r030",
+   "section": "research",
+   "area": "cancer",
+   "title": "Reassessing the Frequency of Brain-Only Progression in Extensive-Stage Small Cell Lung Cancer",
+   "url": "https://doi.org/10.1200/jco-26-01413",
+   "doi": "10.1200/jco-26-01413",
+   "source": "Journal of Clinical Oncology",
+   "authors": "Yang Wang",
+   "published": "2026-12-02",
+   "score": 9.1,
+   "alsoIn": [
+    "Journal of clinical oncology : official journal of the American Society of Clinical Oncology"
+   ],
+   "summary": ""
+  },
+  {
+   "id": "r031",
+   "section": "research",
+   "area": "mind",
+   "title": "A brain-penetrant nanobody reduces ischaemic brain injury via β2AR-dependent Ca2+ homeostasis",
+   "url": "https://doi.org/10.1093/brain/awag423",
+   "doi": "10.1093/brain/awag423",
+   "source": "Brain",
+   "authors": "Bingcheng Cai, Huili Gao, Ruolin Zhang",
+   "published": "2026-12-02",
+   "score": 9.1,
+   "alsoIn": [
+    "Brain : a journal of neurology"
+   ],
+   "summary": "Ischemic stroke (IS) remains a leading cause of death and disability. Reperfusion-induced neuronal death is driven in part by dysregulated Ca2+ homeostasis, yet the upstream mechanisms and therapeutic targets remain unclear. Here, we identify the β2-adrenergic receptor (β2AR) as a regulator of neur..."
+  },
+  {
+   "id": "r033",
    "section": "research",
    "area": "cancer",
    "title": "[Comment] Co-targeting angiogenesis and immune checkpoints in breast cancer",
@@ -343,20 +282,61 @@
    "summary": "The advent of immune checkpoint inhibitors has revolutionised the treatment options for patients with metastatic triple-negative breast cancer whose median overall survival remains less than 2 years.1 The addition of pembrolizumab, an anti-PD-1 monoclonal antibody, to first-line chemotherapy has sh..."
   },
   {
-   "id": "r049",
+   "id": "r034",
    "section": "research",
-   "area": "cancer",
-   "title": "Multimodal artificial intelligence for detection of high-grade dysplasia or pancreatic cancer in prediagnostic imaging of high-risk individuals.",
-   "url": "https://doi.org/10.1016/j.pan.2026.11.010",
-   "doi": "10.1016/j.pan.2026.11.010",
-   "source": "Pancreatology : official journal of the International Association of Pancreatology (IAP) ... [et al.]",
-   "published": "2026-12-02",
-   "score": 8.85,
-   "niche": true,
-   "summary": "Surveillance of individuals at increased risk for pancreatic ductal adenocarcinoma due to an inherited predisposition (HRI) can lead to early detection of cancer and improved survival. We developed artificial intelligence models that integrate clinical features with pre-diagnostic endoscopic ultras..."
+   "area": "women",
+   "title": "Development of a Prediction Model for Spontaneous Preterm Birth in Twin Pregnancies Based on Cervical Length and Gestational Age at Measurement.",
+   "url": "https://doi.org/10.1016/j.ajog.2026.11.034",
+   "doi": "10.1016/j.ajog.2026.11.034",
+   "source": "American journal of obstetrics and gynecology",
+   "published": "2026-12-03",
+   "score": 9.05,
+   "summary": "Sonographic cervical length is a well-established predictor of spontaneous preterm birth in twin pregnancies. However, data on the effect of gestational age at cervical length measurement on the predictive accuracy of cervical length in twin pregnancies are limited, and most previous studies exclud..."
   },
   {
-   "id": "r052",
+   "id": "r040",
+   "section": "research",
+   "area": "mind",
+   "title": "Brief and remotely delivered psychosocial interventions for people with serious mental health problems and a recent suicidal crisis in the UK (RAPID trial): an adaptive, multi-arm, multi-stage, rando...",
+   "url": "https://doi.org/10.1016/S2215-0366(26)00335-4",
+   "doi": "10.1016/S2215-0366(26)00335-4",
+   "source": "The lancet. Psychiatry",
+   "published": "2026-12-02",
+   "score": 8.92,
+   "summary": "Psychiatric hospital admissions are associated with significant personal and financial costs and often experienced negatively. Despite crisis teams being deployed to reduce such admissions in the UK, more than half of patients receiving crisis care are admitted within a year. We aimed to evaluate t..."
+  },
+  {
+   "id": "r041",
+   "section": "research",
+   "area": "mind",
+   "title": "Novel markers of cognitive impairment and resilience using digital and plasma biomarkers across neurodegeneraxtive diseases",
+   "url": "https://doi.org/10.1038/s41380-026-03958-w",
+   "doi": "10.1038/s41380-026-03958-w",
+   "source": "Molecular Psychiatry",
+   "authors": "Sofia Toniolo, Sijia Zhao, John Broulidakis",
+   "published": "2026-11-29",
+   "score": 8.91,
+   "alsoIn": [
+    "Molecular psychiatry"
+   ],
+   "summary": "Blood-based biomarkers enable early diagnosis of neurodegenerative diseases in a cost-effective and non-invasive way. Digital cognitive measures can capture early signs of cognitive impairment remotely and at scale. Their combination offers important opportunities for effective screening. We evalua..."
+  },
+  {
+   "id": "r042",
+   "section": "research",
+   "area": "cancer",
+   "title": "Spatial Transcriptomics on a Diverse Pancreatic Cancer Cohort Reveals Race-Related Differences in Tumor Subtypes and Immune Microenvironments",
+   "url": "https://doi.org/10.1158/0008-5472.can-25-2748",
+   "doi": "10.1158/0008-5472.can-25-2748",
+   "source": "Cancer Research",
+   "authors": "Yuesong Wu, Daniel James Salas-Escabillas, Aoqi Xie",
+   "published": "2026-12-01",
+   "score": 8.88,
+   "niche": true,
+   "summary": "Pancreatic ductal adenocarcinoma (PDAC) is a lethal malignancy 20% more likely to develop in Black African Americans (BAA) compared to Non-African Americans (NAA). Large-scale gene expression analysis of tumor subtypes and cellular microenvironments in a diverse PDAC cohort could help provide insig..."
+  },
+  {
+   "id": "r047",
    "section": "research",
    "area": "cancer",
    "title": "A pincer attack to take down cancer",
@@ -364,28 +344,25 @@
    "doi": "10.1016/j.cell.2026.10.037",
    "source": "Cell (journal feed)",
    "published": "2026-11-25",
-   "score": 8.81,
+   "score": 8.8,
    "niche": true,
    "summary": "In this issue of Cell, Qiang et al. explore a new combination therapy that attacks pancreatic cancer from two angles. The therapy uses a KRAS inhibitor to target cancer cells, along with an AI-designed interleukin-21 mimetic to amplify an antitumor immune response mediated by effector CD4 T cells."
   },
   {
-   "id": "r058",
+   "id": "r054",
    "section": "research",
-   "area": "cancer",
-   "title": "Subcapsular Sinus Macrophage Transcytosis Enables Efficient Intralymphnode mRNA Delivery.",
-   "url": "https://doi.org/10.1021/acsnano.6c16094",
-   "doi": "10.1021/acsnano.6c16094",
+   "area": "rare",
+   "title": "Photothermal-Responsive Microneedle-Mediated Adeno-Associated Virus Gene Therapy Restores Noise-Induced Hearing Loss.",
+   "url": "https://doi.org/10.1021/acsnano.6c16737",
+   "doi": "10.1021/acsnano.6c16737",
    "source": "ACS nano",
-   "published": "2026-12-01",
-   "score": 8.71,
+   "published": "2026-12-03",
+   "score": 8.66,
    "niche": true,
-   "alsoIn": [
-    "Europe PMC: nano and phototherapy"
-   ],
-   "summary": "Lymph node (LN)-targeted mRNA vaccines hold promise for cancer immunotherapy, but their efficacy is constrained by limited parenchymal delivery imposed by the lymphatic endothelial barrier of the subcapsular sinus (SCS). The SCS is populated by macrophages that efficiently capture pathogens, raisin..."
+   "summary": "As a common acquired sensorineural hearing condition, noise-induced hearing loss (NIHL) impacts countless people worldwide. Although gene therapy has shown great potential as a practical tactic for NIHL treatment, effective and controllable delivery of therapeutic vectors to the inner ear remains a..."
   },
   {
-   "id": "r060",
+   "id": "r056",
    "section": "research",
    "area": "mind",
    "title": "[Correspondence] LatAm-FINGERS: from evidence to equitable implementation – Authors' reply",
@@ -393,11 +370,11 @@
    "doi": "10.1016/S0140-6736(26)02288-9",
    "source": "The Lancet (journal feed)",
    "published": "2026-12-05",
-   "score": 8.65,
+   "score": 8.64,
    "summary": "We thank Barbosa and colleagues for their thoughtful comments on LatAm-FINGERS1 and agree that translating efficacy into equitable access is an essential next challenge. However, the distinction between a randomised controlled trial and health-system delivery is important. Implementation will have..."
   },
   {
-   "id": "r061",
+   "id": "r057",
    "section": "research",
    "area": "cancer",
    "title": "Near-Infrared Induced Delivery of Combinatorial microRNA From Nanoparticles for Prostate Cancer Treatment.",
@@ -410,6 +387,23 @@
    "summary": "Conventional prostate cancer treatments include surgical resection, chemotherapy, and radiation therapy. These are often associated with severe side effects such as permanent erectile dysfunction, urinary incontinence, and bowel complications resulting from tissue damage. In this study, we investig..."
   },
   {
+   "id": "r062",
+   "section": "research",
+   "area": "mind",
+   "title": "Redox-Responsive Amphiphilic Peptide-Conjugated Mesoporous Silica Nanoparticles for Modulating Mutant Huntingtin Aggregation and Toxicity.",
+   "url": "https://doi.org/10.1002/smll.76959",
+   "doi": "10.1002/smll.76959",
+   "source": "Small (Weinheim an der Bergstrasse, Germany)",
+   "authors": "Ozi Adi Saputra, Yi‐Yun Ho, Tzu‐Ting Chiu",
+   "published": "2026-11-30",
+   "score": 8.52,
+   "niche": true,
+   "alsoIn": [
+    "Small"
+   ],
+   "summary": "Protein misfolding and aggregation are central pathological hallmarks of many neurodegenerative diseases, yet effective disease-modifying therapies remain limited. In Huntington's disease (HD), mutant huntingtin (mHTT) forms toxic aggregates that disrupt cellular homeostasis and neuronal function...."
+  },
+  {
    "id": "n001",
    "section": "news",
    "area": "cancer",
@@ -417,7 +411,7 @@
    "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
    "source": "STAT",
    "published": "2026-12-03",
-   "score": 8.89,
+   "score": 8.86,
    "summary": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions."
   },
   {
@@ -428,7 +422,7 @@
    "url": "https://www.statnews.com/2026/12/03/acgme-medical-residents-pain-management-addiction-training-dropped/?utm_campaign=rss",
    "source": "STAT",
    "published": "2026-12-03",
-   "score": 8.11,
+   "score": 8.08,
    "summary": "A decade after asking every medical resident to be taught to recognize substance use disorders, an accreditor is pulling back."
   },
   {
@@ -439,7 +433,7 @@
    "url": "https://medicalxpress.com/news/2026-12-defective-maternal-dna-compromises-embryo.html",
    "source": "Medical Xpress",
    "published": "2026-12-03",
-   "score": 8.08,
+   "score": 8.04,
    "alsoIn": [
     "Medical Xpress: obstetrics and gynaecology"
    ],
@@ -453,19 +447,19 @@
    "url": "https://www.pancreaticcancer.org.uk/news-and-blogs/our-push-to-get-daraxonrasib-to-uk-patients/",
    "source": "Pancreatic Cancer UK",
    "published": "2026-12-03",
-   "score": 7.86,
+   "score": 7.85,
    "niche": true,
    "summary": "For decades, people with pancreatic cancer have been waiting for a breakthrough. Now, we’ve seen a new treatment called daraxonrasib come through, and we’re pushing to make sure people in the UK don’t have to wait a day longer than needed to get access to it. The post Our push to get daraxonrasib t..."
   },
   {
-   "id": "n007",
+   "id": "n006",
    "section": "news",
    "area": "cancer",
    "title": "Looking back on a successful November",
    "url": "https://www.pancreaticcancer.org.uk/news-and-blogs/looking-back-on-a-successful-november/",
    "source": "Pancreatic Cancer UK",
    "published": "2026-12-03",
-   "score": 7.84,
+   "score": 7.83,
    "niche": true,
    "summary": "November has come to a close and we are incredibly grateful for all the time, energy and effort everyone has given towards making this such an amazing Pancreatic Cancer Awareness Month. The post Looking back on a successful November appeared first on Pancreatic Cancer UK ."
   },
@@ -477,7 +471,7 @@
    "url": "https://medicalxpress.com/news/2026-12-immune-receptor-emerges-potential-endometriosis.html",
    "source": "Medical Xpress: obstetrics and gynaecology",
    "published": "2026-12-03",
-   "score": 7.39,
+   "score": 7.36,
    "summary": "Affecting 200 million women of reproductive age, endometriosis is a chronic inflammatory disease that causes pain, infertility and increased ovarian cancer risk. Hormone therapies are often used to manage pain and prevent the growth of uterine-lining-like tissue outside of the uterus, but these the..."
   },
   {
@@ -488,7 +482,7 @@
    "url": "https://medicalxpress.com/news/2026-12-food-insecurity-pregnancy-linked-children.html",
    "source": "Medical Xpress: obstetrics and gynaecology",
    "published": "2026-12-02",
-   "score": 6.82,
+   "score": 6.79,
    "summary": "Food insecurity, which occurs when people don't have consistent access to enough nutritionally adequate and safe food, can often leave a deep physical and mental mark. While doctors have known that not having access to nutrient-rich diets during pregnancy can impact a mother's physical health, very..."
   },
   {
@@ -499,7 +493,7 @@
    "url": "https://medicalxpress.com/news/2026-12-vaginal-laser-devices-menopause-symptoms.html",
    "source": "Medical Xpress",
    "published": "2026-12-04",
-   "score": 6.81,
+   "score": 6.78,
    "alsoIn": [
     "Medical Xpress: obstetrics and gynaecology"
    ],
@@ -508,13 +502,13 @@
   {
    "id": "n019",
    "section": "news",
-   "area": "cancer",
-   "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
-   "url": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
-   "source": "Endpoints News",
-   "published": "2026-12-03",
-   "score": 6.55,
-   "summary": "Patients in the US with a rare brain cancer will now have a specific treatment for their condition thanks to an FDA accelerated approval on Thursday. The agency greenlit Ono Pharma's Velexbru (tirabrutinib) for adults ..."
+   "area": "women",
+   "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+   "source": "ScienceDaily: women's health",
+   "published": "2026-12-04",
+   "score": 6.49,
+   "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle st..."
   },
   {
    "id": "n020",
@@ -524,7 +518,7 @@
    "url": "https://www.eurordis.org/7th-european-conference-on-donor-health-and-management/",
    "source": "EURORDIS",
    "published": "2026-12-03",
-   "score": 6.37,
+   "score": 6.36,
    "summary": "The post 7th European Conference on Donor Health and Management appeared first on EURORDIS-Rare Diseases Europe ."
   },
   {
@@ -535,18 +529,18 @@
    "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
    "source": "ScienceDaily: women's health",
    "published": "2026-12-02",
-   "score": 6.17,
+   "score": 6.14,
    "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning."
   },
   {
-   "id": "n025",
+   "id": "n024",
    "section": "news",
    "area": "rare",
    "title": "Road to 2026: EDS Community Support Webinar",
    "url": "https://www.eurordis.org/road-to-2026-eds-community-support-webinar/",
    "source": "EURORDIS",
    "published": "2026-12-02",
-   "score": 6.14,
+   "score": 6.13,
    "summary": "The post Road to 2026: EDS Community Support Webinar appeared first on EURORDIS-Rare Diseases Europe ."
   },
   {
@@ -557,7 +551,7 @@
    "url": "https://www.aacr.org/blog/2026/12/03/cancer-in-2026-vaccine-breakthroughs-new-treatments-ai-advances-and-more/",
    "source": "AACR news",
    "published": "2026-12-03",
-   "score": 6.11,
+   "score": 6.07,
    "summary": "Cancer Research Catalyst looked back on our 2026 posts to highlight some of the key advances and discoveries made this year, which included new first-in-class treatments, advances in preventive and therapeutic vaccines, insights into potential causes of early-onset cancer, updates on cancer-causing..."
   },
   {
@@ -568,74 +562,74 @@
    "url": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
    "source": "Endpoints News",
    "published": "2026-12-03",
-   "score": 6.08,
+   "score": 6.05,
    "summary": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma. GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across more than 25 countries for ..."
   },
   {
    "id": "n029",
+   "section": "news",
+   "area": "mind",
+   "title": "Prolonged cognitive enhancement and anxiolytic-like effects of repeated psilocin microdosing in middle-aged rats",
+   "url": "https://www.nature.com/articles/s41598-026-82956-y",
+   "source": "Nature news in medicine",
+   "published": "2026-12-04",
+   "score": 6.05,
+   "summary": ""
+  },
+  {
+   "id": "n030",
    "section": "news",
    "area": "rare",
    "title": "NORD Statement on FDA Leadership Appointments and Advancing Rare Disease Regulatory Innovation",
    "url": "https://rarediseases.org/nord-statement-on-fda-leadership-appointments-and-sustaining-momentum-in-rare-disease-regulatory-innovation/",
    "source": "NORD",
    "published": "2026-12-01",
-   "score": 5.99,
+   "score": 5.98,
    "summary": "Washington, D.C. — Dec. 1, 2026 — The National Organization for Rare Disorders (NORD®) welcomes the appointments of Dr. Sara Brenner as Acting Commissioner of the U.S. Food and Drug … Continue reading \"NORD Statement on FDA Leadership Appointments and Advancing Rare Disease Regulatory Innovation\""
   },
   {
-   "id": "n030",
+   "id": "n031",
    "section": "news",
    "area": "other",
    "title": "EMA welcomes publication of new EU pharmaceutical legislation",
    "url": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
    "source": "EMA news",
    "published": "2026-12-03",
-   "score": 5.8,
+   "score": 5.79,
    "summary": "EMA welcomes the publication of the new European Union (EU) pharmaceutical legislation (NPL), concluding the legislative process of what is the most significant reform of the…, Today marks the beginning of an exciting new chapter for medicines regulation in Europe. The legislation provides a more a..."
   },
   {
-   "id": "n031",
+   "id": "n032",
+   "section": "news",
+   "area": "other",
+   "title": "Antibiotic prescribing knowledge and guideline adherence in endodontics among undergraduate and postgraduate dental students: a 19-country cross-sectional study",
+   "url": "https://www.nature.com/articles/s41598-026-83290-z",
+   "source": "Nature news in medicine",
+   "published": "2026-12-04",
+   "score": 5.73,
+   "summary": ""
+  },
+  {
+   "id": "n033",
    "section": "news",
    "area": "mind",
    "title": "Psilocybin’s antidepressant effects might not require a psychedelic trip",
    "url": "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
    "source": "PsyPost",
    "published": "2026-12-04",
-   "score": 5.71,
+   "score": 5.68,
    "summary": "A new study in rats suggests that psilocybin’s antidepressant effects rely on a different brain receptor than the one responsible for its psychedelic trip. This discovery could pave the way for fast-acting depression treatments without hallucinogenic side effects."
   },
   {
-   "id": "n037",
+   "id": "n035",
    "section": "news",
    "area": "mind",
-   "title": "Low vitamin D levels may be costing you sleep every night",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
-   "source": "ScienceDaily: women's health",
+   "title": "Blackbird Health raises $32M Series B for pediatric mental health",
+   "url": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
+   "source": "Endpoints News",
    "published": "2026-12-03",
-   "score": 5.55,
-   "summary": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was..."
-  },
-  {
-   "id": "n041",
-   "section": "news",
-   "area": "other",
-   "title": "Effects of early enteral bovine colostrum on clinical outcomes and inflammatory and immune markers in critically ill patients a randomized trial",
-   "url": "https://www.nature.com/articles/s41598-026-83287-8",
-   "source": "Nature news in medicine",
-   "published": "2026-12-03",
-   "score": 5.49,
-   "summary": ""
-  },
-  {
-   "id": "n072",
-   "section": "news",
-   "area": "other",
-   "title": "Executive Director speech at European media workshop on vaccines",
-   "url": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines",
-   "source": "EMA news",
-   "published": "2026-11-27",
-   "score": 4.54,
-   "summary": "Amsterdam, 28 October 2026Check against delivery (The published text is based on the prepared speech. Minor differences may have occurred during delivery)Thank you for joining…"
+   "score": 5.64,
+   "summary": "Pediatric mental health startup Blackbird Health has raised new funding, Endpoints News learned exclusively. Blackbird treats a range of mental health and neurodevelopmental conditions both virtually and in person for children ages 2 through young ..."
   },
   {
    "id": "t001",
@@ -646,7 +640,7 @@
    "nct": "NCT07066995",
    "source": "ClinicalTrials.gov: pancreatic cancer",
    "published": "2026-12-03",
-   "score": 11.87,
+   "score": 11.86,
    "phase": "1/2",
    "status": "recruiting",
    "sponsor": "Essen Biotech",
@@ -664,7 +658,7 @@
    "nct": "NCT06591650",
    "source": "ClinicalTrials.gov: nanoparticles and phototherapy",
    "published": "2026-12-02",
-   "score": 11.39,
+   "score": 11.38,
    "phase": "2",
    "status": "recruiting",
    "sponsor": "Fudan University",
@@ -682,7 +676,7 @@
    "nct": "NCT06058377",
    "source": "ClinicalTrials.gov: cancer immunotherapy phase 3",
    "published": "2026-12-03",
-   "score": 8.22,
+   "score": 8.21,
    "phase": "3",
    "status": "recruiting",
    "sponsor": "National Cancer Institute (NCI)",
@@ -699,7 +693,7 @@
    "nct": "NCT07742566",
    "source": "ClinicalTrials.gov: depression and psychosis",
    "published": "2026-12-03",
-   "score": 8.22,
+   "score": 8.21,
    "phase": "n/a",
    "status": "not yet recruiting",
    "sponsor": "Women and Infants Hospital of Rhode Island",
@@ -765,49 +759,14 @@
   {
    "id": "c001",
    "section": "chatter",
-   "area": "rare",
-   "title": "Group gets second retraction of work on cardiac stem cell therapy",
-   "url": "https://retractionwatch.com/2026/12/03/second-retraction-cardiac-stem-cell-therapy/",
-   "source": "Retraction Watch",
-   "published": "2026-12-03",
-   "score": 8.39,
-   "summary": "A BMC journal has retracted a study that appeared to show the benefits of cardiac stem cell therapy. The move comes over a year after a scientific sleuth first raised concerns about the study’s medical interventions and data discrepancies — and just months after some of the same authors had another..."
-  },
-  {
-   "id": "c002",
-   "section": "chatter",
-   "area": "mind",
-   "title": "Are psychopaths born or made? We may finally have the answer https://www.sciencefocus.com/wellbeing/are-psychopaths-born-or-made A Science Focus article from t...",
-   "url": "https://ohai.social/@Garwboy/117715665417210194",
-   "source": "Mastodon #neuroscience",
-   "published": "2026-12-02",
-   "score": 4.54,
-   "signal": "0 favourites and 3 boosts on Mastodon (#neuroscience)",
-   "summary": "Are psychopaths born or made? We may finally have the answer https://www.sciencefocus.com/wellbeing/are-psychopaths-born-or-made A Science Focus article from the start of 2026, exploring new research that uncovers more about arguably the most notorious personality disorder #Psychopaths #Neuroscienc..."
-  },
-  {
-   "id": "c003",
-   "section": "chatter",
    "area": "mind",
    "title": "This is the best way to respond to an insult, according to science https://www.sciencefocus.com/the-human-body/heres-the-best-way-to-respond-to-an-insult-accor...",
    "url": "https://ohai.social/@Garwboy/117718050061729802",
    "source": "Mastodon #neuroscience",
    "published": "2026-12-02",
-   "score": 4.5,
+   "score": 4.47,
    "signal": "2 favourites and 3 boosts on Mastodon (#neuroscience)",
    "summary": "This is the best way to respond to an insult, according to science https://www.sciencefocus.com/the-human-body/heres-the-best-way-to-respond-to-an-insult-according-to-science-2 If you ignore the overpromising title, the psychology of insults is rather intriguing... #Psycholgoy #Neuroscience #Brains..."
-  },
-  {
-   "id": "c004",
-   "section": "chatter",
-   "area": "mind",
-   "title": "\"The neurobiology of bee dance communication\", by Barbara Webb (2026). https://www.sciencedirect.com/science/article/pii/S0959438826000127 Or, honeybee's waggl...",
-   "url": "https://mathstodon.xyz/@albertcardona/117715954898772291",
-   "source": "Mastodon #neuroscience",
-   "published": "2026-12-02",
-   "score": 3.47,
-   "signal": "5 favourites and 2 boosts on Mastodon (#neuroscience)",
-   "summary": "\"The neurobiology of bee dance communication\", by Barbara Webb (2026). https://www.sciencedirect.com/science/article/pii/S0959438826000127 Or, honeybee's waggle dance in context. #neuroscience #honeybees #WaggleDance #entomology"
   },
   {
    "id": "j001",
@@ -817,7 +776,7 @@
    "url": "https://mastodon.world/@petrnuska/117716267058088485",
    "source": "Mastodon #postdoc",
    "published": "2026-12-02",
-   "score": 6.21,
+   "score": 6.2,
    "signal": "0 favourites and 2 boosts on Mastodon (#postdoc)",
    "summary": "#AcademicJob | #PostDoc Senior Research Fellow in Cultural Studies and European Ethnology (60%) 📍University of Basel, Switzerland Two-year position (with possible extension up to four further years), supporting research towards a habilitation. Focus on visual, material, media and digital culture,..."
   },
@@ -865,7 +824,7 @@
    "url": "https://professionalmoron.com/2026/11/26/snailhire-clumsy-hiring-for-indecisive-startups-sponsored-post/",
    "source": "Mastodon #hiring",
    "published": "2026-11-26",
-   "score": 1.37,
+   "score": 1.36,
    "signal": "2 favourites and 2 boosts on Mastodon (#hiring)",
    "summary": "SnailHire: Clumsy Hiring for Indecisive Startups 🐌 [Sponsored Post] At SnailHire our business recruitment philosophy is, “Why bother recruiting in two weeks when you can turn your hiring strategy into an incoherent psychological maze dragging on for many months?” (leading to huge, drawn-out senten..."
   },
@@ -877,7 +836,7 @@
    "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
    "source": "Science News",
    "published": "2026-12-02",
-   "score": 5.96,
+   "score": 5.95,
    "summary": "The HPV vaccine is highly effective at preventing certain cancers. More kids could be fully protected by starting the shots earlier, a study suggests."
   },
   {
@@ -888,7 +847,7 @@
    "url": "https://theconversation.com/more-people-are-surviving-strokes-but-too-few-are-getting-the-rehabilitation-they-need-296781",
    "source": "The Conversation: health",
    "published": "2026-12-02",
-   "score": 5.7,
+   "score": 5.69,
    "summary": "Intensive rehabilitation can transform lives after stroke."
   },
   {
@@ -899,7 +858,7 @@
    "url": "https://theconversation.com/nhs-funded-hip-replacements-poorer-patients-less-likely-to-have-surgery-in-private-hospitals-297963",
    "source": "The Conversation: health",
    "published": "2026-12-03",
-   "score": 5.66,
+   "score": 5.64,
    "summary": "New research suggests patients from more affluent areas are more likely to have their NHS-funded hip replacement in a private hospital."
   },
   {
@@ -910,41 +869,41 @@
    "url": "https://theconversation.com/pimple-popping-videos-the-psychology-behind-the-appeal-295902",
    "source": "The Conversation: health",
    "published": "2026-12-02",
-   "score": 5.61,
+   "score": 5.6,
    "summary": "Pimple-popping videos can provoke disgust and pleasure at the same time. Research offers clues about why some people find them so satisfying."
   },
   {
    "id": "u006",
    "section": "curiosity",
    "area": "curiosity",
-   "title": "People may have sailed the seas with wallabies in tow 42,000 years ago",
-   "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
-   "source": "Science News",
-   "published": "2026-12-03",
-   "score": 5.31,
-   "summary": "Bones discovered on a remote Indonesian island suggest that the kangaroo-like creatures were among the first animals deliberately transported by boat."
-  },
-  {
-   "id": "u007",
-   "section": "curiosity",
-   "area": "curiosity",
    "title": "An old weapon against malaria might work again",
    "url": "https://www.sciencenews.org/article/chloroquine-malaria-drug-artemisinin",
    "source": "Science News",
    "published": "2026-12-03",
-   "score": 5.23,
+   "score": 5.22,
    "summary": "Ghana ended treatment with chloroquine decades ago when the malaria parasite gained resistance. Now it may be susceptible to the drug again."
   },
   {
-   "id": "u011",
+   "id": "u010",
    "section": "curiosity",
    "area": "mind",
    "title": "Does Behavior Emerge From Beyond the Physical World?",
    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
    "source": "Quanta Magazine",
    "published": "2026-11-30",
-   "score": 4.93,
+   "score": 4.91,
    "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine"
+  },
+  {
+   "id": "u016",
+   "section": "curiosity",
+   "area": "curiosity",
+   "title": "Oldest evidence of humans relocating animals found on remote island",
+   "url": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "published": "2026-12-03",
+   "score": 3.54,
+   "summary": "Wallabies colonised an Indonesian island 42,000 years ago, despite being native to New Guinea and Australia. So why did ancient humans take them there?"
   }
  ]
 }
