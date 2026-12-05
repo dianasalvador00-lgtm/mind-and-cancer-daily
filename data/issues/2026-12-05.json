@@ -1,0 +1,915 @@
+{
+  "date": "2026-12-05",
+  "number": 20,
+  "title": "Lung cancer conjugate, glioma immunity, schizophrenia energy, twin births",
+  "dek": "An antibody-drug conjugate beats chemotherapy in resistant lung cancer. A brain scan finds less complex I in schizophrenia. Tumour cells share a DNA building block, and cervical length predicts twin preterm birth better later.",
+  "palette": "ocean-ember",
+  "tldr": [
+    {
+      "text": "In 399 people with resistant lung cancer, an antibody-drug conjugate gave 10.1 months without progression against 5.7 months for chemotherapy.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 41 people with schizophrenia, a brain scan found lower mitochondrial complex I than in 25 controls.",
+      "area": "mind"
+    },
+    {
+      "text": "Cancer cells can pass a DNA building block to neighbours through gap junctions, so they grow without making it.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 1,756 twin pregnancies, cervical length predicted early preterm birth with an AUC of 0.84 at 28 weeks but 0.63 at 16 weeks.",
+      "area": "women"
+    },
+    {
+      "text": "A stroke nanobody crossed the blood-brain barrier and cut brain injury in mice.",
+      "area": "mind"
+    }
+  ],
+  "top": [
+    {
+      "id": "sys6010-egfr-nsclc-phase3",
+      "area": "cancer",
+      "title": "A conjugate drug gave 10.1 months without progression against 5.7 with chemotherapy in resistant lung cancer",
+      "gist": "In a phase 3 trial of 399 people with EGFR-mutated lung cancer that had resisted pills, the conjugate SYS6010 cut the risk of progression by 64 percent versus chemotherapy.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "3",
+        "status": "Ongoing",
+        "n": "399 randomised, 65 hospitals in China",
+        "limitation": "Interim analysis with 8.3 months median follow-up, open label, and survival is not yet known."
+      },
+      "why": "Many people with EGFR-mutated lung cancer run out of pill options. A drug that carries toxic payload straight to EGFR-rich cells could become the next step, though it brought more severe side effects.",
+      "details": [
+        "People aged 18 to 75 whose cancer had progressed on an EGFR-TKI were randomised 1:1 to SYS6010 or pemetrexed with platinum chemotherapy. The main goal was progression-free survival judged by a blinded committee.",
+        "Median progression-free survival was 10.1 months (95 percent CI 8.6 to 12.3) with SYS6010 and 5.7 months (5.3 to 6.7) with chemotherapy, a hazard ratio of 0.36 (0.27 to 0.48). Severe treatment-related adverse events hit 65 percent against 34 percent, mostly low blood counts such as neutropenia (39 percent against 12 percent)."
+      ],
+      "didNotShow": "It did not show longer survival or long-term safety. The analysis is early and the sponsor made the drug.",
+      "terms": [
+        {
+          "term": "SYS6010",
+          "def": "An experimental cancer drug that aims at cells carrying a growth receptor called EGFR."
+        },
+        {
+          "term": "antibody-drug conjugate",
+          "def": "A drug made of an antibody joined to a toxic payload, which the antibody delivers to cells carrying its target."
+        },
+        {
+          "term": "EGFR-TKI",
+          "def": "A pill that blocks the EGFR growth signal inside cancer cells."
+        },
+        {
+          "term": "hazard ratio",
+          "def": "A number comparing how fast an event happens in two groups; below 1 means slower in the first group."
+        },
+        {
+          "term": "progression-free survival",
+          "def": "The time from treatment start until the cancer grows or the person dies."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Lancet: SYS6010 versus chemotherapy (SYNSTAR01)",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02337-8",
+          "doi": "10.1016/S0140-6736(26)02337-8"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT06927986",
+          "url": "https://clinicaltrials.gov/study/NCT06927986"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139048/"
+        }
+      ],
+      "forYou": "Relevant to targeted payload delivery to a surface receptor and its toxicity."
+    },
+    {
+      "id": "talapro3-patient-reported-outcomes",
+      "area": "cancer",
+      "title": "Adding talazoparib to enzalutamide left quality of life unchanged in 599 men, apart from appetite loss",
+      "gist": "In a placebo-controlled phase 3 trial of 599 men, adding talazoparib left overall quality of life scores similar, but appetite loss was 5.2 points higher.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "3",
+        "status": "Ongoing",
+        "n": "599 men, 27 countries",
+        "limitation": "Patient-reported secondary endpoints; not powered to prove equivalence."
+      },
+      "why": "A drug that delays progression is only useful if people feel no worse on it. These reports help weigh the earlier progression benefit against daily life.",
+      "details": [
+        "Men had metastatic castration-sensitive prostate cancer with a DNA repair gene change. About 80 percent in each arm completed a baseline and one later questionnaire.",
+        "Time to definitive worsening of global health status was 38.0 months with talazoparib and 46.0 months with placebo (hazard ratio 1.16, 95 percent CI 0.85 to 1.58). Pain and urinary symptoms were also similar."
+      ],
+      "didNotShow": "It did not show any clear quality of life harm or benefit beyond appetite loss, and it says nothing about survival.",
+      "terms": [
+        {
+          "term": "PARP inhibitor",
+          "def": "A drug that blocks a DNA repair enzyme, making cells with other repair faults die."
+        },
+        {
+          "term": "castration-sensitive",
+          "def": "Describes prostate cancer that still responds to treatment lowering male hormones."
+        },
+        {
+          "term": "quality of life",
+          "def": "A person's own report of how they feel and function, collected with standard questionnaires."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Lancet Oncology: TALAPRO-3 patient-reported outcomes",
+          "url": "https://doi.org/10.1016/S1470-2045(26)00583-8",
+          "doi": "10.1016/S1470-2045(26)00583-8"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139050/"
+        }
+      ],
+      "forYou": "Relevant to weighing benefit against tolerability in combination therapy."
+    },
+    {
+      "id": "fes-pet-metastatic-breast-eai142",
+      "area": "cancer",
+      "title": "A hormone-receptor PET scan did not find enough receptor-negative tumours to test its predictive value in 98 women",
+      "gist": "In 98 people with oestrogen receptor-positive metastatic breast cancer, FES-PET showed uptake in every patient above the threshold, so its negative predictive value could not be tested.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "105 enrolled, 98 completed",
+        "limitation": "No patient fell below the uptake threshold, so the main prediction goal was unattainable."
+      },
+      "why": "A scan that shows which tumours carry the oestrogen receptor could guide treatment choice. This trial shows the scan is repeatable but could not yet show it predicts who will not benefit.",
+      "details": [
+        "Fourteen centres scanned patients before first-line endocrine therapy. Uptake ranged widely (SUVmax 1.2 to 44.7) across 450 lesions, mostly in bone. Progression occurred in 14 of 98 (14 percent) at 6 months.",
+        "In 10 patients scanned twice before treatment, the agreement of uptake was high (intraclass correlation 0.94)."
+      ],
+      "didNotShow": "It did not show that a low scan predicts poor response, because no patient had a low scan.",
+      "terms": [
+        {
+          "term": "FES-PET",
+          "def": "A scan using a radioactive oestrogen to show where tumour cells carry the oestrogen receptor."
+        },
+        {
+          "term": "SUVmax",
+          "def": "The highest tracer brightness in a lesion on a PET scan."
+        },
+        {
+          "term": "negative predictive value",
+          "def": "The share of negative test results that are truly negative."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Journal of Clinical Oncology: FES-PET in metastatic breast cancer (EAI142)",
+          "url": "https://doi.org/10.1200/jco-26-00698",
+          "doi": "10.1200/jco-26-00698"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43131467/"
+        }
+      ],
+      "forYou": "Relevant to imaging biomarkers that stratify treatment."
+    },
+    {
+      "id": "hv1-sting-glioma-myeloid",
+      "area": "cancer",
+      "title": "Removing the proton channel Hv1 from tumour immune cells prolonged survival in mouse glioma",
+      "gist": "In several mouse glioma models, deleting Hv1 in tumour-associated myeloid cells lengthened survival and boosted T cell control through the innate sensor STING.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse glioma models, transgenic Hv1 deletion",
+        "limitation": "Mouse models only; no human treatment tested."
+      },
+      "why": "Glioblastoma is rich in microglia and macrophages that dampen immunity. Hv1 may be one lever to turn them against the tumour.",
+      "details": [
+        "The authors found higher Hv1 in human glioblastoma, which tracked with poor prognosis. Hv1 sat mostly in tumour-associated microglia and infiltrating macrophages.",
+        "Deleting Hv1 raised STING-driven inflammatory signalling, phagocytosis and antigen presentation, and the survival gain needed T cells."
+      ],
+      "didNotShow": "It did not show that an Hv1 drug works, or that the effect holds in people. The abstract gives no animal numbers.",
+      "terms": [
+        {
+          "term": "Hv1",
+          "def": "A channel in cell membranes that lets protons through, found in immune cells."
+        },
+        {
+          "term": "STING",
+          "def": "A protein that senses stray DNA and switches on innate immune signalling."
+        },
+        {
+          "term": "myeloid cells",
+          "def": "Immune cells such as macrophages that fight infection and shape inflammation."
+        },
+        {
+          "term": "glioma",
+          "def": "A tumour that grows from supportive cells of the brain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Neuron: Hv1 regulates neuroimmune signalling in glioma",
+          "url": "https://doi.org/10.1016/j.neuron.2026.11.009",
+          "doi": "10.1016/j.neuron.2026.11.009"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139036/"
+        }
+      ],
+      "forYou": "Relevant to reprogramming the tumour immune microenvironment."
+    },
+    {
+      "id": "nanobody-bbb-stroke-mice",
+      "area": "mind",
+      "title": "A brain-penetrant nanobody reduced stroke injury in mice by restoring calcium balance",
+      "gist": "In mice with induced stroke, an antibody fragment that crosses the blood-brain barrier cut infarct volume and improved function by releasing a transcription factor.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse transient MCAO/R stroke; neuron cultures",
+        "limitation": "Mouse and cell models only; timing and dose in people are unknown."
+      },
+      "why": "Drugs rarely cross the blood-brain barrier. A binder that rides a native transport route shows one way to reach brain tissue.",
+      "details": [
+        "The team screened a yeast library and found the nanobody Nb.A1 that binds the beta-2 adrenergic receptor. It frees the factor Ebf3, which switches on Atp2a1, a calcium pump gene.",
+        "The nanobody crossed the barrier through receptor-linked transcytosis."
+      ],
+      "didNotShow": "It did not show benefit in people or safety. The abstract gives no animal numbers.",
+      "terms": [
+        {
+          "term": "nanobody",
+          "def": "A tiny antibody fragment from camelids that binds a target and passes tissues more easily."
+        },
+        {
+          "term": "blood-brain barrier",
+          "def": "The tight lining of brain blood vessels that blocks most drugs."
+        },
+        {
+          "term": "transcytosis",
+          "def": "Carrying a molecule across a cell in a membrane bubble."
+        },
+        {
+          "term": "infarct",
+          "def": "An area of tissue that dies when its blood supply is cut off."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Brain: a brain-penetrant nanobody in ischaemic stroke",
+          "url": "https://doi.org/10.1093/brain/awag423",
+          "doi": "10.1093/brain/awag423"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43121219/"
+        }
+      ],
+      "forYou": "Relevant to receptor-mediated delivery of biologics across the blood-brain barrier."
+    },
+    {
+      "id": "spaceflight-alzheimer-organoids",
+      "area": "mind",
+      "title": "Alzheimer's brain organoids shifted amyloid, tau and synaptic signals after 40 days on the space station",
+      "gist": "Cortical organoids carrying Alzheimer's mutations flew 40 days on the International Space Station and showed changed amyloid and tau processing and more synaptic signalling than ground controls.",
+      "evidence": {
+        "type": "organoid",
+        "model": "iPSC cortical organoids (APP, PSEN1, PSEN2)",
+        "limitation": "Authors call the findings exploratory; effects varied across genetic lines."
+      },
+      "why": "Spaceflight is an unusual stress test of neuronal regulation. It may point to pathways that matter in disease, though not to a treatment.",
+      "details": [
+        "Organoids made from stem cells carrying familial Alzheimer's mutations were grown beside controls. Transcriptomics and proteomics showed shifts in amyloid-beta processing and tau phosphorylation.",
+        "Signals tied to GABA and glutamate neurons rose, and RNA-binding proteins such as CIRBP changed."
+      ],
+      "didNotShow": "It did not show that spaceflight speeds or slows Alzheimer's in people.",
+      "terms": [
+        {
+          "term": "organoid",
+          "def": "A small lab-grown cluster of cells that mimics part of an organ."
+        },
+        {
+          "term": "tau",
+          "def": "A brain protein that forms tangles in Alzheimer's disease when it carries too many phosphate tags."
+        },
+        {
+          "term": "amyloid-beta",
+          "def": "A sticky protein fragment that builds up in plaques in Alzheimer's disease."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Science Advances: spaceflight and Alzheimer's organoids",
+          "url": "https://doi.org/10.1126/sciadv.aei3430",
+          "doi": "10.1126/sciadv.aei3430"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43084677/"
+        }
+      ],
+      "forYou": "Relevant to organoid models of neurodegeneration under stress."
+    },
+    {
+      "id": "twin-cervical-length-preterm",
+      "area": "women",
+      "title": "Cervical length predicted early preterm birth in twins far better at 28 weeks (AUC 0.84) than at 16 weeks (AUC 0.63)",
+      "gist": "In 1,756 twin pregnancies and 7,337 measurements, the same short cervix caught more early births later in pregnancy, while the share of positives that were true fell.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "1,756 pregnancies, 7,337 scans",
+        "limitation": "Retrospective, single referral centre; the calculator needs outside validation."
+      },
+      "why": "A risk number that depends on the week of the scan helps clinicians read a result more fairly in twins.",
+      "details": [
+        "Birth before 32 weeks happened in 8.4 percent (148). With a cutoff of 25 mm, sensitivity rose from 11.3 to 69.0 percent between the earliest and latest weeks, while positive predictive value fell from 42.1 to 13.6 percent.",
+        "A combined model reached a validation AUC of 0.73 and was turned into an online calculator."
+      ],
+      "didNotShow": "It did not show that acting on the score improves outcomes, or that it holds in other hospitals.",
+      "terms": [
+        {
+          "term": "AUC",
+          "def": "A score from 0.5 to 1 of how well a test separates people who will and will not have an outcome."
+        },
+        {
+          "term": "cervical length",
+          "def": "The length of the cervix on ultrasound, where a shorter cervix signals a higher risk of early birth."
+        },
+        {
+          "term": "positive predictive value",
+          "def": "The share of positive results that are true."
+        }
+      ],
+      "sources": [
+        {
+          "label": "American Journal of Obstetrics and Gynecology: preterm birth prediction in twins",
+          "url": "https://doi.org/10.1016/j.ajog.2026.11.034",
+          "doi": "10.1016/j.ajog.2026.11.034"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43132306/"
+        }
+      ],
+      "forYou": "Relevant to time-dependent diagnostic accuracy."
+    },
+    {
+      "id": "sex-differences-crc-cells-nanoparticles",
+      "area": "women",
+      "title": "Female-derived colorectal cancer cell lines were stiffer and handled nanoparticles differently in a four-line study",
+      "gist": "Two female-derived colorectal lines were stiffer than matched male-derived lines, but nanoparticle uptake and oxaliplatin response varied with the setup.",
+      "evidence": {
+        "type": "in-vitro",
+        "n": "4 cell lines",
+        "limitation": "Different lines have different genetics, so sex cannot be isolated."
+      },
+      "why": "Cell stiffness and lipid droplets may change how nanoparticles enter cancer cells. The authors say sex effects need genetically controlled models.",
+      "details": [
+        "The lines SW948 and HT55 were female-derived, CACO-2 and SW837 male-derived. Atomic force microscopy showed the female lines stiffer, with different lipid droplets.",
+        "Uptake results were mixed: one pair differed in 3D perfused constructs but not in 2D."
+      ],
+      "didNotShow": "It did not show that sex drives nanoparticle uptake or drug response.",
+      "terms": [
+        {
+          "term": "atomic force microscopy",
+          "def": "A method that feels a surface with a tiny probe to measure stiffness."
+        },
+        {
+          "term": "lipid droplets",
+          "def": "Fat storage bodies inside cells."
+        },
+        {
+          "term": "oxaliplatin",
+          "def": "A platinum chemotherapy drug used in colorectal cancer."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ACS Nano: sex-associated differences in colorectal cancer cells",
+          "url": "https://doi.org/10.1021/acsnano.6c10564",
+          "doi": "10.1021/acsnano.6c10564"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43122560/"
+        }
+      ],
+      "forYou": "Relevant to how cell stiffness and lipids shape nanoparticle uptake."
+    },
+    {
+      "id": "choroid-plexus-hydrocrine-review",
+      "area": "mind",
+      "title": "A review proposes the choroid plexus tunes the brain's chemical environment through fluid-borne signals",
+      "gist": "A Nature Neuroscience review argues the choroid plexus does more than make cerebrospinal fluid: it couples fluid secretion with signalling cargo that adjusts immune and metabolic state.",
+      "evidence": {
+        "type": "review",
+        "limitation": "A conceptual review proposing a framework, not a new experiment."
+      },
+      "why": "A gate between blood and brain that also sets what circulates in the fluid is a candidate for new drug routes in neurological disease.",
+      "details": [
+        "The authors call the idea hydrocrine regulation and compare the organ to a rheostat that tunes neuroimmune, metabolic and trophic balance across development, ageing and disease."
+      ],
+      "didNotShow": "It did not test the hydrocrine idea with new data.",
+      "terms": [
+        {
+          "term": "choroid plexus",
+          "def": "A tissue in the brain's fluid chambers that makes cerebrospinal fluid."
+        },
+        {
+          "term": "cerebrospinal fluid",
+          "def": "The clear fluid that surrounds the brain and spinal cord."
+        },
+        {
+          "term": "hydrocrine",
+          "def": "A term proposed here for fluid secretion that carries signalling molecules."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Neuroscience: hydrocrine regulation by the choroid plexus",
+          "url": "https://doi.org/10.1038/s41593-026-02539-y",
+          "doi": "10.1038/s41593-026-02539-y"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43132900/"
+        }
+      ],
+      "forYou": "Relevant to fluid-borne signalling and delivery across brain barriers."
+    }
+  ],
+  "bench": [
+    {
+      "id": "complex-i-schizophrenia-pet",
+      "area": "mind",
+      "title": "Mitochondrial Complex I in Schizophrenia",
+      "headline": "A PET scan found less of the energy enzyme complex I in the brains of people with schizophrenia, and methylene blue shifted their working memory activity.",
+      "authors": "Shatalina, Whitehurst, Onwordi et al.",
+      "venue": "JAMA Psychiatry",
+      "published": "2026-12-02",
+      "evidence": {
+        "type": "human-observational",
+        "n": "41 patients, 25 controls, 42 crossover",
+        "limitation": "Small samples, mostly male; the crossover used a short-term drug dose."
+      },
+      "question": "Is mitochondrial complex I lower in the living brain in schizophrenia, and can bypassing it change neural activity?",
+      "approach": "A PET study with a complex I tracer compared people with schizophrenia and controls. A rat study tested olanzapine, and a double-blind crossover fMRI study compared methylene blue with placebo.",
+      "model": "People with schizophrenia and controls (PET and fMRI), plus male rats.",
+      "result": "Mean tracer VT was 21.929 in schizophrenia and 24.880 mL per cm3 in controls (difference -2.951, Hedges g -0.825, P = .006), in medicated and unmedicated groups. Olanzapine did not change complex I in 15 rats. Methylene blue reduced encoding activity and raised retrieval activity in schizophrenia.",
+      "limitations": "Small groups, one tracer, and the fMRI study was not powered to show a change in thinking.",
+      "meaning": "It suggests an energy-supply fault as a target for cognitive symptoms, with no proof that a drug helps.",
+      "terms": [
+        {
+          "term": "complex I",
+          "def": "The first enzyme of the mitochondrial chain that turns food into usable cell energy."
+        },
+        {
+          "term": "PET",
+          "def": "A scan that tracks a radioactive tracer through the body."
+        },
+        {
+          "term": "methylene blue",
+          "def": "A dye that can pass electrons to later steps of the energy chain, bypassing complex I."
+        },
+        {
+          "term": "crossover",
+          "def": "A trial design in which each person receives both treatments in turn."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "24.9",
+            "note": "Controls, tracer VT"
+          },
+          {
+            "label": "21.9",
+            "note": "Schizophrenia, tracer VT",
+            "key": true
+          }
+        ],
+        "caption": "Brain complex I tracer binding was lower in schizophrenia than in controls."
+      },
+      "sources": [
+        {
+          "label": "JAMA Psychiatry: mitochondrial complex I in schizophrenia",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2026.4038",
+          "doi": "10.1001/jamapsychiatry.2026.4038"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123580/"
+        }
+      ],
+      "forYou": "Relevant to PET readouts of mitochondrial function in brain disease."
+    },
+    {
+      "id": "dtmp-transfer-gap-junctions",
+      "area": "cancer",
+      "title": "Contact-dependent intercellular dTMP transfer sustains tumor cell proliferation",
+      "headline": "Cancer cells joined by gap junctions can share a DNA building block, so cells that cannot make it still divide.",
+      "authors": "Siddiqui, Romer, Ramesh et al.",
+      "venue": "Nature Cancer",
+      "published": "2026-12-03",
+      "evidence": {
+        "type": "animal",
+        "model": "Cancer cell lines, human tumours, mouse lung cancer",
+        "limitation": "Only the abstract was read, so numbers and group sizes were not checked."
+      },
+      "question": "Must every dividing cancer cell make its own thymidylate, or can neighbours supply it?",
+      "approach": "The team removed the two enzymes that make dTMP, TYMS and TK1, in cultured cells and in mouse lung tumours, and tracked proliferation when cells touched.",
+      "model": "Cancer cell lines, mixed cultures with healthy cells, and mouse lung cancer models.",
+      "result": "Cells lacking both pathways kept dividing when joined by gap junctions to neighbours. Tumours with both genes deleted still grew, and a similar state appeared in human tumours. Cells under dTMP limitation showed senescence and genomic instability.",
+      "limitations": "Numbers were not read, so the size of the effect is unknown. Mouse and cell models only.",
+      "meaning": "Blocking nucleotide sharing, not only synthesis, could be a new weak point, and may explain resistance to antimetabolite drugs.",
+      "terms": [
+        {
+          "term": "dTMP",
+          "def": "One of the four building blocks used to make DNA."
+        },
+        {
+          "term": "gap junction",
+          "def": "A channel that links two touching cells and lets small molecules pass."
+        },
+        {
+          "term": "senescence",
+          "def": "A state in which a cell stops dividing but stays alive."
+        },
+        {
+          "term": "antimetabolite",
+          "def": "A chemotherapy drug that blocks the making of DNA building blocks."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Cell makes dTMP"
+          },
+          {
+            "label": "Gap junction opens"
+          },
+          {
+            "label": "Neighbour gets dTMP"
+          },
+          {
+            "label": "Neighbour divides",
+            "key": true
+          }
+        ],
+        "links": [
+          "shares",
+          "passes",
+          "feeds"
+        ],
+        "caption": "Cells that cannot make dTMP still divide by receiving it through touching neighbours."
+      },
+      "sources": [
+        {
+          "label": "Nature Cancer: intercellular dTMP transfer",
+          "url": "https://doi.org/10.1038/s43018-026-01292-2",
+          "doi": "10.1038/s43018-026-01292-2"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43132926/"
+        }
+      ],
+      "forYou": "Relevant to metabolic cooperation in the tumour microenvironment."
+    },
+    {
+      "id": "panc-profiler-pdac-preprint",
+      "area": "cancer",
+      "title": "PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer",
+      "headline": "A preprint maps four tumour-cell states in pancreatic cancer and finds that raising ATF3 blunts standard chemotherapy but boosts daraxonrasib.",
+      "authors": "Fraunhoffer, Chocoloff, Chanez et al.",
+      "venue": "Preprint (bioRxiv)",
+      "published": "2026-12-03",
+      "evidence": {
+        "type": "preprint",
+        "n": "41 patient-derived cultures",
+        "limitation": "Not peer reviewed, cell-culture based; only the abstract was read."
+      },
+      "question": "What tumour-cell states exist inside pancreatic cancer, and how do they respond to drugs?",
+      "approach": "Single-cell RNA sequencing of 41 patient-derived PDAC cultures, then a framework of recurrent programs, tested in outside cohorts and drug assays.",
+      "model": "Patient-derived pancreatic cancer cultures and public patient cohorts.",
+      "result": "The framework found 28 recurrent programs and four macrostates (Classical, Squamoid, Squamous and EMT-like) that coexisted inside single tumours. Classical and Squamous marked the best and worst outcomes. ATF3 induction reduced the effect of standard chemotherapy and increased the effect of daraxonrasib.",
+      "limitations": "A preprint, so the review is pending. Culture models lose the stroma that shapes real tumours.",
+      "meaning": "A shared map of tumour-cell states could help match drugs to states, if the ATF3 link holds in animals and people.",
+      "terms": [
+        {
+          "term": "macrostate",
+          "def": "A broad tumour-cell state that groups many gene programs."
+        },
+        {
+          "term": "single-cell RNA sequencing",
+          "def": "A method that reads which genes are active in each individual cell."
+        },
+        {
+          "term": "daraxonrasib",
+          "def": "A drug that blocks RAS proteins, now tested in pancreatic cancer."
+        },
+        {
+          "term": "ATF3",
+          "def": "A stress-response protein that switches genes on or off."
+        }
+      ],
+      "sources": [
+        {
+          "label": "bioRxiv preprint: PANCprofiler in pancreatic cancer",
+          "url": "https://doi.org/10.64898/2026.12.03.770744",
+          "doi": "10.64898/2026.12.03.770744"
+        },
+        {
+          "label": "Brief entry via Europe PMC",
+          "url": "https://europepmc.org/search?query=10.64898%2F2026.12.03.770744"
+        }
+      ],
+      "forYou": "Relevant to pancreatic cancer heterogeneity and combination drug response."
+    }
+  ],
+  "method": {
+    "id": "laurdan-gp-membrane-tension",
+    "title": "Measure relative membrane tension with Laurdan generalized polarization",
+    "gist": "A STAR Protocols method that stains live cells with the dye Laurdan and compares its two emission colours to read how fluid the plasma membrane is.",
+    "field": "mind",
+    "useWhen": "When you want to see how a stress such as high salt changes membrane order in live cells, for example before testing how nanoparticles or drugs enter them.",
+    "steps": [
+      {
+        "title": "Stain with Laurdan",
+        "text": "Wash cells 2 to 3 times with PBS, add 1 mL PBS and 20 microlitres Laurdan to the glass centre, cover with foil, and stain for 10 minutes."
+      },
+      {
+        "title": "Wash",
+        "text": "Remove the dye, wash 3 times with 1 mL PBS (swirl about 10 seconds), then add 2 mL PBS and take the dish to the microscope, keeping the foil on."
+      },
+      {
+        "title": "Set up the scope",
+        "text": "Set the two-photon laser to 780 nm (a one-photon source should use about 380 nm). Collect emission at 440 nm and 490 nm on two detectors."
+      },
+      {
+        "title": "Image controls",
+        "text": "Record 10 to 20 z-stacks, with 1 micrometre steps and averaging of 4, to cover at least 30 cells under control conditions."
+      },
+      {
+        "title": "Apply stress",
+        "text": "Add 400 to 600 mOsm salt solution, or add concentrated salt to the PBS, then start a timer."
+      },
+      {
+        "title": "Image over time",
+        "text": "After 15 minutes, take z-stacks and note the time. Stop at 60 minutes, when cells begin to die and Laurdan enters inner membranes."
+      },
+      {
+        "title": "Measure intensity",
+        "text": "In Fiji, sum-project each z-stack, outline cells and background, and measure mean grey value for both channels."
+      },
+      {
+        "title": "Calculate GP",
+        "text": "Subtract background, then compute GP as (I440 minus I490) divided by (I440 plus I490). Values near +1 mean more ordered, and near -1 more fluid."
+      }
+    ],
+    "pitfalls": [
+      "Laurdan can clump on debris and overload the detector; wash again or use less dye.",
+      "Image promptly: after about 60 minutes Laurdan enters internal membranes.",
+      "Check the osmolality of the sample at the end."
+    ],
+    "safety": "Follow your institution's rules for lasers, cell culture and hazardous reagents, and wear eye and skin protection around the microscope.",
+    "source": {
+      "label": "STAR Protocols: membrane tension by whole-cell generalized polarization (CC BY)",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105006",
+      "doi": "10.1016/j.xpro.2026.105006",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "Laurdan",
+        "def": "A fluorescent dye whose emission colour shifts with how tightly packed a membrane is."
+      },
+      {
+        "term": "generalized polarization",
+        "def": "A ratio of two emission intensities used to rate membrane order from minus 1 to plus 1."
+      },
+      {
+        "term": "osmolality",
+        "def": "A measure of how much dissolved material is in a solution."
+      },
+      {
+        "term": "z-stack",
+        "def": "A series of images taken at steps through a sample's depth."
+      }
+    ],
+    "forYou": "Relevant to measuring membrane properties that affect nanoparticle uptake."
+  },
+  "learn": {
+    "question": "What is an antibody-drug conjugate?",
+    "answer": "It is an antibody joined to a poison by a link, so the antibody takes the poison to cells that carry its target and spares most others.",
+    "analogy": "Like a courier with a locked parcel that only opens at the right address.",
+    "body": [
+      "Chemotherapy goes everywhere in the body. An antibody can find one protein on a cancer cell, but the antibody alone may not kill it. A conjugate pairs the two: the antibody is the guide and a small toxic molecule is the payload.",
+      "After the antibody binds its target, the cell takes it in. Inside, the link breaks and the payload is freed. Some payloads can also leak to nearby cells.",
+      "Side effects still occur. In the lung cancer trial today, low blood counts were more common with the conjugate than with chemotherapy."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Antibody finds target"
+        },
+        {
+          "label": "Cell takes it in"
+        },
+        {
+          "label": "Link breaks"
+        },
+        {
+          "label": "Payload kills cell",
+          "key": true
+        }
+      ],
+      "links": [
+        "binds",
+        "pulls in",
+        "frees"
+      ],
+      "caption": "A conjugate delivers its payload only after the antibody binds a target cell."
+    },
+    "terms": [
+      {
+        "term": "payload",
+        "def": "The toxic molecule carried by a conjugate that kills the target cell once released."
+      },
+      {
+        "term": "linker",
+        "def": "The chemical bridge that holds the payload to the antibody until the cell breaks it."
+      }
+    ],
+    "seenIn": [
+      "sys6010-egfr-nsclc-phase3"
+    ],
+    "sources": [
+      {
+        "label": "The Lancet: SYS6010 versus chemotherapy (SYNSTAR01)",
+        "url": "https://doi.org/10.1016/S0140-6736(26)02337-8",
+        "doi": "10.1016/S0140-6736(26)02337-8"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "ccr2-pet-pdac-results",
+        "area": "cancer",
+        "title": "CCR2 PET imaging in pancreatic cancer",
+        "nct": "NCT03851237",
+        "phase": "1",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results were posted on 4 December 2026. The trial tested a CCR2 imaging tracer, 64Cu-DOTA-ECL1i, to see if tumour uptake predicts response to chemotherapy or CCR2-targeted therapy. The record lists 69 people enrolled.",
+        "who": "People with pancreatic ductal adenocarcinoma (69 enrolled)",
+        "sponsor": "Washington University School of Medicine",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT03851237",
+            "url": "https://clinicaltrials.gov/study/NCT03851237"
+          }
+        ]
+      },
+      {
+        "id": "aticaprant-mdd-anhedonia-terminated",
+        "area": "mind",
+        "title": "Aticaprant added to antidepressants in depression with anhedonia",
+        "nct": "NCT06514742",
+        "phase": "3",
+        "status": "Terminated",
+        "change": "terminated",
+        "what": "The trial was terminated, and results were posted on 25 November 2026. It compared aticaprant 10 mg with placebo on depression scores at day 43. The record lists 101 people enrolled.",
+        "who": "Adults with major depression, moderate to severe anhedonia and an inadequate response to an antidepressant (101 enrolled)",
+        "sponsor": "Janssen Research & Development",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT06514742",
+            "url": "https://clinicaltrials.gov/study/NCT06514742"
+          }
+        ]
+      },
+      {
+        "id": "pd1-duration-solid-tumours-terminated",
+        "area": "cancer",
+        "title": "Stopping or continuing PD-1 drugs after one year in advanced cancers",
+        "nct": "NCT04157985",
+        "phase": "3",
+        "status": "Terminated",
+        "change": "terminated",
+        "what": "The trial ended early after 161 of 578 planned people joined, and results were posted on 3 December 2026. It randomised people with stable disease or better to stop at 1 year or continue until progression.",
+        "who": "People with advanced solid tumours on PD-1 or PD-L1 inhibitors (161 enrolled)",
+        "sponsor": "Dan Zandberg (University of Pittsburgh listed sponsor)",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT04157985",
+            "url": "https://clinicaltrials.gov/study/NCT04157985"
+          }
+        ]
+      }
+    ],
+    "funding": [
+      {
+        "id": "nci-fpm-rfi-2027",
+        "area": "cancer",
+        "title": "NCI request for input on the Center for Functional Precision Medicine",
+        "funder": "National Cancer Institute (NIH)",
+        "deadline": "2027-01-20",
+        "eligibility": "Open to the scientific community; the notice asks for views on which assays and protocols the new center should build. It is a request for information, not a grant call.",
+        "sources": [
+          {
+            "label": "NIH Guide notice NOT-CA-27-007",
+            "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-CA-27-007.html"
+          }
+        ]
+      }
+    ]
+  },
+  "chatter": [
+    {
+      "id": "rw-modern-text-images-investigation",
+      "area": "other",
+      "kind": "debate",
+      "title": "A journal's investigation found modern text in images said to date from the mid-20th century",
+      "where": "Retraction Watch",
+      "signal": "Retraction Watch report of 4 December 2026",
+      "gist": "Retraction Watch reports that a journal investigation of a paper found modern text in images presented as made in the mid-20th century. Only the headline was read.",
+      "sources": [
+        {
+          "label": "Retraction Watch",
+          "url": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/"
+        }
+      ]
+    },
+    {
+      "id": "rw-137-letters-two-journals",
+      "area": "other",
+      "kind": "debate",
+      "title": "Two journals are investigating an author who published 137 letters to the editor this year",
+      "where": "Retraction Watch",
+      "signal": "Retraction Watch report of 2 December 2026",
+      "gist": "Retraction Watch says two journals are looking into a single author's 137 letters to the editor in 2026. Only the headline was read.",
+      "sources": [
+        {
+          "label": "Retraction Watch",
+          "url": "https://retractionwatch.com/2026/12/02/journals-investigating-letters-to-editor-vijayasimha/"
+        }
+      ]
+    },
+    {
+      "id": "ema-new-pharma-legislation",
+      "area": "other",
+      "kind": "debate",
+      "title": "EMA welcomes the publication of the new EU pharmaceutical legislation",
+      "where": "European Medicines Agency",
+      "signal": "EMA news item of 3 December 2026",
+      "gist": "The EMA says the largest reform of EU medicines rules in over two decades is now published. It enters into force on 23 December 2026 and applies from December 2028.",
+      "sources": [
+        {
+          "label": "EMA news",
+          "url": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation"
+        }
+      ]
+    },
+    {
+      "id": "fda-mrna-oversight",
+      "area": "other",
+      "kind": "debate",
+      "title": "The FDA says it plans to revisit oversight and standards for mRNA vaccines",
+      "where": "Endpoints News",
+      "signal": "Endpoints News report of 3 December 2026",
+      "gist": "Endpoints reports an FDA statement on strengthening oversight and quality control for mRNA vaccines and other new technologies. Only the feed summary was read.",
+      "sources": [
+        {
+          "label": "Endpoints News",
+          "url": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "snow-fly-cold-genes",
+    "area": "curiosity",
+    "title": "Snow flies stay active in the cold with antifreeze tricks borrowed from fish and hibernators",
+    "gist": "A snow fly genome study found freeze-tolerance genes similar to those of Antarctic fish and hibernating Arctic mammals.",
+    "body": [
+      "Quanta Magazine reports on a team that sequenced the genome of snow flies, insects that run on snow at subzero temperatures. The main danger in the cold is ice crystals, which can tear cell membranes. Many insects make antifreeze molecules such as glycerol to avoid them.",
+      "The team found the flies carry a mix of genes linked to cold resilience from across the animal kingdom. The story rests on a news article, and the genome study itself was not read."
+    ],
+    "evidence": {
+      "type": "news",
+      "limitation": "Read through a Quanta Magazine report, not the genome paper; no numbers were checked."
+    },
+    "sources": [
+      {
+        "label": "Quanta Magazine: how snow insects survive freezing temperatures",
+        "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first. Abstracts came from PubMed and a STAR Protocols full text. Medical Xpress, PsyPost and Endpoints blocked bots. No jobs could be verified. No helpers used."
+}
