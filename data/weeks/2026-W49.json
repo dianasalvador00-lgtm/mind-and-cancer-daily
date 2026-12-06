@@ -1,0 +1,143 @@
+{
+  "id": "2026-W49",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "title": "A week of drug pairs, conjugates and cannabis in the evidence",
+  "dek": "Cancer trials of new drug combinations and antibody conjugates led the week, while the mind side moved from epilepsy drugs and dementia to ARIA safety with lecanemab, and cannabinoids surfaced in a pancreatic trial and a placenta study.",
+  "palette": "navy-orange",
+  "threads": [
+    {
+      "title": "Antibody and drug pairs head to the clinic",
+      "text": "Phase 3 and phase 2 trials reported targeted combinations: an oral breast cancer drug against standard hormone therapy, an antibody-drug conjugate in lung cancer, and a kidney cancer pair. Each beat its comparator on progression, with more serious side effects in some arms.",
+      "area": "cancer",
+      "refs": [
+        "giredestrant-lidera-early-breast-cancer",
+        "sys6010-egfr-nsclc-phase3",
+        "fruquintinib-sintilimab-rcc-frusica2"
+      ]
+    },
+    {
+      "title": "Getting drugs past barriers",
+      "text": "Several items asked how to reach hard places: antibodies injected into spinal fluid, a nanobody that crossed the blood-brain barrier, and a light-triggered microneedle for the inner ear.",
+      "area": "cancer",
+      "refs": [
+        "intrathecal-trastuzumab-pertuzumab-inspire-lm",
+        "nanobody-bbb-stroke-mice",
+        "photothermal-microneedle-aav-hearing"
+      ]
+    },
+    {
+      "title": "Cannabinoids in three settings",
+      "text": "A trial of dronabinol in pancreatic cancer did not improve quality of life. A placenta study linked prenatal cannabinoid exposure to lower immune gene activity. The WHO cancer agency rated cannabis smoking as probably carcinogenic.",
+      "area": "mind",
+      "refs": [
+        "dronabinol-pancreatic-cancer-quality-of-life",
+        "prenatal-cannabinoid-placenta-immune",
+        "iarc-cannabis-smoking-group-2a"
+      ]
+    },
+    {
+      "title": "Reading observational brain data with care",
+      "text": "Large record studies and cohorts gave rates and associations, from sodium channel blocking seizure drugs and dementia to ARIA after lecanemab. Each carried a limit: no randomisation or a single programme.",
+      "area": "mind",
+      "refs": [
+        "epilepsy-sodium-channel-blockers-dementia",
+        "lecanemab-aria-real-world"
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "value": "6.7% vs 9.4%",
+      "label": "Invasive recurrence or death with giredestrant versus standard endocrine therapy, interim look",
+      "source": {
+        "label": "NEJM: giredestrant in early breast cancer",
+        "url": "https://doi.org/10.1056/nejmoa2608669",
+        "doi": "10.1056/nejmoa2608669"
+      }
+    },
+    {
+      "value": "10.1 vs 5.7",
+      "label": "Months without progression, SYS6010 versus chemotherapy in resistant EGFR-mutated lung cancer",
+      "source": {
+        "label": "The Lancet: SYS6010 versus chemotherapy",
+        "url": "https://doi.org/10.1016/S0140-6736(26)02337-8",
+        "doi": "10.1016/S0140-6736(26)02337-8"
+      }
+    },
+    {
+      "value": "22.2 vs 6.9",
+      "label": "Months without progression, fruquintinib plus sintilimab versus axitinib or everolimus in kidney cancer",
+      "source": {
+        "label": "The Lancet Oncology: FRUSICA-2",
+        "url": "https://doi.org/10.1016/S1470-2045(26)00377-3",
+        "doi": "10.1016/S1470-2045(26)00377-3"
+      }
+    },
+    {
+      "value": "0.73",
+      "label": "Hazard ratio for dementia with sodium channel blocking seizure drugs, target trial emulation",
+      "source": {
+        "label": "Science Translational Medicine: seizure drugs and dementia",
+        "url": "https://doi.org/10.1126/scitranslmed.aeh1371",
+        "doi": "10.1126/scitranslmed.aeh1371"
+      }
+    },
+    {
+      "value": "25.2%",
+      "label": "People on lecanemab with any ARIA in a 468-person real-world cohort",
+      "source": {
+        "label": "Brain: real-world ARIA in lecanemab treatment",
+        "url": "https://doi.org/10.1093/brain/awag267",
+        "doi": "10.1093/brain/awag267"
+      }
+    }
+  ],
+  "deepRead": {
+    "title": "Radiotherapy followed by intrathecal trastuzumab-pertuzumab in HER2-positive breast cancer with leptomeningeal metastasis (INSPIRE-LM)",
+    "authors": "Ahmed, Pina, Malani et al.",
+    "venue": "The Lancet Oncology",
+    "evidence": {
+      "type": "clinical-trial",
+      "phase": "2",
+      "status": "Closed to enrolment",
+      "n": "30 women, 3 centres in the USA",
+      "limitation": "Single arm with a historical control, so no randomised comparison.",
+      "conflicts": "Sponsored by Genentech and Roche."
+    },
+    "body": [
+      "Leptomeningeal metastasis means cancer cells have spread into the membranes and fluid around the brain and spinal cord. Antibodies given in a vein reach this fluid poorly, so the trial gave two HER2 antibodies, trastuzumab and pertuzumab, directly into the fluid through an Ommaya reservoir, after radiotherapy.",
+      "Thirty women were enrolled across three US centres between November 2022 and May 2026. All were female, the median age was 48 years, half had a Karnofsky performance status of 70 percent or less, and they had a median of 3 earlier systemic therapies. The dose was fixed at 80 mg of each antibody, given twice weekly in the first 4-week cycle, weekly in the second and every 2 weeks after that.",
+      "The main goal was 12-month overall survival, with a design that tested a rise from 15 percent (the historical figure) to 29 percent. The result was 79 percent (95 percent CI 64 to 97). Six-month survival was 96 percent and median overall survival was 36.2 months (19.4 to not reached), after a median follow-up of 26.0 months.",
+      "Side effects were modest. The most common grade 2 or worse events linked to the antibodies were nausea or vomiting in 3 people (10 percent), and fatigue and headache in 2 each (7 percent). No one died of treatment.",
+      "The limits matter. With 30 people and no control arm, a gap this large against old figures is a strong signal but cannot rule out selection or better care over time. A randomised trial would be the next step, and the study says nothing about people whose cancer is not HER2-positive."
+    ],
+    "terms": [
+      {
+        "term": "leptomeningeal metastasis",
+        "def": "Cancer that has spread into the thin membranes and fluid that cover the brain and spinal cord."
+      },
+      {
+        "term": "Karnofsky performance status",
+        "def": "A 0 to 100 percent rating of how well a person can carry out daily activities."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Lancet Oncology: INSPIRE-LM",
+        "url": "https://doi.org/10.1016/S1470-2045(26)00559-0",
+        "doi": "10.1016/S1470-2045(26)00559-0"
+      },
+      {
+        "label": "ClinicalTrials.gov NCT04588545",
+        "url": "https://clinicaltrials.gov/study/NCT04588545"
+      }
+    ]
+  },
+  "watch": [
+    "Whether the antibody-drug conjugate in resistant EGFR lung cancer reports overall survival, which the interim analysis lacked.",
+    "Overall survival data for fruquintinib plus sintilimab in kidney cancer, now that progression results are in.",
+    "A randomised test of intrathecal HER2 antibodies, since the single-arm result rests on a historical control.",
+    "The full IARC assessment of cannabis smoking and how it quantifies the risk."
+  ]
+}

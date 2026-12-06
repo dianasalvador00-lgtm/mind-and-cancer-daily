@@ -1,0 +1,820 @@
+{
+  "date": "2026-12-06",
+  "number": 21,
+  "title": "Kidney cancer combination, spinal fluid antibodies, cannabis smoke",
+  "dek": "A phase 3 kidney cancer trial beats standard pills, antibodies given into spinal fluid reach 36 months of median survival in one breast cancer setting, and the WHO cancer agency rates cannabis smoking as probably carcinogenic.",
+  "palette": "slate-gold",
+  "tldr": [
+    {
+      "text": "In 234 people with kidney cancer, fruquintinib plus sintilimab gave 22.2 months without progression against 6.9 months with standard pills.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 30 women with HER2-positive breast cancer in the meninges, antibodies given into spinal fluid went with a median survival of 36.2 months.",
+      "area": "cancer"
+    },
+    {
+      "text": "The WHO cancer agency classed cannabis smoking as probably carcinogenic to humans, its first formal assessment.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 468 people on lecanemab, 25.2 percent had brain scan changes called ARIA, and 4.7 percent had symptoms.",
+      "area": "mind"
+    },
+    {
+      "text": "In rat and human placentas, prenatal cannabinoid exposure went with lower immune gene activity, more in males.",
+      "area": "women"
+    }
+  ],
+  "top": [
+    {
+      "id": "fruquintinib-sintilimab-rcc-frusica2",
+      "area": "cancer",
+      "title": "Fruquintinib plus sintilimab gave 22.2 months without progression against 6.9 in kidney cancer",
+      "gist": "In a phase 3 trial of 234 people in China whose kidney cancer had progressed on a VEGFR blocker, the combination cut the risk of progression or death by 63 percent.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "3",
+        "status": "Ongoing",
+        "n": "234 randomised, 47 sites in China",
+        "limitation": "Open label, all patients Asian, and the main result is progression-free survival; serious side effects were more common (49 percent against 30 percent).",
+        "conflicts": "Funded by HUTCHMED and Innovent Biologics, the makers of the drugs."
+      },
+      "why": "People whose kidney cancer outlasts a first pill have few good next steps. A drug pair that holds the cancer back for much longer could change second-line choices, if survival and safety hold up.",
+      "details": [
+        "Adults with advanced renal cell carcinoma that had progressed on a first-line VEGFR pill were randomised 1:1. One arm took fruquintinib (5 mg daily, 2 weeks on and 1 off) plus intravenous sintilimab every 3 weeks. The other took physician's choice of axitinib (101 people) or everolimus (14 people).",
+        "Median progression-free survival judged by a blinded committee was 22.2 months (95 percent CI 16.6 to not estimable) against 6.9 months (5.6 to 8.3), a hazard ratio of 0.37 (0.26 to 0.54). The most common severe events were hypertension (15 percent against 14 percent), raised blood fats (10 percent against 10 percent) and protein in urine (8 percent against 11 percent). Three people (3 percent) in the combination arm died of treatment-related causes."
+      ],
+      "didNotShow": "It did not show longer overall survival, which was not reported in the abstract, and it does not cover people outside Asia.",
+      "terms": [
+        {
+          "term": "VEGFR",
+          "def": "A receptor on blood vessel cells that drives new vessel growth, which many kidney cancer pills block."
+        },
+        {
+          "term": "sintilimab",
+          "def": "An antibody drug that releases a brake on immune T cells so they can attack tumours."
+        },
+        {
+          "term": "progression-free survival",
+          "def": "The time from the start of treatment until the cancer grows or the person dies."
+        },
+        {
+          "term": "hazard ratio",
+          "def": "A number comparing how fast an event happens in two groups; below 1 means slower in the first group."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Lancet Oncology: FRUSICA-2 fruquintinib plus sintilimab",
+          "url": "https://doi.org/10.1016/S1470-2045(26)00377-3",
+          "doi": "10.1016/S1470-2045(26)00377-3",
+          "access": "paywall"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT05522231",
+          "url": "https://clinicaltrials.gov/study/NCT05522231"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43112885/"
+        }
+      ],
+      "forYou": "Relevant to combining anti-angiogenic and immune checkpoint approaches."
+    },
+    {
+      "id": "intrathecal-trastuzumab-pertuzumab-inspire-lm",
+      "area": "cancer",
+      "title": "Antibodies given into spinal fluid reached 36.2 months median survival in breast cancer in the meninges",
+      "gist": "In a 30-patient phase 2 trial, radiotherapy then HER2 antibodies injected into spinal fluid gave 79 percent 12-month survival, against a 15 percent historical figure.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "2",
+        "status": "Closed to enrolment",
+        "n": "30 women, 3 centres in the USA",
+        "limitation": "Single arm with a historical control, so there was no randomised comparison and patients may differ from past cohorts.",
+        "conflicts": "Sponsored by Genentech and Roche."
+      },
+      "why": "Cancer that spreads into the lining of the brain and spinal cord (leptomeningeal) has a poor outlook and few options. Putting antibodies straight into the spinal fluid skips the blood-brain barrier.",
+      "details": [
+        "Women with HER2-positive breast cancer and leptomeningeal metastasis received radiotherapy, then intrathecal trastuzumab and pertuzumab (80 mg each) through an Ommaya reservoir, twice a week in cycle 1, weekly in cycle 2, then every 2 weeks. Median follow-up was 26.0 months. Most (97 percent) had whole-brain or craniospinal radiotherapy before or on entry.",
+        "12-month overall survival was 79 percent (95 percent CI 64 to 97), 6-month survival 96 percent, and median overall survival 36.2 months (19.4 to not reached). The trial was designed to detect a rise from 15 to 29 percent at 12 months. The most common grade 2 or worse side effects linked to the drugs were nausea or vomiting (10 percent), fatigue and headache (7 percent each). No one died of treatment."
+      ],
+      "didNotShow": "It did not show the drugs beat other care, because nobody was randomised, and the sample was only 30 people.",
+      "terms": [
+        {
+          "term": "leptomeningeal metastasis",
+          "def": "Cancer that has spread into the thin membranes and fluid that cover the brain and spinal cord."
+        },
+        {
+          "term": "intrathecal",
+          "def": "Given by injection into the fluid space around the spinal cord and brain."
+        },
+        {
+          "term": "Ommaya reservoir",
+          "def": "A small device placed under the scalp with a tube into the brain's fluid spaces, used to give drugs."
+        },
+        {
+          "term": "HER2",
+          "def": "A growth receptor found in excess on some breast cancer cells, targeted by antibody drugs."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Lancet Oncology: INSPIRE-LM intrathecal trastuzumab-pertuzumab",
+          "url": "https://doi.org/10.1016/S1470-2045(26)00559-0",
+          "doi": "10.1016/S1470-2045(26)00559-0",
+          "access": "paywall"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT04588545",
+          "url": "https://clinicaltrials.gov/study/NCT04588545"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43112884/"
+        }
+      ],
+      "forYou": "Relevant to delivering antibodies past the blood-brain barrier."
+    },
+    {
+      "id": "iarc-cannabis-smoking-group-2a",
+      "area": "cancer",
+      "title": "WHO cancer agency classes cannabis smoking as probably carcinogenic to humans",
+      "gist": "A 20-expert IARC working group put smoked cannabis in Group 2A, citing limited human evidence for testicular cancer and strong evidence of cancer-linked changes from the smoke.",
+      "evidence": {
+        "type": "news",
+        "limitation": "Read through a Reuters report on CBC, not the IARC assessment itself; the strength of the human evidence is limited."
+      },
+      "why": "Many countries are loosening cannabis rules, and most users smoke it. A formal hazard rating gives researchers and regulators a shared starting point, though it says nothing about how large the risk is.",
+      "details": [
+        "Reuters reports that 20 experts from 10 countries reviewed smoked herbal cannabis and resin, including joints, pipes and water pipes. They judged the evidence in people to be limited for testicular cancer, and the evidence that cannabis smoke causes biological changes linked to cancer to be strong.",
+        "The review did not cover vapes that do not burn the plant, oils, extracts or synthetic cannabinoids. The agency said that more than 70 percent of cannabis users in most countries reported smoking it."
+      ],
+      "didNotShow": "A hazard class does not show how large the cancer risk is, and this review did not assess vaped or edible cannabis.",
+      "terms": [
+        {
+          "term": "IARC",
+          "def": "The World Health Organization agency that classes whether agents can cause cancer."
+        },
+        {
+          "term": "Group 2A",
+          "def": "The agency's class for agents that probably cause cancer in people, on limited human but strong mechanistic evidence."
+        },
+        {
+          "term": "carcinogenic",
+          "def": "Able to cause cancer."
+        }
+      ],
+      "sources": [
+        {
+          "label": "CBC (Reuters): WHO warns of probable cancer risk from smoking cannabis",
+          "url": "https://www.cbc.ca/news/health/who-cannabis-smoking-cancer-risk-9.7448602",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to how hazard classification differs from quantified risk."
+    },
+    {
+      "id": "dronabinol-pancreatic-cancer-quality-of-life",
+      "area": "cancer",
+      "title": "Adding dronabinol to chemotherapy did not clearly improve quality of life in advanced pancreatic cancer",
+      "gist": "In a placebo-controlled phase 3 trial of 109 people on first-line chemotherapy, the quality of life score differed by 4.5 points, within the range of chance.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "3",
+        "status": "Completed",
+        "n": "109 randomised, 70 in main analysis",
+        "limitation": "Only 70 of the 109 people were evaluable for the main result, which limits the power to see a modest effect.",
+        "conflicts": "Sponsored by the AGMT, a non-profit trial group."
+      },
+      "why": "Pancreatic cancer and its treatment weigh heavily on daily life. A well run negative trial tells researchers that a cannabinoid add-on did not show a clear benefit for overall well-being.",
+      "details": [
+        "Eleven centres in Austria and Germany randomised adults with advanced pancreatic adenocarcinoma on FOLFIRINOX or gemcitabine with nab-paclitaxel to oral dronabinol or placebo. Doses were adjusted for each person.",
+        "The main result was the area under the curve of the EORTC QLQ-C30 summary score. The difference between groups was -4.5 points (95 percent CI -11.4 to 2.4; p = 0.196). Secondary quality of life measures did not differ, and side effects were similar. Of 104 who started treatment, 70 had enough questionnaires."
+      ],
+      "didNotShow": "It did not show benefit on overall quality of life, but it also cannot rule out a small benefit or help in specific symptoms.",
+      "terms": [
+        {
+          "term": "dronabinol",
+          "def": "A medicine made of THC, the main active compound of cannabis, taken by mouth."
+        },
+        {
+          "term": "EORTC QLQ-C30",
+          "def": "A standard 30-question form on which patients rate their own health and daily functioning."
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Lancet Regional Health Europe: adjunctive dronabinol in pancreatic cancer",
+          "url": "https://doi.org/10.1016/j.lanepe.2026.101940",
+          "doi": "10.1016/j.lanepe.2026.101940"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43142169/"
+        }
+      ],
+      "forYou": "Relevant to patient-reported outcomes in pancreatic cancer trials."
+    },
+    {
+      "id": "prenatal-cannabinoid-placenta-immune",
+      "area": "women",
+      "title": "Prenatal cannabinoid exposure went with lower placental immune gene activity in rats and people",
+      "gist": "In placentas from 40 rats and 93 pregnancies (23 with cannabis exposure), exposure matched lower immune gene networks, more strongly in males.",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Rats given cannabinoid vapour, plus a human cohort",
+        "n": "40 rats; 93 pregnancies, 23 exposed",
+        "limitation": "In people this is an association from 23 exposed pregnancies; it cannot show that cannabis caused the changes."
+      },
+      "why": "The placenta links mother and fetus and helps shape brain development. Finding the same immune pattern in two species points to a pathway worth testing, not yet to harm.",
+      "details": [
+        "The team compared whole-transcriptome data from placentas of pregnant rats exposed to cannabinoid vapour (THC and CBD at 10 to 1) with placentas from a human cohort. Immune gene networks for neutrophil movement, cytokine signalling and T cell responses were lower in both, with a stronger effect in male offspring.",
+        "In rats, anandamide, oleoylethanolamide and arachidonic acid rose in the placenta. In the human cohort, the lower immune network activity went with more anxiety-related behaviours, and phospholipid metabolism modules went with depressive symptom measures."
+      ],
+      "didNotShow": "It did not show that placental gene changes cause problems in children, and the abstract does not give effect sizes.",
+      "terms": [
+        {
+          "term": "placenta",
+          "def": "The organ that forms in pregnancy to link mother and fetus and pass nutrients and signals."
+        },
+        {
+          "term": "transcriptome",
+          "def": "The full set of genes being read out in a tissue at a given time."
+        },
+        {
+          "term": "endocannabinoid",
+          "def": "One of the body's own cannabis-like signalling lipids, such as anandamide."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Molecular Psychiatry: placental immune networks after cannabinoid exposure",
+          "url": "https://doi.org/10.1038/s41380-026-03964-y",
+          "doi": "10.1038/s41380-026-03964-y"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43079000/"
+        }
+      ],
+      "forYou": "Relevant to sex differences in placental biology and cross-species validation."
+    },
+    {
+      "id": "ayahuasca-fear-memory-rats",
+      "area": "mind",
+      "title": "A single low dose of ayahuasca weakened a recalled fear memory and added synapse sites in rats",
+      "gist": "In male rats, 60 mg per kg of ayahuasca by mouth lowered freezing after memory recall and raised dendritic spine density in the hippocampus and prelimbic cortex.",
+      "evidence": {
+        "type": "animal",
+        "model": "Male Wistar rats, contextual fear conditioning",
+        "limitation": "Male rats only, one dose and one fear test; effects in people with trauma are unknown."
+      },
+      "why": "Psychedelics are being explored for post-traumatic stress. This study links a behavioural effect to a physical change in two memory-related brain areas.",
+      "details": [
+        "Rats learned to fear a context, then received ayahuasca (60 mg per kg) or water either 20 minutes before or 3 hours after a memory recall session. A re-test a day later showed less freezing, which fits an effect on reconsolidation.",
+        "Golgi-Cox staining at 24 hours showed more dendritic spines in hippocampal areas CA1, CA3 and dentate gyrus and in the prelimbic cortex. Branching in the prelimbic cortex depended on dose timing. Doublecortin staining 10 days later found no change in new neuron growth."
+      ],
+      "didNotShow": "It did not show that spines cause the weaker fear, nor any benefit in people. The abstract gives no sample sizes.",
+      "terms": [
+        {
+          "term": "reconsolidation",
+          "def": "The process in which a recalled memory is stored again and can be changed."
+        },
+        {
+          "term": "dendritic spine",
+          "def": "A small bump on a neuron's branch where it receives signals from another neuron."
+        },
+        {
+          "term": "prelimbic cortex",
+          "def": "A rodent brain area at the front of the cortex involved in fear and decisions."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Molecular Neurobiology: ayahuasca, fear memory reconsolidation and plasticity",
+          "url": "https://doi.org/10.1007/s12035-026-06264-2",
+          "doi": "10.1007/s12035-026-06264-2"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42864580/"
+        }
+      ],
+      "forYou": "Relevant to structural plasticity readouts in memory circuits."
+    },
+    {
+      "id": "polydopamine-selenium-hydrogel-gastric-atrophy",
+      "area": "cancer",
+      "title": "A selenium nanohydrogel eased stomach lining atrophy in mice by blocking ferroptosis",
+      "gist": "Gastric biopsies and mouse models linked ferroptosis to H. pylori stomach damage, and a polydopamine-selenium hydrogel that counters it reduced atrophy in mice.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mice, organoids and human gastric biopsies",
+        "limitation": "Preclinical work in mice and cultured systems; the abstract gives no numbers and there are no human treatment data."
+      },
+      "why": "Chronic atrophic gastritis is a stage on the path to gastric cancer, and clearing the bacterium does not always reverse it. A material that targets the damage itself is a nanomedicine route to prevention.",
+      "details": [
+        "The team analysed human biopsies, gene activity, organoids and mice, and concluded that ferroptosis contributes to gland loss after H. pylori infection. They built MS@DP, a hydrogel with selenium nanoparticles loaded in mesoporous polydopamine, that releases in the lesion environment.",
+        "In cells and mice, MS@DP stayed longer in the stomach lining, restored Gpx4 and Fth1, lowered Tfr1 and 4-HNE, and reduced atrophy. Selenium and epsilon-poly-L-lysine also had antibacterial effects."
+      ],
+      "didNotShow": "It did not show benefit in people, effects on cancer risk, or long-term safety of the material.",
+      "terms": [
+        {
+          "term": "ferroptosis",
+          "def": "A form of cell death driven by iron and the build-up of damaged fats."
+        },
+        {
+          "term": "atrophic gastritis",
+          "def": "Long-term stomach inflammation that thins the lining and raises the risk of gastric cancer."
+        },
+        {
+          "term": "hydrogel",
+          "def": "A soft, water-rich gel that can hold a drug and release it slowly."
+        },
+        {
+          "term": "polydopamine",
+          "def": "A dark polymer coating, made from dopamine, that can scavenge reactive molecules and carry loads."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Advanced Science: selenium nanohydrogel for atrophic gastritis (CC BY)",
+          "url": "https://doi.org/10.1002/advs.79086",
+          "doi": "10.1002/advs.79086",
+          "access": "open"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43130590/"
+        }
+      ],
+      "forYou": "Relevant to responsive nanomaterials retained in diseased mucosa."
+    }
+  ],
+  "bench": [
+    {
+      "id": "lecanemab-aria-real-world",
+      "area": "mind",
+      "title": "Real-world characterization of amyloid-related imaging abnormalities in lecanemab treatment",
+      "headline": "In 468 people on lecanemab, a quarter had scan changes called ARIA, most of them mild, and blood pressure and APOE4 raised the odds.",
+      "authors": "Rezaii, Dickson, Ford et al.",
+      "venue": "Brain",
+      "published": "2026-12-02",
+      "evidence": {
+        "type": "human-observational",
+        "n": "468 patients, one clinical programme",
+        "limitation": "Retrospective, from one programme; only people with 90 days of infusions and at least one scan were included."
+      },
+      "question": "How often does ARIA occur with lecanemab in routine care, how does it unfold, and who is at risk?",
+      "approach": "A retrospective cohort of people with early Alzheimer's disease who completed 90 days of infusions and had at least one standardised 3-tesla MRI. Cox models tested baseline clinical, lab and biomarker predictors.",
+      "model": "468 people with early Alzheimer's disease in a Massachusetts hospital programme.",
+      "result": "Any ARIA 25.2 percent: ARIA-H (microbleeds) 22.4 percent and ARIA-E (swelling) 12.2 percent, and 37.3 percent of cases had both. Symptomatic ARIA 4.7 percent, mild in all but one. ARIA-E resolved in 75.6 days on average. APOE4 carrying raised the hazard for ARIA-H (HR 1.95) and ARIA-E (HR 1.46); a diastolic pressure above 75 mmHg also raised ARIA-E risk.",
+      "limitations": "It was not a trial, so no comparison group, and the risk factors are associations that need testing in other cohorts.",
+      "meaning": "It gives clinics rates for planning scans and flags blood pressure and electrolytes as possibly modifiable, but it does not show that changing them lowers risk.",
+      "terms": [
+        {
+          "term": "ARIA",
+          "def": "Swelling or tiny bleeds seen on brain scans in some people treated with antibodies against amyloid."
+        },
+        {
+          "term": "lecanemab",
+          "def": "An antibody drug that clears amyloid clumps from the brain in early Alzheimer's disease."
+        },
+        {
+          "term": "APOE4",
+          "def": "A gene variant that raises the risk of Alzheimer's disease."
+        },
+        {
+          "term": "Cox model",
+          "def": "A statistical method that estimates how factors change the speed at which an event occurs."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "25.2%",
+            "note": "Any ARIA",
+            "key": true
+          },
+          {
+            "label": "22.4%",
+            "note": "ARIA-H, microbleeds"
+          },
+          {
+            "label": "12.2%",
+            "note": "ARIA-E, swelling"
+          },
+          {
+            "label": "4.7%",
+            "note": "With symptoms"
+          }
+        ],
+        "caption": "Share of 468 people on lecanemab with each type of ARIA."
+      },
+      "sources": [
+        {
+          "label": "Brain: real-world ARIA in lecanemab treatment",
+          "url": "https://doi.org/10.1093/brain/awag267",
+          "doi": "10.1093/brain/awag267",
+          "access": "paywall"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123214/"
+        }
+      ],
+      "forYou": "Relevant to imaging safety monitoring for brain-targeted antibody therapy."
+    },
+    {
+      "id": "neuronal-magl-2ag-synapse",
+      "area": "mind",
+      "title": "Disruption of neuronal endocannabinoid metabolism impairs synaptic and cognitive function",
+      "headline": "Removing the enzyme that clears the brain's main cannabis-like lipid from neurons hurt synapses and memory in mice, while removing it from astrocytes helped.",
+      "authors": "Zhu, Zhang, Ma et al.",
+      "venue": "Biological Psychiatry",
+      "published": "2026-12-05",
+      "evidence": {
+        "type": "animal",
+        "model": "Mice lacking MAGL in neurons, astrocytes or everywhere",
+        "limitation": "Mouse genetic work; the abstract gives no sample sizes and the effects in people are untested."
+      },
+      "question": "Which brain cell type's handling of the signalling lipid 2-AG matters for synapses and thinking?",
+      "approach": "Mice with MAGL deleted in neurons, in astrocytes or in the whole body were compared with biochemistry, microscopy, electrophysiology, circuit mapping, gene expression profiling and behaviour tests.",
+      "model": "Mouse lines with cell type-specific and global MAGL deletion.",
+      "result": "Losing MAGL in neurons, through CB1 receptor signalling, lowered synaptic proteins, synapse density, long-term potentiation, cortical connectivity and neurogenesis, and caused cognitive deficits. Global knockouts were spared, suggesting astrocyte compensation. Astrocyte deletion did the opposite.",
+      "limitations": "Mice only, with no effect sizes in the abstract, and genetic deletion differs from a drug that blocks MAGL.",
+      "meaning": "It warns that blocking MAGL everywhere may hide opposing effects in different cell types, which matters for drug design.",
+      "terms": [
+        {
+          "term": "MAGL",
+          "def": "An enzyme that breaks down the brain's main cannabis-like signalling lipid."
+        },
+        {
+          "term": "2-AG",
+          "def": "The most abundant natural cannabis-like signalling lipid in the brain."
+        },
+        {
+          "term": "CB1 receptor",
+          "def": "The brain receptor that cannabis-like molecules switch on."
+        },
+        {
+          "term": "long-term potentiation",
+          "def": "A lasting strengthening of a connection between two neurons, a cellular basis of learning."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Biological Psychiatry: neuronal endocannabinoid metabolism and cognition",
+          "url": "https://doi.org/10.1016/j.biopsych.2026.11.015",
+          "doi": "10.1016/j.biopsych.2026.11.015"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43143165/"
+        }
+      ],
+      "forYou": "Relevant to cell type-specific targeting of signalling pathways."
+    },
+    {
+      "id": "photothermal-microneedle-aav-hearing",
+      "area": "other",
+      "title": "Photothermal-Responsive Microneedle-Mediated Adeno-Associated Virus Gene Therapy Restores Noise-Induced Hearing Loss",
+      "headline": "A microneedle with iron oxide nanoparticles released a gene therapy virus into the inner ear on near-infrared light, and restored hearing signals in noise-damaged guinea pigs.",
+      "authors": "Cheng, Zhang, Ren et al.",
+      "venue": "ACS Nano",
+      "published": "2026-12-03",
+      "evidence": {
+        "type": "animal",
+        "model": "Guinea pigs with noise-induced hearing loss",
+        "limitation": "Guinea pig study; the abstract gives no numbers or sample sizes and has no human data."
+      },
+      "question": "Can light-triggered release from a microneedle deliver a gene therapy vector to the inner ear on demand?",
+      "approach": "AAV vectors that raise BDNF were combined with Fe3O4 nanoparticles in microneedles, placed on the round window membrane of the ear. Near-infrared light triggered release.",
+      "model": "Guinea pigs with noise-induced hearing loss.",
+      "result": "The platform raised BDNF in the cochlea, promoted synapse regeneration, restored the wave I amplitude of the auditory brainstem response and improved hearing, per the authors.",
+      "limitations": "The abstract has no effect sizes, the model is acute noise damage, and heating and viral vector safety in people are untested.",
+      "meaning": "It shows light-controlled delivery of a vector through a minimally invasive route, a design that other hard-to-reach tissues could borrow.",
+      "terms": [
+        {
+          "term": "AAV",
+          "def": "A small, non-disease-causing virus used to carry a gene into cells."
+        },
+        {
+          "term": "BDNF",
+          "def": "A protein that helps neurons survive and form connections."
+        },
+        {
+          "term": "round window membrane",
+          "def": "A thin membrane between the middle ear and the fluid of the inner ear."
+        },
+        {
+          "term": "auditory brainstem response",
+          "def": "A test that records nerve signals along the hearing pathway after a sound."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Needle on round window"
+          },
+          {
+            "label": "Near-infrared light"
+          },
+          {
+            "label": "AAV-BDNF released"
+          },
+          {
+            "label": "Synapses regenerate",
+            "key": true
+          }
+        ],
+        "links": [
+          "delivers",
+          "triggers",
+          "restores"
+        ],
+        "caption": "Light triggers a microneedle to release a BDNF gene vector into the inner ear."
+      },
+      "sources": [
+        {
+          "label": "ACS Nano: photothermal microneedle AAV gene therapy for hearing loss",
+          "url": "https://doi.org/10.1021/acsnano.6c16737",
+          "doi": "10.1021/acsnano.6c16737",
+          "access": "paywall"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43128094/"
+        }
+      ],
+      "forYou": "Relevant to near-infrared triggered release from nanoparticle-loaded carriers."
+    }
+  ],
+  "method": {
+    "id": "whole-mount-esophagus-clearing-3d-imaging",
+    "title": "Clear and image whole mouse esophagus with wildDISCO-based staining",
+    "gist": "A STAR Protocols method that stains nerves, glia and blood vessels in a whole mouse esophagus, including tumour-bearing tissue, then clears it for 3D light-sheet imaging.",
+    "field": "cancer",
+    "useWhen": "When you need the 3D layout of nerves and vessels around a thick tumour, or want to see where cells or particles sit in whole tissue instead of in thin sections.",
+    "steps": [
+      {
+        "title": "Fix the tissue",
+        "text": "Anaesthetise the mouse, perfuse through the left ventricle with 25 mL cold PBS plus heparin, then 25 mL cold 4 percent formaldehyde, both at 10 mL per minute. Keep the rate and temperature steady."
+      },
+      {
+        "title": "Spread and post-fix",
+        "text": "Cut out the esophagus, open it lengthwise, flatten it lumen up on paper, and post-fix in 5 mL cold 4 percent formaldehyde for 12 to 16 hours at 4 degrees with rotation. Wash 3 times for 30 minutes in PBS."
+      },
+      {
+        "title": "Bleach if needed",
+        "text": "For weak targets or large tumours, dehydrate in a methanol series, delipidate in 2:1 DCM and methanol, bleach in cold 5 percent hydrogen peroxide in methanol overnight, then rehydrate."
+      },
+      {
+        "title": "Block",
+        "text": "Immerse the tissue in 1.8 mL blocking buffer and rotate at 25 degrees for 2 days."
+      },
+      {
+        "title": "Primary antibodies",
+        "text": "Use anti-PGP9.5 (1:500), anti-S100B (1:100) and anti-CD31 (1:50) in antibody buffer with a preservative, 10 days at 25 degrees. Wash 10 times in PTx.2 across 2 days."
+      },
+      {
+        "title": "Secondary antibodies",
+        "text": "Use Alexa Fluor 647 donkey anti-rabbit (1:1000) and Alexa Fluor 555 anti-rat (1:2000) with 100 ng per mL DAPI, 7 days in the dark. Wash 10 times across 2 days."
+      },
+      {
+        "title": "Dehydrate and delipidate",
+        "text": "Run the methanol series again (20 to 100 percent), then 3 hours in 2:1 DCM and methanol and two 20 minute washes in 100 percent DCM, all in glass vessels."
+      },
+      {
+        "title": "Clear",
+        "text": "Submerge the tissue in dibenzyl ether (refractive index about 1.56) and leave it still. Esophagus usually turns transparent in 2 to 3 hours and is ready for light-sheet imaging."
+      }
+    ],
+    "pitfalls": [
+      "Changing the perfusion rate or temperature can damage nerve fibres.",
+      "DCM dissolves polystyrene, so use polypropylene tubes and glass vessels only.",
+      "The whole staining run takes over 3 weeks, so plan antibody supplies and preservatives ahead."
+    ],
+    "safety": "Follow your institution's safety rules: do fixation and all DCM, methanol, hydrogen peroxide and sodium azide handling in a fume hood with protective equipment, dispose of waste as hazardous, and get animal ethics approval first.",
+    "source": {
+      "label": "STAR Protocols: whole-mount clearing of mouse esophagus (open access)",
+      "url": "https://doi.org/10.1016/j.xpro.2026.104969",
+      "doi": "10.1016/j.xpro.2026.104969",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "wildDISCO",
+        "def": "A tissue-clearing method that makes whole organs transparent so they can be imaged in 3D."
+      },
+      {
+        "term": "light-sheet imaging",
+        "def": "A microscopy method that lights a thin slice of a sample at a time, to image large cleared tissue quickly."
+      },
+      {
+        "term": "glia",
+        "def": "Support cells in nervous tissue that are not neurons."
+      }
+    ],
+    "forYou": "Relevant to 3D mapping of vessels and nerves around dense tumour tissue."
+  },
+  "learn": {
+    "question": "Why can a single-arm trial lean on a historical control?",
+    "answer": "When a disease is rare and grim, researchers may give everyone the new treatment and compare results with the survival seen in earlier patients. It is quick, but the comparison is weaker than a randomised one.",
+    "analogy": "Like timing a runner today and comparing the time with last year's race, without knowing if the track was the same.",
+    "body": [
+      "In a single-arm trial, every patient gets the new treatment. Researchers set a target from past data before they start. In the spinal fluid antibody trial today, the target was a rise in 12-month survival from 15 to 29 percent.",
+      "The result was 79 percent, far above the target. But past patients may have been different, scans and supportive care improve, and doctors may pick healthier patients for a trial.",
+      "That is why a big gap supports a next step, such as a randomised trial, but does not prove the drug works better than other care."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Set target from past data"
+        },
+        {
+          "label": "Treat every patient"
+        },
+        {
+          "label": "Measure survival"
+        },
+        {
+          "label": "Compare with target",
+          "key": true
+        }
+      ],
+      "links": [
+        "then",
+        "then",
+        "against"
+      ],
+      "caption": "A single-arm trial compares its results with a target taken from earlier patients."
+    },
+    "terms": [
+      {
+        "term": "single-arm trial",
+        "def": "A trial in which everyone gets the new treatment and there is no group for comparison."
+      },
+      {
+        "term": "historical control",
+        "def": "Results from earlier patients, used as the yardstick instead of a group enrolled at the same time."
+      },
+      {
+        "term": "randomised trial",
+        "def": "A trial in which chance decides who gets which treatment, so the groups are alike."
+      }
+    ],
+    "seenIn": [
+      "intrathecal-trastuzumab-pertuzumab-inspire-lm"
+    ],
+    "sources": [
+      {
+        "label": "The Lancet Oncology: INSPIRE-LM single-arm phase 2 trial",
+        "url": "https://doi.org/10.1016/S1470-2045(26)00559-0",
+        "doi": "10.1016/S1470-2045(26)00559-0"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "exablate-bbbd-liquid-biopsy-results",
+        "area": "cancer",
+        "title": "Focused ultrasound to open the blood-brain barrier for liquid biopsy in glioblastoma",
+        "nct": "NCT05383872",
+        "phase": "n/a",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results were posted on 3 December 2026. The device trial used focused ultrasound with microbubbles to open the blood-brain barrier briefly, so that tumour DNA could be sampled from blood. 71 people were enrolled.",
+        "who": "People with suspected glioblastoma (71 enrolled)",
+        "sponsor": "InSightec",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05383872",
+            "url": "https://clinicaltrials.gov/study/NCT05383872"
+          }
+        ]
+      },
+      {
+        "id": "visugromab-bladder-neoadjuvant-results",
+        "area": "cancer",
+        "title": "Visugromab with neoadjuvant immunotherapy in muscle invasive bladder cancer",
+        "nct": "NCT06059547",
+        "phase": "2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results were posted on 3 December 2026. The trial added visugromab, an antibody against GDF-15, or placebo to immunotherapy before surgery. Main goals were pathological complete response and RECIST response. 31 people were enrolled.",
+        "who": "Adults with muscle invasive bladder cancer who could not or would not take cisplatin (31 enrolled)",
+        "sponsor": "CatalYm GmbH",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT06059547",
+            "url": "https://clinicaltrials.gov/study/NCT06059547"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "nci-pdmr-models-resource",
+      "area": "cancer",
+      "kind": "dataset",
+      "title": "NCI describes its repository of patient-derived cancer models with genomic data",
+      "where": "Nature Cancer",
+      "signal": "Nature Cancer paper of 4 December 2026, the top-scored research item in today's sweep after a conference abstract set",
+      "gist": "The repository offers patient-derived xenografts, organoids and cells from many solid tumours, including rare and paediatric ones, with genomic and clinical annotation. Genomic changes stayed stable over passages.",
+      "sources": [
+        {
+          "label": "Nature Cancer: NCI Patient-Derived Models Repository",
+          "url": "https://doi.org/10.1038/s43018-026-01248-6",
+          "doi": "10.1038/s43018-026-01248-6",
+          "access": "paywall"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139886/"
+        }
+      ]
+    },
+    {
+      "id": "rapamycin-apoe4-blood-flow-explainer",
+      "area": "mind",
+      "kind": "debate",
+      "title": "Explainer weighs small rapamycin studies in people at risk of Alzheimer's disease",
+      "where": "The Conversation",
+      "signal": "A Conversation explainer of a 23-person study, in the 6 December sweep",
+      "gist": "It says a 4-week low-dose rapamycin study in 23 adults found over 15 percent higher brain blood flow in APOE4 carriers, with no placebo group, and that a 10-person trial was mixed. Only the explainer was read.",
+      "sources": [
+        {
+          "label": "The Conversation: rapamycin trialled in Alzheimer's and ageing",
+          "url": "https://theconversation.com/rapamycin-drug-being-trialled-to-combat-alzheimers-and-ageing-heres-what-the-evidence-says-296970"
+        }
+      ]
+    },
+    {
+      "id": "brain-gene-therapy-death-debate",
+      "area": "rare",
+      "kind": "debate",
+      "title": "Details of a child's death after brain-targeted gene therapy raise questions about the approach",
+      "where": "Endpoints News",
+      "signal": "Endpoints News report in the 6 December sweep, score 5.85 among mind items",
+      "gist": "Endpoints reports that details of a young child's death last year, after a gene therapy from Capsida Biotherapeutics given by blood infusion, are raising questions about this delivery route. Only the feed summary was read.",
+      "sources": [
+        {
+          "label": "Endpoints News: gene therapy death raises questions",
+          "url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/"
+        }
+      ]
+    },
+    {
+      "id": "rw-weekend-reads-5-december",
+      "area": "other",
+      "kind": "debate",
+      "title": "Weekend roundup flags 20,000 journals with dubious impact factors",
+      "where": "Retraction Watch",
+      "signal": "Retraction Watch weekend reads of 5 December 2026",
+      "gist": "The roundup links a report that 20,000 journals boast dubious impact factors, and notes that Retraction Watch's parent nonprofit won an Einstein Award. Only the headline was read.",
+      "sources": [
+        {
+          "label": "Retraction Watch: weekend reads",
+          "url": "https://retractionwatch.com/2026/12/05/weekend-reads-retraction-watchs-parent-nonprofit-wins-einstein-award-20000-journals-boast-dubious-impact-factors-the-edge-of-ai-chaos/"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "bitter-medicines-taste-receptors",
+    "area": "curiosity",
+    "title": "Around two thirds of medicines contain structures that trigger bitter taste receptors",
+    "gist": "A news explainer says many medicines taste bad because the active ingredient itself is bitter, and masking the taste cannot go as far as removing it.",
+    "body": [
+      "The Conversation explains that many active ingredients are naturally bitter. It says around two thirds of medicines contain chemical structures that activate bitter taste receptors on the tongue, including the antibiotic clarithromycin, paracetamol without coating, and some beta blockers.",
+      "Makers use flavours and sweeteners to disguise the taste, and some sweeteners add their own bitter or metallic notes. Removing the taste fully could make the medicine less effective. This is an explainer, and the underlying studies were not read."
+    ],
+    "evidence": {
+      "type": "news",
+      "limitation": "Read through an explainer, not the underlying studies; no numbers were checked beyond the two thirds figure it states."
+    },
+    "terms": [
+      {
+        "term": "bitter taste receptors",
+        "def": "Proteins on the tongue that detect bitter chemicals and warn of possible poisons."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Conversation: why medicines often taste so bad",
+        "url": "https://theconversation.com/the-bitter-truth-why-medicines-often-taste-so-bad-296611"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first. Abstracts came from PubMed and Europe PMC; Endpoints and PsyPost blocked bots. No funding call with a deadline and no verified jobs. No helpers used."
+}
