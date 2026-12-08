@@ -1,0 +1,749 @@
+{
+  "date": "2026-12-08",
+  "number": 22,
+  "title": "Stress and tumour immunity, shared cortical thinning, a softer liposome",
+  "dek": "A mouse study traces how stress can switch off the immune attack on tumours. A brain scan analysis of 14,704 people finds shared thinning across five disorders, and softer liposomes reach deeper into ovarian tumours.",
+  "palette": "brick-azure",
+  "tldr": [
+    {
+      "text": "In mice, stress made brain cells release a protein, STRIP1, that helped tumours hide from the immune system. Blocking it added to checkpoint drugs.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 7,366 patients and 7,338 controls, five psychiatric conditions shared cortical thinning in front brain areas.",
+      "area": "mind"
+    },
+    {
+      "text": "Softer drug-carrying liposomes reached deeper into ovarian tumour models, and the best one cut tumour growth by 94.1 percent.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 1,474 women, vaccination early in the menstrual cycle went with 35 percent higher odds of reporting a side effect.",
+      "area": "women"
+    }
+  ],
+  "top": [
+    {
+      "id": "strip1-stress-tumour-immune-evasion",
+      "area": "cancer",
+      "title": "In mice, stress made neurons release STRIP1, which helped tumours hide from the immune system",
+      "gist": "In mice, stress made brain cells release the protein STRIP1. It reached tumours and raised PD-L1, an immune brake. Blocking STRIP1 slowed tumours and added to checkpoint drugs.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse tumour models, plus patient serum",
+        "limitation": "Read from the abstract only. Mostly mouse work; the patient data are serum samples and cannot show STRIP1 causes poor outcomes."
+      },
+      "why": "It links a stress circuit in the brain to a checkpoint that tumours use against T cells. That points to a new blood marker and a drug target to test.",
+      "details": [
+        "The team followed a chain in mice. Stress activates noradrenaline-releasing neurons in the locus coeruleus, a small brain stem centre. Those neurons signal to cortical neurons, which release STRIP1 through an unusual route that does not use the standard secretion path.",
+        "Lymphatic vessels in the meninges, the membranes around the brain, carry STRIP1 into the blood and into tumours. There it binds a protein pair on tumour cells and turns on SRC-STAT3 signalling, which raises PD-L1.",
+        "Disrupting the axis blocked stress-driven tumour growth, and combining it with PD-1 blockade eradicated resistant tumours in mice. In patients, serum STRIP1 predicted poor survival and tracked recurrence. STRIP1 was over 10 times higher in spinal fluid than in serum."
+      ],
+      "didNotShow": "It did not show that blocking STRIP1 helps people. The human data are blood levels linked to survival, not a treatment test.",
+      "terms": [
+        {
+          "term": "STRIP1",
+          "def": "A scaffold protein inside cells that, in this study, was also released by stressed neurons."
+        },
+        {
+          "term": "PD-L1",
+          "def": "A protein on tumour cells that switches off T cells by binding their PD-1 receptor."
+        },
+        {
+          "term": "meningeal lymphatic vessels",
+          "def": "Drainage vessels in the membranes around the brain that carry fluid and immune cells out of it."
+        },
+        {
+          "term": "locus coeruleus",
+          "def": "A small brain stem region that releases noradrenaline, a stress-related chemical messenger."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Stress"
+          },
+          {
+            "label": "Neurons release STRIP1"
+          },
+          {
+            "label": "Lymphatics carry it"
+          },
+          {
+            "label": "Tumour raises PD-L1",
+            "key": true
+          }
+        ],
+        "links": [
+          "activates",
+          "travels via",
+          "switches on"
+        ],
+        "caption": "The route from stress to immune evasion that the mouse study describes."
+      },
+      "sources": [
+        {
+          "label": "Cell: neuronal STRIP1 links stress to tumor immune evasion",
+          "url": "https://doi.org/10.1016/j.cell.2026.11.018",
+          "doi": "10.1016/j.cell.2026.11.018"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148564/"
+        }
+      ],
+      "forYou": "Relevant to brain to tumour signalling and combining checkpoint blockade with new targets."
+    },
+    {
+      "id": "cortical-thickness-ten-disorders-mega-analysis",
+      "area": "mind",
+      "title": "Five psychiatric conditions share thinner cortex in front brain areas, a scan analysis of 14,704 people finds",
+      "gist": "In 7,366 patients and 7,338 healthy controls across ten conditions, bipolar disorder, depression, schizoaffective disorder, schizophrenia and substance use disorder showed similar cortical thinning.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "7,366 patients, 7,338 controls",
+        "limitation": "Scans taken at one time cannot show whether thinning causes illness. Receptor links use average maps, not each patient."
+      },
+      "why": "Diagnoses overlap in practice. A shared pattern of thinning gives researchers a common biological target to test across conditions.",
+      "details": [
+        "Every one of the ten conditions showed cortical thickness changes, with effect sizes from -0.62 to 0.40. The patterns of five conditions matched each other (mean correlation 0.36) and mostly meant thinning.",
+        "The overlap was strongest in the frontal pole, superior frontal cortex and pars opercularis, and in the salience and default-mode networks. The pattern lined up with average maps of mu-opioid and GABA-A alpha-5 receptors and with scan maps for social and cognitive control tasks."
+      ],
+      "didNotShow": "It did not show a cause. ADHD, anxiety, autism, insomnia and OCD did not join the shared group.",
+      "terms": [
+        {
+          "term": "cortical thickness",
+          "def": "The depth of the brain surface layer that handles thinking, measured on an MRI scan."
+        },
+        {
+          "term": "mega-analysis",
+          "def": "An analysis that pools the raw data of many studies, instead of combining their published results."
+        },
+        {
+          "term": "default-mode network",
+          "def": "A set of brain regions that is active when a person is not focused on a task."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Biological Psychiatry: cross-disorder cortical thickness",
+          "url": "https://doi.org/10.1016/j.biopsych.2026.11.014",
+          "doi": "10.1016/j.biopsych.2026.11.014"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148808/"
+        }
+      ],
+      "forYou": "Relevant to transdiagnostic imaging biomarkers and brain mapping."
+    },
+    {
+      "id": "breast-cancer-metastasis-mutability",
+      "area": "cancer",
+      "title": "Most breast cancer metastases gain new driver mutations after spreading, a genomic analysis suggests",
+      "gist": "Across 662 matched primary and metastatic tumour pairs and about 6,000 unpaired tumours, new mutations arising after spread explained over half of the variation in time to metastasis.",
+      "evidence": {
+        "type": "computational",
+        "n": "662 pairs, about 6,000 tumours",
+        "limitation": "It reanalyses existing genomic data. Association with timing does not prove these mutations cause the outgrowth."
+      },
+      "why": "It offers a reason why metastases appear years after surgery: spread cells may need time to collect the missing mutations.",
+      "details": [
+        "Metastasis-specific mutations often arose after cells left the primary tumour. APOBEC enzyme activity contributed more than expected. Mutations clustered in recurrent pathways that differed from those altered in primary tumours and varied with the organ.",
+        "In 95 percent of patients, metastasis-specific mutations fell within 10 pathways. The timing of mutations before versus after spread explained more than half of the variation in latency."
+      ],
+      "didNotShow": "It did not test the model in experiments or show that stopping these mutations delays metastasis.",
+      "terms": [
+        {
+          "term": "APOBEC",
+          "def": "A family of enzymes that edit DNA letters and can leave a recognisable pattern of mutations in cancers."
+        },
+        {
+          "term": "latency",
+          "def": "The time between treating a primary tumour and the return of cancer in a distant organ."
+        },
+        {
+          "term": "disseminated tumour cells",
+          "def": "Cancer cells that have left the primary tumour and travelled to other tissues."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Discovery: mutability dependence of breast cancer metastasis",
+          "url": "https://doi.org/10.1158/2159-8290.cd-25-2090",
+          "doi": "10.1158/2159-8290.cd-25-2090"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42867316/"
+        }
+      ],
+      "forYou": "Relevant to timing of metastatic outgrowth and mutation tracking."
+    },
+    {
+      "id": "sperm-separation-live-birth-euploid-transfer",
+      "area": "women",
+      "title": "Sperm separation devices went with 53 percent higher odds of live birth after euploid embryo transfer",
+      "gist": "In 1,944 single embryo transfers from IVF, sperm prepared with a separation device had higher adjusted odds of live birth than density gradient preparation (aOR 1.53), though this was not a trial.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "3,333 cycles, 2,509 couples",
+        "limitation": "Retrospective and matched on a few factors. Unmeasured differences between clinics or couples could explain the gap."
+      },
+      "why": "Sperm preparation is a routine step in IVF with few head to head comparisons. This gives a signal to test in a randomised trial.",
+      "details": [
+        "The study matched 834 cycles using separation devices to 2,499 using density gradient centrifugation. Embryo development did not differ after adjustment: euploidy odds were 0.90 with the device (95% CI 0.81 to 1.008).",
+        "Among 1,944 transfers of one embryo with a normal chromosome count, implantation was similar (77.2 versus 76.5 percent). Odds of clinical pregnancy were 1.66 times higher (95% CI 1.06 to 2.58) and live birth 1.53 times higher (1.12 to 2.09) with devices."
+      ],
+      "didNotShow": "It did not show the device causes more births. The authors call for randomised trials.",
+      "terms": [
+        {
+          "term": "IVF",
+          "def": "A fertility treatment in which eggs are fertilised in the lab and the embryo is placed in the womb."
+        },
+        {
+          "term": "euploid",
+          "def": "Having the normal number of chromosomes, which is checked by testing a few cells of the embryo."
+        },
+        {
+          "term": "density gradient centrifugation",
+          "def": "A lab method that spins sperm through layered liquids so the healthiest swimmers collect at the bottom."
+        },
+        {
+          "term": "aOR",
+          "def": "Adjusted odds ratio: how much more likely an outcome is in one group after accounting for other factors."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Fertility and Sterility: sperm separation and live birth after euploid transfer",
+          "url": "https://doi.org/10.1016/j.fertnstert.2026.11.037",
+          "doi": "10.1016/j.fertnstert.2026.11.037"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148887/"
+        }
+      ],
+      "forYou": "Relevant to study design for comparing lab protocols in reproductive medicine."
+    },
+    {
+      "id": "mrna-vaccine-gpc2-neuroblastoma-mice",
+      "area": "cancer",
+      "title": "An mRNA vaccine against GPC2 cut tumour volume by 70 percent in a mouse neuroblastoma model",
+      "gist": "In mice with MYCN-amplified neuroblastoma, an mRNA vaccine carried by a peptide delayed tumours by 10 to 11 days and shrank them by 70 percent versus unvaccinated controls.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse, MYCN-amplified neuroblastoma",
+        "limitation": "Preclinical, one subcutaneous mouse model. A press release and the paper abstract were read, not the full paper."
+      },
+      "why": "A neuroblastoma mRNA vaccine had not been published before. GPC2 appears in other cancers, so the same design could be tried elsewhere.",
+      "details": [
+        "The vaccine packs mRNA for GPC2 into nanoparticles that form from a short peptide called RALA. Immunised mice made GPC2-specific T cell responses, with more IFN-gamma, IL-2 and TNF-alpha.",
+        "Tumours grew 10 to 11 days later and reached 70 percent lower volume against unvaccinated mice. Funding came from Irish research bodies and a neuroblastoma charity, as the press release states."
+      ],
+      "didNotShow": "It did not show benefit in people or in recurrent disease, and it was not compared with current treatment.",
+      "terms": [
+        {
+          "term": "GPC2",
+          "def": "A protein on the surface of neuroblastoma cells that the immune system can be taught to target."
+        },
+        {
+          "term": "mRNA vaccine",
+          "def": "A vaccine that delivers genetic instructions so the body makes a protein and learns to recognise it."
+        },
+        {
+          "term": "neuroblastoma",
+          "def": "An aggressive childhood cancer of immature nerve cells, usually in the adrenal glands or along the spine."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Molecular Therapy Oncology: GPC2 mRNA vaccine in neuroblastoma",
+          "url": "https://doi.org/10.1016/j.omton.2026.201244",
+          "doi": "10.1016/j.omton.2026.201244"
+        },
+        {
+          "label": "ScienceDaily: RCSI press release",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm"
+        }
+      ],
+      "forYou": "Relevant to peptide nanoparticle delivery of nucleic acids."
+    },
+    {
+      "id": "menstrual-cycle-phase-covid-vaccine-side-effects",
+      "area": "women",
+      "title": "Women vaccinated early in the menstrual cycle reported side effects more often, an app survey finds",
+      "gist": "In 1,474 women using a period app, vaccination in the follicular phase went with 35 percent higher odds of any side effect (OR 1.35) than in the luteal phase.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "1,474 women",
+        "limitation": "Self-reported side effects from one app survey after a first COVID vaccine dose. It shows a link, not cause."
+      },
+      "why": "Women report more side effects than men, and hormones may partly explain why. It is a small effect, and the authors advise against delaying a vaccine.",
+      "details": [
+        "Cycle days came from months of tracking before the vaccine. Side effects were reported by 76 percent of women vaccinated in the follicular phase and 70 percent in the luteal phase.",
+        "Severity and number of side effects did not differ. Median time to infection was 35 days longer after follicular vaccination (200 versus 165 days, p = 0.05), but few infections were counted."
+      ],
+      "didNotShow": "It did not show a difference in how well the vaccine protected, because infection numbers were small.",
+      "terms": [
+        {
+          "term": "follicular phase",
+          "def": "The first half of the menstrual cycle, when oestrogen rises and progesterone stays low."
+        },
+        {
+          "term": "luteal phase",
+          "def": "The second half of the cycle, after ovulation, when progesterone rises."
+        }
+      ],
+      "sources": [
+        {
+          "label": "npj Women's Health: cycle phase and COVID-19 vaccine outcomes",
+          "url": "https://doi.org/10.1038/s44294-026-00150-x",
+          "doi": "10.1038/s44294-026-00150-x",
+          "access": "open"
+        },
+        {
+          "label": "The Conversation: authors explain the study",
+          "url": "https://theconversation.com/menstrual-cycle-and-vaccines-why-you-might-notice-side-effects-more-at-certain-times-of-the-month-and-why-you-shouldnt-delay-your-jab-297200"
+        }
+      ],
+      "forYou": "Relevant to sex differences in immune responses and vaccine trial design."
+    },
+    {
+      "id": "hf-mof-energy-transfer-radiodynamic-therapy",
+      "area": "cancer",
+      "title": "A hafnium framework nanoparticle made 2.7 times more singlet oxygen under X-rays than a benchmark",
+      "gist": "A new metal-organic framework passed X-ray energy between two ligands and made 2.7 times more singlet oxygen than a benchmark. It also released a cholesterol-lowering drug to sensitise tumour cells.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "Hf nanoparticle, lab and tumour cell tests",
+        "limitation": "Abstract only. The 2.7-fold gain is in a chemical test, and animal results were not read."
+      },
+      "why": "Radiotherapy wastes much of its energy. Moving it efficiently into reactive oxygen is a design rule other radiosensitiser work could borrow.",
+      "details": [
+        "The framework, Hf-DBB(Ir)/DBP, arranges iridium donor ligands and porphyrin acceptor ligands in one regular lattice, so energy moves from donor to acceptor.",
+        "Its pores also held terbinafine, which blocks squalene epoxidase. The abstract says this depleted cholesterol, caused endoplasmic reticulum stress and apoptosis, and lowered PD-L1 and CD47 on tumour cells."
+      ],
+      "didNotShow": "The abstract did not report survival or safety in animals, and it did not show benefit in people.",
+      "terms": [
+        {
+          "term": "singlet oxygen",
+          "def": "A highly reactive form of oxygen that damages cell parts and is the active agent in many light and X-ray therapies."
+        },
+        {
+          "term": "metal-organic framework",
+          "def": "A porous crystal built from metal ions joined by organic linkers, which can hold drugs in its pores."
+        },
+        {
+          "term": "radiodynamic therapy",
+          "def": "A treatment in which X-rays activate a sensitiser to make reactive oxygen inside a tumour."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Advanced Science: intraframework energy transfer for RT-RDT",
+          "url": "https://doi.org/10.1002/advs.78999",
+          "doi": "10.1002/advs.78999"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43144837/"
+        }
+      ],
+      "forYou": "Relevant to sensitiser design, reactive oxygen yield and nanoparticle radiosensitisers."
+    }
+  ],
+  "bench": [
+    {
+      "id": "flexible-liposomes-ovarian-peritoneal-metastasis",
+      "area": "cancer",
+      "title": "Flexible liposomes promote tumor penetration through mechanical adaptation and extracellular matrix remodeling in ovarian cancer peritoneal metastasis",
+      "headline": "Softer drug-carrying liposomes went deeper into dense tumour models, and the best also loosened the collagen mesh.",
+      "authors": "Pan, Yuan, Zhang et al.",
+      "venue": "Journal of Controlled Release",
+      "published": "2026-12-07",
+      "evidence": {
+        "type": "animal",
+        "model": "Spheroids and in vivo OCPM model",
+        "limitation": "Only the abstract was read. The animal model, group sizes and statistics are not stated there."
+      },
+      "question": "Does the stiffness of a nanocarrier decide how deep it goes into dense tumour tissue after injection into the abdomen?",
+      "approach": "The team built doxorubicin liposomes with three membrane-softening additives: d-limonene, Tween 80 or sodium deoxycholate (SDC). They measured stiffness as Young's modulus and tested penetration.",
+      "model": "Dense 3D co-culture spheroids and an in vivo model of ovarian cancer peritoneal metastasis, treated by intraperitoneal injection.",
+      "result": "Stiffness ranged from about 350 MPa to 30 MPa. The softest liposomes penetrated deepest. SDC liposomes did best among matched ones, cut collagen and alpha-SMA, and gave 94.1 percent tumour inhibition without notable toxicity.",
+      "limitations": "Abstract only: no group sizes or controls were available to check. Stiffness was tuned with additives that may act in other ways, and SDC also remodels the matrix.",
+      "meaning": "It supports tuning carrier softness for dense tumours and pairing it with matrix-loosening agents. Human relevance is untested.",
+      "terms": [
+        {
+          "term": "Young's modulus",
+          "def": "A number for stiffness: the higher it is, the harder it is to bend or squash the material."
+        },
+        {
+          "term": "liposome",
+          "def": "A tiny hollow sphere made of a fatty membrane that can carry a drug inside."
+        },
+        {
+          "term": "extracellular matrix",
+          "def": "The mesh of collagen and other proteins that fills the space between cells in tissue."
+        },
+        {
+          "term": "peritoneal metastasis",
+          "def": "Cancer that has spread to the lining of the abdomen."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "350 MPa",
+            "note": "Stiffest liposome"
+          },
+          {
+            "label": "30 MPa",
+            "note": "Softest liposome",
+            "key": true
+          },
+          {
+            "label": "94.1%",
+            "note": "Tumour inhibition, SDC"
+          }
+        ],
+        "caption": "Stiffness range of the liposomes and the best tumour inhibition reported."
+      },
+      "sources": [
+        {
+          "label": "Journal of Controlled Release: flexible liposomes in ovarian cancer",
+          "url": "https://doi.org/10.1016/j.jconrel.2026.115613",
+          "doi": "10.1016/j.jconrel.2026.115613"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148860/"
+        }
+      ],
+      "forYou": "Relevant to nanoparticle penetration of dense stroma and carrier mechanics."
+    },
+    {
+      "id": "mhealth-mind-diet-mild-cognitive-impairment-rct",
+      "area": "mind",
+      "title": "Effects of the Mobile-Based MIND Diet Intervention on Cognitive Function and Related Outcomes in Older Adults With Mild Cognitive Impairment: Randomized Controlled Trial",
+      "headline": "In 80 older adults with mild memory problems, a 12-week phone-guided diet raised memory test scores more than standard health education.",
+      "authors": "Wang, Zhang, Chen et al.",
+      "venue": "JMIR mHealth and uHealth",
+      "published": "2026-12-07",
+      "evidence": {
+        "type": "human-rct",
+        "n": "80 adults, 75 completed",
+        "limitation": "Small, single-blind, one hospital, 12 weeks. The abstract gives test statistics but not effect sizes in points."
+      },
+      "question": "Can a phone-guided MIND diet improve thinking in people with mild cognitive impairment?",
+      "approach": "Adults were randomised 1:1 to a phone-guided MIND diet built on a behaviour model or to standard health education. Both groups had 12 weeks of guidance from health staff.",
+      "model": "80 older adults with mild cognitive impairment at a hospital in Fuzhou, China, from May to October 2024.",
+      "result": "Of 80 people, 75 completed. The diet group scored higher on the MoCA (t = -3.68, P < .001), AVLT recall and recognition, and STT-B. No group difference appeared for CMMS, depression and anxiety scales or daily living.",
+      "limitations": "Participants could tell diets apart. It was one site, with a short follow-up and many outcomes tested, so some significant results may be chance. Dementia rates were not measured.",
+      "meaning": "It shows a phone-delivered diet programme is feasible and may help memory scores. A larger, longer trial must test if it matters.",
+      "terms": [
+        {
+          "term": "mild cognitive impairment",
+          "def": "A stage of memory or thinking problems that is more than normal ageing but does not stop daily life."
+        },
+        {
+          "term": "MoCA",
+          "def": "Montreal Cognitive Assessment: a 30-point test of memory, attention and language used to screen for impairment."
+        },
+        {
+          "term": "MIND diet",
+          "def": "An eating pattern that blends Mediterranean and DASH diets, with more vegetables, berries and nuts, designed to protect the brain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "JMIR mHealth and uHealth: mobile MIND diet trial",
+          "url": "https://doi.org/10.2196/98779",
+          "doi": "10.2196/98779"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148973/"
+        }
+      ],
+      "forYou": "Relevant to digital delivery of lifestyle interventions in cognitive ageing."
+    }
+  ],
+  "method": {
+    "id": "orthotopic-oral-squamous-cell-carcinoma-mouse-model",
+    "title": "Build an orthotopic oral cancer model in immunocompetent mice",
+    "gist": "A STAR Protocols method to implant four mouse oral cancer cell lines into the tongue of C57BL/6 mice, so tumours grow in their natural site with an intact immune system.",
+    "field": "cancer",
+    "useWhen": "When you need oral tumours that grow in the tongue with a working immune system to study immune interactions or test treatments.",
+    "steps": [
+      {
+        "title": "Prepare tumour cells",
+        "text": "Prepare MOC1, MOC2, 4MOSC1 or 4MOSC2 cells for injection, as the protocol describes in its tumour cell preparation steps."
+      },
+      {
+        "title": "Set the inoculum",
+        "text": "Use the optimised inoculum composition the protocol gives for each cell line, so growth is reproducible."
+      },
+      {
+        "title": "Anaesthetise and position",
+        "text": "Give inhalational anaesthesia and stabilise the head so the mouth stays open and the tongue is reachable without obstruction."
+      },
+      {
+        "title": "Implant into the tongue",
+        "text": "Carry out the orthotopic injection of tumour cells into the tongue as laid out in the protocol."
+      },
+      {
+        "title": "Monitor after the procedure",
+        "text": "Follow the post-procedure monitoring steps to track the animals and tumour growth."
+      }
+    ],
+    "pitfalls": [
+      "The abstract does not give doses, volumes or timings, so read the full protocol before starting.",
+      "Cell lines differ in growth and immune response, so match the line to your question."
+    ],
+    "safety": "Animal work needs ethics approval and trained staff. Follow your institution's rules for anaesthesia, sharps and biological materials.",
+    "source": {
+      "label": "STAR Protocols: syngeneic orthotopic oral squamous cell carcinoma models",
+      "url": "https://doi.org/10.1016/j.xpro.2026.104965",
+      "doi": "10.1016/j.xpro.2026.104965"
+    },
+    "terms": [
+      {
+        "term": "orthotopic",
+        "def": "Placed in the organ where the tumour naturally arises, instead of under the skin."
+      },
+      {
+        "term": "syngeneic",
+        "def": "Made from cells of the same inbred mouse strain, so the immune system does not reject them."
+      }
+    ],
+    "forYou": "Relevant to immunocompetent tumour models for testing delivery and combination therapies."
+  },
+  "learn": {
+    "question": "Why can a softer nanoparticle go deeper into a tumour?",
+    "answer": "Tumours can be packed with a stiff mesh of collagen. A soft particle can bend to fit through gaps that a rigid one cannot, so more of its drug reaches deep cells.",
+    "analogy": "Like pushing a soft sponge and a hard ball through a narrow gap: the sponge squeezes in and the ball gets stuck.",
+    "body": [
+      "Stiffness is measured as Young's modulus. A high number means the material resists bending. The liposomes in today's bench paper ranged from about 350 to 30 MPa, from rigid to highly flexible.",
+      "The dense matrix around cancer cells can trap particles near the tumour surface. In the study, highly flexible liposomes penetrated deeper in spheroids and in tumours, which suggests bending matters.",
+      "Softness was not the whole story. The best formulation also lowered collagen and alpha-SMA, so it loosened the mesh as well. Both effects together gave the strongest result, in lab and animal models only."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Dense collagen mesh"
+        },
+        {
+          "label": "Soft particle bends"
+        },
+        {
+          "label": "Squeezes through gaps"
+        },
+        {
+          "label": "Reaches deep cells",
+          "key": true
+        }
+      ],
+      "links": [
+        "meets",
+        "so it",
+        "and"
+      ],
+      "caption": "How a flexible carrier can pass a dense tumour mesh that blocks a rigid one."
+    },
+    "terms": [
+      {
+        "term": "collagen",
+        "def": "A tough, fibre-forming protein that gives tissue its structure and, in tumours, can form a dense barrier."
+      },
+      {
+        "term": "spheroid",
+        "def": "A small ball of cancer cells grown in the lab that mimics a tumour in three dimensions."
+      }
+    ],
+    "seenIn": [
+      "flexible-liposomes-ovarian-peritoneal-metastasis"
+    ],
+    "sources": [
+      {
+        "label": "Journal of Controlled Release: flexible liposomes in ovarian cancer",
+        "url": "https://doi.org/10.1016/j.jconrel.2026.115613",
+        "doi": "10.1016/j.jconrel.2026.115613"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "tpbm-bipolar-depression-eeg-guided",
+        "area": "mind",
+        "title": "EEG-guided near-infrared light on the forehead for bipolar II depression",
+        "nct": "NCT07978282",
+        "phase": "n/a",
+        "status": "Not yet recruiting",
+        "change": "new",
+        "what": "Registered on 7 December 2026. A sham-controlled, double-blind pilot of transcranial photobiomodulation, a near-infrared light treatment. The main outcome is the change in Hamilton Depression Rating Scale score.",
+        "who": "Adults aged 18 to 40 with bipolar II depression (36 planned)",
+        "sponsor": "McLean Hospital",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07978282",
+            "url": "https://clinicaltrials.gov/study/NCT07978282"
+          }
+        ]
+      },
+      {
+        "id": "single-versus-fractionated-srs-resected-brain-metastasis",
+        "area": "cancer",
+        "title": "Single dose versus fractionated radiosurgery after surgery for brain metastasis",
+        "nct": "NCT04114981",
+        "phase": "3",
+        "status": "Active, not recruiting",
+        "change": "results-posted",
+        "what": "Results posted on 4 December 2026. At 12 months, surgical bed recurrence-free survival was 81.1 percent with single dose versus 88.3 percent with fractionated radiosurgery (hazard ratio 0.49, p = 0.030).",
+        "who": "People after surgery for a brain metastasis (242 enrolled)",
+        "sponsor": "Alliance for Clinical Trials in Oncology",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT04114981",
+            "url": "https://clinicaltrials.gov/study/NCT04114981"
+          }
+        ]
+      },
+      {
+        "id": "axillary-reverse-mapping-lymphedema-results",
+        "area": "cancer",
+        "title": "Axillary reverse mapping to lower arm swelling after breast cancer surgery",
+        "nct": "NCT03927027",
+        "phase": "3",
+        "status": "Active, not recruiting",
+        "change": "results-posted",
+        "what": "Results posted on 24 November 2026. The cumulative incidence of arm lymphedema over up to 36 months was 17.7 percent with the mapping technique versus 21 percent without it; the intervals overlap.",
+        "who": "People with breast cancer having axillary lymph node dissection (534 enrolled)",
+        "sponsor": "Alliance for Clinical Trials in Oncology",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT03927027",
+            "url": "https://clinicaltrials.gov/study/NCT03927027"
+          }
+        ]
+      }
+    ],
+    "funding": [
+      {
+        "id": "pancan-career-development-award-2027",
+        "area": "cancer",
+        "title": "Pancreatic Cancer Action Network Career Development Award",
+        "funder": "Pancreatic Cancer Action Network",
+        "deadline": "2026-12-09",
+        "amount": "$250,000 over two years",
+        "eligibility": "Junior faculty doing pancreatic cancer research, with special consideration for understudied areas. The deadline is 11:59 p.m. ET.",
+        "sources": [
+          {
+            "label": "PanCAN: apply for a pancreatic cancer research grant",
+            "url": "https://pancan.org/research/grants-program/apply-for-a-pancreatic-cancer-research-grant/"
+          }
+        ]
+      }
+    ]
+  },
+  "chatter": [
+    {
+      "id": "ivonescimab-harmoni-protection-or-detection",
+      "area": "cancer",
+      "kind": "debate",
+      "title": "A letter asks if fewer brain events with ivonescimab reflect protection or less detection",
+      "where": "The Lancet Oncology",
+      "signal": "Correspondence in the December 2026 issue of The Lancet Oncology",
+      "gist": "The letter by Kentaro Inamura asks whether fewer intracranial events in the HARMONi trial mean protection or only fewer brain scans. Only the title was read.",
+      "sources": [
+        {
+          "label": "The Lancet Oncology: protection or detection?",
+          "url": "https://doi.org/10.1016/S1470-2045(26)00585-1",
+          "doi": "10.1016/S1470-2045(26)00585-1"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43112863/"
+        }
+      ]
+    },
+    {
+      "id": "youth-mental-health-demand-comment",
+      "area": "mind",
+      "kind": "debate",
+      "title": "A comment looks at rising demand for youth mental health care, between diagnoses and needs",
+      "where": "The Lancet Psychiatry",
+      "signal": "Comment in the December 2026 issue of The Lancet Psychiatry",
+      "gist": "Christian Kieling writes about rising demand for youth mental health care and the gap between diagnoses and needs. Only the title was read.",
+      "sources": [
+        {
+          "label": "The Lancet Psychiatry: rising demand for youth mental health care",
+          "url": "https://doi.org/10.1016/S2215-0366(26)00346-9",
+          "doi": "10.1016/S2215-0366(26)00346-9"
+        },
+        {
+          "label": "PubMed record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051193/"
+        }
+      ]
+    },
+    {
+      "id": "balance-exercise-brain-health-post",
+      "area": "mind",
+      "kind": "debate",
+      "title": "A post shares an article on balance exercises and brain health in ageing",
+      "where": "Mastodon #psychology",
+      "signal": "3 favourites and 2 boosts on Mastodon (#psychology), 6 December 2026",
+      "gist": "The post links a Conversation article saying exercises that challenge balance could help keep the brain healthy as people age. The article itself was not read.",
+      "sources": [
+        {
+          "label": "Mastodon post linking The Conversation article",
+          "url": "https://mastodonapp.uk/@brainsmatter/117741883919064415"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "hotaru-endonuclease-paternal-mtdna",
+    "area": "curiosity",
+    "title": "Fruit fly sperm destroy their own mitochondrial DNA with an enzyme called Hotaru",
+    "gist": "An enzyme named Hotaru cuts hairpin-like folds in mitochondrial DNA inside developing sperm. Flies without it kept sperm mtDNA and passed it on.",
+    "body": [
+      "Mitochondria carry their own small DNA and nearly all animals inherit it only from the mother. This study found one reason: during sperm development the mitochondrial DNA is destroyed, leaving mature sperm mitochondria without a genome.",
+      "Hotaru, a GIY-YIG endonuclease, recognises cross-shaped DNA folds in the mtDNA control region. It reads shape, not sequence, which makes it robust to the fast mutation of mtDNA."
+    ],
+    "evidence": {
+      "type": "peer-reviewed",
+      "model": "Fruit fly (Drosophila)",
+      "limitation": "Abstract only. The genetic experiments are in flies, and the abstract does not show the same enzyme acts in human sperm."
+    },
+    "terms": [
+      {
+        "term": "mitochondrial DNA",
+        "def": "A small loop of DNA in mitochondria, the energy-making parts of cells, passed down mostly by the mother."
+      },
+      {
+        "term": "endonuclease",
+        "def": "An enzyme that cuts DNA strands somewhere inside the molecule."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science: a structure-selective endonuclease drives uniparental mtDNA inheritance",
+        "url": "https://doi.org/10.1126/science.aei0263",
+        "doi": "10.1126/science.aei0263"
+      },
+      {
+        "label": "PubMed record",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131352/"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first. Abstracts came from PubMed. No jobs could be verified, and chatter is thin."
+}
