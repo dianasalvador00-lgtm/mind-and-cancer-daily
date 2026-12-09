@@ -1,0 +1,825 @@
+{
+  "date": "2026-12-09",
+  "number": 23,
+  "title": "Glioblastoma state switching, a psychedelic nasal spray, and gene sequencing for carriers",
+  "dek": "A Nature study finds that glioblastoma cells change identity by rules, not by chance. A JAMA trial tests a nasal psychedelic for treatment-resistant depression, and JAMA data show standard cystic fibrosis carrier tests miss many variants.",
+  "palette": "teal-amber",
+  "tldr": [
+    {
+      "text": "Glioblastoma cells switch identity by predictable rules, and the repressor MYT1L holds one state in place in lab models.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 193 adults with treatment-resistant depression, one nasal dose of mebufotenin cut depression scores about 5 points more than a very low dose.",
+      "area": "mind"
+    },
+    {
+      "text": "Among 175,858 people tested, common cystic fibrosis test panels found 55 to 66 percent of carriers that full gene sequencing found.",
+      "area": "rare"
+    },
+    {
+      "text": "Genetically higher blood glucose in pregnancy went with a heavier placenta, which went with more preeclampsia.",
+      "area": "women"
+    }
+  ],
+  "top": [
+    {
+      "id": "glioblastoma-plasticity-myt1l",
+      "area": "cancer",
+      "title": "Glioblastoma cells change identity by rules, and the repressor MYT1L holds one state in place",
+      "gist": "Using over one million cell nuclei from glioblastomas plus perturbation screens, a Nature study found that state switching follows a hierarchy. MYT1L kept cells in a calm neuron-like state.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "Patient tumour data and patient-derived models",
+        "n": "Over 1 million nuclei",
+        "limitation": "Read from the abstract and a news summary. The MYT1L effect was shown in lab models and in vivo, not in patients."
+      },
+      "why": "If cell state is predictable, drugs could target the switches that let tumours dodge treatment. Here the target is a repressor that must keep working, not an activator.",
+      "details": [
+        "Glioblastoma cells can look like neurons, stem cells or injury-response cells, and they move between these states. The authors built a deep-learning tool, scDORI, that infers which regulators drive each gene from single-nucleus data.",
+        "They combined this map with perturbation screens in patient-derived models. The map shows a hierarchy of transitions that is predictable but allows paths that normal brain development lacks.",
+        "The neuron-like state was not a resting end point. A network of repressors silenced other fates, and MYT1L was the main one. Adding MYT1L limited plasticity under standard therapy and slowed tumour growth and invasion in vivo. Losing it did the reverse. An EMBL release, relayed by ScienceDaily, says the data came from 12 patients."
+      ],
+      "didNotShow": "It did not show a drug that raises MYT1L, or any benefit in patients.",
+      "terms": [
+        {
+          "term": "glioblastoma",
+          "def": "The most common and most aggressive type of brain cancer in adults."
+        },
+        {
+          "term": "plasticity",
+          "def": "The ability of a cell to switch between different identities without changing its DNA."
+        },
+        {
+          "term": "single-nucleus",
+          "def": "Measured one cell nucleus at a time, so each cell gives its own profile."
+        },
+        {
+          "term": "MYT1L",
+          "def": "A protein made in neurons that switches off genes for other cell identities."
+        },
+        {
+          "term": "repressor",
+          "def": "A protein that switches genes off by binding near them."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature: Decoding the regulatory programs governing glioblastoma plasticity",
+          "url": "https://doi.org/10.1038/s41586-026-11177-0",
+          "doi": "10.1038/s41586-026-11177-0",
+          "access": "open"
+        },
+        {
+          "label": "ScienceDaily: AI reveals a hidden weakness in glioblastoma",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm"
+        }
+      ],
+      "forYou": "Cell-state plasticity as a source of therapy resistance in a dense, treatment-resistant tumour."
+    },
+    {
+      "id": "mebufotenin-nasal-trd-jama",
+      "area": "mind",
+      "title": "One nasal dose of mebufotenin cut depression scores more than a very low dose",
+      "gist": "In 193 adults with treatment-resistant depression, one 12 mg nasal dose lowered the depression score by 11.1 points versus 5.5 with a 0.3 mg dose.",
+      "evidence": {
+        "type": "human-rct",
+        "phase": "2",
+        "n": "193 adults",
+        "model": "Phase 2b, double-blind, 38 sites",
+        "limitation": "The comparator was a very low dose, not an inert placebo, and it still helped. Psychedelic effects can make blinding hard. Follow-up was 8 weeks."
+      },
+      "why": "Psychedelic treatment needs long clinic visits. A dose with a short experience could be easier to deliver, if the effect lasts.",
+      "details": [
+        "Adults with moderate to severe depression that had not responded to 2 to 5 antidepressants got 8 mg (46 people), 12 mg (73) or 0.3 mg (74), with psychological support. The main outcome was change on the MADRS scale (0 to 60) at day 29.",
+        "The 12 mg group changed by 11.1 points and the 0.3 mg group by 5.5, a difference of 5.3 points (95 percent CI 1.8 to 8.9; P = .003). Response rates at day 29 were 35, 34 and 12 percent for 8 mg, 12 mg and 0.3 mg. Remission was 26, 18 and 8 percent.",
+        "Adverse events were reported by 76, 85 and 73 percent of people, almost all mild or moderate. After 90 minutes, staff checked discharge readiness: 85 percent of the 8 mg group and 78 percent of the 12 mg group were ready within 2 hours."
+      ],
+      "didNotShow": "It did not show effects beyond 8 weeks, or a benefit over a true placebo.",
+      "terms": [
+        {
+          "term": "treatment-resistant depression",
+          "def": "Depression that has not improved after several courses of standard antidepressant drugs."
+        },
+        {
+          "term": "MADRS",
+          "def": "A 0 to 60 interview score of depression severity, where higher means worse."
+        },
+        {
+          "term": "mebufotenin",
+          "def": "A short-acting psychedelic drug, also called 5-MeO-DMT, that acts on serotonin receptors."
+        },
+        {
+          "term": "remission",
+          "def": "A score so low that the illness is counted as gone for now."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "-11.1",
+            "note": "MADRS change, 12 mg dose",
+            "key": true
+          },
+          {
+            "label": "-5.5",
+            "note": "MADRS change, 0.3 mg dose"
+          }
+        ],
+        "caption": "Mean change in depression score from baseline to day 29 (lower is better)."
+      },
+      "sources": [
+        {
+          "label": "JAMA: intranasal mebufotenin for treatment-resistant depression",
+          "url": "https://doi.org/10.1001/jama.2026.18380",
+          "doi": "10.1001/jama.2026.18380"
+        }
+      ],
+      "forYou": "A trial design with a low-dose comparator, relevant to blinding in psychedelic research."
+    },
+    {
+      "id": "cf-carrier-full-sequencing-jama",
+      "area": "rare",
+      "title": "Full CFTR sequencing found more cystic fibrosis carriers than common test panels",
+      "gist": "In 175,858 people screened, 6,142 carried a harmful CFTR variant. Panels of known variants would have found 55 to 66 percent of them.",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Retrospective cohort, one national lab",
+        "n": "175,858 people",
+        "limitation": "One commercial lab, March 2023 to August 2024. It shows what is found, not clinical outcomes, and 98.4 percent of those tested were women."
+      },
+      "why": "Carrier screening before pregnancy relies on fixed lists of variants. These data show how much a list can miss, and the gap is largest for rare variants.",
+      "details": [
+        "Carriers of a harmful CFTR variant usually have no symptoms, but two carriers can have a child with cystic fibrosis. The lab read the whole gene and also checked for deleted or duplicated pieces.",
+        "Of 6,142 carriers, three common variant sets would have found 3,376 (55.0 percent), 3,532 (57.5 percent) and 4,044 (65.8 percent). Among 340 distinct harmful variants, the broadest set included 100 (29.4 percent), so at least 70.6 percent were outside it.",
+        "Sequencing found 99 percent of variants itself, and deletion and duplication checks added the other 1 percent."
+      ],
+      "didNotShow": "It did not show how many extra carriers would lead to different pregnancy outcomes.",
+      "terms": [
+        {
+          "term": "CFTR",
+          "def": "The gene whose faults cause cystic fibrosis, a disease that makes body fluids thick and sticky."
+        },
+        {
+          "term": "carrier",
+          "def": "A person who has one faulty copy of a gene and usually no symptoms."
+        },
+        {
+          "term": "variant set",
+          "def": "A fixed list of known gene changes that a test checks for."
+        }
+      ],
+      "sources": [
+        {
+          "label": "JAMA: comprehensive sequencing vs variant set screening for CF carriers",
+          "url": "https://doi.org/10.1001/jama.2026.22376",
+          "doi": "10.1001/jama.2026.22376"
+        }
+      ],
+      "forYou": "Panel versus sequencing trade-offs in screening for rare inherited disease."
+    },
+    {
+      "id": "aav-wm04-otof-deafness-natmed",
+      "area": "rare",
+      "title": "An inner-ear gene therapy improved hearing in all 8 people treated for OTOF deafness",
+      "gist": "In 8 people aged 1 to 28 with inherited deafness, a low-dose AAV gene therapy into the cochlea improved hearing in every treated ear. Follow-up was 26 weeks.",
+      "evidence": {
+        "type": "clinical-trial",
+        "status": "Ongoing",
+        "model": "Single-arm dose-escalation, human",
+        "n": "8 participants",
+        "limitation": "No control group, 8 people, 26 weeks of follow-up in the data reported. Long-term safety is not known."
+      },
+      "why": "It is another early signal that replacing the OTOF gene can restore hearing, with a new vector that targets inner hair cells at a low dose.",
+      "details": [
+        "DFNB9 is a recessive deafness caused by faults in the OTOF gene, which inner hair cells need to pass sound signals on. The vector AAV-WM04 was designed to enter these cells efficiently.",
+        "Two low doses were given into the cochlea in a tiny volume (10 microlitres). No dose-limiting toxicity was reported. Forty-nine adverse events occurred, all resolved. The most common was raised cholesterol, 7 times in 6 people.",
+        "Average hearing thresholds on a brain-response test improved from 94.4 and above 95 decibels to 41.3 and 55.2 decibels for two measures. A second test showed partial recovery of hair cell function."
+      ],
+      "didNotShow": "It did not show how long the benefit lasts, or how it compares with other OTOF vectors.",
+      "terms": [
+        {
+          "term": "DFNB9",
+          "def": "An inherited form of deafness from birth caused by faults in the OTOF gene."
+        },
+        {
+          "term": "AAV",
+          "def": "A small, harmless virus used to carry a working gene into cells."
+        },
+        {
+          "term": "dose-escalation",
+          "def": "A trial design in which successive groups get higher doses to find a safe range."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Medicine: AAV gene therapy in DFNB9 deafness",
+          "url": "https://doi.org/10.1038/s41591-026-04763-2",
+          "doi": "10.1038/s41591-026-04763-2"
+        }
+      ],
+      "forYou": "Vector targeting and low-dose delivery for gene therapy in a small population."
+    },
+    {
+      "id": "behavioural-activation-diabetes-bangladesh-pakistan",
+      "area": "mind",
+      "title": "Adapted behavioural activation cut depression scores by 6 points in people with type 2 diabetes",
+      "gist": "In 603 adults with diabetes and depression, six sessions of adapted behavioural activation led to a PHQ-9 score of 9.0 versus 15.1 with usual care at 6 months.",
+      "evidence": {
+        "type": "human-rct",
+        "n": "603 randomised, 551 analysed",
+        "model": "Open-label, 5 diabetes clinics",
+        "limitation": "Participants knew their group and only the assessors were blinded. The primary result is at 6 months.",
+        "conflicts": "Funded by the UK National Institute for Health and Care Research."
+      },
+      "why": "Sessions led by non-specialists inside diabetes clinics could close the treatment gap where few mental health staff exist.",
+      "details": [
+        "Behavioural activation is a talking therapy that schedules rewarding and useful activities. Here it was adapted to each country and to diabetes self-care, such as taking medication and being active.",
+        "The adjusted difference was 6.14 PHQ-9 points (95 percent CI 4.85 to 7.43; p<0.0001). The team reported no intervention-related safety signal, and 80 percent of those enrolled were women."
+      ],
+      "didNotShow": "It did not show effects past 6 months in the abstract, or blood sugar changes.",
+      "terms": [
+        {
+          "term": "behavioural activation",
+          "def": "A talking therapy that helps people plan rewarding activities to lift mood."
+        },
+        {
+          "term": "PHQ-9",
+          "def": "A 9-question self-report scale of depression, where higher scores mean worse symptoms."
+        },
+        {
+          "term": "usual care",
+          "def": "The standard treatment people would get anyway, used as the comparison."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "9.0",
+            "note": "PHQ-9, adapted therapy",
+            "key": true
+          },
+          {
+            "label": "15.1",
+            "note": "PHQ-9, optimised usual care"
+          }
+        ],
+        "caption": "Adjusted mean depression score at 6 months (lower is better)."
+      },
+      "sources": [
+        {
+          "label": "Lancet Global Health: behavioural activation in diabetes",
+          "url": "https://doi.org/10.1016/j.langlo.2026.104107",
+          "doi": "10.1016/j.langlo.2026.104107"
+        }
+      ],
+      "forYou": "Task-shifting of psychological therapy into routine chronic disease clinics."
+    },
+    {
+      "id": "pilates-pregnancy-mental-health",
+      "area": "women",
+      "title": "In 108 pregnant women, 8 weeks of Pilates went with better mental health scores",
+      "gist": "Women chose Pilates (58) or usual care (50). Anxiety, depressive symptoms and emotional control improved more with Pilates, while overall quality of life did not change.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "108 women",
+        "model": "Preference-based controlled study",
+        "limitation": "Women chose their group, so it is not randomised in the usual sense. Differences may reflect who chose to exercise."
+      },
+      "why": "It is a small signal that structured exercise in pregnancy may help mood. A fully randomised trial would be needed to say it does.",
+      "terms": [
+        {
+          "term": "preference-based",
+          "def": "A design in which people pick their own group instead of being assigned by chance."
+        },
+        {
+          "term": "quality of life",
+          "def": "A person’s own rating of physical, mental and social wellbeing."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Medicine: Pilates, quality of life and mental health in pregnancy",
+          "url": "https://doi.org/10.1097/MD.0000000000051355",
+          "doi": "10.1097/MD.0000000000051355"
+        }
+      ],
+      "forYou": "Non-drug approaches to perinatal mental health."
+    }
+  ],
+  "bench": [
+    {
+      "id": "placental-weight-glucose-preeclampsia-mr",
+      "area": "women",
+      "title": "The role of placental weight in the link between maternal glucose levels in pregnancy and risk of preeclampsia: Evidence from Mendelian randomisation and multivariable regression analyses.",
+      "headline": "Genes that raise blood glucose also raise placenta weight, and a heavier placenta raised the risk of preeclampsia.",
+      "authors": "Jaitner, Beaumont, Hughes et al.",
+      "venue": "PLOS Medicine",
+      "published": "2026-12-08",
+      "evidence": {
+        "type": "human-observational",
+        "n": "Several large genetic datasets",
+        "model": "Genetic analysis",
+        "limitation": "Placental weight at term is a rough measure of placental growth. Glucose variants came from non-pregnant adults. Direct total effect was not significant."
+      },
+      "question": "Does higher glucose in pregnancy raise preeclampsia risk by making the placenta bigger?",
+      "approach": "The team used Mendelian randomisation with published genetic studies of fasting glucose (281,416 people), placental weight and preeclampsia (up to 723,181 mothers), plus two cohorts (948 and 5,214 people).",
+      "model": "Human genetic data and two family cohorts, no new participants.",
+      "result": "One standard deviation of genetically higher glucose went with 18.96 g more placental weight (95 percent CI 9.48 to 28.48). Fetal genes for a heavier placenta raised preeclampsia risk (OR 1.99 per SD, CI 1.24 to 3.20). The indirect effect via placenta was OR 1.10 (CI 1.02 to 1.18).",
+      "limitations": "The direct glucose to preeclampsia effect showed no clear association, though its estimate pointed the same way. Placental weight is measured only at term, and the authors call for larger studies.",
+      "meaning": "It points to the placenta as a mediator and a place to look for early markers. It does not give advice on glucose targets.",
+      "terms": [
+        {
+          "term": "Mendelian randomisation",
+          "def": "A method that uses gene variants as natural experiments to test whether a factor causes an outcome."
+        },
+        {
+          "term": "preeclampsia",
+          "def": "A pregnancy condition with high blood pressure and organ strain, risky for mother and baby."
+        },
+        {
+          "term": "fasting glucose",
+          "def": "Blood sugar measured after a period without eating."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PLOS Medicine: placental weight, maternal glucose and preeclampsia",
+          "url": "https://doi.org/10.1371/journal.pmed.1004869",
+          "doi": "10.1371/journal.pmed.1004869",
+          "access": "open"
+        }
+      ],
+      "forYou": "Genetic instruments as a way to test mediation in pregnancy complications."
+    },
+    {
+      "id": "bsa-cus-nanoparticles-triple-therapy",
+      "area": "cancer",
+      "title": "Albumin-Templated Copper Sulfide Nanoparticle Synthesis for Combined Photothermal, Chemodynamic and Cuproptosis as Triple Anticancer Therapy.",
+      "headline": "Tuning temperature and copper dose when making albumin-copper sulfide particles gave a particle that heats under near-infrared light and also kills cells by copper.",
+      "authors": "Pinotti, Lv, Le Breton et al.",
+      "venue": "Small",
+      "published": "2026-12-06",
+      "evidence": {
+        "type": "animal",
+        "model": "CAL27 cells and tumour-bearing mice",
+        "limitation": "Abstract only. Group sizes are not stated, and dosing was by injection into the tumour, not the blood."
+      },
+      "question": "How do synthesis settings shape the structure and cancer-killing effect of albumin-templated copper sulfide particles?",
+      "approach": "They varied reaction temperature (45 versus 60 degrees C) and copper concentration (5 to 15 mM), then checked structure with TEM and DLS and tested heating under 808 nm and 1064 nm light.",
+      "model": "CAL27 head and neck cancer cells, and a tumour-bearing mouse model.",
+      "result": "Higher temperature and copper gave more near-infrared absorbing copper sulfide, strong heating at both wavelengths and good photostability. The particles broke down hydrogen peroxide into reactive oxygen species in acid. In cells they raised reactive oxygen, hit mitochondria and showed copper-death markers. Injected into tumours, they slowed growth, and light added to the effect.",
+      "limitations": "No numbers on tumour reduction were in the abstract. Injection into the tumour avoids the delivery barrier that matters most in dense tumours.",
+      "meaning": "It shows that simple synthesis settings can tune a multi-mode nanoparticle. Delivery through the blood is the open question.",
+      "terms": [
+        {
+          "term": "photothermal",
+          "def": "Using light absorbed by a material to make heat that kills nearby cells."
+        },
+        {
+          "term": "chemodynamic",
+          "def": "Using a metal-catalysed reaction in the tumour to make toxic reactive oxygen."
+        },
+        {
+          "term": "cuproptosis",
+          "def": "A form of cell death triggered by too much copper in mitochondria."
+        },
+        {
+          "term": "TEM",
+          "def": "An imaging method that uses electrons to see particles at nanometre scale."
+        },
+        {
+          "term": "DLS",
+          "def": "A test that gauges particle size and stability from how light scatters."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Small: albumin-templated copper sulfide nanoparticles",
+          "url": "https://doi.org/10.1002/smll.77025",
+          "doi": "10.1002/smll.77025"
+        }
+      ],
+      "forYou": "Relevant to near-infrared photothermal agents, NIR-II absorption and characterization by TEM and DLS."
+    },
+    {
+      "id": "kir3dl3-silencing-car-t-pdac",
+      "area": "cancer",
+      "title": "KIR3DL3 silencing relieves B7H7-mediated suppression and enhances CAR-T cell therapy in pancreatic cancer.",
+      "headline": "Pancreatic cancer cells can switch off CAR-T cells through a B7H7 and KIR3DL3 brake, and silencing KIR3DL3 made the cells last longer in mice.",
+      "authors": "Salisu, Saliu, Liu et al.",
+      "venue": "Molecular Therapy Oncology",
+      "published": "2026-12-08",
+      "evidence": {
+        "type": "animal",
+        "model": "Pancreatic cancer cells and xenograft mice",
+        "limitation": "Abstract only. Xenograft mice lack a full immune system, and group sizes and numbers are not stated."
+      },
+      "question": "Is the B7H7 and KIR3DL3 pair a hidden checkpoint that limits CAR-T cells in pancreatic cancer?",
+      "approach": "They tested B7H7 on tumour cells and KIR3DL3 on activated CAR-T cells, then built CAR-T cells that also carry a short hairpin RNA against KIR3DL3.",
+      "model": "Pancreatic cancer cell lines and xenograft mouse models of B7H7-positive tumours.",
+      "result": "B7H7 on tumour cells weakened killing. KIR3DL3 rose after activation. Silenced cells had less exhaustion, more growth and cytokine release, and stronger killing under long antigen exposure. This held for NKG2D and mesothelin CAR designs. In mice they persisted longer and cleared tumours better.",
+      "limitations": "No effect sizes were in the abstract. Human tumours have dense stroma and an intact immune system, which these models lack.",
+      "meaning": "It nominates one more brake to remove when engineering CAR-T cells for solid tumours.",
+      "terms": [
+        {
+          "term": "CAR-T",
+          "def": "Immune cells taken from a patient and engineered to attack a chosen target on cancer cells."
+        },
+        {
+          "term": "xenograft",
+          "def": "A tumour from human cells grown in a mouse."
+        },
+        {
+          "term": "short hairpin RNA",
+          "def": "A small RNA made in the cell that switches off one chosen gene."
+        },
+        {
+          "term": "exhaustion",
+          "def": "A state in which immune cells lose their power to kill after long stimulation."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Tumour shows B7H7"
+          },
+          {
+            "label": "KIR3DL3 on CAR-T"
+          },
+          {
+            "label": "CAR-T slows down"
+          },
+          {
+            "label": "Silencing restores",
+            "key": true
+          }
+        ],
+        "links": [
+          "meets",
+          "sends",
+          "until"
+        ],
+        "caption": "The proposed brake on CAR-T cells in pancreatic cancer and where silencing acts."
+      },
+      "sources": [
+        {
+          "label": "Molecular Therapy Oncology: KIR3DL3 silencing in CAR-T for pancreatic cancer",
+          "url": "https://doi.org/10.1016/j.omton.2026.201397",
+          "doi": "10.1016/j.omton.2026.201397"
+        }
+      ],
+      "forYou": "Pancreatic cancer microenvironment and engineering immune cells to resist suppression."
+    },
+    {
+      "id": "dnajc6-sting-parkinson-mouse",
+      "area": "mind",
+      "title": "DNAJC6 protects neurodegeneration via regulating STING membrane transport in Parkinson’s disease models",
+      "headline": "In mouse and cell models of Parkinson’s, the risk gene DNAJC6 sent the inflammation sensor STING to be broken down, and faulty versions let STING build up.",
+      "authors": "Dong, Aiwen et al.",
+      "venue": "Cell Death & Disease",
+      "published": "2026-12-09",
+      "evidence": {
+        "type": "animal",
+        "model": "Cells and two Parkinson’s mouse models",
+        "limitation": "Abstract and journal page only. Mouse models of Parkinson’s do not copy the human disease, and no human tissue data were in the abstract."
+      },
+      "question": "How might a Parkinson’s risk gene, DNAJC6, keep neurons safe from inflammation signalling?",
+      "approach": "They traced binding between DNAJC6, clathrin and STING with high-resolution microscopy. They then raised or lowered DNAJC6, or used two mutant forms, in mice given MPTP or a mutant alpha-synuclein virus.",
+      "model": "Cell lines plus MPTP-injected and AAV-SynA53T mouse models.",
+      "result": "Normal DNAJC6 moved STING from clathrin vesicles to lysosomes for breakdown. The mutants left STING active, which led to loss of the protective enzyme GPX4 and neuron death by ferroptosis. Extra DNAJC6 lowered inflammation, protected dopamine neurons and improved movement. Mutants or knockdown made it worse.",
+      "limitations": "No effect sizes or group sizes were in the abstract. The link to people rests on genetic risk studies cited by the authors.",
+      "meaning": "It suggests a route from a risk gene to neuron-intrinsic inflammation that could be a drug target.",
+      "terms": [
+        {
+          "term": "STING",
+          "def": "A protein that senses stray DNA and switches on inflammation."
+        },
+        {
+          "term": "clathrin",
+          "def": "A protein that forms cages around small vesicles that carry material into cells."
+        },
+        {
+          "term": "ferroptosis",
+          "def": "A form of cell death driven by iron-dependent damage to fats in membranes."
+        },
+        {
+          "term": "GPX4",
+          "def": "An enzyme that protects membranes from the damage that drives ferroptosis."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cell Death & Disease: DNAJC6, STING and Parkinson’s disease models",
+          "url": "https://www.nature.com/articles/s41419-026-09463-w",
+          "access": "open"
+        }
+      ],
+      "forYou": "Neuroinflammation and neuron-intrinsic innate immune signalling."
+    }
+  ],
+  "method": {
+    "id": "transendothelial-migration-assay-breast-cancer",
+    "title": "Test how well tumour cells cross an endothelial barrier in vitro",
+    "gist": "A Bio-protocol assay that grows primary endothelial cells on a Transwell insert and measures which breast cancer cells cross it, using GFP labelling and flow cytometry.",
+    "field": "cancer",
+    "useWhen": "When you want to compare invasiveness of tumour cell lines, such as drug-resistant versus parental, and isolate the migratory cells.",
+    "steps": [
+      {
+        "title": "Label tumour cells with GFP",
+        "text": "Seed 3 x 10^5 cells per well of a 6-well plate. Next day transfect with 1,000 ng GFP plasmid and 775.2 ng transposase plasmid (equimolar) using 9 uL TurboFect in 400 uL Opti-MEM, after 20 min at room temperature."
+      },
+      {
+        "title": "Sort stable GFP cells",
+        "text": "Replace Opti-MEM with complete medium within 24 hours. On day 5 after transfection sort GFP-positive cells by FACS, expand, and sort a second time for a pure population."
+      },
+      {
+        "title": "Choose the pore size",
+        "text": "Compare Transwell pore sizes of 1, 3, 5 and 8 um without an endothelial layer, counting migrated GFP cells by flow cytometry in three biological replicates."
+      },
+      {
+        "title": "Build the endothelial barrier",
+        "text": "Use pooled HUVECs from at least three donors, not beyond passage 5, and check the barrier by TEER over time."
+      },
+      {
+        "title": "Accept only intact barriers",
+        "text": "On a 6-well insert, day 10 delta TEER of 40 ohm or more marks a good barrier. Exclude inserts below it, and aim for 45 ohm or more."
+      }
+    ],
+    "pitfalls": [
+      "Do not touch the insert bottom with the TEER electrodes, and keep them upright without tilt.",
+      "Always aspirate from the well before the insert, to avoid shear on the cell layer.",
+      "Tune pore size and migration time for each new cell line before the full assay."
+    ],
+    "safety": "Follow your institution’s rules for human cell lines, primary human cells, transfection and flow sorting. Handle plasmids and biological waste as your biosafety office requires.",
+    "source": {
+      "label": "Bio-protocol: modeling tumor cell transendothelial migration in vitro",
+      "url": "https://doi.org/10.21769/bioprotoc.5895",
+      "doi": "10.21769/bioprotoc.5895",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "Transwell",
+        "def": "A cup-shaped insert with a porous floor that sits in a well, so cells can cross from one chamber to the other."
+      },
+      {
+        "term": "TEER",
+        "def": "A measure of the electrical resistance across a cell layer, used to check that the barrier is tight."
+      },
+      {
+        "term": "HUVECs",
+        "def": "Endothelial cells taken from human umbilical cord veins and used to model blood vessel walls."
+      },
+      {
+        "term": "FACS",
+        "def": "A method that sorts cells one by one by their fluorescent label."
+      }
+    ],
+    "forYou": "A barrier-crossing assay that adapts to nanoparticle or drug transport studies."
+  },
+  "learn": {
+    "question": "What is Mendelian randomisation?",
+    "answer": "It uses gene variants you are born with as a natural experiment. Because genes are shuffled at conception, they can test whether a factor causes an outcome, free of many usual biases.",
+    "analogy": "Like a coin toss at birth: people with the variant and without it are alike in most other ways, so a difference in outcome points to the factor.",
+    "body": [
+      "Ordinary observational studies mix up cause and bias. People with higher blood glucose also differ in weight, diet and income, so a link to disease may be false.",
+      "Mendelian randomisation picks gene variants that nudge one factor, such as fasting glucose. Genes are passed on at random, so they are less tangled with lifestyle. If the variants that raise glucose also raise placental weight, glucose is a likely cause.",
+      "It has limits. A variant can act through other routes, which breaks the logic. Today’s bench paper used a two-step version: glucose to placenta, and placenta to preeclampsia."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Gene variants"
+        },
+        {
+          "label": "Higher glucose"
+        },
+        {
+          "label": "Heavier placenta"
+        },
+        {
+          "label": "Preeclampsia",
+          "key": true
+        }
+      ],
+      "links": [
+        "raise",
+        "grows",
+        "raises"
+      ],
+      "caption": "The two-step logic used in today’s bench paper on pregnancy glucose."
+    },
+    "terms": [
+      {
+        "term": "genetic variant",
+        "def": "A spot in DNA where people differ from one another."
+      },
+      {
+        "term": "confounding",
+        "def": "A hidden third factor that makes two things look linked when one does not cause the other."
+      }
+    ],
+    "seenIn": [
+      "placental-weight-glucose-preeclampsia-mr"
+    ],
+    "sources": [
+      {
+        "label": "PLOS Medicine: the Mendelian randomisation example used today",
+        "url": "https://doi.org/10.1371/journal.pmed.1004869",
+        "doi": "10.1371/journal.pmed.1004869",
+        "access": "open"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "endoxifen-breast-density-premenopausal",
+        "area": "cancer",
+        "title": "Oral endoxifen to lower mammographic breast density in premenopausal women",
+        "nct": "NCT05068388",
+        "phase": "2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted on 7 December 2026. At 6 months, the mean change in breast density area was +0.27 percent with placebo, -17.27 percent with 1 mg and -23.53 percent with 2 mg.",
+        "who": "Premenopausal women with measurable breast density (240 enrolled)",
+        "sponsor": "Atossa Therapeutics, Inc.",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05068388",
+            "url": "https://clinicaltrials.gov/study/NCT05068388"
+          }
+        ]
+      },
+      {
+        "id": "regorafenib-pembrolizumab-msih-crc-terminated",
+        "area": "cancer",
+        "title": "Regorafenib with pembrolizumab in MSI-H colorectal cancer, ended early",
+        "nct": "NCT06006923",
+        "phase": "2",
+        "status": "Terminated",
+        "change": "results-posted",
+        "what": "Results posted on 2 December 2026. The record says Bayer directed the end of the study for funding reasons. One person was enrolled and had no objective response in the lead-in phase.",
+        "who": "People with MSI-H colorectal cancer (1 enrolled)",
+        "sponsor": "Anwaar Saeed",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT06006923",
+            "url": "https://clinicaltrials.gov/study/NCT06006923"
+          }
+        ]
+      },
+      {
+        "id": "fordadistrogene-dmd-phase2-terminated",
+        "area": "rare",
+        "title": "Gene therapy fordadistrogene movaparvovec in early Duchenne muscular dystrophy, study ended",
+        "nct": "NCT05429372",
+        "phase": "2",
+        "status": "Terminated",
+        "change": "results-posted",
+        "what": "Results posted on 1 December 2026. All 10 participants had a treatment-emergent adverse event and 7 had a serious one through week 52. Pfizer ended the study and moved everyone treated into a combined long-term safety study.",
+        "who": "Boys with early stage Duchenne muscular dystrophy (10 enrolled)",
+        "sponsor": "Pfizer",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05429372",
+            "url": "https://clinicaltrials.gov/study/NCT05429372"
+          }
+        ]
+      },
+      {
+        "id": "mdma-bcbct-ptsd-veterans-couples",
+        "area": "mind",
+        "title": "MDMA-assisted couples therapy for PTSD in veterans and partners",
+        "nct": "NCT05979844",
+        "phase": "3",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted on 3 December 2026. In 8 veterans who received MDMA, the clinician-rated CAPS-5 score fell by 16.1 points (SD 11.4) from baseline to 6 months. There was no control group.",
+        "who": "Veterans with PTSD and their intimate partners (16 enrolled)",
+        "sponsor": "Dr. Leslie Morland, VA San Diego",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05979844",
+            "url": "https://clinicaltrials.gov/study/NCT05979844"
+          }
+        ]
+      }
+    ],
+    "funding": [
+      {
+        "id": "aacr-astrazeneca-start-2027",
+        "area": "cancer",
+        "title": "AACR-AstraZeneca START grants for cell therapy and radiotherapy research",
+        "funder": "American Association for Cancer Research and AstraZeneca",
+        "deadline": "2027-02-10",
+        "amount": "US$225,000 over three years",
+        "eligibility": "Postdoctoral or clinical research fellows with a doctoral degree at an eligible US institution, who finished training on or after 1 July 2024, subject to AACR membership.",
+        "sources": [
+          {
+            "label": "AACR: START grants",
+            "url": "https://www.aacr.org/grants/aacr-astrazeneca-stimulating-therapeutic-advances-through-research-training-start-grants"
+          }
+        ]
+      }
+    ]
+  },
+  "chatter": [
+    {
+      "id": "jco-external-control-reply",
+      "title": "A JCO reply debates validating external controls in cancer trials",
+      "kind": "debate",
+      "where": "Journal of Clinical Oncology",
+      "signal": "Reply published in JCO on 8 December 2026",
+      "gist": "Authors reply to a letter titled \"Comparable on Paper, But Not in Biology?\" about checking external control groups, which stand in for a trial control arm. Only the title was read.",
+      "sources": [
+        {
+          "label": "JCO: reply on external control validation",
+          "url": "https://doi.org/10.1200/JCO-26-02129",
+          "doi": "10.1200/JCO-26-02129"
+        }
+      ],
+      "area": "cancer"
+    },
+    {
+      "id": "mpp-s-correspondence",
+      "title": "A letter raises method points on the MPP-S schizophrenia trial",
+      "kind": "debate",
+      "where": "The Lancet Psychiatry",
+      "signal": "Correspondence in The Lancet Psychiatry, published 1 December 2026",
+      "gist": "A letter raises methodological points about the MPP-S trial of modified psychodynamic psychotherapy for schizophrenia. Only the opening lines were read.",
+      "sources": [
+        {
+          "label": "The Lancet Psychiatry: methodological considerations of the MPP-S trial",
+          "url": "https://doi.org/10.1016/S2215-0366(26)00325-1",
+          "doi": "10.1016/S2215-0366(26)00325-1"
+        }
+      ],
+      "area": "mind"
+    },
+    {
+      "id": "pdac-ifn-macrophage-preprint",
+      "title": "A preprint pools five datasets on interferon macrophage states in pancreatic cancer",
+      "kind": "preprint-buzz",
+      "where": "Research Square (preprint)",
+      "signal": "New preprint listed on 8 December 2026, not peer reviewed",
+      "gist": "Five public datasets were pooled to ask whether interferon-linked macrophage states recur across pancreatic cancer patients. The abstract says this was tested across single-cell and single-nucleus assays.",
+      "sources": [
+        {
+          "label": "Research Square: interferon-associated macrophage states in PDAC",
+          "url": "https://doi.org/10.21203/rs.3.rs-11817008/v1",
+          "doi": "10.21203/rs.3.rs-11817008/v1"
+        }
+      ],
+      "area": "cancer"
+    },
+    {
+      "id": "latam-fingers-reply",
+      "title": "LatAm-FINGERS authors reply on equitable implementation",
+      "kind": "debate",
+      "where": "The Lancet",
+      "signal": "Authors’ reply in The Lancet, published 5 December 2026",
+      "gist": "The LatAm-FINGERS authors reply to a letter on equitable implementation. They agree access is the next challenge, and note that a trial differs from health-system delivery.",
+      "sources": [
+        {
+          "label": "The Lancet: LatAm-FINGERS reply",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02288-9",
+          "doi": "10.1016/S0140-6736(26)02288-9"
+        }
+      ],
+      "area": "mind"
+    }
+  ],
+  "curiosity": {
+    "id": "indoor-wildlife-never-home-alone",
+    "area": "curiosity",
+    "title": "Over 2,000 species have been photographed living inside homes in the US and Canada",
+    "gist": "A citizen science database of 23,000 indoor wildlife photos shows that beetles, stink bugs and spiders are the most common housemates.",
+    "body": [
+      "The project, Never Home Alone, uses volunteer photos posted to iNaturalist. A paper in Ecology looked at more than 23,000 records of wild organisms found indoors from May 1996 to April 2024.",
+      "The three most reported species were the Asian lady beetle, the brown marmorated stink bug and the house centipede. The team plans to ask which species live indoors worldwide, and whether indoor spaces act like islands."
+    ],
+    "evidence": {
+      "type": "news",
+      "limitation": "Read through a Science News report. Volunteer photos are not a random sample, so counts show what people noticed and posted."
+    },
+    "sources": [
+      {
+        "label": "Science News: you are never home alone",
+        "url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database"
+      },
+      {
+        "label": "Ecology: biodiversity of human dwellings dataset",
+        "url": "https://doi.org/10.1002/ecy.70628",
+        "doi": "10.1002/ecy.70628"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "Sweep ran first. Medical Xpress and Endpoints could not be read, so those stories were left out. No jobs could be verified."
+}
