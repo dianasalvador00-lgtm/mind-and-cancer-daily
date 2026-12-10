@@ -1,0 +1,854 @@
+{
+  "date": "2026-12-10",
+  "number": 24,
+  "title": "A breast cancer conjugate, a negative bladder trial, a fallopian tube chip",
+  "palette": "cobalt-saffron",
+  "dek": "A phase 3 trial in untreated triple-negative breast cancer reports a doubling of time without progression. A bladder cancer immunotherapy trial misses its main goals, and a human fallopian tube chip tests contraceptives on living sperm.",
+  "tldr": [
+    {
+      "text": "In 537 people with untreated triple-negative breast cancer, a conjugate drug held tumours back 12.1 months versus 6.0 with chemotherapy.",
+      "area": "cancer"
+    },
+    {
+      "text": "A phase 3 trial of two immunotherapies in advanced bladder cancer missed both main goals; 12 deaths were linked to the treatment.",
+      "area": "cancer"
+    },
+    {
+      "text": "In mice, methamphetamine plus a warm room caused depression-like behaviour that depended on immune cells entering the brain.",
+      "area": "mind"
+    },
+    {
+      "text": "A human fallopian tube chip slowed living sperm and showed a non-hormonal contraceptive candidate reduces sperm movement.",
+      "area": "women"
+    },
+    {
+      "text": "One gene-editing injection shortened the Huntington's repeat in over half of striatal neurons in mice and eased their movement problems.",
+      "area": "rare"
+    }
+  ],
+  "top": [
+    {
+      "id": "sac-tmt-first-line-tnbc-nejm",
+      "area": "cancer",
+      "title": "Sacituzumab tirumotecan doubles progression-free survival in untreated triple-negative breast cancer",
+      "gist": "In a phase 3 trial of 537 people in China, median time without progression was 12.1 months with the drug versus 6.0 months with chemotherapy (hazard ratio 0.41).",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "3",
+        "status": "Interim analysis; ongoing",
+        "n": "537 randomised",
+        "model": "Humans, open label, 71 centres in China",
+        "limitation": "Interim analysis. Overall survival is immature, and nearly all patients had a low PD-L1 score.",
+        "conflicts": "Funded by Sichuan Kelun-Biotech, the drug's developer."
+      },
+      "why": "A first-line option that beats chemotherapy for most patients with this subtype would change how trials set their comparison arm. Survival data are still needed.",
+      "details": [
+        "Patients had untreated, inoperable recurrent or metastatic triple-negative breast cancer. They were randomised 1 to 1 to the drug (267 people) or the doctor's choice of chemotherapy (270 people). Nearly all (536 of 537) had a PD-L1 combined positive score below 10.",
+        "At a median follow-up of 13.2 months, the hazard ratio for progression or death was 0.41 (95 percent CI 0.32 to 0.52). Grade 3 or higher adverse events were similar: 53.6 percent with the drug and 56.3 percent with chemotherapy. Low neutrophil counts (36.7 percent) and mouth sores (11.6 percent) were the common serious events, and eye-surface events occurred in 31.5 percent."
+      ],
+      "didNotShow": "It did not show a survival benefit yet, and it says little about patients with high PD-L1 scores.",
+      "terms": [
+        {
+          "term": "triple-negative breast cancer",
+          "def": "A breast cancer that lacks three common receptors, so hormone drugs and HER2 drugs do not work."
+        },
+        {
+          "term": "antibody-drug conjugate",
+          "def": "A drug that links an antibody to a toxic payload so the payload goes to cells carrying the antibody's target."
+        },
+        {
+          "term": "progression-free survival",
+          "def": "The time during treatment before the cancer grows or the person dies."
+        },
+        {
+          "term": "PD-L1",
+          "def": "A protein on tumour and immune cells that can switch off attacking T cells."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "12.1 months",
+            "note": "Drug, median progression-free",
+            "key": true
+          },
+          {
+            "label": "6.0 months",
+            "note": "Chemotherapy"
+          }
+        ],
+        "caption": "Median time without progression in the OptiTROP-Breast03 interim analysis."
+      },
+      "sources": [
+        {
+          "label": "NEJM: Sacituzumab tirumotecan in untreated advanced TNBC",
+          "url": "https://doi.org/10.1056/nejmoa2611997",
+          "doi": "10.1056/nejmoa2611997",
+          "access": "paywall"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT06279364",
+          "url": "https://clinicaltrials.gov/study/NCT06279364"
+        }
+      ],
+      "forYou": "Antibody-drug conjugates as a delivery benchmark for targeted nanocarriers."
+    },
+    {
+      "id": "checkmate-901-nivo-ipi-urothelial",
+      "area": "cancer",
+      "title": "Nivolumab plus ipilimumab misses both main goals as first-line treatment for advanced bladder cancer",
+      "gist": "In 706 people, two immunotherapies did not clearly beat chemotherapy on survival. Median survival was 19.1 versus 13.2 months in those who could not take cisplatin.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "3",
+        "status": "Reported; ongoing",
+        "n": "706 randomised",
+        "model": "Humans, open label, 140 centres",
+        "limitation": "Neither main goal met its pre-set threshold. Treatment-related serious events were more common with immunotherapy.",
+        "conflicts": "Funded by Bristol Myers Squibb."
+      },
+      "why": "Negative phase 3 trials stop weak combinations early and show where chemotherapy remains the comparison. This one argues against use in unselected patients.",
+      "details": [
+        "Patients with unresectable or metastatic urothelial cancer got nivolumab plus ipilimumab or platinum chemotherapy. In those unable to take cisplatin, median survival was 19.1 months versus 13.2 months (hazard ratio 0.79, p=0.025, above the strict boundary of 0.017).",
+        "In people whose tumours had PD-L1 expression of 1 percent or more, it was 17.2 versus 15.2 months (hazard ratio 0.87, p=0.36). Grade 3 to 4 treatment-related events occurred in 48 percent with immunotherapy and 70 percent with chemotherapy, yet 12 deaths were linked to immunotherapy versus 2 to chemotherapy."
+      ],
+      "didNotShow": "It did not show a survival benefit in unselected patients, and it did not test whether a subgroup benefits.",
+      "terms": [
+        {
+          "term": "urothelial carcinoma",
+          "def": "A cancer of the lining of the bladder, ureters or kidney's collecting system."
+        },
+        {
+          "term": "nivolumab",
+          "def": "An antibody drug that blocks a brake on T cells and helps the immune system attack tumours."
+        },
+        {
+          "term": "ipilimumab",
+          "def": "An antibody drug that blocks a different T cell brake, called CTLA-4."
+        },
+        {
+          "term": "cisplatin",
+          "def": "A platinum chemotherapy that can harm the kidneys, so some patients cannot take it."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "19.1 months",
+            "note": "Immunotherapy, median survival",
+            "key": true
+          },
+          {
+            "label": "13.2 months",
+            "note": "Chemotherapy"
+          }
+        ],
+        "caption": "Median overall survival in people who could not take cisplatin; the result missed its pre-set threshold."
+      },
+      "sources": [
+        {
+          "label": "The Lancet Oncology: CheckMate 901 nivolumab plus ipilimumab",
+          "url": "https://doi.org/10.1016/S1470-2045(26)00516-4",
+          "doi": "10.1016/S1470-2045(26)00516-4",
+          "access": "paywall"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT03036098",
+          "url": "https://clinicaltrials.gov/study/NCT03036098"
+        }
+      ],
+      "forYou": "A negative phase 3 example for judging combination immunotherapy claims."
+    },
+    {
+      "id": "ribolaris-neoadjuvant-ribociclib-chemo-sparing",
+      "area": "cancer",
+      "title": "Ribociclib before surgery let 52 percent of high-risk breast cancer patients skip chemotherapy, pending survival data",
+      "gist": "In a phase 2 trial of 1,100 patients, 547 of 1,055 evaluable patients (51.8 percent) had low-risk tumours after treatment and omitted chemotherapy. Survival data are not mature.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "2",
+        "status": "Ongoing",
+        "n": "1,100 enrolled; 1,055 evaluable",
+        "model": "Humans, multicentre phase 2",
+        "limitation": "The main endpoint, distant metastasis-free survival, is not yet mature, so safety of skipping chemotherapy is unproven."
+      },
+      "why": "It tests using a tumour gene test after short targeted treatment to decide who needs chemotherapy. If survival holds, many could avoid it.",
+      "details": [
+        "Patients had clinically high-risk stage II hormone receptor-positive, HER2-negative breast cancer. They got 6 months of ribociclib plus endocrine therapy before surgery, then a gene test at surgery sorted them by risk of recurrence.",
+        "Disease progression during treatment was rare (1.9 percent). Grade 3 or higher adverse events occurred in 57.6 percent, including low neutrophil counts in 47.3 percent. Both planned interim futility checks were passed."
+      ],
+      "didNotShow": "It did not show that omitting chemotherapy is safe; that depends on survival data still to come.",
+      "terms": [
+        {
+          "term": "neoadjuvant",
+          "def": "Given before the main treatment, here before surgery, to shrink the tumour or test its response."
+        },
+        {
+          "term": "ribociclib",
+          "def": "A drug that blocks CDK4 and CDK6, enzymes that let cancer cells divide."
+        },
+        {
+          "term": "distant metastasis-free survival",
+          "def": "The time before cancer is found growing in a distant organ, or death."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Medicine: RIBOLARIS phase 2 trial",
+          "url": "https://doi.org/10.1038/s41591-026-04804-w",
+          "doi": "10.1038/s41591-026-04804-w"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT05296746",
+          "url": "https://clinicaltrials.gov/study/NCT05296746"
+        }
+      ],
+      "forYou": "Using post-treatment molecular profiling to de-escalate therapy."
+    },
+    {
+      "id": "fallopian-tube-chip-contraceptive-sperm",
+      "area": "women",
+      "title": "A human fallopian tube chip slows living sperm and tests a non-hormonal contraceptive candidate",
+      "gist": "A two-channel chip lined with human tube cells slowed sperm and sped egg-sized particles under estradiol. A non-hormonal contraceptive candidate cut sperm motility in a dose-dependent way.",
+      "evidence": {
+        "type": "organoid",
+        "model": "Organ-on-a-chip with primary human cells",
+        "limitation": "Lab model from hysterectomy donor tissue, tested with only two compounds. Read from the abstract and a news report."
+      },
+      "why": "Contraceptive tests rely on animals or simple dishes. A human chip with live sperm could screen non-hormonal candidates earlier and more cheaply.",
+      "details": [
+        "The chip has an epithelial channel and a stromal channel. Cells came from the ampulla, where fertilisation occurs. Folds like those in the body formed on the chip, but not in gel-grown epithelial organoids.",
+        "Sperm movement was reduced and oocyte-sized particle movement increased relative to chips with no cells. Per a news report, the spermicide nonoxynol-9 damaged the tissue, but TDI-11861 did not change epithelial structure."
+      ],
+      "didNotShow": "It did not show contraception in a living body, and it reports no pregnancy outcome.",
+      "terms": [
+        {
+          "term": "organ-on-a-chip",
+          "def": "A small device that grows human cells in channels to mimic how an organ works."
+        },
+        {
+          "term": "estradiol",
+          "def": "The main oestrogen hormone, which changes through the menstrual cycle."
+        },
+        {
+          "term": "ampulla",
+          "def": "The middle stretch of the fallopian tube, where an egg usually meets sperm."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cell Stem Cell: fallopian tube-on-a-chip",
+          "url": "https://doi.org/10.1016/j.stem.2026.11.008",
+          "doi": "10.1016/j.stem.2026.11.008"
+        },
+        {
+          "label": "Medical Xpress: fallopian tube chip report",
+          "url": "https://medicalxpress.com/news/2026-12-human-fallopian-tube-chip-insights.html"
+        }
+      ],
+      "forYou": "Organ-on-a-chip as a preclinical platform with barrier and flow."
+    },
+    {
+      "id": "cas9-nickase-huntington-repeat-mouse",
+      "area": "rare",
+      "title": "A Cas9 nickase shortens the Huntington's repeat in over half of striatal neurons in mice",
+      "gist": "In patient-derived neurons and R6/1 Huntington's mice, a one-strand cutting gene-editing enzyme shortened CAG repeats, cut inclusion bodies and eased movement deficits in the open field test.",
+      "evidence": {
+        "type": "animal",
+        "model": "R6/1 mouse; patient-derived neurons",
+        "limitation": "Mouse model and cultured cells only. Read from the abstract and a news report; group sizes were not stated there."
+      },
+      "why": "Repeat length drives severity in more than 15 disorders. Shortening it, not silencing a gene, may suit many. Safety in people is untested.",
+      "details": [
+        "The approach used Cas9 nickase, which cuts only one DNA strand. It contracted repeats in Huntington's neurons and astrocytes and in myotonic dystrophy neurons. The abstract says it was allele selective, with no detectable off-target mutations.",
+        "Delivered by viral vectors into the striatum, it contracted repeats in more than half of striatal neurons. Effects were larger than the contraction alone predicts, so other cells may play a role."
+      ],
+      "didNotShow": "It did not show safety or benefit in people, or lasting effects over a lifetime.",
+      "terms": [
+        {
+          "term": "CAG repeat",
+          "def": "A stretch of the DNA letters C, A, G repeated many times; too many cause Huntington's disease."
+        },
+        {
+          "term": "Cas9 nickase",
+          "def": "A CRISPR enzyme edited to cut just one DNA strand instead of both."
+        },
+        {
+          "term": "striatum",
+          "def": "A deep brain region that helps control movement, damaged early in Huntington's disease."
+        },
+        {
+          "term": "inclusion bodies",
+          "def": "Clumps of misfolded protein that build up inside cells."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Science Translational Medicine: Cas9 nickase in Huntington's mice",
+          "url": "https://doi.org/10.1126/scitranslmed.aef9466",
+          "doi": "10.1126/scitranslmed.aef9466"
+        },
+        {
+          "label": "The Conversation: gene editing in mice and Huntington's",
+          "url": "https://theconversation.com/gene-editing-technique-in-mice-shows-promise-for-treating-huntingtons-disease-295221"
+        }
+      ],
+      "forYou": "Viral delivery to deep brain tissue, and repeat contraction as a strategy."
+    },
+    {
+      "id": "meth-ccr2-monocytes-depression-mice",
+      "area": "mind",
+      "title": "Immune cells entering the brain drive methamphetamine depression-like behaviour in male mice",
+      "gist": "In male mice given binge methamphetamine at 28 degrees, blood monocytes entered the prefrontal cortex through the CCR2 receptor. Blocking CCR2 or IL-1 beta rescued depression-like behaviour.",
+      "evidence": {
+        "type": "animal",
+        "model": "Male mice, CCR2 knockout and drug block",
+        "limitation": "Male mice only and a warm-room condition. Group sizes were not stated in the abstract."
+      },
+      "why": "Depression after stimulant use is poorly understood. This points to blood-borne immune cells and the IL-1 beta signal as targets, if the finding holds in people.",
+      "details": [
+        "Mice given methamphetamine at 28 degrees showed depression-like behaviour, raised cytokines and more inflammatory monocytes. Single-cell sequencing found macrophage subsets rich in IL-1 beta near the prefrontal cortex.",
+        "Removing CCR2 prevented recruitment, reduced inflammation, protected synapses and rescued behaviour. The drug RS504393 did the same. Transferring primed monocytes into CCR2-deficient mice restored the deficit, and local IL-1 beta neutralisation or microglia depletion also helped."
+      ],
+      "didNotShow": "It did not show this in females, at normal room temperature, or in people.",
+      "terms": [
+        {
+          "term": "monocyte",
+          "def": "A white blood cell that can enter tissues and become a macrophage."
+        },
+        {
+          "term": "CCR2",
+          "def": "A receptor that guides monocytes toward tissues that send out a chemical call signal."
+        },
+        {
+          "term": "IL-1 beta",
+          "def": "A signalling protein that drives inflammation."
+        },
+        {
+          "term": "microglia",
+          "def": "The immune cells that live in the brain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Molecular Psychiatry: CCL2/CCR2 monocytes and methamphetamine depression",
+          "url": "https://doi.org/10.1038/s41380-026-03979-5",
+          "doi": "10.1038/s41380-026-03979-5"
+        }
+      ],
+      "forYou": "Peripheral immune cell trafficking into the brain."
+    },
+    {
+      "id": "mglur2-cryoem-endogenous-mouse-brain",
+      "area": "mind",
+      "title": "Cryo-EM of native mGluR2 from mouse brain differs from structures made in engineered cells",
+      "gist": "Using gene-editing tags and cryo-EM, researchers pulled mGluR2 complexes straight from mouse brain and saw active and inactive states, mixed receptor pairs and G-protein-bound forms that differ from earlier lab-made ones.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse brain tissue, endogenous receptors",
+        "limitation": "Read from the abstract only. Mouse tissue, and resolution and particle numbers were not read."
+      },
+      "why": "Many drugs are designed on structures from engineered cells. Native assemblies that differ could change how drug binding sites are modelled.",
+      "details": [
+        "The team tagged mGluR2 by CRISPR, purified it rapidly from brain with an antibody and used proteomics and cryo-EM. mGluR2 slows glutamate release and matters for learning and memory.",
+        "They found active and inactive states, same-type and mixed pairs, and forms with or without a G protein. The abstract reports significant differences from earlier structures built in recombinant systems."
+      ],
+      "didNotShow": "It did not test drugs or show effects on behaviour, and it does not cover human receptors.",
+      "terms": [
+        {
+          "term": "mGluR2",
+          "def": "A brain receptor that, when activated, reduces the release of the neurotransmitter glutamate."
+        },
+        {
+          "term": "cryo-EM",
+          "def": "A method that images frozen molecules with electrons to reveal their 3D shape."
+        },
+        {
+          "term": "G protein",
+          "def": "A protein inside the cell that passes on a signal from a receptor."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cell: cryo-EM of brain-derived mGluRs",
+          "url": "https://doi.org/10.1016/j.cell.2026.11.012",
+          "doi": "10.1016/j.cell.2026.11.012"
+        }
+      ],
+      "forYou": "Native versus recombinant structures for ligand design."
+    },
+    {
+      "id": "pcos-suicidality-depression-meta-analysis",
+      "area": "women",
+      "title": "Women with PCOS show higher odds of depression and suicidal thoughts in a 10-study meta-analysis",
+      "gist": "Across 10 studies, depression odds were 17 percent higher (odds ratio 1.17) and suicidal ideation odds 11 percent higher (1.11) in women with PCOS than in controls.",
+      "evidence": {
+        "type": "meta-analysis",
+        "n": "10 studies",
+        "limitation": "Only 10 small studies with high heterogeneity. The suicide attempt estimate was very wide (95 percent CI 1.32 to 18.88)."
+      },
+      "why": "It supports mental health screening alongside metabolic care in PCOS, while showing how thin the evidence is.",
+      "details": [
+        "The authors searched PubMed, Web of Science and Google Scholar to 15 February 2026 and screened 209 articles. Depression odds ratio was 1.17 (95 percent CI 1.08 to 1.27) and suicidal ideation 1.11 (1.01 to 1.21).",
+        "After removing one study that drove heterogeneity, the attempt estimate rose further. The authors call for prospective studies."
+      ],
+      "didNotShow": "It did not show that PCOS causes depression or suicidality, or which treatment helps.",
+      "terms": [
+        {
+          "term": "PCOS",
+          "def": "Polycystic ovary syndrome, a hormone condition with irregular periods, excess androgens and often insulin resistance."
+        },
+        {
+          "term": "meta-analysis",
+          "def": "A study that pools the results of several earlier studies into one estimate."
+        },
+        {
+          "term": "odds ratio",
+          "def": "A measure of how much more likely an outcome is in one group; 1.0 means no difference."
+        }
+      ],
+      "sources": [
+        {
+          "label": "BMC Endocrine Disorders: suicidality and depression in PCOS",
+          "url": "https://doi.org/10.1186/s12902-026-02554-x",
+          "doi": "10.1186/s12902-026-02554-x",
+          "access": "open"
+        }
+      ],
+      "forYou": "Sex-specific mental health burden of endocrine disease."
+    }
+  ],
+  "bench": [
+    {
+      "id": "verteporfin-albumin-pdl1-tnbc",
+      "area": "cancer",
+      "title": "Dual-Function Verteporfin-Albumin Nanoparticles Enable Multilayered PD-L1 Elimination and Tumor Microenvironment Remodeling for Triple-Negative Breast Cancer Immunotherapy",
+      "headline": "An albumin nanoparticle carrying a light-activated drug and a checkpoint blocker cleared PD-L1 and warmed up cold tumours in mice.",
+      "authors": "Zeng L, Lin S, Chen Z et al.",
+      "venue": "ACS Applied Materials & Interfaces",
+      "published": "2026-12-08",
+      "evidence": {
+        "type": "animal",
+        "model": "4T1 mouse model and cell culture",
+        "limitation": "Mouse and cell work only; abstract read, no group sizes or tumour numbers seen.",
+        "conflicts": "Funded by Fujian provincial science foundation grants."
+      },
+      "question": "Can one nanoparticle deliver a photosensitizer and a PD-1 blocker to cut PD-L1 in two ways?",
+      "approach": "Albumin nanoparticles carried verteporfin, a light-activated drug that also blocks YAP, and BMS-202, a small-molecule PD-1/PD-L1 blocker.",
+      "model": "4T1 triple-negative breast cancer cells, splenocyte co-culture and 4T1 tumour-bearing mice.",
+      "result": "Tumour uptake was over two-fold higher. With laser light, cell death exceeded the sum of the parts, and CD8 T cells expanded over two-fold in co-culture. In mice it gave superior tumour inhibition and a T-cell-inflamed tumour.",
+      "limitations": "No human data, one mouse tumour model, and no long-term toxicity or survival seen. Uptake relied partly on the leaky-vessel effect, which is weak in human tumours.",
+      "meaning": "It shows how a photosensitizer's side effects can be combined with checkpoint blockade, but it needs deeper-stroma and larger-animal tests.",
+      "terms": [
+        {
+          "term": "verteporfin",
+          "def": "A light-activated drug that makes reactive oxygen species and can also block YAP signalling."
+        },
+        {
+          "term": "photosensitizer",
+          "def": "A molecule that makes reactive oxygen when hit by light of the right colour."
+        },
+        {
+          "term": "immunogenic cell death",
+          "def": "Cell death that alerts the immune system and helps start an attack."
+        },
+        {
+          "term": "YAP",
+          "def": "A protein that turns on growth and survival genes, including one for PD-L1."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ACS Applied Materials & Interfaces: BMS/VER@HSA",
+          "url": "https://doi.org/10.1021/acsami.6c19999",
+          "doi": "10.1021/acsami.6c19999",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Albumin carriers, photosensitizers and checkpoint combinations."
+    },
+    {
+      "id": "nir2-nanovaccine-glioblastoma-natcomm",
+      "area": "cancer",
+      "title": "NIR-II imaging-guided photoactivatable nanovaccine reprograms immuno-suppressive microenvironment in glioblastoma",
+      "headline": "A brain-targeting nanovaccine, switched on by near-infrared light, shrank glioblastoma and prevented recurrence in mice.",
+      "authors": "Xu X, Chen S, Li J et al.",
+      "venue": "Nature Communications",
+      "published": "2026-12-09",
+      "evidence": {
+        "type": "animal",
+        "model": "Male C57BL/6 glioblastoma mice",
+        "limitation": "Mouse models only, male mice, and the abstract gives no numbers for tumour size or survival."
+      },
+      "question": "Can a light-activated nanovaccine cross the blood-brain barrier and prime immunity against glioblastoma?",
+      "approach": "A nanovaccine joined a NIR-II dye with high photothermal efficiency, bacterial outer membrane vesicles and Angiopep-2, a peptide for brain targeting. Near-infrared light gave mild heat and triggered pyroptosis.",
+      "model": "Orthotopic glioblastoma in male C57BL/6 mice, plus single-cell sequencing.",
+      "result": "It reached the tumour, matured dendritic cells through the NLRP3 inflammasome, reprogrammed macrophages and raised tumour-specific T cells. It suppressed the primary tumour, prevented recurrence and eased neurological deficits.",
+      "limitations": "Only mouse models; no figures stated in the abstract, and bacterial vesicles raise safety and manufacturing questions for people.",
+      "meaning": "It shows that imaging, heat and immune priming can be built into one particle for deep tumours, but human relevance is untested.",
+      "terms": [
+        {
+          "term": "NIR-II",
+          "def": "A band of near-infrared light that passes deeper through tissue than visible light."
+        },
+        {
+          "term": "pyroptosis",
+          "def": "A fiery form of cell death that releases inflammatory signals."
+        },
+        {
+          "term": "outer membrane vesicles",
+          "def": "Tiny bubbles shed by bacteria that can act as natural carriers and immune alerts."
+        },
+        {
+          "term": "dendritic cell",
+          "def": "An immune cell that shows tumour fragments to T cells to start an attack."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Communications: NIR-II photoactivatable nanovaccine",
+          "url": "https://doi.org/10.1038/s41467-026-79819-5",
+          "doi": "10.1038/s41467-026-79819-5",
+          "access": "open"
+        }
+      ],
+      "forYou": "Photothermal agents and brain delivery in dense or protected tumours."
+    },
+    {
+      "id": "gdf15-aging-pdac-preprint",
+      "area": "cancer",
+      "title": "Targeting Aging-Associated GDF-15 Enhances Antitumor Immunity in Pancreatic Cancer",
+      "headline": "Blocking the age-linked protein GDF-15 slowed pancreatic tumours more in old mice, and high levels went with shorter survival in vaccine-treated patients.",
+      "authors": "Kartalia E, Young SE, DeBetta JD et al.",
+      "venue": "bioRxiv (preprint)",
+      "published": "2026-12-09",
+      "evidence": {
+        "type": "preprint",
+        "model": "Mouse models, human datasets and samples",
+        "limitation": "Preprint, not peer reviewed. Only the abstract was read and no sample sizes are given in it."
+      },
+      "question": "Does aging weaken immunity against pancreatic cancer through GDF-15?",
+      "approach": "The team compared young and aged mouse hosts, analysed human datasets and clinical samples, and neutralised GDF-15 alone or with a KRAS vaccine and dual checkpoint blockade.",
+      "model": "Pancreatic cancer mouse models of different ages, plus patients receiving vaccine immunotherapy.",
+      "result": "GDF-15 blockade slowed tumours more in aged hosts and needed host GDF-15 and T cells. In vaccine-treated patients, higher baseline GDF-15 went with older age and shorter overall survival. Adding blockade to vaccine plus checkpoint therapy cut tumour burden further in aged mice.",
+      "limitations": "Not peer reviewed. The link in patients is an association. T cell numbers did not clearly rise, so the mechanism is unclear.",
+      "meaning": "It suggests testing age in pancreatic cancer immunotherapy trials, but nothing here shows benefit in patients.",
+      "terms": [
+        {
+          "term": "GDF-15",
+          "def": "A signalling protein that rises with age and in some cancers and can dampen immune attack."
+        },
+        {
+          "term": "KRAS vaccine",
+          "def": "A vaccine that teaches T cells to recognise mutated KRAS, a cancer-driving protein."
+        },
+        {
+          "term": "checkpoint inhibitor",
+          "def": "A drug that releases brakes on T cells so they attack tumours more."
+        }
+      ],
+      "sources": [
+        {
+          "label": "bioRxiv: GDF-15 and aging in pancreatic cancer",
+          "url": "https://doi.org/10.64898/2026.12.06.767341",
+          "doi": "10.64898/2026.12.06.767341",
+          "access": "open"
+        }
+      ],
+      "forYou": "Pancreatic cancer immune biology in aged hosts."
+    }
+  ],
+  "method": {
+    "id": "ex-vivo-tumour-slice-two-photon-imaging",
+    "title": "Watch T cells move in live mouse tumour slices with two-photon microscopy",
+    "gist": "A STAR Protocols method that cuts live tumours into thick slices and films fluorescent T cells and macrophages inside them for hours, without intravital surgery.",
+    "field": "cancer",
+    "useWhen": "When you want to see immune cells move and touch each other inside a dense tumour but live animal imaging is too hard.",
+    "steps": [
+      {
+        "title": "Dissect the tumour",
+        "text": "Take the tumour from a euthanised mouse. Trim extra fat and skin, and place it in PBS on ice. Cut large tumours into pieces of about 3 by 3 mm."
+      },
+      {
+        "title": "Embed in agarose",
+        "text": "Melt 4 percent low melting point agarose in PBS and cool it to about 37 degrees C. Embed the tumour in the centre without gaps, then set the cup on ice for at least 15 to 20 minutes."
+      },
+      {
+        "title": "Mount for the vibratome",
+        "text": "Trim the block to a cube with 3 to 5 mm of agarose around the tissue. Glue it to the holder. Add ice and ice-cold PBS to the chamber."
+      },
+      {
+        "title": "Cut slices",
+        "text": "Use an 18 degree blade clearance, speed 0.20 mm/s, amplitude 0.6 mm, and 300 to 500 micrometre thickness. Collect slices into cold medium until imaging."
+      },
+      {
+        "title": "Set up the microscope",
+        "text": "Tune the laser to 840 nm for ECFP and 920 nm for EGFP, with the fixed 1040 nm line for mCherry. Use heated, oxygenated perfusion and hold the slice in place."
+      },
+      {
+        "title": "Choose imaging settings",
+        "text": "Start the top plane at least 20 micrometres below the slice surface. The authors used 3 micrometre z-steps (ten layers, 27 micrometres), no frame averaging, and PMT voltage of 640."
+      },
+      {
+        "title": "Quantify motility",
+        "text": "Import into Imaris, track T cells as Spot or Surface objects, and read displacement, velocity and track straightness. Dense clusters may need manual tracking."
+      }
+    ],
+    "pitfalls": [
+      "Slices that sit below 37 to 38 degrees C may show no T cell motility.",
+      "Imaging too near the slice surface shows rounded cells that swirl in place.",
+      "Imaging beyond about 100 micrometres is limited by fluorescence loss."
+    ],
+    "safety": "Follow your institution's rules and animal ethics approval for mouse work, tumour cell handling, lasers and microscopes, and biological waste.",
+    "source": {
+      "label": "STAR Protocols: mouse tumor slices for two-photon microscopy",
+      "url": "https://doi.org/10.1016/j.xpro.2026.104915",
+      "doi": "10.1016/j.xpro.2026.104915",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "two-photon microscopy",
+        "def": "Imaging that uses pulsed infrared light to see fluorescent cells deeper in live tissue."
+      },
+      {
+        "term": "vibratome",
+        "def": "A machine that cuts thin slices of soft tissue with a vibrating blade."
+      },
+      {
+        "term": "Imaris",
+        "def": "Commercial software that tracks and measures cells in 3D time-lapse images."
+      }
+    ],
+    "forYou": "A way to watch immune cells and nanoparticles in dense tumour tissue."
+  },
+  "learn": {
+    "question": "What does a hazard ratio tell you?",
+    "answer": "A hazard ratio compares how fast events happen in two groups. 1.0 means no difference; 0.41 means the event rate was about 59 percent lower in one group at any moment.",
+    "analogy": "Two runners race to a finish line. A hazard ratio of 0.5 means one runner is half as likely, at any moment, to be eliminated.",
+    "body": [
+      "In cancer trials the event is often progression or death. The hazard is the chance it happens at a given moment among people still event-free. Dividing the treated group's hazard by the control group's gives the hazard ratio.",
+      "Below 1.0 favours the treatment. The confidence interval matters as much: if it spans 1.0, the result may be chance. In today's bladder trial, 0.79 sounded good but its interval reached 1.01.",
+      "A hazard ratio is not a time gain. A ratio of 0.41 and a gain of 6.1 months in the breast cancer trial are two views of the same data."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Treated group"
+        },
+        {
+          "label": "Control group"
+        },
+        {
+          "label": "Compare event rates"
+        },
+        {
+          "label": "Hazard ratio",
+          "key": true
+        }
+      ],
+      "links": [
+        "versus",
+        "gives",
+        "yields"
+      ],
+      "caption": "A hazard ratio compares how fast events happen in two groups."
+    },
+    "terms": [
+      {
+        "term": "hazard",
+        "def": "The chance that an event, such as progression or death, happens right now to someone who has not had it yet."
+      },
+      {
+        "term": "confidence interval",
+        "def": "A range that likely contains the true value; if it includes 1.0, the effect may be chance."
+      }
+    ],
+    "seenIn": [
+      "sac-tmt-first-line-tnbc-nejm",
+      "checkmate-901-nivo-ipi-urothelial"
+    ],
+    "sources": [
+      {
+        "label": "The Lancet Oncology: CheckMate 901 results",
+        "url": "https://doi.org/10.1016/S1470-2045(26)00516-4",
+        "doi": "10.1016/S1470-2045(26)00516-4",
+        "access": "paywall"
+      },
+      {
+        "label": "NEJM: Sacituzumab tirumotecan in TNBC",
+        "url": "https://doi.org/10.1056/nejmoa2611997",
+        "doi": "10.1056/nejmoa2611997",
+        "access": "paywall"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "manac-gne-myopathy-results",
+        "area": "rare",
+        "title": "ManNAc in GNE myopathy, a rare muscle disease",
+        "nct": "NCT04231266",
+        "phase": "2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted on 4 December 2026. The record gives the main outcome as change in percent of predicted muscle strength by muscle group, compared with placebo.",
+        "who": "People with GNE myopathy (54 enrolled)",
+        "sponsor": "Leadiant Biosciences, Inc.",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT04231266",
+            "url": "https://clinicaltrials.gov/study/NCT04231266"
+          }
+        ]
+      },
+      {
+        "id": "ds-1471a-solid-tumours-terminated",
+        "area": "cancer",
+        "title": "DS-1471a first-in-human study in advanced solid tumours, ended early",
+        "nct": "NCT06074705",
+        "phase": "1",
+        "status": "Terminated",
+        "change": "results-posted",
+        "what": "Results posted on 3 December 2026. The sponsor ended the study for a business decision after about 13 months, with 17 people enrolled.",
+        "who": "Adults with advanced or metastatic solid tumours (17 enrolled)",
+        "sponsor": "Daiichi Sankyo Co., Ltd.",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT06074705",
+            "url": "https://clinicaltrials.gov/study/NCT06074705"
+          }
+        ]
+      }
+    ],
+    "funding": [
+      {
+        "id": "nci-ttnci-r01-2027",
+        "area": "cancer",
+        "title": "NCI Toward Translation of Nanotechnology Cancer Interventions (R01)",
+        "funder": "National Cancer Institute, NIH",
+        "deadline": "2027-05-17",
+        "amount": "Up to $475,000 direct costs per year, up to 4 years",
+        "eligibility": "US organisations; foreign organisations are not eligible, though foreign components are allowed. Clinical trials not allowed. Next date after this one is 15 November 2027.",
+        "sources": [
+          {
+            "label": "NIH: PAR-25-336",
+            "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-336.html"
+          }
+        ]
+      }
+    ]
+  },
+  "chatter": [
+    {
+      "id": "diabetes-editors-ada-ceo",
+      "area": "other",
+      "kind": "debate",
+      "title": "Diabetes journal editors call for the ADA chief executive to resign",
+      "where": "Retraction Watch",
+      "signal": "22 editors signed a 8 December editorial; 1,100 people joined a boycott",
+      "gist": "The editors of Diabetes say they will stop processing new manuscripts unless the CEO steps down by 18 December or the board shares a plan. The ADA says it continues talks with members.",
+      "sources": [
+        {
+          "label": "Retraction Watch: editors call for ADA CEO resignation",
+          "url": "https://retractionwatch.com/2026/12/09/journal-editors-call-for-resignation-american-diabetes-association-ceo/"
+        }
+      ]
+    },
+    {
+      "id": "lancet-psychiatry-pui-commission",
+      "area": "mind",
+      "kind": "debate",
+      "title": "A Lancet Psychiatry comment frames problematic internet use as a global mental health issue",
+      "where": "The Lancet Psychiatry",
+      "signal": "Comment of 1 December 2026 citing a pooled prevalence above 10 percent",
+      "gist": "The comment on the Lancet Psychiatry Commission says about 6 billion people use the internet and pooled prevalence of general problematic use exceeds 10 percent. Only the opening lines were read.",
+      "sources": [
+        {
+          "label": "The Lancet Psychiatry: problematic internet use comment",
+          "url": "https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(26)00352-4/fulltext"
+        }
+      ]
+    },
+    {
+      "id": "humrep-doxycycline-endometritis-reply",
+      "area": "women",
+      "kind": "debate",
+      "title": "Authors reply to a debate over a doxycycline trial in recurrent miscarriage",
+      "where": "Human Reproduction",
+      "signal": "Reply published 8 December 2026 by 4 authors",
+      "gist": "Quenby and colleagues answer comments on their randomised placebo-controlled trial of doxycycline in women with recurrent miscarriage and chronic endometritis. Only the title was read.",
+      "sources": [
+        {
+          "label": "Human Reproduction: reply on the doxycycline trial debate",
+          "url": "https://doi.org/10.1093/humrep/deag186",
+          "doi": "10.1093/humrep/deag186"
+        }
+      ]
+    },
+    {
+      "id": "myosin-vi-igf1r-pdac-preprint",
+      "area": "cancer",
+      "kind": "preprint-buzz",
+      "title": "A preprint links myosin VI to IGF-1R trafficking in pancreatic cancer cells",
+      "where": "bioRxiv (preprint)",
+      "signal": "Posted 8 December 2026; 27 percent of PDAC-linked membrane proteins carry the motif",
+      "gist": "The preprint reports that myosin VI moves IGF-1R into cells through GIPC, shown in HEK293 and PANC1 cells. It is not peer reviewed and was read from the abstract only.",
+      "sources": [
+        {
+          "label": "bioRxiv: myosin VI regulates IGF-1R trafficking",
+          "url": "https://doi.org/10.64898/2026.12.04.771489",
+          "doi": "10.64898/2026.12.04.771489",
+          "access": "open"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "superagers-faster-movement-spain",
+    "area": "mind",
+    "title": "Superagers over 80 keep the memory of people 30 years younger, and they move faster",
+    "gist": "In a Spanish cohort of 64 superagers and 55 typical older adults, superagers lost brain volume more slowly and walked faster, though they did not exercise more.",
+    "body": [
+      "Superagers are people aged 79 or older whose memory matches the average for a 50 to 56 year old. In the Vallecas Project, they had more grey matter in the medial temporal lobe and slower total grey matter shrinkage over up to six yearly visits.",
+      "A machine learning model with 89 predictors found faster movement speed and better mental health were most telling. Dementia blood biomarkers were similar between groups, which suggests resistance to age-related memory loss rather than less disease."
+    ],
+    "evidence": {
+      "type": "human-observational",
+      "n": "64 superagers, 55 controls",
+      "model": "Longitudinal cohort, mean age 82",
+      "limitation": "Observational and from one Spanish cohort, so it cannot show that moving faster protects memory."
+    },
+    "terms": [
+      {
+        "term": "superager",
+        "def": "A person aged 80 or so whose memory matches that of people decades younger."
+      },
+      {
+        "term": "grey matter",
+        "def": "Brain tissue rich in nerve cell bodies, which shrinks with age."
+      },
+      {
+        "term": "biomarker",
+        "def": "A measurable signal in blood or tissue that indicates a biological process."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Lancet Healthy Longevity: superagers in the Vallecas Project",
+        "url": "https://doi.org/10.1016/S2666-7568(23)00079-X",
+        "doi": "10.1016/S2666-7568(23)00079-X"
+      },
+      {
+        "label": "The Conversation: superagers",
+        "url": "https://theconversation.com/superagers-the-remarkable-brains-of-people-who-stay-mentally-sharp-into-old-age-298038"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "Sweep ran first. No jobs could be verified. Several paper pages were read from abstracts only, and Medical Xpress items rely on the reports."
+}
