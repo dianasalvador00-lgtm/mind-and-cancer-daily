@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-11",
+  "number": 25,
+  "title": "A HER2-low brain metastasis trial, twins and the pill, and a pregnancy pilot",
+  "palette": "indigo-coral",
+  "dek": "A phase 2 trial finds the antibody-drug conjugate trastuzumab deruxtecan shrank brain metastases in 11 of 28 people with HER2-low breast cancer. A twin study asks about hormonal contraception and depression, and a pilot measures energy use in pregnancy.",
+  "tldr": [
+    {
+      "text": "In 28 people with HER2-low breast cancer and active brain metastases, a drug shrank brain tumours in 11 (39.3 percent); the pre-set bar was 29.6 percent.",
+      "area": "cancer"
+    },
+    {
+      "text": "A 40-study review links blood markers of inflammation in depression to lower white matter integrity and weaker reward and emotion circuits on MRI.",
+      "area": "mind"
+    },
+    {
+      "text": "In 8,979 UK twins, hormonal contraception went with a steeper rise in depression symptoms at ages 12 to 16, and a smaller rise at 16 to 21.",
+      "area": "women"
+    },
+    {
+      "text": "In 27 pregnant people, resting energy use rose from 6,081 to 7,041 kJ while energy intake stayed flat.",
+      "area": "women"
+    },
+    {
+      "text": "In mice, vesicles from young macrophages boosted mRNA vaccine responses in aged animals by rejuvenating dendritic cells.",
+      "area": "other"
+    }
+  ],
+  "top": [
+    {
+      "id": "tuxedo-4-t-dxd-her2-low-brain-metastases",
+      "area": "cancer",
+      "title": "Trastuzumab deruxtecan shrank brain metastases in 11 of 28 people with HER2-low breast cancer",
+      "gist": "In a single-arm phase 2 trial of 28 people, 11 (39.3 percent) had brain tumour responses on scans, above the 29.6 percent bar set in advance. No new safety signals appeared.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "2",
+        "status": "Ongoing; primary endpoint met",
+        "n": "28 evaluable",
+        "model": "Humans, single arm, multicentre",
+        "limitation": "Single arm with 28 people and no control group; median follow-up was only 10.8 months."
+      },
+      "why": "Brain metastases are common in breast cancer and had no trial dedicated to HER2-low disease. A positive signal justifies larger, controlled studies.",
+      "details": [
+        "People had new or growing brain metastases from HER2-low breast cancer (19 luminal, 9 triple-negative). They received the drug every 3 weeks at 5.4 mg/kg. Twelve had newly found brain lesions and 16 had lesions that grew after earlier treatment.",
+        "Responses were 42.1 percent in luminal disease and 33.3 percent in triple-negative disease. Eleven people had earlier received an antibody-drug conjugate, mostly sacituzumab govitecan, and 2 of the 3 triple-negative responders were among them. Neurological symptoms, quality of life and thinking tests stayed stable or improved."
+      ],
+      "didNotShow": "It did not compare the drug with other treatments, and it did not show that responses last or that people live longer.",
+      "terms": [
+        {
+          "term": "HER2-low",
+          "def": "Breast tumour cells that carry some HER2 protein, but too little to count as HER2-positive."
+        },
+        {
+          "term": "brain metastases",
+          "def": "Cancer that has spread to the brain from another organ."
+        },
+        {
+          "term": "antibody-drug conjugate",
+          "def": "A drug that links an antibody to a toxic payload so the payload goes to cells carrying the antibody target."
+        },
+        {
+          "term": "triple-negative",
+          "def": "Describes a breast cancer that lacks three common receptors, so hormone drugs and HER2 drugs do not work."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "39.3%",
+            "note": "Brain responses, 11 of 28",
+            "key": true
+          },
+          {
+            "label": "29.6%",
+            "note": "Bar set before the trial"
+          }
+        ],
+        "caption": "Share of people whose brain tumours responded, against the threshold the trial needed to beat."
+      },
+      "sources": [
+        {
+          "label": "JCO: TUXEDO-4, trastuzumab deruxtecan for HER2-low brain metastases",
+          "url": "https://doi.org/10.1200/jco-26-01863",
+          "doi": "10.1200/jco-26-01863",
+          "access": "paywall"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT06048718",
+          "url": "https://clinicaltrials.gov/study/NCT06048718"
+        }
+      ],
+      "forYou": "Antibody-drug conjugates and delivery across the blood-brain barrier as a benchmark for nanocarriers."
+    },
+    {
+      "id": "hnrnpa2b1-t-cell-exhaustion-crispr-screen",
+      "area": "cancer",
+      "title": "The protein hnRNPA2B1 keeps tumour-fighting T cells working in mice, a CRISPR screen finds",
+      "gist": "In mice, a gene screen found that the RNA-binding protein hnRNPA2B1 slows CD8 T cell exhaustion. Removing it weakened tumour control and the response to checkpoint drugs.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse tumour models plus patient cohort data",
+        "limitation": "The abstract gives no animal numbers; mouse work and gene data from patient cohorts, with no patients treated."
+      },
+      "why": "Exhausted T cells limit immunotherapy. A switch that keeps a useful middle state could point to new ways to support T cells.",
+      "didNotShow": "It did not test any drug that raises hnRNPA2B1, and it did not show the same effect in patients.",
+      "terms": [
+        {
+          "term": "CD8 T cell",
+          "def": "An immune cell that kills infected or cancerous cells."
+        },
+        {
+          "term": "T cell exhaustion",
+          "def": "A state in which immune cells lose strength after long exposure to a tumour."
+        },
+        {
+          "term": "CRISPR screen",
+          "def": "A test that switches off many genes one by one to see which ones change a trait."
+        },
+        {
+          "term": "checkpoint drugs",
+          "def": "Medicines that release the brakes on immune cells so they can attack tumours."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Discovery: hnRNPA2B1 sustains antitumor T cell immunity",
+          "url": "https://doi.org/10.1158/2159-8290.cd-26-0255",
+          "doi": "10.1158/2159-8290.cd-26-0255"
+        }
+      ],
+      "forYou": "Combination logic for immunotherapy given with nanoparticle or light-based tumour therapy."
+    },
+    {
+      "id": "inflammation-depression-mri-review",
+      "area": "mind",
+      "title": "Review of 40 MRI studies links blood inflammation in depression to changes in brain structure and circuits",
+      "gist": "Across 40 studies of people with depression, higher blood inflammation markers went with lower white matter integrity, less cortex in prefrontal and hippocampal areas, and weaker reward and emotion circuits.",
+      "evidence": {
+        "type": "review",
+        "n": "40 studies from 1,911 records",
+        "model": "Systematic review, pre-registered",
+        "limitation": "The studies were too varied to pool, so findings are a qualitative summary and cannot show cause."
+      },
+      "why": "Some people with depression have raised inflammation. Brain scan patterns could help sort them into groups for future trials.",
+      "details": [
+        "The authors searched three databases to July 2025 for studies linking C-reactive protein, interleukin 6, TNF-alpha or interleukin 1 beta to brain scan measures in people with a depression diagnosis.",
+        "Three patterns recurred: lower white matter integrity in the corpus callosum and limbic tracts, lower grey matter volume or thickness in prefrontal and hippocampal regions, and reduced connectivity in reward and default mode circuits. Different markers gave overlapping but partly different patterns."
+      ],
+      "didNotShow": "It did not show that inflammation causes the brain changes, and it did not test any anti-inflammatory treatment.",
+      "terms": [
+        {
+          "term": "MRI",
+          "def": "A scan that images the brain using strong magnets and radio waves."
+        },
+        {
+          "term": "white matter",
+          "def": "Brain tissue made of the fibre bundles that link one region to another."
+        },
+        {
+          "term": "functional connectivity",
+          "def": "How closely activity in two brain regions rises and falls together on a scan."
+        },
+        {
+          "term": "systematic review",
+          "def": "A study that searches for all studies on a question by set rules and summarises them."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Molecular Psychiatry: peripheral inflammation and brain MRI in depression",
+          "url": "https://doi.org/10.1038/s41380-026-03981-x",
+          "doi": "10.1038/s41380-026-03981-x"
+        }
+      ],
+      "forYou": "Inflammation as a shared thread between cancer and mood disorders."
+    },
+    {
+      "id": "twin-hormonal-contraception-depression-bmc-med",
+      "area": "women",
+      "title": "Hormonal contraception went with a steeper rise in depression symptoms at 12 to 16 in a twin study",
+      "gist": "In 8,979 UK twins followed to age 26, contraception use went with a steeper rise in depression symptoms from age 12 to 16 and a smaller rise from 16 to 21.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "8,979 twins; 1,794 identical pairs",
+        "model": "UK twin cohort, self-reported at ages 12 to 26",
+        "limitation": "Self-reported data, and differences between twins such as relationship status could confound the result.",
+        "conflicts": "The authors declare no competing interests."
+      },
+      "why": "Mood symptoms are a common reason people stop hormonal contraception. This design tests whether genes and family explain the link.",
+      "details": [
+        "The Twins Early Development Study measured contraception use and depression at ages 12, 16, 21 and 26. Using it for more years went with a more extreme rise in depression between 12 and 16, then a less extreme rise between 16 and 21.",
+        "In identical pairs where only one twin used contraception, the link was not explained by shared genes or family environment. The authors say causal influence is possible but not proven."
+      ],
+      "didNotShow": "It did not prove that contraception causes depression, and it did not compare brands or doses.",
+      "terms": [
+        {
+          "term": "discordant twin design",
+          "def": "A study that compares identical twins who differ in one exposure, to cancel out shared genes and upbringing."
+        }
+      ],
+      "sources": [
+        {
+          "label": "BMC Medicine: hormonal contraception and emotional problems in twins",
+          "url": "https://doi.org/10.1186/s12916-026-05424-4",
+          "doi": "10.1186/s12916-026-05424-4",
+          "access": "open"
+        },
+        {
+          "label": "Medical Xpress: twin study and contraception",
+          "url": "https://medicalxpress.com/news/2026-12-twin-relationship-hormonal-contraception-depression.html"
+        }
+      ],
+      "forYou": "Sex hormones and mental health as an example of confounding control in observational data."
+    },
+    {
+      "id": "pregnancy-resting-metabolic-rate-pilot",
+      "area": "women",
+      "title": "Resting energy use rose about 16 percent across pregnancy while energy intake stayed flat in a 27-person pilot",
+      "gist": "In 27 pregnant people, resting energy use rose from 6,081 to 7,041 kJ (p = 0.002), while food energy intake and total daily expenditure stayed stable.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "27 pregnant people",
+        "model": "Humans, three visits across pregnancy, Australia",
+        "limitation": "A pilot with 27 people; the authors say larger studies are needed.",
+        "conflicts": "The authors declare no conflicts of interest."
+      },
+      "why": "Energy advice in pregnancy rests on estimates. Measured data on intake and expenditure could update them.",
+      "details": [
+        "People were measured in each trimester. Intake came from 3-day weighed food diaries, activity energy from a thigh accelerometer, and resting energy from indirect calorimetry.",
+        "Mean intake stayed near 8,900 kJ. Total daily expenditure and activity energy did not change significantly. Higher total and activity energy use went with more fat mass."
+      ],
+      "didNotShow": "It did not test health outcomes for parent or baby, and it does not support any dietary advice.",
+      "terms": [
+        {
+          "term": "resting metabolic rate",
+          "def": "The energy the body burns at rest."
+        },
+        {
+          "term": "indirect calorimetry",
+          "def": "A method that estimates energy use from the oxygen breathed in and the carbon dioxide breathed out."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "7,041 kJ",
+            "note": "Resting energy, last visit",
+            "key": true
+          },
+          {
+            "label": "6,081 kJ",
+            "note": "Resting energy, first visit"
+          }
+        ],
+        "caption": "Mean resting energy use at the start and end of the pilot (p = 0.002)."
+      },
+      "sources": [
+        {
+          "label": "ANZJOG: resting metabolic rate rises in pregnancy, a pilot study",
+          "url": "https://doi.org/10.1111/ajo.70159",
+          "doi": "10.1111/ajo.70159",
+          "access": "open"
+        },
+        {
+          "label": "Medical Xpress: Pregnancy boosts resting metabolism by 16%",
+          "url": "https://medicalxpress.com/news/2026-12-pregnancy-boosts-resting-metabolism.html"
+        }
+      ],
+      "forYou": "Physiological change in pregnancy as context for drug dosing and imaging."
+    },
+    {
+      "id": "glioma-metabolites-excite-neurons-cell-commentary",
+      "area": "cancer",
+      "title": "Brain tumour metabolites stimulate nearby neurons, which then drive growth, a Cell commentary says",
+      "gist": "A commentary in Cell describes a study where metabolites released by glioma directly excite nearby neurons, and the active neurons make the cancer more aggressive.",
+      "evidence": {
+        "type": "commentary",
+        "model": "Commentary on a study in the same Cell issue"
+      },
+      "why": "It links two ideas in brain cancer: tumours rewire their metabolism, and active neurons feed tumour growth.",
+      "didNotShow": "This card rests on the commentary summary alone: the study numbers, models and limits were not read.",
+      "terms": [
+        {
+          "term": "glioma",
+          "def": "A cancer that starts in the supporting cells of the brain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cell: Glioma metabolism rewires neuron-tumor communication",
+          "url": "https://doi.org/10.1016/j.cell.2026.10.043",
+          "doi": "10.1016/j.cell.2026.10.043"
+        }
+      ],
+      "forYou": "Tumour microenvironment signalling as a target for delivery systems."
+    }
+  ],
+  "bench": [
+    {
+      "id": "young-ev-mrna-vaccine-aged-mice",
+      "area": "other",
+      "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+      "headline": "Tiny bubbles from young immune cells made an mRNA vaccine work better in old mice, by rejuvenating dendritic cells for a short window.",
+      "authors": "Jingcheng Zhu, Zhangyi Luo, Junchao Xu et al.",
+      "venue": "Nature",
+      "published": "2026-12-09",
+      "evidence": {
+        "type": "animal",
+        "model": "Aged mice, plus human cells from older adults in a dish",
+        "limitation": "The abstract gives no animal numbers. The effect worked only during early priming, and the work is mouse and cell culture.",
+        "conflicts": "Two authors are named inventors on a related University of Pennsylvania patent application."
+      },
+      "question": "Older people respond less well to mRNA vaccines. Can a ready-made signal from young cells restore the weak step, which the authors place in dendritic cells?",
+      "approach": "The team isolated small vesicles from activated macrophages of young donors (YoungEV) and gave them with mRNA-LNP vaccines. They tested antigen presentation, signalling and T cell responses, including a tumour vaccine and a SARS-CoV-2 vaccine.",
+      "model": "Aged mice, and monocyte-derived dendritic cells from older adults tested in vitro. Vesicle effects depended on donor age.",
+      "result": "YoungEV improved antigen presentation, costimulatory molecules, IL-12p70 production and cell migration, and boosted type 1 immunity in aged mice, including tumour vaccine efficacy. An enzyme carried by the vesicles, NAMPT, helped keep NAD levels up. The effect was strongest in cells taking up both vesicles and vaccine.",
+      "limitations": "Effects were limited to the early priming window and to cells that took up both vesicle and vaccine. No human vaccination was tested, and a patent filing means the authors have an interest.",
+      "meaning": "It frames age-related weak vaccine response as fixable at the dendritic cell step and suggests co-delivering a helper signal with the lipid nanoparticle.",
+      "terms": [
+        {
+          "term": "extracellular vesicles",
+          "def": "Tiny membrane bubbles that cells release to carry proteins and RNA to other cells."
+        },
+        {
+          "term": "dendritic cell",
+          "def": "An immune cell that shows pieces of a germ or tumour to T cells to start a response."
+        },
+        {
+          "term": "mRNA-LNP",
+          "def": "A vaccine format in which messenger RNA is wrapped in a fat-based nanoparticle that carries it into cells."
+        },
+        {
+          "term": "NAMPT",
+          "def": "An enzyme that helps cells make NAD, a molecule used in energy metabolism."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Young donor vesicles"
+          },
+          {
+            "label": "Aged dendritic cells"
+          },
+          {
+            "label": "Better antigen display"
+          },
+          {
+            "label": "Stronger T cell response",
+            "key": true
+          }
+        ],
+        "links": [
+          "reach",
+          "restore",
+          "drive"
+        ],
+        "caption": "How the vesicles are proposed to improve vaccine response in aged mice."
+      },
+      "sources": [
+        {
+          "label": "Nature: Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+          "url": "https://doi.org/10.1038/s41586-026-11131-0",
+          "doi": "10.1038/s41586-026-11131-0"
+        }
+      ],
+      "forYou": "Lipid nanoparticle co-delivery with a helper signal to a single antigen-presenting cell."
+    },
+    {
+      "id": "microglia-mitochondria-pet-alzheimers",
+      "area": "mind",
+      "title": "In vivo discordant change in microglial activation and mitochondrial activity in ageing and Alzheimer's disease",
+      "headline": "In living brains, more immune cell activation went with less mitochondrial activity in early Alzheimer's, in the same regions where tau first spreads.",
+      "authors": "Tatsuhiro Terada, Joseph Therriault, Min Su Kang et al.",
+      "venue": "Brain",
+      "published": "2026-12-10",
+      "evidence": {
+        "type": "human-observational",
+        "n": "66 patients; 30 with both scans",
+        "model": "Living humans, PET and MRI, cross-sectional",
+        "limitation": "A cross-sectional study cannot show which change comes first, and groups were small."
+      },
+      "question": "In Alzheimer's disease, do brain immune activation and energy-factory failure go together, and do they follow the same spread pattern as tau?",
+      "approach": "The team scanned people with early Alzheimer's and healthy younger and older adults with PET tracers for activated microglia, mitochondrial complex I, glucose use, tau and amyloid, plus MRI and memory tests.",
+      "model": "66 amyloid- and tau-positive patients with mild disease. In 30, both main tracers were measured, and 22 of them were scanned on the same day for a sensitivity check.",
+      "result": "Patients showed more microglial tracer and less mitochondrial tracer. In the Braak stage III area, especially the lateral temporal cortex, the two were negatively correlated (p < 0.001). In ageing, microglial activation followed the Braak pattern but mitochondrial signal did not.",
+      "limitations": "Cross-sectional, with partial scan sets per person. Tracer signals are indirect measures, and correlation does not show cause.",
+      "meaning": "Mitochondria may stay working for a time while microglia activate early. Both PET signals could serve as early markers in trials.",
+      "terms": [
+        {
+          "term": "microglia",
+          "def": "The immune cells that live in the brain."
+        },
+        {
+          "term": "PET",
+          "def": "An imaging method that tracks a small dose of radioactive tracer to show activity in living tissue."
+        },
+        {
+          "term": "Braak stage",
+          "def": "A six-step scale of how Alzheimer's tangles spread through the brain."
+        },
+        {
+          "term": "mitochondria",
+          "def": "The parts of a cell that make most of its usable energy."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Brain: microglia and mitochondria in ageing and Alzheimer's disease",
+          "url": "https://doi.org/10.1093/brain/awag432",
+          "doi": "10.1093/brain/awag432"
+        }
+      ],
+      "forYou": "Imaging biomarkers for neuroinflammation as a model for measuring tumour microenvironment change."
+    }
+  ],
+  "method": {
+    "id": "organoid-high-throughput-drug-screen",
+    "title": "High-throughput drug screening in mouse tumour organoids",
+    "gist": "A STAR Protocols paper automates plating of 3D tumour organoids, then screens single and combination drugs with volume and ATP readouts. Steps below follow the abstract only.",
+    "field": "cancer",
+    "useWhen": "You need to test many drugs or drug pairs on 3D tumour organoids from mice and want consistent plating.",
+    "steps": [
+      {
+        "title": "Seed organoids by automation",
+        "text": "Plate the murine tumour-derived organoids in 3D using automated plating, which the authors present as the way to scale up and standardise the screen."
+      },
+      {
+        "title": "Treat with drugs",
+        "text": "Add single drugs or combinations in the high-throughput format described in the protocol."
+      },
+      {
+        "title": "Read out volume and ATP",
+        "text": "Analyse the screen with volumetric readouts and an ATP-based readout, as the abstract lists."
+      }
+    ],
+    "pitfalls": [
+      "Volumes, timings, plate formats and drug settings were not read, so check the full protocol before running it."
+    ],
+    "safety": "Follow your institution's rules for animal-derived material, biological safety, cytotoxic drugs and waste.",
+    "source": {
+      "label": "STAR Protocols: 3D drug screening of murine tumor organoids",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105002",
+      "doi": "10.1016/j.xpro.2026.105002"
+    },
+    "terms": [
+      {
+        "term": "organoid",
+        "def": "A small 3D cluster of cells grown in a dish that mimics part of an organ or tumour."
+      },
+      {
+        "term": "ATP-based readout",
+        "def": "A measure of living cells that uses ATP, a molecule that only living cells make."
+      }
+    ],
+    "forYou": "Scalable 3D screening for nanoparticle and light-based combinations."
+  },
+  "learn": {
+    "question": "What is a discordant identical twin study?",
+    "answer": "It compares identical twins who differ in one exposure. Because they share genes and much of their upbringing, a gap in outcome is less likely to come from those shared factors.",
+    "analogy": "Each twin acts as a near-perfect matched control for the other.",
+    "body": [
+      "Identical twins come from one fertilised egg and share almost all of their DNA. They also usually share family, home and school years. If only one twin uses something, such as hormonal contraception, shared genes and upbringing cannot explain a difference between them.",
+      "The design does not remove everything. Factors that differ between twins, such as a partner, stress or illness, can still confuse the result. It also needs enough pairs where the twins really differ. In the BMC Medicine study there were 1,794 identical pairs."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Identical twins"
+        },
+        {
+          "label": "Exposure differs"
+        },
+        {
+          "label": "Compare outcomes"
+        },
+        {
+          "label": "Check what differs",
+          "key": true
+        }
+      ],
+      "links": [
+        "one exposed",
+        "measure",
+        "look for"
+      ],
+      "caption": "How a twin pair is used as a natural control, and what must still be checked."
+    },
+    "terms": [
+      {
+        "term": "identical twins",
+        "def": "Twins who come from one fertilised egg and share almost all of their DNA."
+      },
+      {
+        "term": "confuse the result",
+        "def": "To mix up a link because a third factor drives both the exposure and the outcome."
+      }
+    ],
+    "seenIn": [
+      "twin-hormonal-contraception-depression-bmc-med"
+    ],
+    "sources": [
+      {
+        "label": "BMC Medicine: twin differences study of hormonal contraception",
+        "url": "https://doi.org/10.1186/s12916-026-05424-4",
+        "doi": "10.1186/s12916-026-05424-4",
+        "access": "open"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "nct05394259-pylarify-pet-terminated",
+        "area": "cancer",
+        "title": "PYLARIFY PET-CT to detect metastases in pancreatic, liver and breast cancer",
+        "nct": "NCT05394259",
+        "phase": "1",
+        "status": "Terminated",
+        "change": "terminated",
+        "what": "Terminated with 20 people enrolled. No results are posted. It tested whether the PET tracer piflufolastat F18 finds metastases, scored against a gold standard. The reason for stopping was not read.",
+        "who": "Adults with pancreatic cancer, hepatocellular carcinoma or breast cancer, imaged with piflufolastat F18 PET-CT.",
+        "sponsor": "M.D. Anderson Cancer Center",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05394259",
+            "url": "https://clinicaltrials.gov/study/NCT05394259"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "rw-biomedicine-pharmacotherapy-136-retractions",
+      "area": "other",
+      "kind": "retraction",
+      "title": "An Elsevier journal has retracted 136 papers this year",
+      "where": "Retraction Watch",
+      "signal": "136 retractions in 2026, reported by Retraction Watch on 7 December",
+      "gist": "Biomedicine and Pharmacotherapy retracted 136 papers after a review. 71 notices cite image concerns and 48 cite reference problems. Most papers date from 2022 and 2023.",
+      "sources": [
+        {
+          "label": "Retraction Watch: journal previously targeted by paper mills retracts 136 papers",
+          "url": "https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/"
+        }
+      ]
+    },
+    {
+      "id": "rw-congress-letter-ftc-publishers",
+      "area": "other",
+      "kind": "debate",
+      "title": "Members of Congress ask regulators to examine publishers",
+      "where": "Retraction Watch",
+      "signal": "Letter of 1 December from 3 members of Congress, reported by Retraction Watch",
+      "gist": "A letter to the FTC and Department of Justice asks whether publishers' commercial practices undermine competition and research integrity, including how peer review and retraction standards are applied.",
+      "sources": [
+        {
+          "label": "Retraction Watch: Congress members ask FTC to look at journal publishers",
+          "url": "https://retractionwatch.com/2026/12/07/congress-grassley-fitzgerald-lee-ftc-doj-investigate-journal-publishers/"
+        }
+      ]
+    },
+    {
+      "id": "rw-poultry-science-three-retractions",
+      "area": "other",
+      "kind": "retraction",
+      "title": "Three poultry nutrition papers retracted for duplicated data",
+      "where": "Retraction Watch",
+      "signal": "3 retractions in Poultry Science, reported by Retraction Watch on 8 December",
+      "gist": "The notices cite data duplication, fabrication and tables with identical values. Three more papers by the same group are under investigation or carry expressions of concern.",
+      "sources": [
+        {
+          "label": "Retraction Watch: animal nutrition researcher loses three papers",
+          "url": "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "skin-cancer-apps-annals",
+    "area": "cancer",
+    "title": "Ten skin cancer scanning apps caught 42 to 96 percent of cancers but misjudged harmless spots",
+    "gist": "Ten smartphone apps tested on lesion images from nearly 200 patients found 42 to 96 percent of cancers and precancers, and cleared harmless lesions 0 to 80 percent of the time.",
+    "body": [
+      "No app both caught cancers reliably and ruled out harmless spots. A test that flags nearly everything finds more cancers but also sends many people with harmless moles for follow-up.",
+      "The apps were released before early 2025, so newer versions may differ. The study authors worry that users may feel falsely reassured, since these apps lack the regulatory vetting and human oversight of some imaging AI."
+    ],
+    "evidence": {
+      "type": "human-observational",
+      "n": "10 apps; nearly 200 patients",
+      "model": "Cross-sectional test on lesion images",
+      "limitation": "Apps predate early 2025, and the exact image count was not stated in the news page I read."
+    },
+    "terms": [
+      {
+        "term": "sensitivity",
+        "def": "The share of true cases that a test correctly flags."
+      },
+      {
+        "term": "specificity",
+        "def": "The share of harmless cases that a test correctly clears."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Annals of Internal Medicine: clinical performance of skin cancer apps",
+        "url": "https://doi.org/10.7326/ANNALS-25-05128",
+        "doi": "10.7326/ANNALS-25-05128"
+      },
+      {
+        "label": "Science News: apps for skin cancer detection",
+        "url": "https://www.sciencenews.org/article/apps-skin-cancer-scan-ai-mole-benign"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "Sweep ran first. Europe PMC and the STAR Protocols site were unreachable, so the method card follows the abstract only. No funding call or job could be verified."
+}
