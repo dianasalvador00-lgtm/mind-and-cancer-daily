@@ -1,0 +1,719 @@
+{
+  "date": "2026-12-12",
+  "number": 26,
+  "title": "Cold saline in stroke, a tumour-to-brainstem circuit, and a new bile duct drug",
+  "palette": "pine-copper",
+  "dek": "Two stroke trials in China tested cold saline during clot removal and disagreed. A Science study maps a nerve circuit from BAP1-mutant tumours to the brainstem, and EMA backs a first drug for a rare bile duct disease.",
+  "tldr": [
+    {
+      "text": "Cold saline into the brain artery during stroke clot removal: 54.7 percent independent at 90 days versus 39.8 percent in one trial, no gain in another.",
+      "area": "mind"
+    },
+    {
+      "text": "In 341 adults with childhood-abuse PTSD, two talk therapies gave nearly identical results: 42 percent versus 39 percent responded.",
+      "area": "mind"
+    },
+    {
+      "text": "Tumours that lack the BAP1 gene build a nerve circuit to the brainstem that shifts blood cell production, a Science study reports.",
+      "area": "cancer"
+    },
+    {
+      "text": "EMA recommends norucholic acid for a rare bile duct disease: 15.1 percent met the target versus 4.2 percent on placebo.",
+      "area": "rare"
+    },
+    {
+      "text": "In placentas from 228 deliveries, macrophages called Hofbauer cells drove much of the inflammation seen in preterm birth.",
+      "area": "women"
+    }
+  ],
+  "top": [
+    {
+      "id": "cooled-saline-thrombectomy-two-rcts",
+      "area": "mind",
+      "title": "Cold saline during stroke clot removal helped in one trial and did not in another",
+      "gist": "Two trials in China pushed 4 degree saline into the brain artery during clot removal. One found 54.7 percent independent at 90 days versus 39.8 percent; the other found no clear gain.",
+      "evidence": {
+        "type": "human-rct",
+        "n": "262 and 258 people",
+        "model": "Two multicentre trials in China",
+        "limitation": "Trial 1 was open label; trial 2 missed its primary endpoint, so the signal is mixed and unconfirmed."
+      },
+      "why": "No add-on treatment has been proven to protect the brain after clot removal. Two trials of the same idea with different results show why confirmation matters.",
+      "details": [
+        "In the first trial (262 adults, 26 centres), 128 people got 4 degree saline and 133 got room-temperature saline, both through the catheter. Functional independence at 90 days was 70 of 128 (54.7 percent) versus 53 of 133 (39.8 percent), a difference of 14.8 points (95 percent interval 2.7 to 26.4). Deaths were 17 versus 24. Symptomatic bleeding was 9 versus 12.",
+        "In the second trial, called FOCUS (258 adults, 12 centres), cooling was compared with clot removal alone. The median 90-day modified Rankin scale score was 2 versus 3, but the shift was not statistically clear (common odds ratio 1.16, 95 percent interval 0.75 to 1.79). Any bleeding in the brain was 26.9 percent versus 45.3 percent. Procedure-related complications were 8.5 percent versus 4.7 percent."
+      ],
+      "didNotShow": "Neither trial tested long-term outcomes beyond 90 days, and neither showed that cooling, rather than extra fluid, explains the first trial's gain.",
+      "terms": [
+        {
+          "term": "thrombectomy",
+          "def": "A procedure that removes a blood clot from a brain artery using a thin tube."
+        },
+        {
+          "term": "functional independence",
+          "def": "Being able to live without help from others, scored 0 to 2 on a disability scale."
+        },
+        {
+          "term": "modified Rankin scale",
+          "def": "A 0 to 6 scale of disability after stroke, where 0 is no symptoms and 6 is death."
+        },
+        {
+          "term": "open label",
+          "def": "Describes a trial in which patients and doctors know which treatment was given."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "54.7%",
+            "note": "Cold saline, trial 1",
+            "key": true
+          },
+          {
+            "label": "39.8%",
+            "note": "Room-temperature saline"
+          }
+        ],
+        "caption": "Share of people independent at 90 days in the first trial, by saline temperature."
+      },
+      "sources": [
+        {
+          "label": "JAMA: intra-arterial cooled saline during thrombectomy (Huang et al.)",
+          "url": "https://doi.org/10.1001/jama.2026.23982",
+          "doi": "10.1001/jama.2026.23982",
+          "access": "paywall"
+        },
+        {
+          "label": "JAMA: FOCUS trial of selective intra-arterial cooling (Che et al.)",
+          "url": "https://doi.org/10.1001/jama.2026.23967",
+          "doi": "10.1001/jama.2026.23967",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Local delivery of a protective agent into a vessel as a design comparison for targeted nanocarriers."
+    },
+    {
+      "id": "bap1-tumour-brainstem-circuit-science",
+      "area": "cancer",
+      "title": "Tumours that lack BAP1 build a nerve circuit to the brainstem and shift blood cell production",
+      "gist": "A Science study traces a nerve circuit from BAP1-mutant tumours to the locus coeruleus. The circuit raises norepinephrine and tilts bone marrow toward myelopoiesis. Cutting the loop slowed tumour growth.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "Preclinical; the abstract does not name the species",
+        "limitation": "The abstract gives no sample sizes or effect sizes, and human benefit is not shown."
+      },
+      "why": "It links a tumour gene to whole-body stress signalling and to the immune cells that tumours recruit. That makes nerves a possible target, not only the tumour cell.",
+      "details": [
+        "The team combined multisynaptic tracing (following chains of connected neurons) with whole-brain and whole-body clearing. They report that BAP1-mutant tumour cells make norepinephrine themselves, which draws nerve fibres into the tumour.",
+        "Signals then travel through peripheral sensory pathways to the locus coeruleus. Its sympathetic output activates the adrenal medulla, raises norepinephrine in the body, harms the cardiovascular system and pushes bone marrow progenitors toward myelopoiesis through the ADRB2 receptor. Interrupting this neuroimmune loop restrained tumour growth."
+      ],
+      "didNotShow": "It did not show that blocking the circuit extends survival in people, and the abstract does not say how many animals were used.",
+      "terms": [
+        {
+          "term": "BAP1",
+          "def": "A gene whose loss is linked to cancer; the study uses tumours where it is mutated."
+        },
+        {
+          "term": "locus coeruleus",
+          "def": "A small brainstem region that drives alertness and stress responses."
+        },
+        {
+          "term": "norepinephrine",
+          "def": "A stress chemical that acts as both a hormone and a nerve signal."
+        },
+        {
+          "term": "myelopoiesis",
+          "def": "The production of myeloid blood cells, such as macrophages, in bone marrow."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Science: a tumor-to-brainstem circuit in BAP1-deficient cancers",
+          "url": "https://doi.org/10.1126/science.aed1271",
+          "doi": "10.1126/science.aed1271",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Nerve and stress signalling inside the tumour microenvironment, relevant to dense-stroma tumours."
+    },
+    {
+      "id": "tnf-microglia-glioblastoma-invasive-front",
+      "area": "cancer",
+      "title": "TNF-making microglia at the glioblastoma edge drive invasion, and anti-TNF around surgery helped in mice",
+      "gist": "In human glioblastoma tissue, tumour cells at the invasive edge recruit microglia that make TNF. In mouse models, removing microglial TNF or blocking TNF around surgery cut tumour burden.",
+      "evidence": {
+        "type": "animal",
+        "model": "Human tumour specimens plus mouse glioblastoma models",
+        "limitation": "The abstract gives no sample sizes; anti-TNF benefit is shown only in mouse models."
+      },
+      "why": "Glioblastoma returns after surgery, usually near the cut edge. A drug class that already exists could be tested around surgery if the mouse result holds.",
+      "details": [
+        "Single-cell and spatial gene expression profiling of human tumours found a niche at the invasive front. Microglia that make TNF sit next to glioma cells of a mesenchymal-like type.",
+        "Those glioma cells secrete MIF, which binds CD74 on microglia and pushes them toward TNF production. TNF then acts on glioma cells through TNFR1 and NF-kB signalling to promote invasion. Deleting microglial Tnf lowered tumour aggressiveness in two mouse models, and anti-TNF given around surgery reduced tumour burden and lengthened survival."
+      ],
+      "didNotShow": "It did not test anti-TNF drugs in people with glioblastoma, and it did not report how long mice lived in numbers in the abstract.",
+      "terms": [
+        {
+          "term": "microglia",
+          "def": "The immune cells that live in the brain."
+        },
+        {
+          "term": "TNF",
+          "def": "A signalling protein that drives inflammation."
+        },
+        {
+          "term": "MIF",
+          "def": "A signalling protein that tumour cells release to attract and reprogram immune cells."
+        },
+        {
+          "term": "invasive front",
+          "def": "The outer edge of a tumour, where cancer cells push into healthy tissue."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Research: TNF-mediated microglia and glioma crosstalk",
+          "url": "https://doi.org/10.1158/0008-5472.can-26-1734",
+          "doi": "10.1158/0008-5472.can-26-1734",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Cell-cell crosstalk at the tumour edge as a target for local or perioperative delivery."
+    },
+    {
+      "id": "norucholic-acid-psc-ema-recommendation",
+      "area": "rare",
+      "title": "EMA recommends norucholic acid for a rare bile duct disease",
+      "gist": "EMA recommended conditional approval of norucholic acid (Yorlivi) for adults with large-duct primary sclerosing cholangitis. In 301 people, 15.1 percent met the target versus 4.2 percent on placebo.",
+      "evidence": {
+        "type": "news",
+        "n": "301 in the pivotal trial",
+        "phase": "3",
+        "status": "EMA recommendation, conditional",
+        "limitation": "Regulator summary only; the target combined a blood marker with liver biopsy scarring."
+      },
+      "why": "Primary sclerosing cholangitis can end in a liver transplant, and the page says no drug is approved for it. A conditional route speeds access while more data are collected.",
+      "details": [
+        "The target was a drop in alkaline phosphatase to below 1.5 times the upper limit of normal, with no worsening of liver scarring on biopsy. It was met by 31 of 205 people on the drug (15.1 percent) and 4 of 96 on placebo (4.2 percent).",
+        "The most common side effects are itching and headache. The medicine is not for people with severe kidney problems. The proposed dose is three 500 mg tablets once daily."
+      ],
+      "didNotShow": "The summary gives no results on survival, transplant need or symptoms.",
+      "terms": [
+        {
+          "term": "primary sclerosing cholangitis",
+          "def": "A rare, long-term inflammation that narrows and scars the bile ducts of the liver."
+        },
+        {
+          "term": "conditional marketing authorisation",
+          "def": "An EU approval granted on less complete data for medicines that meet an unmet need."
+        },
+        {
+          "term": "alkaline phosphatase",
+          "def": "A blood enzyme that rises when bile ducts or the liver are damaged."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "15.1%",
+            "note": "Norucholic acid, 31 of 205",
+            "key": true
+          },
+          {
+            "label": "4.2%",
+            "note": "Placebo, 4 of 96"
+          }
+        ],
+        "caption": "Share of people who met the combined blood and biopsy target in the pivotal study."
+      },
+      "sources": [
+        {
+          "label": "EMA: new medicine for rare progressive bile duct disease recommended",
+          "url": "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation",
+          "access": "open"
+        }
+      ],
+      "forYou": "Regulatory routes for rare disease drugs on limited data."
+    },
+    {
+      "id": "adce-d01-uparap-sarcoma-first-in-human",
+      "area": "cancer",
+      "title": "A collagen-receptor antibody-drug conjugate shrank sarcomas in 8 of 27 people in a first trial",
+      "gist": "In a first-in-human trial, a drug aimed at the collagen receptor uPARAP shrank tumours in 8 of 27 treated people with soft tissue sarcoma, across five subtypes.",
+      "evidence": {
+        "type": "news",
+        "phase": "1",
+        "status": "Early trial, news report",
+        "n": "27 people",
+        "limitation": "News summary only; responses are early and no full trial paper was read."
+      },
+      "why": "Sarcomas have few targeted options. A drug aimed at collagen in the tumour stroma is a design some nanomedicine groups also use.",
+      "details": [
+        "The summary says side effects were manageable. It also says the responses are still early, so how long they last is not known."
+      ],
+      "didNotShow": "It did not show survival benefit or how long the shrinkage lasts.",
+      "terms": [
+        {
+          "term": "antibody-drug conjugate",
+          "def": "A drug that links an antibody to a toxic payload so the payload goes to cells carrying the antibody target."
+        },
+        {
+          "term": "uPARAP",
+          "def": "A cell-surface receptor that binds collagen and is the target of this drug."
+        },
+        {
+          "term": "soft tissue sarcoma",
+          "def": "A cancer of connective tissue such as muscle, fat or nerve sheath."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Discovery news: sarcoma-specific ADC shrinks tumors in early trial",
+          "url": "https://doi.org/10.1158/2159-8290.cd-nw2026-0110"
+        }
+      ],
+      "forYou": "Targeting collagen-rich stroma with a payload carrier."
+    },
+    {
+      "id": "neuron-review-neural-control-of-sickness",
+      "area": "mind",
+      "title": "A Neuron review says sickness is run by brain circuits, not one switch",
+      "gist": "A Neuron review argues that fever, low appetite, sleep, pain and low mood after infection are set by brain circuits that sense immune signals. Some circuits steer many symptoms; others steer one.",
+      "evidence": {
+        "type": "review",
+        "limitation": "A narrative review, so it frames the field and does not test a claim."
+      },
+      "why": "Fatigue and low mood often come with cancer and its treatment. A circuit view of sickness gives researchers a way to ask which symptoms share a cause.",
+      "details": [
+        "The authors say peripheral immune signals reach specialised blood-brain interfaces and immune-responsive neurons. They propose a control-system framework in which immune sensing, neural circuits and competing demands set the size, persistence and end of sickness."
+      ],
+      "didNotShow": "As a review, it presents no new experiment.",
+      "terms": [
+        {
+          "term": "sickness behaviour",
+          "def": "The set of changes such as fever, tiredness and low appetite that the brain produces during illness."
+        },
+        {
+          "term": "blood-brain interface",
+          "def": "A site where blood-borne signals can reach or influence the brain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Neuron: when immunity meets the brain, the neural control of sickness",
+          "url": "https://doi.org/10.1016/j.neuron.2026.11.013",
+          "doi": "10.1016/j.neuron.2026.11.013",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Immune-brain signalling as a source of treatment side effects."
+    }
+  ],
+  "bench": [
+    {
+      "id": "enhance-tf-pdt-vs-snt-ptsd-rct",
+      "area": "mind",
+      "title": "Trauma-Focused Psychodynamic Therapy vs STAIR Narrative Therapy in Adults With Posttraumatic Stress Disorder Related to Childhood Maltreatment: The ENHANCE Randomized Clinical Trial",
+      "headline": "Two talk therapies for childhood-abuse PTSD worked equally well: 42 percent versus 39 percent responded.",
+      "authors": "Falk Leichsenring, Christiane Steinert, Alexander Reuss et al.",
+      "venue": "JAMA Psychiatry",
+      "published": "2026-12-09",
+      "evidence": {
+        "type": "human-rct",
+        "n": "341 analysed of 363",
+        "model": "Adults aged 18 to 65, 5 German university cities",
+        "limitation": "Therapy cannot be hidden from patients, so only the raters were blinded; results need replication."
+      },
+      "question": "Does a psychodynamic therapy focused on trauma work as well as STAIR Narrative Therapy, a well-supported treatment, for adults with PTSD after childhood maltreatment?",
+      "approach": "A randomised, observer-blind noninferiority trial. People got up to 24 sessions of either therapy, or 24 weeks on a minimal-attention waiting list. The main outcome was the CAPS-5 score, with a margin of 4.11 points.",
+      "model": "363 adults were randomised (270 women, 63 men, 7 nonbinary people among the 341 analysed) from 2020 to 2024. Registered as DRKS00021142.",
+      "result": "Both therapies beat the waiting list by the same large effect (d = -1.18). The difference between them was -0.05 CAPS-5 points (97.5 percent interval -3.83 to 3.72), inside the margin. Response was 42 percent versus 39 percent, remission 24 percent versus 26 percent.",
+      "limitations": "Noninferiority shows the therapies are close, not that either is the best option. Raters were blinded but patients and therapists were not.",
+      "meaning": "Clinicians may have a second evidence-based option for this group, and one trial fits the pattern that different therapies often give similar results.",
+      "terms": [
+        {
+          "term": "noninferiority trial",
+          "def": "A trial that tests whether a new treatment is not worse than an existing one by more than a set margin."
+        },
+        {
+          "term": "CAPS-5",
+          "def": "A clinician-rated interview score of post-traumatic stress symptom severity."
+        },
+        {
+          "term": "STAIR Narrative Therapy",
+          "def": "A talk therapy that first builds emotion and relationship skills, then works through the trauma story."
+        },
+        {
+          "term": "waiting list",
+          "def": "A control group that receives only minimal contact during the trial."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "42%",
+            "note": "Responded, psychodynamic",
+            "key": true
+          },
+          {
+            "label": "39%",
+            "note": "Responded, STAIR therapy"
+          }
+        ],
+        "caption": "Response rates in the two treated groups, 57 of 135 and 55 of 140 people."
+      },
+      "sources": [
+        {
+          "label": "JAMA Psychiatry: the ENHANCE randomized clinical trial",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2026.3925",
+          "doi": "10.1001/jamapsychiatry.2026.3925",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Reading noninferiority results when comparing interventions."
+    },
+    {
+      "id": "albumin-nanobody-conjugates-kras-macropinocytosis",
+      "area": "cancer",
+      "title": "Epitope-guided albumin-binding nanobody-drug conjugates exploit KRAS-driven macropinocytosis and FcRn recycling for selective tumor targeting",
+      "headline": "Nanobodies that ride albumin into KRAS-mutant tumour cells gave about 400 times more selectivity over blood vessel cells and beat free drug in mice.",
+      "authors": "Rui Wang, Tianxin Tang, Mayyee Chan et al.",
+      "venue": "Journal of Controlled Release",
+      "published": "2026-12-11",
+      "evidence": {
+        "type": "animal",
+        "model": "KPC and orthotopic pancreatic mouse models; cell lines",
+        "limitation": "Mouse and cell work only; the abstract gives no sample sizes.",
+        "conflicts": "The authors declare no competing interests."
+      },
+      "question": "Can a drug carrier that hitches onto albumin be tuned to enter KRAS-mutant tumour cells, which gulp albumin, while sparing healthy vessel cells?",
+      "approach": "The team mapped where four albumin-binding nanobodies (AlNb1 to 4) bind human serum albumin with cross-linking mass spectrometry. They linked the drug DM1 to the best one and tested uptake, transport and tumour effect.",
+      "model": "KRAS-mutant and engineered cells, endothelial cells, orthotopic pancreatic tumour models and a syngeneic KPC mouse model.",
+      "result": "Nanobodies that bind away from the FcRn site kept albumin-like routing and reached deep into tumours. Adding KRAS G12D cut the IC50 of AlNb1-DM1 nearly 10-fold. Selectivity over endothelial cells was about 400-fold. In KPC mice it beat equimolar free DM1 with less liver toxicity.",
+      "limitations": "Only mouse models were used, and the abstract does not give numbers for tumour size or survival.",
+      "meaning": "Albumin routing is a design lever for reaching dense-stroma pancreatic tumours, and it can be tuned by where the carrier binds.",
+      "terms": [
+        {
+          "term": "nanobody",
+          "def": "A very small antibody fragment from camelids that can bind a protein target."
+        },
+        {
+          "term": "macropinocytosis",
+          "def": "A process in which cells take in large gulps of fluid and the proteins in it."
+        },
+        {
+          "term": "FcRn",
+          "def": "A receptor that recycles albumin and antibodies back out of cells, which keeps them in the blood."
+        },
+        {
+          "term": "IC50",
+          "def": "The drug concentration that kills half the cells; lower means more potent."
+        },
+        {
+          "term": "KPC",
+          "def": "A mouse model of pancreatic cancer driven by KRAS and p53 mutations."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Journal of Controlled Release: albumin-binding nanobody-drug conjugates",
+          "url": "https://doi.org/10.1016/j.jconrel.2026.115630",
+          "doi": "10.1016/j.jconrel.2026.115630",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Albumin-hitchhiking carriers and penetration of dense pancreatic stroma."
+    },
+    {
+      "id": "hofbauer-cells-preterm-placenta-inflammation",
+      "area": "women",
+      "title": "Hofbauer cells and placental villous inflammation in spontaneous preterm birth: spatial and functional analyses",
+      "headline": "In preterm placentas, immune cells called Hofbauer cells drove much of the inflammation, with TNF pathways raised in spontaneous preterm birth.",
+      "authors": "Jessica Weng, Kade Copple, Elsa Bernier et al.",
+      "venue": "American Journal of Obstetrics and Gynecology",
+      "published": "2026-11-13",
+      "evidence": {
+        "type": "human-observational",
+        "n": "228 deliveries; 24 for spatial work",
+        "model": "Human placentas, ex vivo explants, primary cells",
+        "limitation": "Placentas were studied after delivery, so the work shows association; ex vivo tests used 8 to 11 samples."
+      },
+      "question": "Which immune cells sit in the placenta, and do they fuel the inflammation seen in preterm birth?",
+      "approach": "The team studied placentas from 228 preterm and term deliveries by histology, then imaging mass cytometry and spatial transcriptomics on 24, and placental explants and isolated cells from fresh tissue.",
+      "model": "Preterm and term placentas, spontaneous and not, placental explants and isolated trophoblast and Hofbauer cells.",
+      "result": "Hofbauer cells were the main immune cell in the villi. Preterm placentas had more CD163-positive and CD68-positive cells than term. TNF pathways were enriched in spontaneous preterm birth, and Hofbauer cells were a key source of inflammatory mediators.",
+      "limitations": "Few samples went into the cell tests, and the work cannot say whether inflammation causes early labour or follows it.",
+      "meaning": "It points to a specific cell type to study when looking for markers or treatments for preterm birth.",
+      "terms": [
+        {
+          "term": "Hofbauer cells",
+          "def": "Macrophages, a type of immune cell, that live inside the placenta."
+        },
+        {
+          "term": "imaging mass cytometry",
+          "def": "A method that counts many proteins in tissue while keeping each cell's location."
+        },
+        {
+          "term": "spatial transcriptomics",
+          "def": "A method that maps which genes are active at each position in a tissue."
+        },
+        {
+          "term": "placental explants",
+          "def": "Small pieces of placenta kept alive in a dish for tests."
+        }
+      ],
+      "sources": [
+        {
+          "label": "AJOG: Hofbauer cells and placental villous inflammation in preterm birth",
+          "url": "https://doi.org/10.1016/j.ajog.2026.11.010",
+          "doi": "10.1016/j.ajog.2026.11.010",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Spatial profiling of tissue immune cells."
+    }
+  ],
+  "method": {
+    "id": "adoptive-transfer-engineered-cd8-t-cells-tumour-mice",
+    "title": "Test engineered CD8 T cells in tumour-bearing mice with a 1:1 co-transfer",
+    "gist": "A STAR Protocols method that mixes control and gene-edited T cells 1:1 in the same mouse, so their growth and traits in the tumour can be compared directly.",
+    "field": "cancer",
+    "useWhen": "You want to know how a gene change alters how many tumour-reactive CD8 T cells reach a tumour and what they look like there.",
+    "steps": [
+      {
+        "title": "Make retrovirus",
+        "text": "Seed 5 x 10^5 Plat-E cells per 6-well well, transfect with Pcl-Eco and the target plasmid (Mirus LT-1), collect supernatant at 48 h and 72 h, spin at 480 x g for 4 min, freeze 500 to 800 uL aliquots at -80 C."
+      },
+      {
+        "title": "Implant tumours",
+        "text": "Inject 5 x 10^5 B16-GP33 cells in 100 uL cold PBS under the skin of the right flank, about 7 days before transfer. Measure with calipers; volume is d^2 x D / 2."
+      },
+      {
+        "title": "Activate T cells",
+        "text": "Enrich naive CD8 T cells from P14 donor spleen and lymph nodes with a negative-selection kit. Plate 5 x 10^5 cells in 250 uL on wells coated with goat anti-hamster plus anti-CD3 and anti-CD28 for 24 h."
+      },
+      {
+        "title": "Transduce by spinfection",
+        "text": "At about 24 h, add retroviral supernatant with polybrene (8 ug/mL) and 2-mercaptoethanol (55 uM). Spin at 580 x g for 90 min at 37 C, then add conditioned medium plus fresh medium."
+      },
+      {
+        "title": "Expand with cytokines",
+        "text": "Move cells to a flask the next day and grow them for up to 3 days with IL-2 (20 IU/mL), IL-7 (2.5 ng/mL) and IL-15 (2.5 ng/mL), adding warm medium as needed."
+      },
+      {
+        "title": "Mix and transfer",
+        "text": "At 96 h after activation, check transduction by flow cytometry. Make a 1:1 mix of control and experimental transduced cells at 2 x 10^6 CD8 T cells in 150 uL per mouse, ideally once tumours are under 100 mm^3."
+      },
+      {
+        "title": "Harvest and profile",
+        "text": "Collect tissues, process them and stain for high-parameter spectral flow cytometry. Then compare each population against its input ratio, using the protocol's input-normalised recovery analysis."
+      }
+    ],
+    "pitfalls": [
+      "Keep Plat-E cells below 85 percent confluency or the virus titre drops.",
+      "Polybrene can kill primary T cells; do not exceed 12 uL master mix per mL virus without checking viability.",
+      "Use each frozen virus aliquot once, because freeze-thaw cycles lower titre.",
+      "Intracellular staining for TOX, TCF1 or granzyme B may weaken fluorescent reporter signal."
+    ],
+    "safety": "Follow your institution's rules for animal work, retrovirus and biosafety, and for handling human or mouse cell material; get ethics approval before any animal study.",
+    "source": {
+      "label": "STAR Protocols: in vivo analysis of engineered CD8 T cells in tumour models",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105003",
+      "doi": "10.1016/j.xpro.2026.105003",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "co-transfer",
+        "def": "Giving two cell populations together in one animal so they face the same conditions."
+      },
+      {
+        "term": "spinfection",
+        "def": "Spinning cells with virus in a centrifuge to raise the share of cells infected."
+      },
+      {
+        "term": "adoptive transfer",
+        "def": "Moving immune cells from one animal or dish into another animal."
+      }
+    ],
+    "forYou": "Controlled in vivo comparison of cell therapies in tumour models."
+  },
+  "learn": {
+    "question": "What is a noninferiority trial?",
+    "answer": "It tests whether a new treatment is not worse than an existing one by more than a margin chosen in advance. It does not try to prove the new treatment is better.",
+    "analogy": "Like asking whether a cheaper route is no more than 5 minutes slower, not whether it is faster.",
+    "body": [
+      "Before the trial starts, the team sets a noninferiority margin: the biggest loss they would accept. The trial then estimates the difference between the two treatments with a confidence interval. If the whole interval stays on the right side of the margin, the new treatment is called noninferior.",
+      "In the ENHANCE trial the margin was 4.11 points on a PTSD scale. The measured difference was -0.05 points, with an interval of -3.83 to 3.72, so it fit inside the margin. Noninferiority is useful when a new option is safer, cheaper or easier. The catch is that the margin is a judgment call, and a loose one makes almost anything look equal."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Set margin",
+          "note": "Largest loss accepted"
+        },
+        {
+          "label": "Run trial",
+          "note": "Both arms treated"
+        },
+        {
+          "label": "Estimate gap",
+          "note": "With an interval"
+        },
+        {
+          "label": "Check interval",
+          "note": "Inside margin?"
+        }
+      ],
+      "links": [
+        "before",
+        "gives",
+        "compare"
+      ],
+      "caption": "The steps of a noninferiority test, from choosing the margin to checking the interval."
+    },
+    "terms": [
+      {
+        "term": "confidence interval",
+        "def": "A range of values that likely contains the true effect, given the data."
+      },
+      {
+        "term": "noninferiority margin",
+        "def": "The largest loss in effect that the trial team accepts before calling a treatment worse."
+      }
+    ],
+    "seenIn": [
+      "enhance-tf-pdt-vs-snt-ptsd-rct"
+    ],
+    "sources": [
+      {
+        "label": "JAMA: CONSORT extension for noninferiority and equivalence trials",
+        "url": "https://doi.org/10.1001/jama.2012.87802",
+        "doi": "10.1001/jama.2012.87802",
+        "access": "paywall"
+      },
+      {
+        "label": "JAMA Psychiatry: the ENHANCE randomized clinical trial",
+        "url": "https://doi.org/10.1001/jamapsychiatry.2026.3925",
+        "doi": "10.1001/jamapsychiatry.2026.3925",
+        "access": "paywall"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "asundexian-non-cardioembolic-stroke-results-posted",
+        "area": "mind",
+        "title": "Asundexian versus placebo for preventing ischaemic stroke after a stroke or high-risk mini-stroke",
+        "nct": "NCT05686070",
+        "phase": "3",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results were posted to the registry in November 2026. The primary outcomes are ischaemic stroke and major bleeding. The record shows 12,327 people enrolled.",
+        "who": "Adults after a non-cardioembolic ischaemic stroke or a high-risk transient ischaemic attack, on standard antiplatelet care.",
+        "sponsor": "Bayer",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05686070",
+            "url": "https://clinicaltrials.gov/study/NCT05686070"
+          }
+        ]
+      },
+      {
+        "id": "sep-363856-adjunctive-mdd-results-posted",
+        "area": "mind",
+        "title": "SEP-363856 added to antidepressants in adults with major depressive disorder",
+        "nct": "NCT05593029",
+        "phase": "2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results were posted in late November 2026. The primary outcome is the change in MADRS depression score versus placebo. The record shows 928 people enrolled.",
+        "who": "Adults with major depressive disorder who had an inadequate response to earlier antidepressant treatment.",
+        "sponsor": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05593029",
+            "url": "https://clinicaltrials.gov/study/NCT05593029"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "rw-nature-dna-repair-duplicated-values",
+      "area": "cancer",
+      "kind": "correction",
+      "title": "Nature is looking into a 2025 DNA repair paper after duplicated values were flagged",
+      "where": "Retraction Watch and PubPeer",
+      "signal": "The paper has been cited 49 times (Web of Science), per Retraction Watch on 11 Dec 2026",
+      "gist": "Commenters on PubPeer reported hundreds of duplicated values in the raw data and some identical images. The corresponding author said the team would respond after checking original data. No decision has been announced.",
+      "sources": [
+        {
+          "label": "Retraction Watch: hundreds of duplicated values in a Nature DNA repair paper",
+          "url": "https://retractionwatch.com/2026/12/11/hundreds-of-duplicated-values-found-in-nature-paper-on-dna-repair/",
+          "access": "open"
+        }
+      ]
+    },
+    {
+      "id": "lancet-psychiatry-letter-mpp-s-trial-methods",
+      "area": "mind",
+      "kind": "debate",
+      "title": "A letter questions the methods of a trial of psychodynamic therapy for schizophrenia",
+      "where": "The Lancet Psychiatry",
+      "signal": "A published letter by Paul Hutton, listed in the Lancet Psychiatry feed on 10 Dec 2026",
+      "gist": "The letter comments on the MPP-S trial of modified psychodynamic psychotherapy plus usual care versus usual care alone. It welcomes work to strengthen the evidence base. The author discloses trials of other therapies for psychosis.",
+      "sources": [
+        {
+          "label": "The Lancet Psychiatry: methodological considerations of the MPP-S trial",
+          "url": "https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(26)00324-X/fulltext",
+          "doi": "10.1016/S2215-0366(26)00324-X"
+        }
+      ]
+    },
+    {
+      "id": "sabcs-2026-her2-less-treatment-trials",
+      "area": "cancer",
+      "kind": "conference",
+      "title": "San Antonio meeting: two HER2 trials ask whether some women can skip surgery or chemotherapy",
+      "where": "San Antonio Breast Cancer Symposium",
+      "signal": "AACR blog on 11 Dec 2026 on the meeting held 8 to 11 Dec, highlighting 2 trials",
+      "gist": "AMATERAS-BC (phase 3) asked if women with a complete imaging response could skip surgery. ADAPT-HER2-IV asked if newer HER2 drugs can cut chemotherapy. The presenter stressed the result applies only to a tightly defined group.",
+      "sources": [
+        {
+          "label": "AACR blog: fine-tuning HER2 treatment for breast cancer",
+          "url": "https://www.aacr.org/blog/2026/12/11/fine-tuning-her2-treatment-for-breast-cancer/",
+          "access": "open"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "roller-pigeons-backflip-glrx2",
+    "area": "curiosity",
+    "title": "Roller pigeons flip backward in the air, and a gene may be to blame",
+    "gist": "Several breeds of roller pigeon do spontaneous backflips, even in flight. Science News reports that the cause may be a broken gene, GLRX2.",
+    "body": [
+      "The report says the behaviour appears in more than one breed and that a faulty gene may explain it. This run could not open the article or the underlying paper, so nothing more is claimed here about the study, its size or its methods."
+    ],
+    "evidence": {
+      "type": "news",
+      "limitation": "Only the news summary was read; the study itself was not."
+    },
+    "sources": [
+      {
+        "label": "Science News: this gene makes roller pigeons do backflips",
+        "url": "https://www.sciencenews.org/article/glrx2-gene-roller-pigeons-backflips"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "Europe PMC and some publisher sites were down; papers rest on PubMed abstracts and the method on the PMC full text. No jobs or funding calls were verified."
+}
