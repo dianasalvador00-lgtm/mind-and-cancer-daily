@@ -1,0 +1,154 @@
+{
+  "id": "2026-W50",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
+  "title": "A week of nerves in tumours, softer carriers and mixed stroke trials",
+  "dek": "Cancer biology kept finding the nervous system inside tumours, carriers were tuned for dense tissue, and mind and stroke trials gave clear wins and unconfirmed signals. A myeloma trial and a breast cancer conjugate led the clinical news.",
+  "palette": "denim-ochre",
+  "threads": [
+    {
+      "title": "Nerves and brain cells inside tumours",
+      "text": "Four items tied cancer to the nervous system. Glioma metabolites excited neurons. Microglia made TNF at the glioblastoma edge. A stress protein from brain cells raised an immune brake. A nerve circuit linked BAP1-mutant tumours to the brainstem. All were in mice or tissue, so human benefit is open.",
+      "area": "cancer",
+      "refs": [
+        "glioma-metabolites-excite-neurons-cell-commentary",
+        "tnf-microglia-glioblastoma-invasive-front",
+        "strip1-stress-tumour-immune-evasion",
+        "bap1-tumour-brainstem-circuit-science"
+      ]
+    },
+    {
+      "title": "Carriers tuned to cross dense tissue",
+      "text": "Several bench papers changed the carrier, not the drug. Softer liposomes went deeper into dense tumour models, albumin carried light-activated and nanobody drugs into tumour cells, and a metal-organic framework made more singlet oxygen under X-rays. Each result was in mice or models.",
+      "area": "cancer",
+      "refs": [
+        "flexible-liposomes-ovarian-peritoneal-metastasis",
+        "verteporfin-albumin-pdl1-tnbc",
+        "albumin-nanobody-conjugates-kras-macropinocytosis",
+        "hf-mof-energy-transfer-radiodynamic-therapy"
+      ]
+    },
+    {
+      "title": "Conjugates, bispecifics and a negative trial",
+      "text": "A phase 3 antibody-drug conjugate beat chemotherapy in triple-negative breast cancer, while two immunotherapies did not clearly beat chemotherapy in bladder cancer. At the weekend a myeloma antibody beat standard drugs and a short bispecific course cleared residual disease in most patients, with short follow-up.",
+      "area": "cancer",
+      "refs": [
+        "sac-tmt-first-line-tnbc-nejm",
+        "checkmate-901-nivo-ipi-urothelial",
+        "cervino-etentamig-relapsed-myeloma-lancet",
+        "immunoplant-linvoseltamab-mrd-ash"
+      ]
+    },
+    {
+      "title": "Mind trials with clear and mixed signals",
+      "text": "A nasal psychedelic dose and adapted behavioural activation both beat their comparators in depression trials, while two stroke trials of cooled saline disagreed. In PTSD, two talk therapies performed equally. The comparator choice shaped how much each result means.",
+      "area": "mind",
+      "refs": [
+        "mebufotenin-nasal-trd-jama",
+        "behavioural-activation-diabetes-bangladesh-pakistan",
+        "cooled-saline-thrombectomy-two-rcts",
+        "enhance-tf-pdt-vs-snt-ptsd-rct"
+      ]
+    },
+    {
+      "title": "Pregnancy and contraception in cohorts",
+      "text": "Women's health items were mostly observational. They covered a twin cohort on contraception and depression, placenta biology in preterm birth and a pilot on resting energy use in pregnancy. A large cohort found no link between maternal inflammation and autistic traits.",
+      "area": "women",
+      "refs": [
+        "twin-hormonal-contraception-depression-bmc-med",
+        "hofbauer-cells-preterm-placenta-inflammation",
+        "pregnancy-resting-metabolic-rate-pilot",
+        "maternal-infection-autistic-traits-generation-r"
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "value": "12.1 vs 6.0",
+      "label": "Months without progression, sacituzumab tirumotecan versus chemotherapy in untreated triple-negative breast cancer",
+      "source": {
+        "label": "NEJM: sacituzumab tirumotecan in TNBC",
+        "url": "https://doi.org/10.1056/nejmoa2611997",
+        "doi": "10.1056/nejmoa2611997"
+      }
+    },
+    {
+      "value": "11.1 vs 5.5",
+      "label": "Fall in depression score with a 12 mg versus 0.3 mg nasal dose of mebufotenin at day 29",
+      "source": {
+        "label": "JAMA: intranasal mebufotenin",
+        "url": "https://doi.org/10.1001/jama.2026.18380",
+        "doi": "10.1001/jama.2026.18380"
+      }
+    },
+    {
+      "value": "54.7 vs 39.8",
+      "label": "Percent independent at 90 days, cooled versus room-temperature saline in stroke clot removal (one of two trials)",
+      "source": {
+        "label": "JAMA: cooled saline during thrombectomy",
+        "url": "https://doi.org/10.1001/jama.2026.23982",
+        "doi": "10.1001/jama.2026.23982"
+      }
+    },
+    {
+      "value": "74% vs 46%",
+      "label": "Overall response with etentamig versus standard drugs in relapsed myeloma",
+      "source": {
+        "label": "The Lancet: CERVINO",
+        "url": "https://doi.org/10.1016/S0140-6736(26)02365-2",
+        "doi": "10.1016/S0140-6736(26)02365-2"
+      }
+    },
+    {
+      "value": "86.5%",
+      "label": "MRD negative after four cycles of linvoseltamab in a phase 2 myeloma trial of 37 people",
+      "source": {
+        "label": "Medical Xpress: IMMUNOPLANT report",
+        "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html"
+      }
+    }
+  ],
+  "deepRead": {
+    "title": "Cooled saline during stroke clot removal: two randomised trials, two answers",
+    "authors": "Huang et al.; Che et al.",
+    "venue": "JAMA",
+    "evidence": {
+      "type": "human-rct",
+      "n": "262 and 258 people",
+      "model": "Two multicentre trials in China",
+      "limitation": "The first trial was open label; the second missed its primary endpoint, so the signal is mixed and unconfirmed."
+    },
+    "body": [
+      "After clot removal restores blood flow, brain tissue can still be damaged. Two trials tested whether cooling the brain through the catheter helps. Both are from China and both appeared in JAMA this week.",
+      "In the first trial, 262 adults at 26 centres received either 4 degree saline or room-temperature saline through the catheter. Functional independence at 90 days was 54.7 percent versus 39.8 percent, a gain of 14.8 points (95 percent interval 2.7 to 26.4). Deaths were 17 versus 24, and symptomatic bleeding was 9 versus 12.",
+      "The second trial, FOCUS, enrolled 258 adults at 12 centres and compared cooling with clot removal alone. The shift in disability scores was not statistically clear (common odds ratio 1.16, 95 percent interval 0.75 to 1.79). Brain bleeding was less common with cooling, 26.9 versus 45.3 percent, while procedure complications were 8.5 versus 4.7 percent.",
+      "The two designs differ in comparator and blinding, so they are not a clean replication. Together they say the idea is worth a larger confirmatory trial, not that it is ready for routine use."
+    ],
+    "terms": [
+      {
+        "term": "Thrombectomy",
+        "def": "A procedure that removes a blood clot from a brain artery using a thin tube."
+      }
+    ],
+    "sources": [
+      {
+        "label": "JAMA: intra-arterial cooled saline during thrombectomy",
+        "url": "https://doi.org/10.1001/jama.2026.23982",
+        "doi": "10.1001/jama.2026.23982",
+        "access": "paywall"
+      },
+      {
+        "label": "JAMA: FOCUS trial of selective intra-arterial cooling",
+        "url": "https://doi.org/10.1001/jama.2026.23967",
+        "doi": "10.1001/jama.2026.23967",
+        "access": "paywall"
+      }
+    ]
+  },
+  "watch": [
+    "Overall survival data for sacituzumab tirumotecan, since the interim analysis was immature.",
+    "A larger confirmatory trial of cooled saline in stroke, given the split result.",
+    "Longer follow-up of IMMUNOPLANT and overall survival data from CERVINO in myeloma.",
+    "Whether the Raptor-targeting antisense approach in mTORC1 disease moves beyond mice."
+  ]
+}

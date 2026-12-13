@@ -1,0 +1,842 @@
+{
+  "date": "2026-12-13",
+  "number": 27,
+  "title": "A myeloma antibody beats standard care, and memory loss splits from seizures in mice",
+  "palette": "berry-green",
+  "dek": "A phase 3 myeloma trial reports 74 percent response with etentamig versus 46 percent with standard drugs. A Science study in mice separates the causes of seizures and memory loss, and a large cohort finds no link between maternal infection and autistic traits.",
+  "tldr": [
+    {
+      "text": "In 393 people with relapsed myeloma, etentamig gave a response in 74 percent versus 46 percent on standard drugs, and cut progression or death by 60 percent.",
+      "area": "cancer"
+    },
+    {
+      "text": "In mice, seizures and memory loss from one gene defect arise from different mTORC1 pathways, and a targeted antisense drug fixed both.",
+      "area": "mind"
+    },
+    {
+      "text": "Across 5,075 mother and child pairs, maternal inflammation in pregnancy showed no meaningful link to autistic traits at ages 6 and 13.",
+      "area": "women"
+    },
+    {
+      "text": "In 200 women with ovarian cancer, FAPI PET found 81.8 percent of peritoneal disease versus 54.6 percent for contrast CT.",
+      "area": "cancer"
+    },
+    {
+      "text": "A meta-analysis of 138,446 PhD students and postdocs finds about 30 percent screen positive for depressive symptoms.",
+      "area": "mind"
+    }
+  ],
+  "top": [
+    {
+      "id": "cervino-etentamig-relapsed-myeloma-lancet",
+      "area": "cancer",
+      "title": "Etentamig beat standard drugs in relapsed myeloma in a phase 3 trial",
+      "gist": "In 393 people with relapsed myeloma, 74 percent responded to etentamig versus 46 percent on standard drugs. The risk of progression or death fell by 60 percent. Infections were more frequent.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "3",
+        "status": "Ongoing, interim analysis",
+        "n": "393 randomised",
+        "model": "Open-label randomised trial, 124 hospitals, 23 countries",
+        "limitation": "Interim analysis with 11.4 months of median follow-up; open label; no overall survival data yet.",
+        "conflicts": "Funded by AbbVie; many authors report industry ties."
+      },
+      "why": "Most patients now meet the three main myeloma drug classes early. A new option that beat three standard regimens head to head is directly relevant to that group.",
+      "details": [
+        "CERVINO enrolled adults with myeloma that had returned or stopped responding after at least two earlier treatments, including a proteasome inhibitor, an immune-modulating drug and an anti-CD38 antibody. They were assigned 1 to 1 to etentamig (196 people) or one of three approved regimens chosen by the clinic (197 people).",
+        "Response, judged by an independent committee, occurred in 145 of 196 (74 percent) versus 90 of 197 (46 percent). Median progression-free survival was not reached with etentamig versus 6.2 months with standard drugs (hazard ratio 0.40, 95 percent interval 0.29 to 0.54).",
+        "Grade 3 or 4 side effects occurred in 71 percent versus 60 percent. Neutropenia (low white cells) was 38 percent versus 15 percent, and grade 3 or 4 infections were 28 percent versus 19 percent. Cytokine release syndrome was a serious event in 16 percent of the etentamig group and none of the standard group. Deaths from treatment-related events were 3 percent versus 6 percent."
+      ],
+      "didNotShow": "No overall survival result yet. The comparison drugs were mixed, so the trial does not rank etentamig against each one.",
+      "terms": [
+        {
+          "term": "Progression-free survival",
+          "def": "A measure of how long patients live without their cancer growing or coming back."
+        },
+        {
+          "term": "Cytokine release syndrome",
+          "def": "A reaction in which immune cells release many signalling proteins at once, causing fever and sometimes low blood pressure."
+        },
+        {
+          "term": "Triple-class",
+          "def": "Myeloma that has already met the three main drug classes: proteasome inhibitors, immune-modulating drugs and anti-CD38 antibodies."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "74%",
+            "note": "Etentamig: responded",
+            "key": true
+          },
+          {
+            "label": "46%",
+            "note": "Standard drugs: responded"
+          }
+        ],
+        "caption": "Share of patients with an overall response in the CERVINO trial, judged by an independent committee."
+      },
+      "sources": [
+        {
+          "label": "The Lancet: CERVINO interim analysis",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02365-2",
+          "doi": "10.1016/S0140-6736(26)02365-2",
+          "access": "paywall"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT06158841",
+          "url": "https://clinicaltrials.gov/study/NCT06158841"
+        }
+      ],
+      "forYou": "Relevant to how bispecific and other immune-engaging drugs trade efficacy against infection and immune reactions."
+    },
+    {
+      "id": "immunoplant-linvoseltamab-mrd-ash",
+      "area": "cancer",
+      "title": "Four cycles of a bispecific antibody cleared residual myeloma in 86.5 percent",
+      "gist": "In 37 people whose myeloma was still detectable after standard therapy, 86.5 percent were MRD negative after four cycles of linvoseltamab and 92 percent by six. Follow-up is short.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "2",
+        "status": "Ongoing, conference report",
+        "n": "37 completed 4 cycles",
+        "model": "Single-arm phase 2",
+        "limitation": "Median follow-up 7.36 months; only 10 patients reached one year; no survival data; reported through a news article."
+      },
+      "why": "If a short course can remove residual disease, fewer people may need long maintenance or a transplant. Whether it lasts is the open question.",
+      "details": [
+        "The IMMUNOPLANT phase 2 trial, led from the University of Miami, treated adults whose myeloma stayed detectable after at least four cycles of modern combination therapy. Each 28 day cycle used linvoseltamab, an antibody that links T cells to myeloma cells. Patients then continued standard maintenance.",
+        "By sequencing, 86.5 percent of 37 patients were MRD negative after four cycles. The report gives 92 percent after up to six cycles without stating the denominator. Of 20 patients who reached six months, 90 percent stayed MRD negative, and all 10 who reached one year did.",
+        "The report lists no cytokine release syndrome, no neurotoxicity and no grade 4 events. It was presented at the American Society of Hematology meeting on 12 December; this summary rests on the news report, not a paper."
+      ],
+      "didNotShow": "It did not show better survival, and it did not compare with a stem cell transplant.",
+      "terms": [
+        {
+          "term": "MRD",
+          "def": "Minimal residual disease: cancer cells that a very sensitive test still finds after treatment, even when standard tests find none."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Medical Xpress: short-course immunotherapy in myeloma",
+          "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html"
+        }
+      ],
+      "forYou": "Relevant to measuring residual disease as an early endpoint."
+    },
+    {
+      "id": "monarche-multiomic-abemaciclib-nat-med",
+      "area": "cancer",
+      "title": "Abemaciclib benefit held across most breast cancer subtypes, except with MYC, CCNE2 or RB1 changes",
+      "gist": "In 5,637 people with early HR-positive breast cancer, adding abemaciclib to hormone therapy helped across most subtypes. A few gene changes were linked to less benefit.",
+      "evidence": {
+        "type": "human-rct",
+        "phase": "3",
+        "status": "Exploratory analysis, trial completed",
+        "n": "5,637 (sequencing in 40 to 66 percent)",
+        "model": "Tumour sequencing from the monarchE trial",
+        "limitation": "Exploratory and not planned as a test; sequencing covered only part of the trial; findings need prospective validation.",
+        "conflicts": "Several authors are employed by the manufacturer."
+      },
+      "why": "Adjuvant CDK4/6 drugs are standard but have no proven predictive marker. Candidate markers of resistance could help decide who needs something more.",
+      "details": [
+        "The monarchE trial had met its primary endpoint: adding abemaciclib to endocrine therapy reduced invasive disease events (hazard ratio 0.73, 95 percent interval 0.66 to 0.82) at a median follow-up of 6.3 years.",
+        "This analysis sequenced tumours: RNA for 3,747 patients (66 percent), whole-exome DNA for 2,660 (47 percent) and both for 2,237 (40 percent). Benefit was consistent across intrinsic subtypes and recurrence-risk groups. It was preserved for most gene changes, except MYC, CCNE2 and RB1.",
+        "Benefit was numerically smaller in lobular disease and in tumours with PIK3CA mutations. The authors call the PIK3CA group potentially actionable."
+      ],
+      "didNotShow": "It did not prove that any marker should change treatment. Smaller benefit was seen as a trend in subgroups.",
+      "terms": [
+        {
+          "term": "Adjuvant",
+          "def": "Describes treatment given after surgery to lower the chance that cancer returns."
+        },
+        {
+          "term": "CDK4/6 inhibitor",
+          "def": "A drug that blocks two proteins that push cells to divide, slowing tumour growth."
+        },
+        {
+          "term": "Exploratory analysis",
+          "def": "A look at data that was not the planned main test, so results suggest ideas but do not prove them."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Medicine: multiomic analysis of monarchE",
+          "url": "https://doi.org/10.1038/s41591-026-04841-5",
+          "doi": "10.1038/s41591-026-04841-5",
+          "access": "paywall"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT03155997",
+          "url": "https://clinicaltrials.gov/study/NCT03155997"
+        }
+      ],
+      "forYou": "Relevant to biomarker-guided combinations in solid tumours."
+    },
+    {
+      "id": "fapi-pet-ovarian-peritoneal-jnm",
+      "area": "cancer",
+      "title": "FAPI PET found more peritoneal ovarian cancer than contrast CT in 200 women",
+      "gist": "Before surgery in 200 women with ovarian cancer, FAPI PET detected 81.8 percent of peritoneal disease versus 54.6 percent for CT, at a lower specificity of 89.3 versus 96.4 percent.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "200 women",
+        "model": "Both scans before cytoreductive surgery; surgery as reference",
+        "limitation": "Single report; design not stated in the news summary; CT had higher specificity; not shown to improve outcomes."
+      },
+      "why": "Surgeons decide how much tumour can be removed from the scans. A scan that sees the upper abdomen and small bowel better could improve planning.",
+      "details": [
+        "All 200 women had primary epithelial ovarian cancer and both scans before surgery. The extent of disease was scored with the Peritoneal Cancer Index across 13 regions, and the surgeon's findings were the reference.",
+        "Accuracy was 86.0 percent for FAPI PET and 78.0 percent for CT. In the upper abdomen, sensitivity was 76.5 versus 23.5 percent. In the small bowel it was 50 versus 31.3 percent. In the pelvis (59 versus 63.6 percent) and central abdomen (68.4 versus 52.6 percent) the two were comparable."
+      ],
+      "didNotShow": "It did not show that scan choice changes surgery results or survival.",
+      "terms": [
+        {
+          "term": "FAPI PET",
+          "def": "A scan using a radioactive tracer that sticks to a protein found on tumour support cells."
+        },
+        {
+          "term": "Peritoneal Cancer Index",
+          "def": "A surgical score of how widely cancer has spread across 13 regions of the abdominal lining."
+        },
+        {
+          "term": "Sensitivity",
+          "def": "The share of people with disease whom a test correctly flags."
+        },
+        {
+          "term": "Specificity",
+          "def": "The share of people without disease whom a test correctly clears."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Journal of Nuclear Medicine: FAPI PET in ovarian cancer",
+          "url": "https://doi.org/10.2967/jnumed.125.271126",
+          "doi": "10.2967/jnumed.125.271126"
+        },
+        {
+          "label": "Medical Xpress: FAPI PET outperforms CT",
+          "url": "https://medicalxpress.com/news/2026-12-fapi-pet-outperforms-ct-peritoneal.html"
+        }
+      ],
+      "forYou": "Relevant to imaging tumour stroma markers for planning."
+    },
+    {
+      "id": "early-career-researchers-mental-health-meta-analysis",
+      "area": "mind",
+      "title": "About 30 percent of PhD students and postdocs screen positive for depressive symptoms",
+      "gist": "Across 138,446 early-career researchers in 228 samples, 29.8 percent scored above depression screening cut-offs. Anxiety was similar at 29.7 percent. Most were doctoral students and used self-report.",
+      "evidence": {
+        "type": "meta-analysis",
+        "n": "138,446 (228 samples, 148 studies)",
+        "limitation": "Self-report screens overestimate diagnoses; convenience samples; mostly Western doctoral students; low to moderate study quality."
+      },
+      "why": "These are the readers of this briefing and the people who make research. The numbers describe screening rates, not diagnoses, but they are well above general-population figures reported by the news coverage.",
+      "details": [
+        "The preregistered review searched four databases through October 2025 and pooled 148 studies plus four datasets: 134,572 doctoral students, 3,522 postdocs and 352 unspecified. The paper was published online in June; news coverage this week brought it back into view.",
+        "Pooled shares above screening cut-offs: overall distress 29.9 percent (95 percent interval 26.1 to 33.9), depressive symptoms 29.8, anxiety symptoms 29.7, eating disorder symptoms 28.3, alcohol misuse 22.9, suicidal thoughts 18.8. The prediction range for overall distress was very wide, 0.2 to 71.1 percent."
+      ],
+      "didNotShow": "It did not show what causes the distress, and it could not test supervisors, funding or workplace factors.",
+      "terms": [
+        {
+          "term": "Meta-analysis",
+          "def": "A study that pools the results of many earlier studies into one overall estimate."
+        },
+        {
+          "term": "Screening cut-off",
+          "def": "A questionnaire score above which a likely problem is flagged; it is not a diagnosis."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Human Behaviour: early-career researchers meta-analysis",
+          "url": "https://doi.org/10.1038/s41562-026-02505-5",
+          "doi": "10.1038/s41562-026-02505-5"
+        },
+        {
+          "label": "PsyPost: coverage of the meta-analysis",
+          "url": "https://www.psypost.org/nearly-30-of-early-career-researchers-screen-positive-for-depressive-symptoms-2-to-3-times-the-rate-in-the-general-public/"
+        }
+      ],
+      "forYou": "Relevant to research culture and working conditions."
+    },
+    {
+      "id": "chmp-december-2026-garetosmab-sonrotoclax",
+      "area": "rare",
+      "title": "EU committee backs ten medicines, including a rare bone disease drug and two cancer drugs",
+      "gist": "At its December meeting the CHMP recommended ten medicines, among them garetosmab for the rare disease FOP, sonrotoclax for mantle cell lymphoma and taletrectinib for ROS1-positive lung cancer.",
+      "evidence": {
+        "type": "news",
+        "status": "Committee opinions, not final approvals"
+      },
+      "why": "A recommendation usually leads to European Commission approval within months. It shows which rare disease and targeted cancer drugs reach the EU next.",
+      "details": [
+        "Garetosmab (Pasatru) is recommended to prevent heterotopic ossification, bone growing where it should not, in adults with FOP, and has orphan status. Sonrotoclax (Beqalzi) received a conditional recommendation for relapsed or refractory mantle cell lymphoma. Taletrectinib (Talemqi) is for advanced non-small cell lung cancer with a ROS1 change.",
+        "The list also has an influenza mRNA vaccine for people aged 50 and over (mFlusiva), enlicitide for high cholesterol, etripamil for supraventricular tachycardia, a bevacizumab biosimilar and an MRI contrast agent. One negative opinion was given, for pimicotinib in tenosynovial giant cell tumour."
+      ],
+      "didNotShow": "The page gives no efficacy data. The committee's reasons appear in the later assessment reports.",
+      "terms": [
+        {
+          "term": "CHMP",
+          "def": "The European Medicines Agency committee that reviews medicines and recommends whether the EU should approve them."
+        },
+        {
+          "term": "Orphan",
+          "def": "Describes a medicine for a rare disease, which gets special incentives for its developer."
+        },
+        {
+          "term": "FOP",
+          "def": "Fibrodysplasia ossificans progressiva, a rare genetic disease in which soft tissue turns into bone."
+        }
+      ],
+      "sources": [
+        {
+          "label": "EMA: CHMP meeting highlights, December 2026",
+          "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+        }
+      ],
+      "forYou": "Relevant to regulatory timelines for rare disease and targeted therapies."
+    },
+    {
+      "id": "lustgarten-salk-labs-pancreatic-renewal",
+      "area": "cancer",
+      "title": "Lustgarten Foundation renews $5 million for pancreatic cancer research at the Salk Institute",
+      "gist": "The foundation is giving the Salk site a further $5 million over five years. The programme studies what pancreatic cancer cells need to survive and how to beat resistance to KRAS drugs.",
+      "evidence": {
+        "type": "news",
+        "status": "Funder announcement of 9 December"
+      },
+      "why": "Pancreatic cancer funding is thin relative to its toll. This commits a stable five years to dependency mapping and resistance to targeted drugs.",
+      "details": [
+        "The site was launched in 2021 with an initial five-year, $5 million commitment and is led by Reuben Shaw. The announcement was posted on 9 December, and the renewal itself was made earlier in 2026.",
+        "The programme aims to find what pancreatic cancer cells need to survive and whether that could be used to detect or treat the disease. It is also working on resistance to targeted KRAS therapies."
+      ],
+      "didNotShow": "The announcement gives no results.",
+      "terms": [
+        {
+          "term": "KRAS",
+          "def": "A gene whose mutated form drives growth in many tumours."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lustgarten Foundation: renewal at Salk",
+          "url": "https://lustgarten.org/lustgarten-foundation-renews-5-million-investment-in-pancreatic-cancer-research-at-the-salk-institute-for-biological-studies/"
+        }
+      ],
+      "forYou": "Relevant to funding landscapes for pancreatic cancer."
+    }
+  ],
+  "bench": [
+    {
+      "id": "mtorc1-epilepsy-cognition-science",
+      "area": "mind",
+      "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
+      "headline": "In mice lacking Depdc5, seizures and memory loss come from different pathways, and an antisense drug against Raptor fixed both.",
+      "authors": "Okoh JT, Mays JL, Han D, et al.",
+      "venue": "Science",
+      "published": "2026-12-10",
+      "evidence": {
+        "type": "animal",
+        "model": "Depdc5-deficient mice and human neurons",
+        "limitation": "Mouse and cell work only; no human trial; long-term safety of lowering Raptor is not tested here."
+      },
+      "question": "In disorders where mTORC1 is overactive, do seizures and cognitive deficits share one cause, so that one drug should treat both?",
+      "approach": "The team used mice and human neurons lacking Depdc5, a gene that normally restrains mTORC1. They compared rapamycin, a block of the integrated stress response, genetic deletion of Raptor, and a Raptor-targeting antisense drug.",
+      "model": "Depdc5-deficient mice and human neurons.",
+      "result": "Rapamycin delayed seizure onset but did not improve cognition. Blocking the integrated stress response rescued memory without stopping seizures. Deleting Raptor reset both signals and rescued seizures, cognition and lifespan. The antisense drug did the same in mice.",
+      "limitations": "The abstract reports no sample sizes. Mouse models of epilepsy and memory only approximate human disease, and a brain-wide drug effect on a growth pathway needs careful safety work.",
+      "meaning": "Two symptoms of one gene defect may need different targets, and a single upstream fix may work where drug add-ons do not. A Raptor-lowering drug is a candidate for testing.",
+      "terms": [
+        {
+          "term": "mTORC1",
+          "def": "A protein complex that tells cells when to grow; too much activity causes brain disorders called mTORopathies."
+        },
+        {
+          "term": "Integrated stress response",
+          "def": "A cell programme that lowers protein production when a cell is under stress."
+        },
+        {
+          "term": "Antisense oligonucleotide",
+          "def": "A short synthetic strand of nucleic acid that binds a gene's RNA message to lower the protein it makes."
+        }
+      ],
+      "diagram": {
+        "layout": "hub",
+        "nodes": [
+          {
+            "label": "mTORC1 too active",
+            "key": true
+          },
+          {
+            "label": "Seizures",
+            "note": "Rapamycin delays onset"
+          },
+          {
+            "label": "Memory deficits",
+            "note": "Stress block rescues"
+          }
+        ],
+        "caption": "Seizures and memory loss respond to different treatments, so they arise from different pathways."
+      },
+      "sources": [
+        {
+          "label": "Science: decoupling epilepsy and cognitive dysfunction",
+          "url": "https://doi.org/10.1126/science.aej0828",
+          "doi": "10.1126/science.aej0828"
+        }
+      ],
+      "forYou": "Relevant to antisense strategies for neurological disease."
+    },
+    {
+      "id": "maternal-infection-autistic-traits-generation-r",
+      "area": "women",
+      "title": "Maternal infection and inflammation are not associated with childhood autistic traits in a large population-based cohort study",
+      "headline": "In 5,075 mother and child pairs, inflammation measures in pregnancy did not meaningfully predict autistic traits at ages 6 and 13.",
+      "authors": "Gigase FAJ, Zarchev M, Muetzel RL, et al.",
+      "venue": "Molecular Psychiatry",
+      "published": "2026-12-11",
+      "evidence": {
+        "type": "human-observational",
+        "n": "5,075 mother-child dyads",
+        "model": "Generation R cohort, Netherlands",
+        "limitation": "Observational; a general population sample, so severe infections may be rare; cannot exclude small effects."
+      },
+      "question": "Does inflammation or infection in pregnancy raise the chance that a child develops autistic traits?",
+      "approach": "The team used the Generation R cohort. They measured maternal blood cytokines and CRP, self-reported fever, a genetic score for CRP and a methylation score in cord blood, then rated children with the Social Responsiveness Scale at 6 and 13.",
+      "model": "5,075 mother and child pairs in the Netherlands; linear mixed models adjusted for maternal and child factors.",
+      "result": "No evidence of associations of meaningful size, whether autistic traits were a continuous score or above a clinical threshold. No interaction with the child's polygenic score for autism either.",
+      "limitations": "A population cohort may include few severe infections. Cord-blood and genetic scores are indirect measures, and a null result cannot rule out very small effects.",
+      "meaning": "Typical swings in maternal inflammation are unlikely to drive autistic traits, which tempers extrapolation from maternal immune activation in animals.",
+      "terms": [
+        {
+          "term": "CRP",
+          "def": "C-reactive protein, a blood protein that rises when the body has inflammation."
+        },
+        {
+          "term": "Polygenic score",
+          "def": "A number that adds up many small genetic effects to estimate inherited tendency toward a trait."
+        },
+        {
+          "term": "Social Responsiveness Scale",
+          "def": "A questionnaire that rates social behaviour linked to autism, used here as a measure of autistic traits."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Molecular Psychiatry: maternal inflammation and autistic traits",
+          "url": "https://doi.org/10.1038/s41380-026-03985-7",
+          "doi": "10.1038/s41380-026-03985-7"
+        }
+      ],
+      "forYou": "Relevant to interpreting animal findings on maternal immune activation."
+    },
+    {
+      "id": "ultrasound-bacteria-elastase-4t1-biomaterials",
+      "area": "cancer",
+      "title": "Ultrasound-activated bacterial bio-factory spatiotemporally expressing elastase for tumor killing and stroma remodeling to suppress tumor progression",
+      "headline": "Engineered bacteria made elastase inside mouse breast tumours when warmed by ultrasound, killing tumour cells first and then loosening the dense matrix.",
+      "authors": "Xu W, Hu Y, Chen R, et al.",
+      "venue": "Biomaterials",
+      "published": "2026-12-04",
+      "evidence": {
+        "type": "animal",
+        "model": "Orthotopic 4T1 mouse breast tumours",
+        "limitation": "One mouse tumour model; live bacteria carry safety questions; no sample size in the abstract."
+      },
+      "question": "Can the dense matrix that blocks drug entry be broken down without letting tumour cells spread?",
+      "approach": "E. coli was engineered to switch on elastase when focused ultrasound warms the tumour to 42 to 45 degrees C. The team tested recombinant elastase in vitro and the bacteria plus ultrasound in mice with 4T1 tumours.",
+      "model": "4T1 triple-negative breast cancer cells in vitro and in orthotopic mouse tumours.",
+      "result": "The bacteria colonised tumours, reached deep regions and cleared from normal organs by 72 hours. With ultrasound they slowed primary tumours, produced effects in distant tumours and reduced lung metastasis. Elastase killed tumour cells before the stroma collapsed.",
+      "limitations": "One cell line and one mouse model. Engineered live bacteria need safety and dosing work, and heating deep tissue in people is harder than in mice.",
+      "meaning": "A single enzyme that kills cells and degrades matrix, switched on only at the tumour, is a design to compare with nanoparticle approaches to stroma.",
+      "terms": [
+        {
+          "term": "Extracellular matrix",
+          "def": "The mesh of proteins and sugars around cells that makes a tumour dense and hard for drugs to enter."
+        },
+        {
+          "term": "Focused ultrasound",
+          "def": "Sound waves aimed at a small spot to warm the tissue there."
+        },
+        {
+          "term": "Elastase",
+          "def": "An enzyme that breaks down proteins in tissue."
+        },
+        {
+          "term": "Abscopal effect",
+          "def": "Shrinkage of tumours far from the treated site, often through the immune system."
+        },
+        {
+          "term": "4T1",
+          "def": "A mouse cell line used to model triple-negative breast cancer."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Ultrasound warms",
+            "note": "Tumour reaches 42 to 45 C"
+          },
+          {
+            "label": "Bacteria make enzyme"
+          },
+          {
+            "label": "Tumour cells die"
+          },
+          {
+            "label": "Matrix breaks down"
+          }
+        ],
+        "links": [
+          "switches on",
+          "kills first",
+          "then"
+        ],
+        "caption": "The order matters: tumour cells are killed before the matrix is degraded, which limited spread in mice."
+      },
+      "sources": [
+        {
+          "label": "Biomaterials: ultrasound-activated bacterial bio-factory",
+          "url": "https://doi.org/10.1016/j.biomaterials.2026.124829",
+          "doi": "10.1016/j.biomaterials.2026.124829",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to nanoparticle and enzyme penetration of dense stroma."
+    },
+    {
+      "id": "myc-bet-mnk-pdac-biorxiv",
+      "area": "cancer",
+      "title": "Effective targeting of Myc in pancreatic cancer with the combination of BET and MNK inhibitors",
+      "headline": "In mouse and cell models of pancreatic cancer, blocking both Myc production and its translation made cancer cells die, even after resistance to a RAS drug.",
+      "authors": "Pham TD, Becker JH, Majumder A, et al.",
+      "venue": "bioRxiv (preprint, not peer reviewed)",
+      "published": "2026-12-11",
+      "evidence": {
+        "type": "preprint",
+        "model": "PDAC cells and the KPC mouse model",
+        "limitation": "Not peer reviewed; preclinical; sample sizes not in the abstract."
+      },
+      "question": "Why do BET inhibitors fail alone in pancreatic cancer, and can a second drug make them work?",
+      "approach": "The team tested whether the Mnk2 and eIF4E route keeps Myc protein levels up. They used Mnk2-deficient cells, titrated Myc knockdown, Myc rescue, and combined MNK and BET inhibitors in vivo.",
+      "model": "PDAC cell lines and the autochthonous KPC mouse model, including models resistant to the pan-RAS inhibitor daraxonrasib.",
+      "result": "Mnk2 loss lowered Myc protein and sharpened the response to BET inhibitors. Cells died only when Myc fell below a threshold, and extra Myc rescued them. The combination cut Myc and induced apoptosis in KPC mice and in resistant models.",
+      "limitations": "A preprint with no peer review. The abstract gives no survival or tumour size data, and the combination was not tested for toxicity in this summary.",
+      "meaning": "Hitting a driver at two levels, transcription and translation, may succeed where each drug fails. It offers a rationale for a clinical combination.",
+      "terms": [
+        {
+          "term": "Myc",
+          "def": "A gene whose protein switches on many other genes that drive cell growth."
+        },
+        {
+          "term": "BET inhibitor",
+          "def": "A drug that blocks BET proteins, which help switch on growth genes."
+        },
+        {
+          "term": "MNK inhibitor",
+          "def": "A drug that blocks MNK enzymes, which help cells make proteins from RNA messages."
+        },
+        {
+          "term": "KPC mouse",
+          "def": "A genetically engineered mouse that develops pancreatic cancer."
+        },
+        {
+          "term": "Apoptosis",
+          "def": "A built-in process by which a cell dies in an orderly way."
+        }
+      ],
+      "sources": [
+        {
+          "label": "bioRxiv: Myc, BET and MNK inhibitors in PDAC",
+          "url": "https://doi.org/10.64898/2026.12.09.772646",
+          "doi": "10.64898/2026.12.09.772646",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to pancreatic cancer combinations and KPC mice."
+    }
+  ],
+  "method": {
+    "id": "two-arm-mrna-star-protocol",
+    "title": "Build a two-arm mRNA that lasts longer in cells",
+    "gist": "A STAR Protocols paper shows how to join two mRNA tails with a short adapter, then test stability and protein output in HeLa cells.",
+    "field": "other",
+    "useWhen": "You want an mRNA with a longer life and higher protein output for a reporter or therapeutic mRNA, and you can measure it with a luciferase assay.",
+    "steps": [
+      {
+        "title": "Make the mRNA",
+        "text": "Cut the plasmid with BamHI-HF (37 C, 30 min), gel purify it, then run T7 transcription with Cap1 GAG and N1-methylpseudouridine triphosphate for 4 h at 37 C. Add DNase I for 15 min and clean up the RNA."
+      },
+      {
+        "title": "Check the RNA",
+        "text": "Measure concentration with a Qubit RNA assay and confirm size and integrity on an agarose gel."
+      },
+      {
+        "title": "Build the adapter",
+        "text": "Mix the 5' azide DNA adapter with 2-arm DBCO-PEG-DBCO at 2 to 1 molar ratio in SPAAC buffer, 50 microlitres, 37 C for 1 h. No purification is needed."
+      },
+      {
+        "title": "Assemble the two-arm mRNA",
+        "text": "Mix the mRNA with the 2-arm adapter at 2 to 1 (20 pmol to 10 pmol) and incubate 2 h at 37 C. A 26 nucleotide sequence at the mRNA 3' end pairs with the adapter. Use the product directly."
+      },
+      {
+        "title": "Check the product",
+        "text": "Run a 15 percent denaturing polyacrylamide gel at 120 V in TBE beside linear mRNA. The two-arm product runs slower. Quantify by ImageJ or a Qsep1 capillary analyser; yield should exceed 90 percent."
+      },
+      {
+        "title": "Test in cells",
+        "text": "Seed HeLa cells in 24-well plates to reach 70 to 80 percent confluency. Co-transfect 0.2 microgram of two-arm or linear firefly luciferase mRNA with 0.2 microgram linear Renilla mRNA, using Lipofectamine MessengerMAX, and read the dual-luciferase signal over a 120 h time course."
+      }
+    ],
+    "pitfalls": [
+      "Incomplete plasmid linearization gives mixed RNA products and lower yield.",
+      "The 26 nucleotide binding sequence must match the adapter exactly, or pairing falls.",
+      "Control the adapter to DBCO ratio precisely so no unreacted parts remain.",
+      "Use nuclease-free reagents and plastics throughout."
+    ],
+    "safety": "Follow your institution's rules for cell culture, transfection reagents and any biological or chemical hazards, and work RNase-free as the protocol says.",
+    "source": {
+      "label": "STAR Protocols: construction of 2-arm mRNA",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105016",
+      "doi": "10.1016/j.xpro.2026.105016",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "SPAAC",
+        "def": "A copper-free chemical reaction that links an azide group to a DBCO group."
+      },
+      {
+        "term": "In vitro transcription",
+        "def": "Making RNA from a DNA template in a tube using an enzyme."
+      },
+      {
+        "term": "Dual-luciferase assay",
+        "def": "A test that reads two light-producing enzymes so that one corrects for the other."
+      }
+    ],
+    "forYou": "Relevant to nucleic acid constructs and delivery research."
+  },
+  "learn": {
+    "question": "How does a bispecific antibody bring T cells to a cancer cell?",
+    "answer": "A bispecific antibody has two arms that recognise different targets. One grabs a T cell, the other grabs a cancer cell, which holds them together so the T cell can attack.",
+    "analogy": "Think of a double-sided clip that holds a guard next to the thing it should deal with.",
+    "body": [
+      "A normal antibody has two identical arms that bind the same target. A bispecific antibody is built so each arm differs. In myeloma, linvoseltamab binds CD3 on T cells with one arm and BCMA on myeloma cells with the other, according to the trial report.",
+      "Normally a T cell needs to recognise a tumour through its own receptor, which tumours often hide from. The antibody skips that step: touching CD3 switches the T cell on, and BCMA keeps it next to its target.",
+      "Strong immune activation has a cost. Cytokine release syndrome, a surge of signalling proteins, is a known risk and was reported as a serious event with etentamig today. Trials therefore track it closely."
+    ],
+    "diagram": {
+      "layout": "hub",
+      "nodes": [
+        {
+          "label": "Bispecific antibody",
+          "key": true
+        },
+        {
+          "label": "T cell",
+          "note": "Held by the CD3 arm"
+        },
+        {
+          "label": "Myeloma cell",
+          "note": "Held by the BCMA arm"
+        }
+      ],
+      "links": [
+        "binds CD3",
+        "binds BCMA"
+      ],
+      "caption": "One arm holds an immune cell and the other holds the cancer cell, so they are brought together."
+    },
+    "terms": [
+      {
+        "term": "Bispecific antibody",
+        "def": "An engineered antibody whose two arms each recognise a different target."
+      },
+      {
+        "term": "T cell",
+        "def": "An immune cell that can recognise and kill infected or cancerous cells."
+      },
+      {
+        "term": "CD3",
+        "def": "A protein complex on the surface of T cells that, when touched, switches the cell on."
+      },
+      {
+        "term": "BCMA",
+        "def": "A protein found on the surface of myeloma cells."
+      }
+    ],
+    "seenIn": [
+      "immunoplant-linvoseltamab-mrd-ash",
+      "cervino-etentamig-relapsed-myeloma-lancet"
+    ],
+    "sources": [
+      {
+        "label": "NCI dictionary: bispecific antibody",
+        "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/bispecific-antibody"
+      },
+      {
+        "label": "Medical Xpress: IMMUNOPLANT report",
+        "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "nct05378100-ketamine-ms-fatigue",
+        "area": "mind",
+        "title": "Intravenous low-dose ketamine for fatigue in multiple sclerosis",
+        "nct": "NCT05378100",
+        "phase": "2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 11 December. Fatigue score (MFIS, 0 to 84) at day 29 was 35.3 after ketamine versus 47.4 after midazolam, an adjusted difference of 11.5 points (95 percent interval 5.5 to 17.5).",
+        "who": "110 adults with MS fatigue, randomised and double blind.",
+        "sponsor": "Johns Hopkins University",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05378100",
+            "url": "https://clinicaltrials.gov/study/NCT05378100"
+          }
+        ]
+      },
+      {
+        "id": "nct05156268-pembrolizumab-olaparib-endometrial",
+        "area": "women",
+        "title": "Pembrolizumab plus olaparib in recurrent endometrial cancer or carcinosarcoma",
+        "nct": "NCT05156268",
+        "phase": "2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 1 December. The primary endpoint was overall response rate by RECIST at 24 weeks; read the registry record for the response count, which is not clearly given in the summary.",
+        "who": "26 people with persistent or recurrent endometrial cancer, single arm.",
+        "sponsor": "Memorial Sloan Kettering Cancer Center",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05156268",
+            "url": "https://clinicaltrials.gov/study/NCT05156268"
+          }
+        ]
+      },
+      {
+        "id": "nct04424407-sleep-intervention-amygdala",
+        "area": "mind",
+        "title": "Sleep intervention aimed at the emotion network in depression and anxiety",
+        "nct": "NCT04424407",
+        "phase": "n/a",
+        "status": "Completed",
+        "change": "completed",
+        "what": "Marked completed with results. The primary outcome is the change in amygdala activation on fMRI during an emotional faces task, before and after the intervention.",
+        "who": "51 people with insomnia and depression.",
+        "sponsor": "Stanford University",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT04424407",
+            "url": "https://clinicaltrials.gov/study/NCT04424407"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "ash-2026-myeloma-debate",
+      "area": "cancer",
+      "kind": "conference",
+      "title": "ASH 2026 opens with myeloma bispecific data and a debate about long remission",
+      "where": "ASH annual meeting, New Orleans",
+      "signal": "3 trade press reports on 12 December (STAT and Endpoints)",
+      "gist": "Reports describe a phase 3 win for a Brukinsa combination in mantle cell lymphoma, earlier-line myeloma data for two J&J bispecifics, and a debate on whether myeloma could be considered curable.",
+      "sources": [
+        {
+          "label": "STAT: excitement over myeloma advances at ASH",
+          "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/"
+        },
+        {
+          "label": "Endpoints: BeOne phase 3 in mantle cell lymphoma",
+          "url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/"
+        }
+      ]
+    },
+    {
+      "id": "rw-weekend-reads-2026-12-12",
+      "area": "other",
+      "kind": "retraction",
+      "title": "Retraction Watch: a Nature paper with duplicated values and 136 retractions at one journal",
+      "where": "Retraction Watch",
+      "signal": "10 headline items in the 12 December weekend reads",
+      "gist": "The weekly roundup lists duplicated values in a Nature DNA repair paper. It notes 136 retractions this year at an Elsevier journal targeted by paper mills. A study finds 8 percent of China's elite researchers had a retraction.",
+      "sources": [
+        {
+          "label": "Retraction Watch: weekend reads",
+          "url": "https://retractionwatch.com/2026/12/12/weekend-reads-papers-ucla-economist-under-scrutiny-autism-editor-apologetic-vaccine-schedule-paper-china-gene-therapy/"
+        }
+      ]
+    },
+    {
+      "id": "nuffield-30-day-embryo-research",
+      "area": "women",
+      "kind": "debate",
+      "title": "Proposal to extend the UK embryo research limit from 14 to 30 days",
+      "where": "The Conversation",
+      "signal": "Published 10 December by a member of the working group",
+      "gist": "The Nuffield Council on Bioethics working group argues for a 30 day maximum, citing study of the development after day 14, with miscarriage, infertility and IVF as possible gains. Any extension needs a change in the law.",
+      "sources": [
+        {
+          "label": "The Conversation: how the 30-day recommendation arose",
+          "url": "https://theconversation.com/scientists-should-be-allowed-to-experiment-on-30-day-embryos-how-we-arrived-at-the-new-recommendation-298642"
+        }
+      ]
+    },
+    {
+      "id": "lancet-psychiatry-problematic-internet-use-comment",
+      "area": "mind",
+      "kind": "debate",
+      "title": "Lancet Psychiatry comment on measuring internet harms for regulation",
+      "where": "The Lancet Psychiatry",
+      "signal": "1 comment on the Commission on problematic internet use, December 2026",
+      "gist": "A comment says the Commission on problematic usage of the internet draws attention to mental health harms of digital platforms. It asks how to capture those harms to support regulatory action.",
+      "sources": [
+        {
+          "label": "The Lancet Psychiatry: capturing harms from problematic usage of the internet",
+          "url": "https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(26)00323-8/fulltext"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "turritopsis-reverse-development-cell",
+    "area": "curiosity",
+    "title": "A jellyfish that runs its life backwards: how it reprograms its cells",
+    "gist": "The jellyfish Turritopsis dohrnii can reverse its life cycle. A Cell study maps how its cells change identity and finds that blocking RAS signalling can trigger the reversal.",
+    "body": [
+      "The team built a laboratory model of the jellyfish and followed reverse development with single-nucleus RNA sequencing. They found that somatic cells change into other cell types in a process they name reverse organismal transmorphosis.",
+      "Genome, chromatin and gene activity data pointed to expanded RAS and Wnt11 gene families. Histone deacetylase modifiers induced the process, and inhibiting RAS signalling, especially the PI3K and AKT axis, triggered it. The authors suggest this may offer hints for aging reversal."
+    ],
+    "evidence": {
+      "type": "peer-reviewed",
+      "model": "Lab model of one jellyfish species",
+      "limitation": "One species in the lab; the link to human aging is a suggestion and was not tested."
+    },
+    "terms": [
+      {
+        "term": "Chromatin",
+        "def": "DNA wrapped around proteins, whose packing controls which genes are active."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cell: genome reprogramming and life cycle reversal",
+        "url": "https://doi.org/10.1016/j.cell.2026.10.048",
+        "doi": "10.1016/j.cell.2026.10.048"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so this run swept first. No jobs or funding calls could be verified, and some news items rest on feed summaries."
+}
