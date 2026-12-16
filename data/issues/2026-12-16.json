@@ -1,0 +1,967 @@
+{
+  "date": "2026-12-16",
+  "number": 30,
+  "title": "FDA approves a multi-cancer blood test; gene editing holds up for thalassemia",
+  "palette": "slate-gold",
+  "dek": "The FDA approved the first multi-cancer blood test, with benefit unproven. Also: a phase 3 lymphoma trial, 5-year data on CRISPR editing for thalassemia, a tissue factor drug in pancreatic cancer, and astrocytes in brain metastasis.",
+  "tldr": [
+    {
+      "text": "The FDA approved the Galleri blood test for adults 50 and over; round one caught nearly 40 percent of cancers, with no survival benefit shown yet.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 161 people with advanced tumours, a tissue factor antibody-drug conjugate gave a 20 percent response rate in 10 second-line pancreatic cancer patients.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 56 people with transfusion-dependent beta-thalassemia, 55 stayed free of transfusions after CRISPR editing, with a mean follow-up of 4.9 years.",
+      "area": "rare"
+    },
+    {
+      "text": "In the cerebellum, inhibitory neurons that excite each other electrically fire within 1 ms of each other more than chance, sharpening their target cell.",
+      "area": "mind"
+    },
+    {
+      "text": "A review of 21 studies found that early menopause was linked to smaller memory-related brain regions in most of them, without showing cause.",
+      "area": "women"
+    }
+  ],
+  "top": [
+    {
+      "id": "fda-approves-galleri-multicancer-blood-test",
+      "area": "cancer",
+      "title": "FDA approves Galleri, the first multi-cancer blood test, for adults 50 and older",
+      "gist": "The FDA approved Galleri for adults 50 and over who are not being checked for cancer. Reports say its first round caught nearly 40 percent of cancers found within 12 months.",
+      "evidence": {
+        "type": "news",
+        "status": "Regulatory approval, 15 December 2026",
+        "n": "Trial sizes not stated in the report",
+        "model": "Report on an FDA approval, citing two trials",
+        "limitation": "The FDA label itself was not read. Figures come from an AACR news post, so specificity and positive predictive value are unknown here.",
+        "conflicts": "Test developed and sold by Grail."
+      },
+      "why": "Doctors and screening programmes now have to decide how a test with unproven benefit fits beside standard screening. The open question is whether finding cancer this way improves survival.",
+      "details": [
+        "The AACR post says the approval is the first for a test that screens for several cancer types at once, including pancreatic, ovarian and gastric cancers, which lack routine screening. It covers adults 50 and older who are not already being evaluated for suspected cancer. The post says the FDA did not label it as an early detection test.",
+        "In the US and Canadian trial PATHFINDER 2, one round of testing in people without symptoms detected nearly 40 percent of cancers diagnosed over the next 12 months and missed about 60 percent. False positives were 0.5 percent or lower in both trials. Anxiety rose only in people with true positives and returned to baseline within a year.",
+        "In the randomised UK trial NHS-Galleri, three yearly rounds gave similar rates of combined stage 3 and 4 cancer to the control group after about three years. Stage 4 alone was lower, but that was a secondary finding."
+      ],
+      "didNotShow": "No trial has shown that the test finds cancer earlier in a way that improves survival. Sensitivity falls for several cancer types, and a clear result could falsely reassure someone.",
+      "terms": [
+        {
+          "term": "Multi-cancer blood test",
+          "def": "A blood test that looks for traces shed by many kinds of cancer at once."
+        },
+        {
+          "term": "Sensitivity",
+          "def": "The share of people who have a disease that a test correctly flags."
+        },
+        {
+          "term": "Positive predictive value",
+          "def": "The share of positive test results that turn out to be real disease."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "Nearly 40%",
+            "note": "Cancers detected within 12 months of the first round",
+            "key": true
+          },
+          {
+            "label": "About 60%",
+            "note": "Cancers missed by the first round"
+          },
+          {
+            "label": "0.5% or less",
+            "note": "False positive rate in both trials"
+          }
+        ],
+        "caption": "Reported first-round performance of the approved blood test, from the AACR news post on the approval."
+      },
+      "sources": [
+        {
+          "label": "AACR: Galleri cancer blood test approved by the FDA",
+          "url": "https://www.aacr.org/blog/2026/12/15/breaking-news-cancer-blood-test-galleri-is-approved-by-the-fda/",
+          "access": "open"
+        },
+        {
+          "label": "Science News: FDA approves first multicancer detection blood test",
+          "url": "https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to early detection biomarkers and the evidence needed before screening tools change practice."
+    },
+    {
+      "id": "mosunetuzumab-lenalidomide-follicular-lymphoma-celestimo",
+      "area": "cancer",
+      "title": "Mosunetuzumab plus lenalidomide delayed progression more than rituximab plus lenalidomide in follicular lymphoma",
+      "gist": "In 404 people with relapsed follicular lymphoma, the antibody pair cut the risk of progression or death by 30 percent (hazard ratio 0.70), in an open-label phase 3 trial.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "3",
+        "status": "Published, Lancet; ongoing",
+        "n": "404 randomised",
+        "model": "Open-label randomised trial, 110 centres in 15 countries",
+        "limitation": "Open label, interim analysis, and the survival gap at 36 months had an interval that included zero (9.3 points, 95 percent interval -1.2 to 19.8).",
+        "conflicts": "Funded by F Hoffmann-La Roche; several authors report ties to Roche."
+      },
+      "why": "It tests whether swapping an older antibody for a T cell engager improves a standard chemotherapy-free pair. More infections and severe side effects came with the gain.",
+      "details": [
+        "Patients had follicular lymphoma that had returned or resisted at least one earlier treatment. They were randomly assigned 1 to 1: 204 to mosunetuzumab plus lenalidomide and 200 to rituximab plus lenalidomide, for up to 12 cycles. Median follow-up was 42.9 months.",
+        "Progression-free survival, judged by a masked review committee, was longer with mosunetuzumab (hazard ratio 0.70, 95 percent interval 0.51 to 0.96, p=0.027). Median progression-free survival was not reached versus 41.1 months. At 36 months, 64.0 percent versus 54.7 percent were free of progression.",
+        "Grade 3 or higher adverse events occurred in 78 percent versus 65 percent. Cytokine release syndrome occurred in 39 percent of the mosunetuzumab group, mostly mild, and all cases resolved. Deaths from adverse events were 6 percent versus 5 percent, mostly from infection."
+      ],
+      "didNotShow": "Overall survival was not reported in the abstract, and the 36-month gap in progression-free survival was not statistically certain.",
+      "terms": [
+        {
+          "term": "Mosunetuzumab",
+          "def": "A drug that ties a cancer B cell to a T cell so the T cell attacks it."
+        },
+        {
+          "term": "Lenalidomide",
+          "def": "A pill that boosts immune activity, used with antibodies against blood cancers."
+        },
+        {
+          "term": "Follicular lymphoma",
+          "def": "A slow-growing blood cancer that starts in B cells and often returns after treatment."
+        },
+        {
+          "term": "Progression-free survival",
+          "def": "The time a patient lives without the cancer growing or returning."
+        },
+        {
+          "term": "Cytokine release syndrome",
+          "def": "A flu-like immune reaction, from fever to organ strain, set off by drugs that activate T cells."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "64.0%",
+            "note": "Mosunetuzumab plus lenalidomide: free of progression at 36 months",
+            "key": true
+          },
+          {
+            "label": "54.7%",
+            "note": "Rituximab plus lenalidomide: free of progression at 36 months"
+          },
+          {
+            "label": "78%",
+            "note": "Mosunetuzumab group: grade 3 or higher adverse events",
+            "key": true
+          },
+          {
+            "label": "65%",
+            "note": "Rituximab group: grade 3 or higher adverse events"
+          }
+        ],
+        "caption": "Progression-free rate at 36 months and severe adverse events in the CELESTIMO phase 3 trial."
+      },
+      "sources": [
+        {
+          "label": "Lancet: CELESTIMO primary results",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02364-0",
+          "doi": "10.1016/S0140-6736(26)02364-0",
+          "access": "paywall"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT04712097",
+          "url": "https://clinicaltrials.gov/study/NCT04712097"
+        }
+      ],
+      "forYou": "Relevant to T cell engaging antibodies and how new drugs are tested against a standard regimen."
+    },
+    {
+      "id": "exa-cel-beta-thalassemia-final-results-climb-thal-111",
+      "area": "rare",
+      "title": "Exa-cel kept 55 of 56 people free of transfusions for a mean 4.9 years in beta-thalassemia",
+      "gist": "In 56 people with transfusion-dependent beta-thalassemia, one infusion of CRISPR-edited stem cells gave transfusion independence in 55 (98.2 percent), with follow-up up to 7.4 years.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "3",
+        "status": "Final results published, Nature Medicine",
+        "n": "56 treated",
+        "model": "Single-arm trial, no control group",
+        "limitation": "Single-arm, so there is no comparison group. Grade 3 or higher adverse events were common (89.3 percent), linked to the conditioning chemotherapy.",
+        "conflicts": "Several authors are employed by Vertex Pharmaceuticals; the full disclosures were not read."
+      },
+      "why": "It gives the longest follow-up yet for a CRISPR therapy in a common inherited blood disorder. The cost is hard conditioning treatment that few patients can face lightly.",
+      "details": [
+        "Exa-cel edits a person's own blood stem cells in the lab to switch on fetal hemoglobin, then returns them after chemotherapy that clears the old marrow. Transfusion independence meant a weighted-average hemoglobin of at least 9 g/dl with no transfusions for at least 12 months.",
+        "Fifty-five of 56 patients (98.2 percent; 95 percent interval 90.4 to 100.0) met that bar. Allelic editing stayed stable, and 45 patients (80.4 percent) had stopped iron-removal therapy for at least 6 months without iron building up again.",
+        "Febrile neutropenia occurred in 60.7 percent and stomatitis in 42.9 percent. The authors say the safety profile matched busulfan conditioning and stem cell transplant. Patients continue in a 13-year extension study."
+      ],
+      "didNotShow": "It did not compare against transplant from a matched donor, and it cannot show effects beyond the follow-up of up to 7.4 years.",
+      "terms": [
+        {
+          "term": "Exa-cel",
+          "def": "A one-time therapy in which a patient's own blood stem cells are gene-edited in the lab and returned."
+        },
+        {
+          "term": "Beta-thalassemia",
+          "def": "An inherited blood disorder in which faulty hemoglobin genes cause severe anemia."
+        },
+        {
+          "term": "Fetal hemoglobin",
+          "def": "The oxygen-carrying protein made before birth, which can stand in for the faulty adult form."
+        },
+        {
+          "term": "Busulfan",
+          "def": "A chemotherapy drug that clears bone marrow before cell therapy."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "98.2%",
+            "note": "Transfusion independent for 12 months or more (55 of 56)",
+            "key": true
+          },
+          {
+            "label": "80.4%",
+            "note": "Off iron-removal therapy for 6 months or more (45 of 56)"
+          },
+          {
+            "label": "89.3%",
+            "note": "Had a grade 3 or higher adverse event (50 of 56)"
+          }
+        ],
+        "caption": "Outcomes in the final analysis of the CLIMB THAL-111 phase 3 trial."
+      },
+      "sources": [
+        {
+          "label": "Nature Medicine: exa-cel final results in beta-thalassemia",
+          "url": "https://doi.org/10.1038/s41591-026-04801-z",
+          "doi": "10.1038/s41591-026-04801-z",
+          "access": "open"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT03655678",
+          "url": "https://clinicaltrials.gov/study/NCT03655678"
+        }
+      ],
+      "forYou": "Relevant to gene editing of autologous cells and to long-term follow-up in rare disease trials."
+    },
+    {
+      "id": "cerebellum-electrical-coupling-spike-timing-nat-neurosci",
+      "area": "mind",
+      "title": "Electrically coupled inhibitory neurons in the cerebellum fire in tight pairs that sharpen their target's timing",
+      "gist": "Cerebellar inhibitory neurons that excite each other electrically fire within 1 millisecond of each other more often than chance, and that timing tightens the next spike of their target cell.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "status": "Published, Nature Neuroscience",
+        "model": "Cerebellar interneurons and Purkinje cells; species not stated in the abstract",
+        "limitation": "Only the abstract was read: it gives no animal numbers, species or recording details."
+      },
+      "why": "It shows a job for electrical links between inhibitory cells: they shape the exact timing of signals leaving the cerebellum, which matters for fine movement control.",
+      "details": [
+        "Molecular layer interneurons inhibit Purkinje cells chemically but excite each other through electrical coupling. As the firing rates of two such cells rose, spikes within 1 millisecond of each other grew disproportionately, while intervals of 2 to 4 milliseconds were suppressed.",
+        "When two interneurons spiked within 1 millisecond, their effects added up: a deep inhibition of the Purkinje cell followed by a rebound, which tightened the timing of its next spike. Spikes 2 to 4 milliseconds apart partly cancelled."
+      ],
+      "didNotShow": "The abstract does not say how the timing affects behaviour or movement.",
+      "terms": [
+        {
+          "term": "Electrical coupling",
+          "def": "A direct link between two neighbouring neurons that lets current pass without a chemical signal."
+        },
+        {
+          "term": "Purkinje cell",
+          "def": "A large neuron that carries the output of the cerebellum."
+        },
+        {
+          "term": "Molecular layer interneuron",
+          "def": "A small cerebellar neuron that quiets the cells sending signals out of the cerebellum."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "Within 1 ms",
+            "note": "Spikes add: deep inhibition, then rebound, sharper next spike",
+            "key": true
+          },
+          {
+            "label": "2 to 4 ms apart",
+            "note": "Spikes interfere and partly cancel"
+          }
+        ],
+        "caption": "How the gap between two coupled interneuron spikes changes their combined effect on the target cell."
+      },
+      "sources": [
+        {
+          "label": "Nature Neuroscience: coordination of spike timing in the cerebellum",
+          "url": "https://doi.org/10.1038/s41593-026-02521-8",
+          "doi": "10.1038/s41593-026-02521-8",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to how inhibitory circuits set timing precision in neural computation."
+    },
+    {
+      "id": "adhd-autism-traits-perinatal-depression-japan",
+      "area": "mind",
+      "title": "ADHD traits tracked with depressive symptoms around birth in 1,104 Japanese women",
+      "gist": "In 1,104 women followed from late pregnancy to one month after birth, ADHD traits were linked to depression screens after birth; autism traits were linked mainly during pregnancy.",
+      "evidence": {
+        "type": "human-observational",
+        "status": "Published, Arch Womens Ment Health",
+        "n": "1,104 women",
+        "model": "Prospective multicentre cohort in Japan, self-report questionnaires",
+        "limitation": "Traits and depression were self-reported by questionnaire, not diagnosed, in one country, with follow-up of only one month."
+      },
+      "why": "Mental health care around birth could use trait-aware support, and the timing matters: the link with autism traits faded after birth once pregnancy symptoms were counted.",
+      "details": [
+        "Women completed questionnaires in late pregnancy, 2 weeks after birth and 1 month after birth. A positive depression screen was found in 16.7 percent, 8.6 percent and 4.0 percent at the three points.",
+        "Before birth, a positive depression screen went with autism traits (odds ratio 6.08, 95 percent interval 2.17 to 16.99) and ADHD traits (odds ratio 4.86, 3.06 to 7.72). At 2 weeks after birth, ADHD traits stayed an independent predictor (odds ratio 1.37, 1.13 to 1.66) alongside first birth, psychiatric treatment history and pregnancy depression scores. Autism traits did not."
+      ],
+      "didNotShow": "It did not show that the traits cause depression, and it did not test any support programme.",
+      "terms": [
+        {
+          "term": "ADHD",
+          "def": "Attention-deficit hyperactivity disorder: a neurodevelopmental condition marked by inattention, impulsivity or restlessness."
+        },
+        {
+          "term": "Odds ratio",
+          "def": "A number comparing how often an outcome occurs in two groups; 1 means no difference."
+        },
+        {
+          "term": "Perinatal depression",
+          "def": "Depression that starts during pregnancy or in the first year after birth."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Arch Womens Ment Health: neurodevelopmental traits and perinatal depression",
+          "url": "https://doi.org/10.1007/s00737-026-01781-4",
+          "doi": "10.1007/s00737-026-01781-4",
+          "access": "paywall"
+        },
+        {
+          "label": "Medical Xpress: ADHD and autism traits and mental health around childbirth",
+          "url": "https://medicalxpress.com/news/2026-12-adhd-autism-traits-linked-mental.html",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to neurodevelopmental traits as risk modifiers in mental health studies."
+    },
+    {
+      "id": "early-menopause-brain-health-scoping-review-maturitas",
+      "area": "women",
+      "title": "Early menopause was linked to poorer brain outcomes in 9 of 10 papers in a scoping review",
+      "gist": "A review of 21 imaging and pathology studies found early menopause tied to smaller memory-related brain regions in most of them, but could not show that it causes the changes.",
+      "evidence": {
+        "type": "review",
+        "status": "Published, Maturitas",
+        "n": "21 studies",
+        "model": "Scoping review of neuroimaging and neuropathology studies",
+        "limitation": "Studies differed in definitions, methods and populations, and rarely accounted for confounders or mechanisms."
+      },
+      "why": "Age at menopause is easy to record, so it could help flag people for brain-health research. The review maps the evidence; it does not support any treatment.",
+      "details": [
+        "Ten studies looked at early age at menopause and 11 at removal of both ovaries before menopause. Nine of the 10 on early age reported at least one link to poorer brain outcomes, including smaller volumes and more pathology.",
+        "Regions named in several studies included the hippocampus and nearby medial temporal lobe. Lower total gray matter volume and poorer white matter integrity also appeared in multiple studies. For ovary removal, 7 studies reported worse outcomes and 4 from one parent study did not fit a simple pattern, as estrogen use and age changed the picture."
+      ],
+      "didNotShow": "It did not show cause, and it did not test whether estrogen therapy lowers any risk.",
+      "terms": [
+        {
+          "term": "Scoping review",
+          "def": "A review that maps what studies exist on a topic without pooling their results."
+        },
+        {
+          "term": "Hippocampus",
+          "def": "A seahorse-shaped brain structure that helps form new memories."
+        },
+        {
+          "term": "White matter",
+          "def": "Brain tissue made of insulated nerve fibres that link regions."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Maturitas: early and premature menopause and brain health, scoping review",
+          "url": "https://doi.org/10.1016/j.maturitas.2026.109186",
+          "doi": "10.1016/j.maturitas.2026.109186",
+          "access": "paywall"
+        },
+        {
+          "label": "Medical Xpress: early menopause linked to poorer brain health",
+          "url": "https://medicalxpress.com/news/2026-12-early-menopause-linked-poorer-brain.html",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to sex-specific risk factors in neurodegeneration research."
+    }
+  ],
+  "bench": [
+    {
+      "id": "mrg004a-tissue-factor-adc-phase-1-nat-cancer",
+      "area": "cancer",
+      "title": "MRG004A, an antibody-drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study",
+      "headline": "A drug that carries a toxin to tissue factor on tumour cells was safe enough to test further, with early signs of response in pancreatic cancer.",
+      "authors": "Yu X, Zhang J, Shi S, et al.",
+      "venue": "Nature Cancer",
+      "published": "2026-12-14",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "1",
+        "status": "Phase Ia/b, published",
+        "n": "161 treated, 89 with PDAC",
+        "model": "First-in-human open-label trial",
+        "limitation": "The response result comes from an exploratory subgroup of 10 people, with a very wide confidence interval.",
+        "conflicts": "Lepu Biopharma supplied support; senior authors report industry funding and fees."
+      },
+      "question": "Is a toxin-carrying antibody against tissue factor safe, and does it shrink pancreatic tumours?",
+      "approach": "A first-in-human dose-finding trial with expansion in pancreatic ductal adenocarcinoma (PDAC). Patients received the drug every 3 weeks, and the primary goals were safety and finding the right dose.",
+      "model": "Humans with advanced solid tumours; 89 with PDAC dosed at 2.0 or 2.4 mg/kg every 3 weeks.",
+      "result": "Grade 3 or higher treatment-related adverse events occurred in 37.9 percent. Eye and skin events were mostly low grade. In 10 second-line PDAC patients at the chosen dose of 2.0 mg/kg, the confirmed response rate was 20.0 percent (95 percent interval 2.5 to 55.6), with median progression-free survival of 5.8 months and overall survival of 13.2 months.",
+      "limitations": "Only the abstract was read. The subgroup is small and exploratory, and there was no control arm.",
+      "meaning": "It supports testing tissue factor as a target in PDAC in larger trials, with attention to eye and skin side effects.",
+      "terms": [
+        {
+          "term": "Tissue factor",
+          "def": "A protein on cell surfaces that starts blood clotting and is made in excess by some tumours."
+        },
+        {
+          "term": "Antibody-drug conjugate",
+          "def": "An antibody that carries a toxic drug straight to cells bearing its target."
+        },
+        {
+          "term": "PDAC",
+          "def": "Pancreatic ductal adenocarcinoma: the most common and aggressive form of pancreatic cancer."
+        },
+        {
+          "term": "Monomethyl auristatin E",
+          "def": "A potent toxin that stops cells from dividing, used as the payload in several antibody-drug conjugates."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Antibody finds tissue factor"
+          },
+          {
+            "label": "Cell takes drug in"
+          },
+          {
+            "label": "Toxin released"
+          },
+          {
+            "label": "Tumour cell dies"
+          }
+        ],
+        "links": [
+          "binds",
+          "internalises",
+          "kills"
+        ],
+        "caption": "How a tissue factor antibody-drug conjugate is meant to work: it binds the target, is taken up, and frees its toxin inside the cell."
+      },
+      "sources": [
+        {
+          "label": "Nature Cancer: MRG004A phase Ia/b study",
+          "url": "https://doi.org/10.1038/s43018-026-01281-5",
+          "doi": "10.1038/s43018-026-01281-5",
+          "access": "paywall"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT04843709",
+          "url": "https://clinicaltrials.gov/study/NCT04843709"
+        }
+      ],
+      "forYou": "Relevant to targeted delivery into pancreatic cancer and to antibody-drug conjugate design."
+    },
+    {
+      "id": "antigen-presenting-astrocytes-brain-metastasis-cancer-cell",
+      "area": "cancer",
+      "title": "Antigen-presenting astrocytes modulate anti-tumor immunity in brain metastasis",
+      "headline": "Some brain support cells next to metastases show tumour fragments to T cells and help them kill, but tumour signals switch this off.",
+      "authors": "Zait Y, Pilger LM, Monteran L, et al.",
+      "venue": "Cancer Cell",
+      "published": "2026-12-15",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse models and human brain metastasis samples",
+        "limitation": "Only the abstract was read: it gives no animal numbers, patient numbers or effect sizes.",
+        "conflicts": "The authors declare no competing interests."
+      },
+      "question": "Do astrocytes next to brain metastases shape the immune attack on the tumour?",
+      "approach": "The team profiled astrocytes in mouse and human brain metastases from melanoma and breast cancer, tested whether they present tumour antigens to T cells, and deleted their MHC-II gene in mice.",
+      "model": "Mouse brain metastasis models and human brain metastasis tissue from melanoma and breast cancer.",
+      "result": "A subset of astrocytes carried MHC-II and co-stimulatory molecules, presented tumour antigens and activated CD4 T cells, which helped CD8 T cells kill tumour cells. Interferon gamma switched MHC-II on, tumour-secreted factors switched it off, and deleting it in astrocytes weakened T cell responses and boosted growth.",
+      "limitations": "The abstract does not give group sizes or how common these astrocytes are, and the work is preclinical.",
+      "meaning": "It points to brain stromal cells as a target for immune therapy in brain metastasis, for example by blocking the tumour signals that suppress them.",
+      "terms": [
+        {
+          "term": "Astrocyte",
+          "def": "A star-shaped support cell in the brain that feeds and protects neurons."
+        },
+        {
+          "term": "MHC-II",
+          "def": "A surface molecule that displays protein fragments so helper T cells can recognise them."
+        },
+        {
+          "term": "Brain metastasis",
+          "def": "A tumour that has spread to the brain from a cancer elsewhere in the body."
+        },
+        {
+          "term": "Interferon gamma",
+          "def": "A signalling protein released by immune cells that switches on antigen display."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Interferon gamma signal"
+          },
+          {
+            "label": "Astrocyte shows antigen"
+          },
+          {
+            "label": "Helper T cells activate"
+          },
+          {
+            "label": "Killer T cells attack"
+          }
+        ],
+        "links": [
+          "switches on",
+          "primes",
+          "helps"
+        ],
+        "caption": "The proposed route by which antigen-presenting astrocytes support T cell killing in brain metastasis."
+      },
+      "sources": [
+        {
+          "label": "Cancer Cell: antigen-presenting astrocytes in brain metastasis",
+          "url": "https://doi.org/10.1016/j.ccell.2026.11.007",
+          "doi": "10.1016/j.ccell.2026.11.007",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to tumour microenvironment cells that shape immunity and to immunotherapy in the brain."
+    },
+    {
+      "id": "dhdds-organoids-nicotinamide-mononucleotide-brain",
+      "area": "rare",
+      "title": "Nicotinamide rescues lipid and glycosylation defects in DHDDS-related myoclonus epilepsy and ataxia",
+      "headline": "Brain organoids from patients with a rare DHDDS variant lost neurons over time, and an NAD+ precursor reversed several defects, with early signs of benefit in 6 patients.",
+      "authors": "Muffels IJJ, Kantautas KA, MacDonald G, et al.",
+      "venue": "Brain",
+      "published": "2026-12-15",
+      "evidence": {
+        "type": "organoid",
+        "model": "Patient-derived brain organoids, yeast screen and 6 n-of-1 patient trials",
+        "n": "6 patients in n-of-1 trials",
+        "limitation": "The patient part is six open n-of-1 trials, which cannot rule out placebo effects or chance."
+      },
+      "question": "What goes wrong in brain cells with a DHDDS variant, and can a drug reverse it?",
+      "approach": "The team grew cortical organoids from patients with heterozygous DHDDS variants, tracked them for months, ran a drug screen in DHDDS-deficient yeast, and tested the top hit in organoids and in six patients.",
+      "model": "Patient-derived cortical forebrain organoids, DHDDS-deficient yeast, and six patients treated in n-of-1 trials.",
+      "result": "After 4 months, organoids showed astrocyte cholesterol build-up, weak mitochondrial respiration and loss of deep-layer neurons, with falling dolichol levels and glycosylation defects. NAD+ precursors, including nicotinamide mononucleotide (NMN), rescued yeast growth. In organoids NMN lowered cholesteryl esters and improved respiration. In six patients, coordination videos and ataxia scores improved.",
+      "limitations": "The abstract gives no effect sizes for the patient trials, and organoids only model part of brain biology.",
+      "meaning": "It offers a drug hypothesis for a rare disease and shows how organoids, a yeast screen and n-of-1 trials can link up when patients are few.",
+      "terms": [
+        {
+          "term": "DHDDS",
+          "def": "A gene for an enzyme that makes dolichol, a lipid cells need to attach sugars to proteins."
+        },
+        {
+          "term": "Organoid",
+          "def": "A small three-dimensional tissue grown from stem cells that mimics part of an organ."
+        },
+        {
+          "term": "N-of-1 trial",
+          "def": "A treatment test run in a single patient, used when a disease is too rare for a large trial."
+        },
+        {
+          "term": "Glycosylation",
+          "def": "The attachment of sugar chains to proteins, needed for their folding and function."
+        },
+        {
+          "term": "Ataxia",
+          "def": "Loss of coordination and balance caused by problems in the cerebellum or its pathways."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Patient organoids"
+          },
+          {
+            "label": "Yeast drug screen"
+          },
+          {
+            "label": "NMN rescues defects"
+          },
+          {
+            "label": "Six patient trials"
+          }
+        ],
+        "links": [
+          "model",
+          "finds",
+          "tested in"
+        ],
+        "caption": "The study's route from patient cells to a candidate drug and a first test in six patients."
+      },
+      "sources": [
+        {
+          "label": "Brain: nicotinamide rescue in DHDDS-related epilepsy and ataxia",
+          "url": "https://doi.org/10.1093/brain/awag358",
+          "doi": "10.1093/brain/awag358",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to organoid disease models and study designs for very small patient groups."
+    },
+    {
+      "id": "tumorosomes-homotypic-doxorubicin-delivery-tnbc",
+      "area": "cancer",
+      "title": "Tumorosomes Harness Tumor Membrane Identity for Homotypic Doxorubicin Delivery in Triple-Negative Breast Cancer",
+      "headline": "Liposomes wearing a tumour cell's own membrane proteins stuck to matching cells and shrank breast tumours in mice more than the free drug or plain liposomes.",
+      "authors": "Vizenblit O, Mhajne R, Zinger A, et al.",
+      "venue": "Advanced Science",
+      "published": "2026-12-13",
+      "evidence": {
+        "type": "animal",
+        "model": "4T1 triple-negative breast cancer cells and an orthotopic mouse model",
+        "limitation": "Only the abstract was read: it gives no animal numbers or tumour sizes, and 4T1 is one mouse cell line.",
+        "conflicts": "One author is a co-inventor on a pending patent on Tumorosomes as drug carriers."
+      },
+      "question": "Can a nanoparticle coated with membrane proteins from a tumour cell find the same kind of tumour better than a plain one?",
+      "approach": "Microfluidics was used to make doxorubicin-loaded liposomes coated with membrane proteins from 4T1 cells, or from B16 melanoma cells as a mismatched control.",
+      "model": "4T1 triple-negative breast cancer cells in culture, then an orthotopic mouse model of the same cancer.",
+      "result": "Particles were about 100 nm, loaded drug well and kept pH-triggered release. Matching particles bound their source cells better in culture at similar toxicity. In mice they cut tumour growth more than free doxorubicin, ordinary liposomal drug and mismatched particles, with no systemic toxicity detected.",
+      "limitations": "One cell line, no numbers in the abstract, and the safety claim rests on what the authors could detect in mice.",
+      "meaning": "It tests whether borrowing a tumour's own surface proteins improves targeting, a route to compare with other coatings and with the protein corona.",
+      "terms": [
+        {
+          "term": "Tumorosome",
+          "def": "A drug-loaded liposome coated with membrane proteins taken from tumour cells."
+        },
+        {
+          "term": "Doxorubicin",
+          "def": "A chemotherapy drug that damages DNA and can harm the heart at high doses."
+        },
+        {
+          "term": "Homotypic targeting",
+          "def": "Delivery that relies on cells of one kind recognising and sticking to each other."
+        },
+        {
+          "term": "Triple-negative breast cancer",
+          "def": "A breast cancer lacking three common drug targets, which leaves chemotherapy as a main option."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "About 100 nm",
+            "note": "Uniform size of the Tumorosome particles"
+          },
+          {
+            "label": "Matched",
+            "note": "4T1-coated particles: best tumour control in mice",
+            "key": true
+          },
+          {
+            "label": "Control",
+            "note": "B16-coated control: weaker than matched"
+          }
+        ],
+        "caption": "Particle size and which coating gave the strongest tumour control in the mouse model, as stated in the abstract."
+      },
+      "sources": [
+        {
+          "label": "Advanced Science: Tumorosomes for homotypic doxorubicin delivery",
+          "url": "https://doi.org/10.1002/advs.79236",
+          "doi": "10.1002/advs.79236",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to biomimetic nanoparticle coatings, targeting and liposome design."
+    }
+  ],
+  "method": {
+    "id": "comet-assay-neutral-alkaline-tumor-cell-lines-star-protocol",
+    "title": "Measure DNA damage with neutral and alkaline comet assays in tumour cells",
+    "gist": "A STAR Protocols paper runs neutral and alkaline comet assays in parallel on tumour cell lines, to tell double-strand breaks from total strand breaks and analyse tail moment.",
+    "field": "cancer",
+    "useWhen": "You test a drug, light dose or radiation and want to know how much DNA damage it causes, and whether the damage is double-strand breaks or all strand breaks.",
+    "steps": [
+      {
+        "title": "Process and embed the cells",
+        "text": "Prepare the tumour cells and embed them for the assay. The cell numbers and gel details are in the full paper."
+      },
+      {
+        "title": "Lyse the cells",
+        "text": "Lyse the embedded cells so the DNA is left on the slide. Buffer recipes and times are in the full paper."
+      },
+      {
+        "title": "Run electrophoresis on the slides",
+        "text": "Run electrophoresis on slides in parallel for the neutral version, which detects double-strand breaks, and the alkaline version, which detects total strand breaks."
+      },
+      {
+        "title": "Wash and fix",
+        "text": "Wash and fix the slides after the run. Settings are in the full paper."
+      },
+      {
+        "title": "Stain and image",
+        "text": "Stain the DNA and acquire images of the comets."
+      },
+      {
+        "title": "Quantify tail moment",
+        "text": "Measure tail moment and compare damage types across conditions with nested statistical models."
+      }
+    ],
+    "pitfalls": [
+      "The steps here come from the abstract only; do not run the protocol without the volumes, times and voltages in the full paper.",
+      "Cells from the same slide are not independent, which is why the protocol uses nested statistical models."
+    ],
+    "safety": "Follow your institution's rules for cell culture, DNA stains, electrophoresis equipment and biological waste before any bench work.",
+    "source": {
+      "label": "STAR Protocols: neutral and alkaline comet assays in tumor cell lines",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105028",
+      "doi": "10.1016/j.xpro.2026.105028"
+    },
+    "terms": [
+      {
+        "term": "Comet assay",
+        "def": "A test that spreads broken DNA from a single cell into a comet-like tail under an electric field."
+      },
+      {
+        "term": "Tail moment",
+        "def": "A score of DNA damage that combines how long the comet tail is with how much DNA it holds."
+      },
+      {
+        "term": "Double-strand break",
+        "def": "A cut through both strands of the DNA helix, one of the most harmful kinds of DNA damage."
+      }
+    ],
+    "forYou": "Relevant to measuring DNA damage after drug, radiation or phototherapy treatments in cell lines."
+  },
+  "learn": {
+    "question": "Why can an accurate cancer test still give mostly false alarms?",
+    "answer": "A test's positive predictive value depends on how common the disease is. When few people screened have the disease, even a small false positive rate yields many false alarms among the positives.",
+    "analogy": "Like a metal detector on a beach with almost no coins: a few false beeps will outnumber the real finds.",
+    "body": [
+      "Imagine screening 2,030 people for a disease that 30 of them have. Suppose the test flags 20 of the 30 who are sick and wrongly flags 180 of the 2,000 who are healthy. That is a worked example from the Wikipedia article on predictive values.",
+      "Out of 200 positive results, 20 are real, so the positive predictive value is 10 percent. A negative result is far more reliable: about 99.5 percent of negatives are truly healthy.",
+      "This is why the false positive rate of the new blood test matters less alone than the number of cancers in the group tested. It is also why a positive screen leads to confirmatory tests instead of treatment."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Few people are sick"
+        },
+        {
+          "label": "Test flags some healthy"
+        },
+        {
+          "label": "Positives are mixed"
+        },
+        {
+          "label": "Real share is low"
+        }
+      ],
+      "links": [
+        "means",
+        "adds",
+        "dilutes"
+      ],
+      "caption": "When a disease is rare in the screened group, healthy people wrongly flagged can outnumber the sick people correctly flagged."
+    },
+    "terms": [
+      {
+        "term": "False positive",
+        "def": "A test result that flags a healthy person as having the disease."
+      },
+      {
+        "term": "Screening",
+        "def": "Testing people with no symptoms to find disease early."
+      }
+    ],
+    "seenIn": [
+      "fda-approves-galleri-multicancer-blood-test"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Positive and negative predictive values",
+        "url": "https://en.wikipedia.org/wiki/Positive_and_negative_predictive_values",
+        "access": "open"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "nct04032301-ketamine-ptsd-mdd-veterans",
+        "area": "mind",
+        "title": "Repeated ketamine infusions for PTSD and depression together in veterans",
+        "nct": "NCT04032301",
+        "phase": "1",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 2 December. Depression score (MADRS) improved by 23.5 points with ketamine versus 10.3 with saline, and the PTSD interview score by 34.1 versus 16.2 (p = 0.001 for each). Enrollment stopped short of its 42 target.",
+        "who": "33 veterans with PTSD and major depression analysed (15 ketamine, 18 saline), randomised, saline controlled.",
+        "sponsor": "University of Minnesota",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT04032301",
+            "url": "https://clinicaltrials.gov/study/NCT04032301"
+          }
+        ]
+      },
+      {
+        "id": "nct00811785-copper-histidinate-menkes-disease",
+        "area": "rare",
+        "title": "Copper histidinate treatment in Menkes disease and related copper deficiency",
+        "nct": "NCT00811785",
+        "phase": "3",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 11 December. 21 of 75 treated children with Menkes disease died during the study, against 14 of 16 in an untreated historical control group.",
+        "who": "113 participants enrolled, mostly children, in a single-centre open-label study.",
+        "sponsor": "Sentynl Therapeutics, Inc.",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT00811785",
+            "url": "https://clinicaltrials.gov/study/NCT00811785"
+          }
+        ]
+      },
+      {
+        "id": "nct07990762-braincare-ii-preterm-infants",
+        "area": "mind",
+        "title": "BrainCare II: oxygen monitoring of the brain in very preterm infants",
+        "nct": "NCT07990762",
+        "phase": "n/a",
+        "status": "Not yet recruiting",
+        "change": "new",
+        "what": "Registered 14 December. It tests whether adding brain oxygen monitoring with near-infrared light and set treatment guidelines raises survival without brain injury, versus standard monitoring.",
+        "who": "110 infants born before 32 weeks, randomised multicentre phase 2 trial.",
+        "sponsor": "Medical University of Graz",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT07990762",
+            "url": "https://clinicaltrials.gov/study/NCT07990762"
+          }
+        ]
+      }
+    ],
+    "funding": [
+      {
+        "id": "kosten-foundation-2027-pancreatic-cancer-grant",
+        "area": "cancer",
+        "title": "Kosten Foundation 2027 pancreatic cancer research grants",
+        "funder": "Herb Kosten Foundation",
+        "deadline": "2027-01-29",
+        "eligibility": "Researchers, medical institutions, universities and scientific organisations. Proposals must address understanding, detecting or treating pancreatic cancer. Send one PDF by email.",
+        "sources": [
+          {
+            "label": "Kosten Foundation: open call for 2027 pancreatic cancer grant proposals",
+            "url": "https://www.kostenfoundation.com/kosten-foundation-announces-open-call-for-2027-pancreatic-cancer-research-grant-proposals/"
+          }
+        ]
+      }
+    ]
+  },
+  "chatter": [
+    {
+      "id": "springer-nature-snapp-editors-soft-strike",
+      "area": "other",
+      "kind": "debate",
+      "title": "Retraction Watch: journal editors begin a soft strike over Springer Nature's submission system",
+      "where": "Retraction Watch",
+      "signal": "1 report on 15 December; 11 editors of one journal signed the letter",
+      "gist": "Editors of one Springer Nature journal will stop accepting new manuscripts from 1 January, citing editorial independence and the Snapp system. The publisher says it is disappointed and has engaged in good faith.",
+      "sources": [
+        {
+          "label": "Retraction Watch: editors launch soft strike",
+          "url": "https://retractionwatch.com/2026/12/15/journal-international-relations-development-editors-soft-strike-editorial-independence-springer-nature/"
+        }
+      ]
+    },
+    {
+      "id": "optical-diffraction-tomography-unstained-neurons",
+      "area": "mind",
+      "kind": "tool",
+      "title": "Unstained rat cortical neurons imaged with optical diffraction tomography",
+      "where": "Mastodon",
+      "signal": "12 favourites and 5 boosts on Mastodon (#neuroscience)",
+      "gist": "A Max Planck group posted an image of a 1 by 1 millimetre network of rat cortical neurons made visible without staining, with cell bodies as bright spheres. It is a calendar image, not a study.",
+      "sources": [
+        {
+          "label": "Mastodon: MPI for the Science of Light post",
+          "url": "https://wisskomm.social/@MPI_ScienceOfLight/117785576906515723"
+        }
+      ]
+    },
+    {
+      "id": "inhibitory-neurons-learning-without-forgetting-model",
+      "area": "mind",
+      "kind": "debate",
+      "title": "A model of how inhibitory neurons help the brain learn without forgetting",
+      "where": "Mastodon",
+      "signal": "2 favourites and 4 boosts on Mastodon (#neuroscience)",
+      "gist": "The Bernstein Network posted that a team at TUM built a model in which inhibitory neurons preserve existing connections while new learning happens. The post gives a summary only; the paper was not read.",
+      "sources": [
+        {
+          "label": "Mastodon: Bernstein Network post",
+          "url": "https://mastodon.world/@BernsteinNetwork/117785146272532217"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "pregnancy-permanent-growth-independent-of-growth-hormone",
+    "area": "curiosity",
+    "title": "Pregnancy made mice grow permanently, even without growth hormone",
+    "gist": "Female mice that had been pregnant gained lasting lean mass and length compared with virgin mice, even with no growth hormone signal. Women with a rare form of growth hormone deficiency who had been pregnant were 7 cm taller.",
+    "body": [
+      "In eLife, researchers compared normal mice and mice lacking growth hormone with age-matched virgins. Lean mass and body length rose after the first pregnancy, and a second pregnancy mostly added fat. The effect survived disruption of growth hormone, ghrelin and estrogen pathways.",
+      "In a cohort of women with isolated growth hormone deficiency from a loss-of-function mutation in the GHRHR gene, women who had never been pregnant were 7 cm shorter than those with one or more pregnancies."
+    ],
+    "evidence": {
+      "type": "animal",
+      "model": "Wild-type and GH-deficient mice, plus a human cohort with a rare mutation",
+      "n": "17 women (8 and 9) in the human cohort",
+      "limitation": "The human comparison is small and cross-sectional, so it cannot show that pregnancy caused the height difference, and the mechanism is unknown."
+    },
+    "terms": [
+      {
+        "term": "Growth hormone",
+        "def": "A hormone made by the pituitary gland that drives growth in childhood and shapes body composition later."
+      },
+      {
+        "term": "Nulliparous",
+        "def": "Describing a woman who has never given birth."
+      }
+    ],
+    "sources": [
+      {
+        "label": "eLife: reproductive experience and permanent growth without growth hormone",
+        "url": "https://doi.org/10.7554/eLife.111456",
+        "doi": "10.7554/eLife.111456",
+        "access": "open"
+      },
+      {
+        "label": "Medical Xpress: pregnancy causes permanent maternal body changes",
+        "url": "https://medicalxpress.com/news/2026-12-pregnancy-permanent-maternal-body-growth.html",
+        "access": "open"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first (about 4 minutes). Papers were read through PubMed abstracts; no helpers used. No jobs could be verified, so the jobs list is empty."
+}
