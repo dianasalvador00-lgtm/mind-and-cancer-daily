@@ -1,0 +1,760 @@
+{
+  "date": "2026-12-20",
+  "number": 34,
+  "title": "Engineered dendritic cells clear mouse tumours; TDP-43 links ALS and Alzheimer's",
+  "dek": "A Nature study turns dendritic cells into tumour trainers and another shows TDP-43 mis-splicing shared by ALS, FTD and Alzheimer's. Also: a brain-tumour hydrogel, endometriosis test limits and a myeloma CAR T before its FDA date.",
+  "palette": "indigo-coral",
+  "tldr": [
+    {
+      "text": "Dendritic cells fitted with a nanobody receptor rejected mouse sarcomas and left a broad, long-lived T cell response.",
+      "area": "cancer"
+    },
+    {
+      "text": "A hydrogel that releases three drugs inside the brain gave at least 80 percent long-term survival in mouse glioblastoma models.",
+      "area": "cancer"
+    },
+    {
+      "text": "TDP-43 damage in Alzheimer's, ALS and FTD disrupts RNA splicing, including that of the APP gene.",
+      "area": "mind"
+    },
+    {
+      "text": "Blood and saliva tests for endometriosis can support a diagnosis but often cannot rule it out when the disease is common.",
+      "area": "women"
+    },
+    {
+      "text": "The myeloma CAR T therapy anito-cel produced responses in 96 percent of patients; an FDA decision is due on 23 December.",
+      "area": "cancer"
+    }
+  ],
+  "top": [
+    {
+      "id": "mutant-idh-gsx2-glioma-initiation-science",
+      "area": "cancer",
+      "title": "A glioma gene mutation switches off Gsx2 and diverts brain progenitor cells toward tumour-prone cells",
+      "gist": "In engineered mice, a mutant IDH gene silenced Gsx2 in young brain cells, steering them toward cells that can turn into glioma. Restoring Gsx2 slowed tumour formation.",
+      "evidence": {
+        "type": "animal",
+        "model": "Engineered mice, single-cell genomics",
+        "limitation": "Read from the abstract only: group sizes and effect sizes were not seen. A mouse initiation model, not human tumours."
+      },
+      "why": "It explains how a common early glioma mutation reshapes which cell types arise, which could point to the first steps of tumour formation rather than only late disease.",
+      "details": [
+        "The team followed glioma initiation over time with single-cell sequencing. Mutant Idh activated neural progenitor cells and pushed them toward oligodendrocyte precursor cells, which can transform, and away from interneurons.",
+        "The switch ran through hypermethylation and silencing of Gsx2, a gene needed for making neurons. Deleting Gsx2 copied the effect of the mutation, while restoring it blocked tumour formation driven by the mutation."
+      ],
+      "didNotShow": "It did not test the finding in human tumours or in established tumours, and it gives no treatment.",
+      "terms": [
+        {
+          "term": "IDH",
+          "def": "A metabolic enzyme whose mutated form is found early in many brain tumours."
+        },
+        {
+          "term": "Glioma",
+          "def": "A brain tumour that arises from supporting cells of the brain."
+        },
+        {
+          "term": "Neural progenitor cell",
+          "def": "An immature brain cell that can still become several kinds of mature cells."
+        },
+        {
+          "term": "Hypermethylation",
+          "def": "Extra chemical tags on DNA that switch a gene off."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Science: mutant IDH silences GSX2 in gliomagenesis",
+          "url": "https://doi.org/10.1126/science.aeb4238",
+          "doi": "10.1126/science.aeb4238"
+        }
+      ],
+      "forYou": "Relevant to glioma biology and tumour initiation models."
+    },
+    {
+      "id": "activatable-nir-ii-sono-immunotherapy-glioblastoma-acs-nano",
+      "area": "cancer",
+      "title": "A light-reporting nanoplatform with ultrasound extended survival in mouse glioblastoma models",
+      "gist": "A nanoplatform lit up glioblastoma in near-infrared light, then used ultrasound to damage tumour cells and a drug to block lactate export. Mice lived longer in two models.",
+      "evidence": {
+        "type": "animal",
+        "model": "Orthotopic and post-surgery recurrence mouse models",
+        "limitation": "Read from the abstract only: group sizes, doses and survival numbers were not seen. Mouse data with no human testing."
+      },
+      "why": "It joins imaging, an ultrasound-triggered therapy and a metabolic drug in one particle, a design pattern for reaching deep, hard-to-treat tumours.",
+      "details": [
+        "The particle carries a sonosensitizer that switches on in the high glutathione of tumours, which turns on NIR-II fluorescence at the same time. Ultrasound then makes reactive oxygen species, depletes glutathione and triggers ferroptosis.",
+        "It also carries syrosingopine, which blocks lactate export, raising lactate inside tumour cells and lowering it outside, which the authors say may ease immune suppression. The abstract reports immune remodelling and immunogenic cell death."
+      ],
+      "didNotShow": "It did not show human data or safety, and the abstract gives no survival numbers.",
+      "terms": [
+        {
+          "term": "NIR-II",
+          "def": "Near-infrared light of longer wavelengths that passes deeper through tissue."
+        },
+        {
+          "term": "Sonosensitizer",
+          "def": "A molecule that makes reactive oxygen when hit by ultrasound."
+        },
+        {
+          "term": "Ferroptosis",
+          "def": "A form of cell death caused by iron-dependent damage to fats in cell membranes."
+        },
+        {
+          "term": "Glutathione",
+          "def": "A small molecule that cells use to neutralise reactive oxygen."
+        },
+        {
+          "term": "Syrosingopine",
+          "def": "A drug that blocks the proteins that push lactate out of cells."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ACS Nano: NIR-II sono-immunotherapy for glioblastoma",
+          "url": "https://doi.org/10.1021/acsnano.6c20043",
+          "doi": "10.1021/acsnano.6c20043"
+        }
+      ],
+      "forYou": "Relevant to activatable nanoparticles, light-guided imaging and combined therapy in dense tumours."
+    },
+    {
+      "id": "anito-cel-bcma-car-t-myeloma-cancer-discovery-news",
+      "area": "cancer",
+      "title": "Anito-cel CAR T: 96 percent responses, no delayed neurotoxicity, FDA decision due 23 December",
+      "gist": "A Cancer Discovery news note says anito-cel produced responses in 96 percent of heavily pretreated myeloma patients, with no delayed neurotoxicity after at least 18 months. Safety may drive its uptake.",
+      "evidence": {
+        "type": "news",
+        "limitation": "Read from a news summary only: the patient numbers, trial design and full safety data were not seen."
+      },
+      "why": "It shows how a therapy can compete on safety when the efficacy of its class is already high. The regulator's decision is due within days.",
+      "details": [
+        "The note describes anito-cel as a BCMA-directed CAR T therapy built around a synthetic binder that releases its target quickly. It reports clinicians expect the safety profile, rather than an efficacy edge over cilta-cel, another BCMA CAR T, to drive adoption."
+      ],
+      "didNotShow": "The summary does not give the trial size or compare the two products directly.",
+      "terms": [
+        {
+          "term": "CAR T therapy",
+          "def": "A treatment in which a patient's own T cells are engineered to attack cancer cells."
+        },
+        {
+          "term": "BCMA",
+          "def": "A protein on the surface of myeloma cells that is used as a target."
+        },
+        {
+          "term": "Multiple myeloma",
+          "def": "A cancer of antibody-making plasma cells in the bone marrow."
+        },
+        {
+          "term": "Delayed neurotoxicity",
+          "def": "Nerve or brain side effects that show up weeks or months after a treatment."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Discovery news: safety distinguishes the newest BCMA CAR T",
+          "url": "https://doi.org/10.1158/2159-8290.cd-nw2026-0116",
+          "doi": "10.1158/2159-8290.cd-nw2026-0116"
+        }
+      ],
+      "forYou": "Relevant to cell therapy design and how regulators weigh safety against efficacy."
+    },
+    {
+      "id": "pancreatic-cancer-early-detection-tumour-evolution-egastro",
+      "area": "cancer",
+      "title": "Pancreatic cancer early detection reframed as a tumour evolution problem",
+      "gist": "A review argues early detection should follow how precursor lesions evolve, by combining molecular, genomic, tissue and blood signals over time, instead of relying on single markers.",
+      "evidence": {
+        "type": "review",
+        "limitation": "A narrative review that proposes a framework. It reports no new patient data and no tested screening method."
+      },
+      "why": "Most patients are diagnosed after surgery is no longer possible, so a way to tell dangerous precursors from harmless ones would change surveillance.",
+      "details": [
+        "The authors list why detection is hard: the pancreas is hidden, the cancer is rare in the general population, tumours shed little material early, and precursor lesions vary a lot. Single driver mutations in blood often cannot separate long-standing harmless lesions from ones nearing invasion.",
+        "They propose reading molecular, structural genomic, tissue-level and whole-body signals as layers of one progression, aiming to find a state they call consequential malignancy."
+      ],
+      "didNotShow": "It did not test the framework in patients or give accuracy figures.",
+      "terms": [
+        {
+          "term": "PDAC",
+          "def": "The most common pancreatic cancer, which starts in cells lining the pancreatic ducts."
+        },
+        {
+          "term": "Precursor lesion",
+          "def": "An abnormal growth that can turn into cancer but often does not."
+        },
+        {
+          "term": "Liquid biopsy",
+          "def": "A blood test that looks for tumour material such as DNA."
+        }
+      ],
+      "sources": [
+        {
+          "label": "eGastroenterology: early detection in pancreatic cancer and tumour evolution",
+          "url": "https://doi.org/10.1136/egastro-2026-100683",
+          "doi": "10.1136/egastro-2026-100683",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to pancreatic cancer biology and detection of early lesions."
+    },
+    {
+      "id": "uba5-orp8-ufmylation-epilepsy-brain",
+      "area": "mind",
+      "title": "Low UBA5 raises seizure risk in mice, and extra UBA5 lowers it",
+      "gist": "UBA5 was reduced in human temporal lobe epilepsy tissue and in mouse models. Cutting UBA5 in mice raised seizure risk, while adding it cut chronic seizures.",
+      "evidence": {
+        "type": "animal",
+        "model": "Kainic acid mouse models, human tissue",
+        "limitation": "Read from the abstract only: group sizes and human sample numbers were not seen. Chemically induced seizure models."
+      },
+      "why": "It links protein tagging to fat handling and cell stress in epilepsy, a mechanism not yet targeted by seizure drugs.",
+      "details": [
+        "UBA5 starts UFMylation, which tags the protein ORP8 and shields it from breakdown. Without UBA5, neurons built up lipid droplets, reactive oxygen and lipid damage, and inhibitory interneurons worked less well.",
+        "A mutant ORP8 that could not be tagged was less stable and failed to restore fat-droplet recycling."
+      ],
+      "didNotShow": "It did not test a drug or show effects in people, and the epilepsy models were induced by a chemical.",
+      "terms": [
+        {
+          "term": "UBA5",
+          "def": "An enzyme that starts a protein tagging pathway in cells."
+        },
+        {
+          "term": "UFMylation",
+          "def": "A tag attached to proteins that changes how stable they are."
+        },
+        {
+          "term": "ORP8",
+          "def": "A protein involved in how cells handle fats."
+        },
+        {
+          "term": "Kainic acid",
+          "def": "A chemical that triggers seizures in lab animals."
+        },
+        {
+          "term": "Lipophagy",
+          "def": "The cell's recycling of stored fat droplets."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Brain: UBA5 and ORP8 in seizure susceptibility",
+          "url": "https://doi.org/10.1093/brain/awag447",
+          "doi": "10.1093/brain/awag447"
+        }
+      ],
+      "forYou": "Relevant to neuronal stress pathways and mechanisms of hyperexcitability."
+    },
+    {
+      "id": "endometriosis-blood-saliva-tests-decision-analysis",
+      "area": "women",
+      "title": "Endometriosis blood and saliva tests: a positive result helps, a negative one may not rule it out",
+      "gist": "Six test programmes had sensitivity from 46 to 98 percent. At 65 percent prevalence, three blood tests left a 25 to 50 percent chance of disease after a negative result.",
+      "evidence": {
+        "type": "review",
+        "n": "6 test programmes",
+        "limitation": "Studies used different populations and reference standards. Projections use hypothetical disease rates, and one rests on an uncertain link to its cohort."
+      },
+      "why": "It shows why a test that looks accurate can still mislead, because the same result means different things for people at low and high starting risk.",
+      "details": [
+        "The authors pooled published accuracy for one saliva and five blood tests and used Bayes' theorem to project chances of disease at 1 to 90 percent starting prevalence.",
+        "The saliva test had 97.3 percent sensitivity and 94.1 percent specificity in a French validation but 78 and 33 percent in a Swiss one. With the French figures, a positive result moved the chance of disease from 64.7 percent at 10 percent prevalence to 96.8 percent at 65 percent."
+      ],
+      "didNotShow": "It did not test any assay in a new patient group, and the projections are hypothetical.",
+      "terms": [
+        {
+          "term": "Endometriosis",
+          "def": "A condition in which tissue like the womb lining grows outside the womb and often causes pain."
+        },
+        {
+          "term": "Sensitivity",
+          "def": "The share of people with a disease whom a test correctly flags."
+        },
+        {
+          "term": "Specificity",
+          "def": "The share of people without a disease whom a test correctly clears."
+        },
+        {
+          "term": "Prevalence",
+          "def": "The share of a group that has a given condition."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "64.7%",
+            "note": "Chance of disease after a positive saliva test at 10 percent prevalence"
+          },
+          {
+            "label": "96.8%",
+            "note": "Same positive result at 65 percent prevalence",
+            "key": true
+          }
+        ],
+        "caption": "The same positive saliva result means different things at different starting risk (French estimates)."
+      },
+      "sources": [
+        {
+          "label": "Fertility and Sterility: blood and saliva tests for endometriosis",
+          "url": "https://doi.org/10.1016/j.fertnstert.2026.12.015",
+          "doi": "10.1016/j.fertnstert.2026.12.015"
+        }
+      ],
+      "forYou": "Relevant to test accuracy, base rates and diagnostic study design."
+    },
+    {
+      "id": "imaging-informed-precision-neuromodulation-biol-psychiatry",
+      "area": "mind",
+      "title": "Person-specific brain scans are being used to choose where to stimulate the brain",
+      "gist": "A review explains how single-person MRI maps can set brain stimulation targets with millimetre precision. It lists mixed trial results, reproducibility and cost as open problems.",
+      "evidence": {
+        "type": "review",
+        "limitation": "A review, read from its abstract only. The abstract names mixed trial findings and evidence gaps."
+      },
+      "why": "Stimulation treatments work for some people and not others. Individual maps are one proposed reason and one way to improve results.",
+      "details": [
+        "The authors cover targets based on brain activity, connectivity, community detection and network communication models. They link better single-person MRI data and modern pipelines to more robust targets."
+      ],
+      "didNotShow": "The abstract gives no pooled effect size and does not show that personalised targets beat standard ones across trials.",
+      "terms": [
+        {
+          "term": "Neuromodulation",
+          "def": "Treatment that changes brain activity with magnetic, electrical or other stimulation."
+        },
+        {
+          "term": "Connectivity",
+          "def": "How strongly activity in two brain regions rises and falls together."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Biological Psychiatry: imaging informed precision neuromodulation",
+          "url": "https://doi.org/10.1016/j.biopsych.2026.12.008",
+          "doi": "10.1016/j.biopsych.2026.12.008"
+        }
+      ],
+      "forYou": "Relevant to personalised targeting and network-level analysis of the brain."
+    }
+  ],
+  "bench": [
+    {
+      "id": "car-dc1-polyclonal-neoantigen-immunity-nature",
+      "area": "cancer",
+      "title": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
+      "headline": "Dendritic cells carrying a tumour-targeting receptor made mouse sarcomas disappear and trained many kinds of T cells.",
+      "authors": "Shelby Namen, Gaurav Pandey, Usman Y Panni, et al.",
+      "venue": "Nature",
+      "published": "2026-12-16",
+      "evidence": {
+        "type": "animal",
+        "model": "Syngeneic mouse sarcoma model",
+        "limitation": "Read from the abstract only: group sizes were not seen. One mouse tumour model, no human data.",
+        "conflicts": "One author is a cofounder and adviser of Asher Biotherapeutics and advises several other biotech companies."
+      },
+      "question": "Can a dendritic cell be built to teach the immune system about many tumour targets at once, unlike CAR T cells that see one?",
+      "approach": "The team replaced the usual antibody fragment in the receptor with a nanobody so DC1 cells would show enough receptor. They then tuned TLR4-derived signalling parts and tested the cells in mice with a mixed tumour.",
+      "model": "Mouse sarcoma with mixed tumour cell types.",
+      "result": "Nanobody receptors reached high levels on the DC1 surface. The best design coupled tumour binding to TLR4 signalling and boosted activation, capture and cross-presentation of the tumour's own antigens. The cells rejected tumours completely, left durable memory and built a polyclonal, stem-like T cell response.",
+      "limitations": "Mouse data from one tumour type. The abstract gives no group sizes or safety data, and human DC1 cells may behave differently.",
+      "meaning": "It suggests cell therapy could aim at a tumour's own mutant antigens, and not at one chosen target, which may limit escape.",
+      "terms": [
+        {
+          "term": "Dendritic cell",
+          "def": "An immune cell that shows pieces of abnormal proteins to T cells to start an attack."
+        },
+        {
+          "term": "Chimeric antigen receptor",
+          "def": "An engineered receptor that makes a cell recognise a chosen target on another cell."
+        },
+        {
+          "term": "Nanobody",
+          "def": "A very small antibody fragment from a single chain that binds one target."
+        },
+        {
+          "term": "Cross-presentation",
+          "def": "A process in which an immune cell shows pieces of material it took up from outside to killer T cells."
+        },
+        {
+          "term": "Neoantigen",
+          "def": "A new protein fragment made only by tumour cells because of their mutations."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Receptor binds tumour"
+          },
+          {
+            "label": "TLR4 signal fires"
+          },
+          {
+            "label": "Antigens cross-presented"
+          },
+          {
+            "label": "Broad T cells primed"
+          }
+        ],
+        "links": [
+          "triggers",
+          "boosts",
+          "primes"
+        ],
+        "caption": "How the engineered dendritic cells turn tumour contact into a broad T cell response."
+      },
+      "sources": [
+        {
+          "label": "Nature: CAR-DC1s drive polyclonal neoantigen-specific immunity",
+          "url": "https://doi.org/10.1038/s41586-026-11413-7",
+          "doi": "10.1038/s41586-026-11413-7"
+        }
+      ],
+      "forYou": "Relevant to engineered immune cells and receptor design."
+    },
+    {
+      "id": "tdp43-toxic-gain-of-function-mis-splicing-nature",
+      "area": "mind",
+      "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer's disease via mis-splicing",
+      "headline": "Faulty TDP-43 scrambles RNA editing in Alzheimer's, ALS and frontotemporal dementia, including that of the APP gene.",
+      "authors": "Welmoed van Zuiden, Thea Meimoun, Chen Bar, et al.",
+      "venue": "Nature",
+      "published": "2026-12-16",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Human brain tissue plus knockdown experiments",
+        "limitation": "Read from the abstract only: sample sizes were not seen. Tissue data show association, and mediation is only partial.",
+        "conflicts": "The authors declare no competing interests."
+      },
+      "question": "How does the protein TDP-43 damage neurons in Alzheimer's disease, ALS and frontotemporal dementia?",
+      "approach": "The team searched for splicing errors in Alzheimer's tissue with TDP-43 pathology, tied them to TDP-43, tracked forms of APP RNA, and knocked down TDP-43-associated proteins to see if the changes could be copied.",
+      "model": "Human brain tissue from Alzheimer's, ALS/FTD and LATE, plus knockdown experiments.",
+      "result": "Alzheimer's brains with TDP-43 pathology had widespread splicing errors, including longer APP forms. These tracked with amyloid-beta load and partly mediated the link between TDP-43 and amyloid. Knocking down TDP-43-associated RNA-binding proteins reproduced disease-like changes.",
+      "limitations": "Tissue data cannot prove cause, and the abstract gives no sample sizes. The mediation by APP forms is partial.",
+      "meaning": "It points to a shared mechanism across three diseases, in which TDP-43 traps splicing proteins in the cytoplasm, and could guide shared biomarkers.",
+      "terms": [
+        {
+          "term": "TDP-43",
+          "def": "A protein that helps process RNA and forms toxic clumps in several brain diseases."
+        },
+        {
+          "term": "Splicing",
+          "def": "The cutting and joining of RNA pieces that decides which protein a gene makes."
+        },
+        {
+          "term": "APP",
+          "def": "The gene for the precursor of amyloid-beta, the protein that builds up in Alzheimer's plaques."
+        },
+        {
+          "term": "LATE",
+          "def": "An age-related dementia marked by protein clumps, mostly in the memory region of the brain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature: TDP-43 toxic gain of function and mis-splicing",
+          "url": "https://doi.org/10.1038/s41586-026-11394-7",
+          "doi": "10.1038/s41586-026-11394-7"
+        }
+      ],
+      "forYou": "Relevant to RNA processing defects and shared mechanisms in neurodegeneration."
+    },
+    {
+      "id": "tissue-adhesive-hydrogel-chemoimmunotherapy-glioblastoma-stm",
+      "area": "cancer",
+      "title": "Tissue-adhesive hydrogels sustain chemoimmunotherapy release to treat brain tumors in mice by stimulating innate and adaptive immunity",
+      "headline": "A gel injected into the brain slowly released three drugs and protected most mice from glioblastoma, including after a second tumour challenge.",
+      "authors": "Michelle Z Dion, Daniel Dahis, Alexander M Cryer, et al.",
+      "venue": "Science Translational Medicine",
+      "published": "2026-12-16",
+      "evidence": {
+        "type": "animal",
+        "model": "GL261 and CT-2A orthotopic mouse models",
+        "limitation": "Read from the abstract only: group sizes were not seen. Mouse models; the gel was injected directly into the brain."
+      },
+      "question": "Can a gel that sticks to brain tissue deliver several drugs over time and wake up the immune system against glioblastoma?",
+      "approach": "The team made hydrogel-drug complexes that form in place after injection. They loaded a chemotherapy drug, a STING-activating nanoparticle and anti-PD-1 antibody, and tested single and combined doses in mice.",
+      "model": "Two syngeneic mouse glioblastoma models, GL261 and CT-2A.",
+      "result": "The gel stayed in the brain with minimal spread to other organs. A single dose of the triple therapy gave local tumour control and long-term survival of at least 80 percent, with protection against a tumour re-challenge in the other brain hemisphere.",
+      "limitations": "Mouse models in which tumours respond more easily than human glioblastoma. Safety, dose scaling and human tumour surgery effects are untested.",
+      "meaning": "It supports slow local delivery as a way past the blood-brain barrier and a tumour's immune suppression, a design question for any nanoparticle depot.",
+      "terms": [
+        {
+          "term": "Hydrogel",
+          "def": "A soft, water-rich material that can hold drugs and release them slowly."
+        },
+        {
+          "term": "STING agonist",
+          "def": "A drug that turns on a cell's built-in virus alarm pathway to alert immune cells."
+        },
+        {
+          "term": "Immune checkpoint blockade",
+          "def": "Antibody treatment that releases brakes on T cells so they can attack tumours."
+        },
+        {
+          "term": "Glioblastoma",
+          "def": "An aggressive brain tumour with a median survival of about 15 months."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Science Translational Medicine: hydrogel chemoimmunotherapy for brain tumours",
+          "url": "https://doi.org/10.1126/scitranslmed.adz4963",
+          "doi": "10.1126/scitranslmed.adz4963"
+        }
+      ],
+      "forYou": "Relevant to local drug depots, nanoparticle delivery and immune activation in brain tumours."
+    }
+  ],
+  "method": {
+    "id": "woven-bone-organoid-36-spheroids-matrigel-star-protocols",
+    "title": "Build a woven bone organoid from 36 stem cell spheroids in one Matrigel droplet",
+    "gist": "A STAR Protocols method packs 36 stem cell spheroids into one Matrigel droplet, shakes them for 14 days to fuse, then induces bone for up to 35 days.",
+    "field": "other",
+    "useWhen": "You want a bone-like 3D culture with several ossification centres to test bone growth or repair, for example before transplanting it into mouse skull defects.",
+    "steps": [
+      {
+        "title": "Make spheroids",
+        "text": "Seed 3,000 human bone marrow stem cells (100 microlitres at 30,000 cells per mL) into each well of a 96-well ultra-low attachment round-bottom plate. Leave it still for 16 to 20 h until spheroids of about 300 micrometres form."
+      },
+      {
+        "title": "Pool 36 spheroids",
+        "text": "With wide-bore tips, collect exactly 36 spheroids into a 0.5 mL tube. Let them settle for 1 to 2 min at room temperature, then remove the supernatant."
+      },
+      {
+        "title": "Cast the droplet",
+        "text": "Add 20 microlitres of pre-thawed hESC-qualified Matrigel. Resuspend once, gently, with a pre-cooled tip. Wait 30 s, then drop the mix onto UV-sterilised Parafilm divots in a 100 mm dish."
+      },
+      {
+        "title": "Set the gel",
+        "text": "Incubate at 37 C and 5 percent CO2 for 25 min. Move up to 4 droplets per well into a 6-well ultra-low attachment plate with 3 mL of warm complete medium. Leave the plate still overnight."
+      },
+      {
+        "title": "Shake for 14 days",
+        "text": "On day 1 put the plate on an orbital shaker in the incubator at 55 rpm. Replace half of the medium every other day. By day 14 the spheroids fuse into one organoid of about 1.5 to 2 mm."
+      },
+      {
+        "title": "Induce bone",
+        "text": "At day 14 switch to osteogenic differentiation medium and keep shaking. Change all of the medium every 2 days for up to 35 days."
+      }
+    ],
+    "pitfalls": [
+      "Fewer than 36 spheroids per droplet (the source names 16) gave incomplete bridging and fragmented organoids.",
+      "Shaking much slower than 55 rpm limits nutrient mixing, and faster shaking can tear the cell bridges.",
+      "Matrigel gels early if warm, so keep tubes, tips and Parafilm cold, and avoid bubbles when pipetting."
+    ],
+    "safety": "Follow your institution's rules for human cell lines, biological materials, UV sterilisation and any animal transplantation work, and get approvals first.",
+    "source": {
+      "label": "STAR Protocols: biomimetic woven bone organoids with multifocal centers",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105040",
+      "doi": "10.1016/j.xpro.2026.105040",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "Spheroid",
+        "def": "A small ball of cells grown together in a dish."
+      },
+      {
+        "term": "Matrigel",
+        "def": "A gel made from mouse tumour matrix that supports 3D cell growth."
+      },
+      {
+        "term": "Osteogenic",
+        "def": "Describes conditions that push cells to become bone-forming cells."
+      }
+    ],
+    "forYou": "Relevant to 3D culture and organoid fabrication techniques."
+  },
+  "learn": {
+    "question": "What is RNA splicing, and why does it matter in neurodegeneration?",
+    "answer": "A gene is first copied into RNA that contains stretches the cell must cut out. Splicing removes them and joins the rest. Proteins like TDP-43 guide the cuts, so when they fail, faulty RNA and proteins result.",
+    "analogy": "Like editing a film: scenes are cut and the rest are joined in order, and one wrong cut changes the story.",
+    "body": [
+      "Most genes hold both the parts that code for a protein and extra stretches in between. After the gene is copied into RNA, a cell machine removes the extras and joins the coding parts. Joining the parts in different ways can make different proteins from one gene.",
+      "Today's TDP-43 study shows what happens when guiding proteins are lost to clumps. Splicing errors appear in many RNAs, including that of the APP gene, whose longer forms tracked with amyloid in tissue."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Gene copied to RNA"
+        },
+        {
+          "label": "Extra pieces cut out"
+        },
+        {
+          "label": "Useful pieces joined"
+        },
+        {
+          "label": "Protein made"
+        }
+      ],
+      "links": [
+        "trimmed",
+        "stitched",
+        "read"
+      ],
+      "caption": "How splicing turns a copied gene into a message a cell can read."
+    },
+    "terms": [],
+    "seenIn": [
+      "tdp43-toxic-gain-of-function-mis-splicing-nature"
+    ],
+    "sources": [
+      {
+        "label": "Nature: TDP-43 toxic gain of function and mis-splicing",
+        "url": "https://doi.org/10.1038/s41586-026-11394-7",
+        "doi": "10.1038/s41586-026-11394-7"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "nct02938793-durvalumab-tremelimumab-rare-solid-tumours",
+        "area": "cancer",
+        "title": "Durvalumab plus tremelimumab in advanced rare solid tumours",
+        "nct": "NCT02938793",
+        "phase": "2",
+        "status": "Terminated",
+        "change": "terminated",
+        "what": "Stopped for poor enrolment as immunotherapy became widely available. Of 41 people with a recorded response, 1 had a complete and 4 a partial response, 22 stable disease and 14 progression. 4 had serious related side effects.",
+        "who": "92 people with advanced rare solid tumours, single arm",
+        "sponsor": "Prisma Health-Upstate",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT02938793",
+            "url": "https://clinicaltrials.gov/study/NCT02938793"
+          }
+        ]
+      },
+      {
+        "id": "nct05864846-epidiolex-tuberous-sclerosis-behaviour",
+        "area": "rare",
+        "title": "Cannabidiol add-on and behaviour in tuberous sclerosis complex",
+        "nct": "NCT05864846",
+        "phase": "4",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted in December. The most problematic behaviour score changed by -2.0 points at weeks 13, 26 and 52. It was a single-arm study with no control group.",
+        "who": "79 people aged 1 to 65 with tuberous sclerosis complex and seizures",
+        "sponsor": "Jazz Pharmaceuticals",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05864846",
+            "url": "https://clinicaltrials.gov/study/NCT05864846"
+          }
+        ]
+      },
+      {
+        "id": "nct05023967-metformin-nightly-fasting-early-breast-cancer",
+        "area": "cancer",
+        "title": "Metformin and nightly fasting before surgery for early breast cancer",
+        "nct": "NCT05023967",
+        "phase": "2",
+        "status": "Active, not recruiting",
+        "change": "results-posted",
+        "what": "Results posted in December. The proliferation marker Ki67 changed by -3 percentage points with fasting and metformin versus -2 with glucose monitoring alone, after 4 to 6 weeks.",
+        "who": "120 women with early invasive breast cancer or DCIS, 60 per arm",
+        "sponsor": "M.D. Anderson Cancer Center",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05023967",
+            "url": "https://clinicaltrials.gov/study/NCT05023967"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "chatter-rw-weekend-reads-nature-gene-editing-retraction",
+      "area": "other",
+      "kind": "retraction",
+      "title": "Nature retracts a gene-editing paper linked to a girl's death",
+      "where": "Retraction Watch",
+      "signal": "Retraction Watch weekend roundup of 19 December",
+      "gist": "Retraction Watch notes that Nature retracted a Chinese gene-editing paper linked to a girl's death, first reported in Science. The same roundup lists JAMA expressions of concern on two Havana syndrome papers.",
+      "sources": [
+        {
+          "label": "Retraction Watch weekend reads",
+          "url": "https://retractionwatch.com/2026/12/19/weekend-reads-ai-audits-of-scientific-studies-alarming-but-not-a-surprise-nature-retracts-gene-editing-paper-linked-to-girls-death-heart-journal-to-reverse-retraction/"
+        }
+      ]
+    },
+    {
+      "id": "chatter-praxis-early-stop-fda-letter",
+      "area": "other",
+      "kind": "debate",
+      "title": "The FDA questions an early stop for efficacy in a Praxis trial",
+      "where": "Endpoints News",
+      "signal": "Endpoints News report of 18 December on an FDA letter",
+      "gist": "Endpoints News reports the FDA said the observers who advised stopping the trial for efficacy were mostly company employees, so the call was open to bias. Read from the feed summary only.",
+      "sources": [
+        {
+          "label": "Endpoints News: Praxis early stop and the FDA",
+          "url": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/"
+        }
+      ]
+    },
+    {
+      "id": "chatter-fda-trial-paperwork-quality-rules",
+      "area": "other",
+      "kind": "debate",
+      "title": "The FDA proposes less trial paperwork and new quality rules",
+      "where": "Endpoints News",
+      "signal": "Endpoints News report of 18 December on a proposed policy change",
+      "gist": "The FDA wants to scrap some paperwork requirements and add quality management rules for trial sponsors, in a proposed policy change released on a Friday. Read from the feed summary only.",
+      "sources": [
+        {
+          "label": "Endpoints News: FDA proposes streamlined trial paperwork",
+          "url": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/"
+        }
+      ]
+    },
+    {
+      "id": "chatter-aacr-breast-cancer-vaccines-sabcs",
+      "area": "cancer",
+      "kind": "conference",
+      "title": "Breast cancer vaccines were a talking point at the San Antonio symposium",
+      "where": "AACR blog",
+      "signal": "AACR blog post of 18 December on the 2026 San Antonio Breast Cancer Symposium",
+      "gist": "The AACR blog says researchers at the symposium presented findings suggesting vaccine approaches could help treat, and perhaps prevent, breast cancer. Read from the feed summary only.",
+      "sources": [
+        {
+          "label": "AACR blog: breast cancer vaccines move to the clinic",
+          "url": "https://www.aacr.org/blog/2026/12/18/a-new-shot-at-breast-cancer-how-vaccines-are-moving-from-concept-to-clinic/"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "weights-brain-blood-flow-resistance-exercise",
+    "area": "mind",
+    "title": "Lifting weights swings blood pressure with each repetition, which may train the brain's blood supply",
+    "gist": "Resistance exercise changes blood pressure with every lift, which may exercise the brain's blood flow control. Trials show better thinking scores, but not that lifting prevents dementia.",
+    "body": [
+      "The researchers monitored blood speed in a brain-supplying artery while a radio presenter did squats. Each repetition changed blood pressure, challenging the brain's ability to keep its blood supply steady. They suggest repeating this could help circulation adapt.",
+      "The article cites a 2010 trial of 155 women aged 65 to 75 in which weight training once or twice a week beat balance and toning on an attention test. A November 2026 analysis of 22 trials found both aerobic and resistance exercise helped older adults' thinking, with no clear winner."
+    ],
+    "evidence": {
+      "type": "commentary",
+      "limitation": "Read through an article by the researchers in The Conversation, not the studies. The circulation idea is only a possibility, and test gains do not show dementia prevention."
+    },
+    "terms": [
+      {
+        "term": "Cerebral autoregulation",
+        "def": "The brain's way of keeping blood flow steady when blood pressure changes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Conversation: lifting weights and brain health",
+        "url": "https://theconversation.com/lifting-weights-could-help-keep-your-brain-healthy-as-you-age-296765"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first. Papers were read through PubMed abstracts, several cards say abstract only, and no helpers were used. No jobs or funding calls were verified."
+}

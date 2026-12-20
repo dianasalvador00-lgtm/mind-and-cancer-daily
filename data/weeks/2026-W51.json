@@ -1,0 +1,159 @@
+{
+  "id": "2026-W51",
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "title": "A week of antibody conjugates, tumour-brain links and women's health data",
+  "dek": "Cancer news mixed new lung cancer drugs and a first multi-cancer blood test with mouse work on the brain and tumours. Mind papers covered shared splicing damage and circuits, and women's health items used large cohorts.",
+  "palette": "indigo-coral",
+  "threads": [
+    {
+      "title": "Lung cancer drugs, with and without a survival gain",
+      "text": "A HER2 pill shrank tumours in 75 percent of 73 untreated patients. An antibody-drug conjugate delayed progression but not death in 586 people, 16.0 versus 15.9 months. A phase 1 conjugate responded in half of one group. Endpoint and control group shaped each result.",
+      "area": "cancer",
+      "refs": [
+        "sevabertinib-her2-lung-cancer-nejm",
+        "patritumab-deruxtecan-herthena-lung02-annals",
+        "telisotuzumab-adizutecan-nsclc-phase1-jco"
+      ]
+    },
+    {
+      "title": "Nanoparticles and gels aimed at brain tumours",
+      "text": "Three mouse studies tackled glioblastoma delivery: exosome-coated lipid nanoparticles, a drug-releasing hydrogel injected into the brain and a light-reporting nanoplatform with ultrasound. All were abstract-level reads in mice, so human benefit is open.",
+      "area": "cancer",
+      "refs": [
+        "exosome-lipid-nanoparticle-glioblastoma-biomaterials",
+        "tissue-adhesive-hydrogel-chemoimmunotherapy-glioblastoma-stm",
+        "activatable-nir-ii-sono-immunotherapy-glioblastoma-acs-nano"
+      ]
+    },
+    {
+      "title": "Pancreatic cancer biology and detection",
+      "text": "A tumour hormone drove fat loss in mice, loss of HNF1B started precursor lesions in mice, and a review proposed tracking tumour evolution to find consequential disease early. Together they point to biology that could guide earlier detection.",
+      "area": "cancer",
+      "refs": [
+        "pthrp-pancreatic-cachexia-lipogenesis-nat-cancer",
+        "hnf1b-loss-ipmn-initiation-gut",
+        "pancreatic-cancer-early-detection-tumour-evolution-egastro"
+      ]
+    },
+    {
+      "title": "Shared mechanisms in brain disease",
+      "text": "One Nature paper tied TDP-43 mis-splicing to Alzheimer's, ALS and FTD. Others found an adenosine deficit and a lipid pathway in epilepsy, and a protective inhibitory circuit against glioma. Most were mouse or tissue work.",
+      "area": "mind",
+      "refs": [
+        "tdp43-toxic-gain-of-function-mis-splicing-nature",
+        "adenosine-deficit-epilepsy-thalamic-dbs-stm",
+        "uba5-orp8-ufmylation-epilepsy-brain",
+        "inhibitory-circuits-restrain-glioma-neuron"
+      ]
+    },
+    {
+      "title": "Women's health in large cohorts and test limits",
+      "text": "US clinics ran IVF cycles that produced 2.7 percent of US births in the report year. A cohort of 662,140 women quantified recurrent placental abruption, and a decision analysis showed why endometriosis tests may not rule out disease.",
+      "area": "women",
+      "refs": [
+        "sart-ivf-outcomes-2024-report",
+        "recurrent-placental-abruption-risk-factors-jama-netw-open",
+        "endometriosis-blood-saliva-tests-decision-analysis"
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "value": "73.5 vs 34.7",
+      "label": "Percent with no event at 2 years, ivosidenib or placebo with chemotherapy in IDH1-mutant AML",
+      "source": {
+        "label": "NEJM: Ivosidenib and intensive chemotherapy in IDH1-mutant AML",
+        "url": "https://doi.org/10.1056/nejmoa2612594",
+        "doi": "10.1056/nejmoa2612594",
+        "access": "paywall"
+      }
+    },
+    {
+      "value": "55 of 56",
+      "label": "People free of transfusions after one exa-cel infusion in beta-thalassemia",
+      "source": {
+        "label": "Nature Medicine: exa-cel final results in beta-thalassemia",
+        "url": "https://doi.org/10.1038/s41591-026-04801-z",
+        "doi": "10.1038/s41591-026-04801-z",
+        "access": "open"
+      }
+    },
+    {
+      "value": "75%",
+      "label": "Tumour shrinkage with sevabertinib in 73 untreated HER2-mutant lung cancer patients",
+      "source": {
+        "label": "NEJM: Sevabertinib in HER2-mutant lung cancer",
+        "url": "https://doi.org/10.1056/NEJMoa2612603",
+        "doi": "10.1056/NEJMoa2612603",
+        "access": "paywall"
+      }
+    },
+    {
+      "value": "16.0 vs 15.9",
+      "label": "Months of median survival, patritumab deruxtecan versus chemotherapy",
+      "source": {
+        "label": "Annals of Oncology: HERTHENA-Lung02",
+        "url": "https://doi.org/10.1016/j.annonc.2026.12.005",
+        "doi": "10.1016/j.annonc.2026.12.005"
+      }
+    },
+    {
+      "value": "3.6%",
+      "label": "Recurrence of placental abruption after a first one in 662,140 women",
+      "source": {
+        "label": "JAMA Network Open: recurrent abruption risk factors",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2026.49469",
+        "doi": "10.1001/jamanetworkopen.2026.49469",
+        "access": "open"
+      }
+    }
+  ],
+  "deepRead": {
+    "title": "Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis",
+    "authors": "Nikita Bhalerao, Calvin Johnson, Yamini Ogoti, et al.",
+    "venue": "Nature Cancer",
+    "evidence": {
+      "type": "animal",
+      "model": "Pancreatic cancer mouse models, human samples",
+      "limitation": "Mouse models; the human evidence is that PTHrP is higher in cachectic patients. Group sizes not seen in the abstract.",
+      "conflicts": "Some authors consult for or receive funding from Boehringer Ingelheim; one invented the antibody used."
+    },
+    "body": [
+      "Why do people with pancreatic cancer lose so much fat and muscle, and can it be stopped? The team compared tumour PTHrP in patients with and without wasting, removed or restored PTHrP in mouse tumours, deleted its receptor in fat cells, then tested an anti-PTHrP antibody and a lipogenesis-restoring treatment.",
+      "Tumour PTHrP was higher in patients with cachexia. Losing PTHrP blocked wasting and extended survival. Adding it to low-wasting tumours caused wasting. Deleting its receptor in fat cells reversed this.",
+      "Mouse data, not people. The authors show that the antibody and the lipogenesis treatment both reduced wasting, but benefit for patient survival is untested. It points to the tumour-fat link as a drug target for wasting, which today has no effective treatment."
+    ],
+    "terms": [
+      {
+        "term": "Cachexia",
+        "def": "A wasting syndrome with severe loss of fat and muscle that extra food does not reverse."
+      },
+      {
+        "term": "PTHrP",
+        "def": "A hormone released by some tumours that acts on distant tissues."
+      },
+      {
+        "term": "De novo lipogenesis",
+        "def": "The making of new fat from sugars inside cells."
+      },
+      {
+        "term": "Adipocyte",
+        "def": "A fat-storing cell."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nature Cancer: PTHrP and pancreatic cancer cachexia",
+        "url": "https://doi.org/10.1038/s43018-026-01277-1",
+        "doi": "10.1038/s43018-026-01277-1"
+      }
+    ]
+  },
+  "watch": [
+    "Whether the FDA approves anito-cel on its 23 December decision date, and what its label says about neurotoxicity.",
+    "Survival follow-up for HERTHENA-Lung02, since the overall survival analysis was interim.",
+    "Whether engineered dendritic cells or brain-tumour hydrogels reach a first human study.",
+    "Replication of TDP-43 mis-splicing signatures in other brain tissue cohorts."
+  ]
+}
