@@ -1,0 +1,781 @@
+{
+  "date": "2026-12-21",
+  "number": 35,
+  "title": "One drug degrades mutant TREX1; matrix signals steer prostate cancer fate",
+  "dek": "A single PROTAC removes disease-causing TREX1 in a fatal inherited disease, and matrix signalling holds prostate cancer cells in place. Also: spatial maps of bone marrow and brain ageing, an IVF add-on that did not help, and a daraxonrasib survival update.",
+  "palette": "denim-ochre",
+  "tldr": [
+    {
+      "text": "One PROTAC degraded every common mutant form of TREX1 in a fatal inherited disease, and prevented death in a disease model.",
+      "area": "rare"
+    },
+    {
+      "text": "Cell culture work shows that matrix signalling through YAP and TEAD holds prostate cancer cells back from a treatment-resistant neuroendocrine state.",
+      "area": "cancer"
+    },
+    {
+      "text": "Across 8,759 embryo transfers, hyaluronan in the transfer medium did not raise live birth: 36.2 percent versus 35.0 percent.",
+      "area": "women"
+    },
+    {
+      "text": "PanCAN reports median survival of 13.2 months with daraxonrasib versus 6.7 months with chemotherapy in metastatic pancreatic cancer.",
+      "area": "cancer"
+    },
+    {
+      "text": "Human and chimpanzee neurons differ at 54 percent of the sites where the activity protein FOS binds DNA.",
+      "area": "mind"
+    }
+  ],
+  "top": [
+    {
+      "id": "trex1-protac-rvcl-nature",
+      "area": "rare",
+      "title": "One PROTAC removes mislocalized mutant TREX1 and prevents death in a model of a fatal inherited disease",
+      "gist": "A single PROTAC eliminated all the common disease-causing forms of the protein TREX1 in RVCL, sparing the normal form, and prevented death in a disease model.",
+      "evidence": {
+        "type": "animal",
+        "model": "A model of RVCL (species not stated in the abstract)",
+        "limitation": "Read from the abstract only: group sizes, doses, survival numbers and safety were not seen. No human data.",
+        "conflicts": "The authors list a patent application on the TREX1 degraders."
+      },
+      "why": "Most gene-based treatments need a custom fix for each mutation. A drug that removes many mutants at once could suit other rare diseases that share one fault.",
+      "details": [
+        "RVCL is caused by many different mutations in TREX1. The mutant proteins lose their anchor to a cell membrane and end up in the wrong place. The authors used that shared feature as the target.",
+        "A degrader built this way removed the mutant forms but spared the normal, membrane-anchored protein, which the cell still needs. The abstract reports that this prevented death in an RVCL model."
+      ],
+      "didNotShow": "It did not show benefit in people, and the abstract gives no dose, safety or long-term data.",
+      "terms": [
+        {
+          "term": "PROTAC",
+          "def": "A small molecule that tags a chosen protein for destruction by the cell's own disposal system."
+        },
+        {
+          "term": "RVCL",
+          "def": "A fatal inherited condition of small blood vessels in the eye and brain, caused by mutations in one gene."
+        },
+        {
+          "term": "TREX1",
+          "def": "A protein that holds back the cell's interferon alarm and is normally anchored to a membrane."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature: TREX1 mislocalization enables PROTAC therapy",
+          "url": "https://doi.org/10.1038/s41586-026-11373-y",
+          "doi": "10.1038/s41586-026-11373-y",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to targeted protein degradation and rare disease drug design."
+    },
+    {
+      "id": "ecm-yap-tead-prostate-lineage-plasticity-science",
+      "area": "cancer",
+      "title": "Matrix signalling through YAP and TEAD restrains prostate cancer from switching to a neuroendocrine state",
+      "gist": "In cell culture, losing integrin signals from the surrounding matrix turned off YAP and TEAD and switched on neuroendocrine genes. Restoring YAP and TEAD prevented or reversed the switch.",
+      "evidence": {
+        "type": "in-vitro",
+        "model": "Prostate cancer cell models",
+        "limitation": "Read from the abstract only: sample sizes and the models used beyond cell culture were not seen. No patient treatment data."
+      },
+      "why": "Neuroendocrine prostate cancer is a growing way for tumours to escape drugs that block the androgen receptor. A map of what holds the switch back points to new targets.",
+      "details": [
+        "The authors link loss of integrin signalling to activation of the LATS1/2 enzymes, which switch off YAP1 and TEAD. That lets the gene ASCL1 turn on, followed by neuroendocrine genes.",
+        "NOTCH and androgen receptor signalling work with YAP and TEAD to repress ASCL1. Blocking both together fully reprogrammed prostate adenocarcinoma cells to the neuroendocrine state in vitro, a change that needs the pioneer factor FOXA1."
+      ],
+      "didNotShow": "It did not test a drug that restores YAP or TEAD in patients, and the abstract does not say how often the switch happens in tumours.",
+      "terms": [
+        {
+          "term": "Neuroendocrine prostate cancer",
+          "def": "An aggressive prostate cancer type whose cells look like hormone-releasing nerve-related cells, often seen after treatment."
+        },
+        {
+          "term": "YAP and TEAD",
+          "def": "A pair of proteins that work together to switch on genes controlling cell growth and identity."
+        },
+        {
+          "term": "Integrin",
+          "def": "A receptor on the cell surface that grips the surrounding scaffold and passes signals inside."
+        },
+        {
+          "term": "Pioneer factor",
+          "def": "A protein able to open tightly packed DNA so other proteins can switch genes on."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Science: extracellular matrix, YAP/TEAD and prostate lineage plasticity",
+          "url": "https://doi.org/10.1126/science.aee0783",
+          "doi": "10.1126/science.aee0783",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to tumour microenvironment cues and treatment resistance."
+    },
+    {
+      "id": "astrocytes-antigen-presenting-brain-metastasis-cancer-cell",
+      "area": "cancer",
+      "title": "Brain astrocytes first help T cells control metastases, then are turned against immunity",
+      "gist": "A Cancer Cell preview describes astrocytes that show antigens to T cells and help control brain metastases early, but are subverted as the tumour advances.",
+      "evidence": {
+        "type": "commentary",
+        "limitation": "Read from the abstract of a short preview of a study by Zait and colleagues. The underlying data, models and numbers were not seen."
+      },
+      "why": "Brain metastases are hard to treat. Knowing that a support cell can start out helping the immune attack suggests a window for immunotherapy.",
+      "details": [
+        "The preview says the study found antigen-presenting astrocytes to be previously unrecognised regulators of anti-tumour immunity. Their state changes over time, supporting T cell control first and then being subverted.",
+        "The authors of the preview say the work has implications for immunotherapy inside the brain."
+      ],
+      "didNotShow": "The abstract gives no model, sample size or treatment result.",
+      "terms": [
+        {
+          "term": "Astrocyte",
+          "def": "A star-shaped support cell of the brain that feeds and protects neurons."
+        },
+        {
+          "term": "Brain metastasis",
+          "def": "A tumour in the brain that started as a cancer elsewhere in the body."
+        },
+        {
+          "term": "Antigen-presenting",
+          "def": "Describes a cell that displays pieces of foreign or abnormal proteins to help T cells recognise them."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Cell preview: astrocytes at the crossroads of immune control and escape",
+          "url": "https://doi.org/10.1016/j.ccell.2026.11.010",
+          "doi": "10.1016/j.ccell.2026.11.010",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to the brain tumour microenvironment and intracranial immunotherapy."
+    },
+    {
+      "id": "fos-binding-sites-human-chimp-neurons-nature",
+      "area": "mind",
+      "title": "Human and chimpanzee neurons differ at over half of their FOS binding sites",
+      "gist": "In neurons carrying both human and chimpanzee genomes, 3,467 (54 percent) FOS binding sites differed. Disrupting human-biased sites lowered nearby gene activity and changed neuron firing.",
+      "evidence": {
+        "type": "in-vitro",
+        "model": "Human-chimpanzee tetraploid neurons from stem cells",
+        "limitation": "Read from the abstract only: replicate numbers were not seen. Cultured neurons, not intact brains."
+      },
+      "why": "It points to a concrete DNA-level change behind how human neurons respond to activity, which may relate to our long period of learning after birth.",
+      "details": [
+        "Putting both genomes in one cell isolates the effect of DNA sequence changes from everything else. Many genes that respond differently by species sat next to regulatory regions where FOS bound more or less.",
+        "Often a single base change inside the FOS recognition motif was enough to create or destroy a site."
+      ],
+      "didNotShow": "It did not show that these changes cause any human cognitive trait. The link to behaviour is the authors' suggestion.",
+      "terms": [
+        {
+          "term": "FOS",
+          "def": "A protein switched on when neurons are active that then turns on other genes."
+        },
+        {
+          "term": "Tetraploid neuron",
+          "def": "A neuron grown from stem cells that hold both a human and a chimpanzee genome."
+        },
+        {
+          "term": "Enhancer",
+          "def": "A stretch of DNA that boosts the activity of a nearby gene."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature: FOS binding sites and human activity-dependent gene programs",
+          "url": "https://doi.org/10.1038/s41586-026-11432-4",
+          "doi": "10.1038/s41586-026-11432-4",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to activity-dependent gene regulation and neural plasticity."
+    },
+    {
+      "id": "hyaluronan-transfer-medium-ivf-live-birth-human-reproduction",
+      "area": "women",
+      "title": "Hyaluronan in the embryo transfer medium did not raise live birth rates in IVF",
+      "gist": "Across 8,759 single blastocyst transfers in 5,478 women, live birth was 36.2 percent with hyaluronan medium and 35.0 percent with standard medium, not a significant difference.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "5,478 women, 8,759 transfers",
+        "limitation": "Retrospective cohort; one group was treated in 2023 and the other in 2022, so other changes over time could play a part.",
+        "conflicts": "One author reports consulting fees and honoraria from fertility companies."
+      },
+      "why": "Hyaluronan is a common IVF add-on. A large cohort with no gain adds to doubts about whether it is worth using.",
+      "details": [
+        "The cohort came from 10 sites of one private provider in Australia. All 2023 cycles used the hyaluronan medium and all 2022 cycles used standard medium.",
+        "Clinical pregnancy was 38.8 versus 38.2 percent and pregnancy loss 11.2 versus 11.6 percent. The adjusted odds ratio for live birth was 1.08 (95% confidence interval 0.96 to 1.21)."
+      ],
+      "didNotShow": "It was not a randomised trial and cannot rule out a small benefit or harm in a subgroup.",
+      "terms": [
+        {
+          "term": "Hyaluronan",
+          "def": "A sugar-based molecule found in the body that makes surfaces sticky and moist."
+        },
+        {
+          "term": "Blastocyst transfer",
+          "def": "A step in IVF in which an embryo grown for about five days is placed into the womb."
+        },
+        {
+          "term": "Retrospective cohort",
+          "def": "A study that looks back at records of groups of people already treated."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "36.2%",
+            "note": "Hyaluronan medium, live birth",
+            "key": true
+          },
+          {
+            "label": "35.0%",
+            "note": "Standard medium, live birth"
+          }
+        ],
+        "caption": "Live birth per single blastocyst transfer in the 2023 and 2022 groups."
+      },
+      "sources": [
+        {
+          "label": "Human Reproduction: hyaluronan-enriched transfer medium and IVF outcomes",
+          "url": "https://doi.org/10.1093/humrep/deag182",
+          "doi": "10.1093/humrep/deag182",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to evidence for IVF add-ons."
+    },
+    {
+      "id": "lupus-pregnancy-outcomes-meta-analysis-frontiers-immunology",
+      "area": "women",
+      "title": "Pregnancies with lupus carry about three times the risk of preterm birth in a meta-analysis",
+      "gist": "Across 23 observational studies, lupus went with 3.12 times the risk of preterm birth and 2.94 times the risk of preeclampsia. Evidence certainty ranged from moderate to very low.",
+      "evidence": {
+        "type": "meta-analysis",
+        "n": "23 observational studies",
+        "limitation": "Observational studies with certainty rated moderate to very low across 17 outcomes. Some estimates, such as gestational diabetes, were unstable."
+      },
+      "why": "It gathers risks that can be used in counselling and in planning care before and during pregnancy for people with lupus.",
+      "details": [
+        "Relative risks were pooled from studies published from January 2020 to 15 June 2026. Other pooled risks were 4.95 for low birth weight, 2.34 for stillbirth and 1.86 for hypertensive disorders of pregnancy.",
+        "Gestational diabetes (1.47) and miscarriage (3.54) were not statistically significant, and their intervals were wide."
+      ],
+      "didNotShow": "It cannot say how much of the risk comes from disease activity or from medicines. It shows association only.",
+      "terms": [
+        {
+          "term": "Systemic lupus erythematosus",
+          "def": "An autoimmune disease in which the immune system attacks many of the body's own tissues."
+        },
+        {
+          "term": "Relative risk",
+          "def": "How many times more likely an outcome is in one group than in another."
+        },
+        {
+          "term": "Preeclampsia",
+          "def": "A pregnancy condition with high blood pressure and signs of organ strain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Frontiers in Immunology: maternal and perinatal outcomes in pregnancies with SLE",
+          "url": "https://doi.org/10.3389/fimmu.2026.1995201",
+          "doi": "10.3389/fimmu.2026.1995201",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to sex-specific and pregnancy-related disease risk."
+    },
+    {
+      "id": "methylphenidate-alcohol-craving-adhd-medrxiv-preprint",
+      "area": "mind",
+      "title": "A single methylphenidate dose lowered alcohol craving in young adults with alcohol problems and ADHD",
+      "gist": "In 33 young adults, one 20 mg dose of methylphenidate cut craving (p = 0.001) versus placebo and weakened links between reward and frontal brain regions. Brain wave power did not change.",
+      "evidence": {
+        "type": "preprint",
+        "n": "33 adults, crossover",
+        "limitation": "A preprint, not peer reviewed. One dose, small sample and a proof-of-concept design with no follow-up of drinking."
+      },
+      "why": "Stimulants are rarely prescribed when alcohol use disorder and ADHD co-occur. Brain measures may show how a drug affects craving.",
+      "details": [
+        "Each person attended two sessions, took methylphenidate or placebo about an hour before an fMRI and EEG scan, and rated craving before and after. The order was counterbalanced and neither the participants nor the staff knew which was given.",
+        "Methylphenidate lowered functional connectivity of the ventral striatum with frontal and parietal regions. Both frontal-striatal and parietal-striatal connectivity mediated the craving effect."
+      ],
+      "didNotShow": "It did not test repeated dosing, drinking behaviour or safety in this group.",
+      "terms": [
+        {
+          "term": "ADHD",
+          "def": "A neurodevelopmental condition marked by inattention, impulsivity and restlessness."
+        },
+        {
+          "term": "Methylphenidate",
+          "def": "A stimulant medicine widely used to treat attention problems."
+        },
+        {
+          "term": "Functional connectivity",
+          "def": "A measure of how closely activity in two brain regions rises and falls together."
+        },
+        {
+          "term": "Ventral striatum",
+          "def": "A deep brain region involved in reward and motivation."
+        }
+      ],
+      "sources": [
+        {
+          "label": "medRxiv: methylphenidate and alcohol craving in alcohol use disorder and ADHD",
+          "url": "https://doi.org/10.64898/2026.12.11.26370265",
+          "doi": "10.64898/2026.12.11.26370265",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to neuroimaging biomarkers of craving."
+    },
+    {
+      "id": "pancan-daraxonrasib-rasolute-302-year-review-news",
+      "area": "cancer",
+      "title": "PanCAN says daraxonrasib reached 13.2 months median survival in metastatic pancreatic cancer",
+      "gist": "PanCAN reports that in the 500-person RASolute 302 trial, daraxonrasib gave median survival of 13.2 versus 6.7 months with chemotherapy. PanCAN says the FDA approved it on 26 August.",
+      "evidence": {
+        "type": "news",
+        "n": "500 people (as reported)",
+        "limitation": "Read from an advocacy organisation's review, not the trial report or the FDA label. Numbers are as that organisation reports them."
+      },
+      "why": "Pancreatic tumours are driven by KRAS in most cases, and no drug against it has helped before. The numbers, if confirmed, mark a shift for a hard disease.",
+      "details": [
+        "The review says the phase 3 trial enrolled people whose cancer had grown after one earlier treatment. They received a once-daily pill that blocks RAS proteins or standard chemotherapy.",
+        "It also says the pill doubled the time before progression, tripled the response rate and improved reported quality of life. Rash, mouth sores and diarrhoea were the most common side effects."
+      ],
+      "didNotShow": "It does not give confidence intervals or the full safety data, and it comes from a group that raises money for pancreatic cancer research.",
+      "terms": [
+        {
+          "term": "KRAS",
+          "def": "A gene whose mutated forms drive most pancreatic cancers by sending constant growth signals."
+        },
+        {
+          "term": "Median survival",
+          "def": "The time by which half of the people in a group have died."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "13.2 mo",
+            "note": "Daraxonrasib, median survival",
+            "key": true
+          },
+          {
+            "label": "6.7 mo",
+            "note": "Chemotherapy, median survival"
+          }
+        ],
+        "caption": "Median overall survival in RASolute 302 as reported by PanCAN."
+      },
+      "sources": [
+        {
+          "label": "PanCAN Research Spotlight: pancreatic cancer in 2026",
+          "url": "https://pancan.org/news/research-spotlight/pancreatic-cancer-in-2026-entering-a-new-era/"
+        }
+      ],
+      "forYou": "Relevant to pancreatic cancer treatment landscape and trial design."
+    }
+  ],
+  "bench": [
+    {
+      "id": "hpv16-tcr-phenotype-induction-icb-cancer-discovery",
+      "area": "cancer",
+      "title": "Phenotype not abundance of intratumoral HPV16-reactive CD8+ T cells associates with response to induction immune checkpoint blockade",
+      "headline": "In throat cancers caused by HPV16, responders did not have more virus-specific T cells. Their T cells were less worn out.",
+      "authors": "Jiang X, Sanber K, Jiang B, et al.",
+      "venue": "Cancer Discovery",
+      "published": "2026-12-18",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Tumours from HPV16-positive throat cancer patients",
+        "limitation": "Read from the abstract only: patient numbers were not seen. An association, not proof of cause.",
+        "conflicts": "Several authors report grants or fees from drug companies, for example Bayer, Regeneron and Merck."
+      },
+      "question": "Does response to immunotherapy depend on how many tumour-specific T cell types are present, or on what state they are in?",
+      "approach": "The team combined lab tests of T cell receptor reactivity with single-cell profiling of tumours. They compared patients with and without a major histopathologic response after induction immune checkpoint blockade.",
+      "model": "HPV16-positive oropharyngeal cancer tumours before and after treatment.",
+      "result": "Most HPV16 receptors tested killed target cells in vitro. Receptor abundance did not differ between responders and non-responders. Responders had less exhausted T cells that moved toward memory and effector states on treatment, while non-responders stayed terminally exhausted. Responders also had stronger interferon signalling and higher HLA-A on tumour cells.",
+      "limitations": "The abstract gives no patient numbers or effect sizes. Findings are associations in one tumour type.",
+      "meaning": "It suggests that measuring T cell state, not only counting tumour-reactive clones, may better predict who benefits from checkpoint drugs.",
+      "terms": [
+        {
+          "term": "Immune checkpoint blockade",
+          "def": "A treatment that frees T cells from brakes that tumours use to stop them."
+        },
+        {
+          "term": "T cell receptor",
+          "def": "The protein on a T cell that recognises one specific target."
+        },
+        {
+          "term": "Exhausted T cell",
+          "def": "A T cell that has lost much of its killing ability after long exposure to a tumour."
+        },
+        {
+          "term": "Major histopathologic response",
+          "def": "A result in which surgery shows few living tumour cells left after treatment."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Discovery: phenotype not abundance of HPV16-reactive CD8+ T cells",
+          "url": "https://doi.org/10.1158/2159-8290.cd-26-0918",
+          "doi": "10.1158/2159-8290.cd-26-0918",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to immune cell state and response biomarkers."
+    },
+    {
+      "id": "mds-bone-marrow-spatial-ecology-nature",
+      "area": "cancer",
+      "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+      "headline": "A map of over 7 million cells in bone marrow shows mutant blood cells releasing TGF-beta that weakens nearby T cells.",
+      "authors": "Stanley RF, Zhang BD, Argyropoulos KV, et al.",
+      "venue": "Nature",
+      "published": "2026-12-16",
+      "evidence": {
+        "type": "human-observational",
+        "n": "41 MDS, 15 control biopsies",
+        "limitation": "Read from the abstract only: effect sizes were not seen. Cross-sectional tissue samples, so cause and effect are inferred.",
+        "conflicts": "Some authors report research funding and consulting fees from several drug companies."
+      },
+      "question": "How does the bone marrow neighbourhood of mutant cells help myelodysplastic syndromes persist and escape immunity?",
+      "approach": "The authors measured gene expression and T cell receptors cell by cell in intact bone marrow biopsies, along with mutations and RNA forms. They paired this with single-cell data from marrow aspirates and built methods to compare niches.",
+      "model": "Human bone marrow core biopsies and aspirates.",
+      "result": "Biopsies covered more than 7.47 million cells from 41 patients and 15 controls, with aspirates from 35 patients and 6 controls. MDS marrow had enriched blood-forming niches and reorganised T cell immunity. Malignant megakaryocytes made more TGF-beta, which suppressed local T cell killing, yet the mutant cells themselves had disrupted TGF-beta signalling from aberrant splicing.",
+      "limitations": "Samples are snapshots from different people. The abstract does not report survival or treatment outcomes.",
+      "meaning": "It shows how a tumour can both rewire its surroundings and avoid the effects of its own signals, a pattern to look for in other cancers.",
+      "terms": [
+        {
+          "term": "Myelodysplastic syndromes",
+          "def": "A group of blood cancers in which the bone marrow makes faulty blood cells and can progress to leukaemia."
+        },
+        {
+          "term": "Megakaryocyte",
+          "def": "A large bone marrow cell that makes platelets."
+        },
+        {
+          "term": "TGF-beta",
+          "def": "A signalling protein that can calm or block immune attack."
+        },
+        {
+          "term": "Spatial assessment",
+          "def": "A way to measure gene activity while keeping track of where each cell sits in the tissue."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature: ecological determinants of disease and immunity in MDS",
+          "url": "https://doi.org/10.1038/s41586-026-11430-6",
+          "doi": "10.1038/s41586-026-11430-6",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to tumour microenvironment mapping and spatial methods."
+    },
+    {
+      "id": "qribomap-transcriptome-translatome-ageing-brain-nature",
+      "area": "mind",
+      "title": "Spatial single-cell transcriptome-translatome co-profiling in the ageing brain",
+      "headline": "A new method that reads both RNA and the RNA being made into protein found that ageing disturbs protein production more than RNA levels, especially in neurons.",
+      "authors": "Tian J, Guo J, Roy AR, et al.",
+      "venue": "Nature",
+      "published": "2026-12-16",
+      "evidence": {
+        "type": "animal",
+        "model": "Young and aged mouse brain tissue",
+        "limitation": "Read from the abstract only: animal numbers were not seen. A method paper on 2,043 chosen genes in mouse tissue.",
+        "conflicts": "Several authors are inventors on pending patents for the platform and one is a cofounder of two companies."
+      },
+      "question": "Which cells change how they make proteins during ageing, which RNA levels alone would not show?",
+      "approach": "The team built qRIBOmap, which uses competitive probe hybridisation and recognises fully assembled 80S ribosomes to find mRNAs being translated. It measures RNA and translation in the same cell in place.",
+      "model": "Brain tissue from young and aged mice.",
+      "result": "They profiled 2,043 genes at a voxel size of 142 by 142 by 346 nanometres cubed. The translatome was more disturbed by age than the transcriptome, especially in neurons. Sox4 and Ilf3 and the pathways of synaptic function and immune response showed translational remodelling, with lower translation overall and more signal recognition particles in cell bodies.",
+      "limitations": "Targeted panel of 2,043 genes, not the whole genome. Mouse tissue only, and the abstract does not show functional tests.",
+      "meaning": "It offers a way to find age effects that hide at the level of protein production, which may matter for neurodegeneration research.",
+      "terms": [
+        {
+          "term": "Translatome",
+          "def": "The set of RNA molecules that ribosomes are actively reading to make protein."
+        },
+        {
+          "term": "Transcriptome",
+          "def": "The full set of RNA molecules made from the genes in a cell."
+        },
+        {
+          "term": "Ribosome",
+          "def": "A molecular machine that reads RNA and builds proteins."
+        },
+        {
+          "term": "Voxel",
+          "def": "A tiny three-dimensional pixel of a measured tissue volume."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature: transcriptome-translatome co-profiling in the ageing brain",
+          "url": "https://doi.org/10.1038/s41586-026-11434-2",
+          "doi": "10.1038/s41586-026-11434-2",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to spatial omics and ageing biology."
+    }
+  ],
+  "method": {
+    "id": "precis-seq-pol-ii-intact-mouse-tissue-star-protocols",
+    "title": "Map active RNA polymerase II in one cell type inside intact mouse tissue (PReCIS-seq)",
+    "gist": "A STAR Protocols method maps where RNA polymerase II is active in a chosen cell type without breaking the tissue into single cells, using a GFP-tagged mouse and run-on labelling.",
+    "field": "other",
+    "useWhen": "You need cell-type-specific profiles of active genes, pausing and regulatory elements from tissue that does not survive dissociation, for example mouse skin.",
+    "steps": [
+      {
+        "title": "Use the reporter mouse",
+        "text": "Start with a Cre-activatable Polr2b-GFP knockin mouse, so that Pol II is tagged with GFP only in cells where Cre is active. The abstract's example is K14-Cre back skin."
+      },
+      {
+        "title": "Freeze and pulverise",
+        "text": "Flash-freeze the tissue immediately, then cryo-pulverise it, so the tissue stays intact and cells are never dissociated."
+      },
+      {
+        "title": "Isolate chromatin",
+        "text": "Isolate chromatin from the pulverised tissue."
+      },
+      {
+        "title": "Run on with biotin",
+        "text": "Carry out a biotin run-on so that nascent RNA made by active polymerase is labelled."
+      },
+      {
+        "title": "Pull down by GFP",
+        "text": "Do an anti-GFP chromatin immunoprecipitation to capture Pol II from the target cell type."
+      },
+      {
+        "title": "Enrich nascent RNA",
+        "text": "Enrich the nascent RNA, then prepare a strand-specific sequencing library."
+      },
+      {
+        "title": "Sequence and analyse",
+        "text": "Sequence and analyse the data. The result is paired profiles for total tissue input and the chosen cell type."
+      }
+    ],
+    "pitfalls": [
+      "This card follows the published abstract only. It lists no amounts, times or temperatures, so take every setting from the full protocol before starting.",
+      "Tissue must be flash-frozen immediately; the abstract stresses this step."
+    ],
+    "safety": "Follow your institution's rules for animal work, radioactive or biological materials and any approvals needed before handling mouse tissue or genetically modified animals.",
+    "source": {
+      "label": "STAR Protocols: PReCIS-seq mapping of engaged RNA polymerase II",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105059",
+      "doi": "10.1016/j.xpro.2026.105059",
+      "access": "paywall"
+    },
+    "terms": [
+      {
+        "term": "RNA polymerase II",
+        "def": "The enzyme that copies genes into RNA."
+      },
+      {
+        "term": "Run-on",
+        "def": "A step that lets active enzymes add labelled building blocks to RNA they are already making."
+      },
+      {
+        "term": "Cryo-pulverise",
+        "def": "To grind frozen tissue into powder while keeping it cold."
+      }
+    ],
+    "forYou": "Relevant to cell-type-specific profiling in intact tissue."
+  },
+  "learn": {
+    "question": "What is lineage plasticity, and why does it help tumours resist treatment?",
+    "answer": "Cells normally keep one identity, such as a gland cell. Lineage plasticity is a tumour cell switching to another identity. A drug aimed at the old identity then stops working.",
+    "analogy": "Like a shop that loses its licence to sell one product and reopens selling another.",
+    "body": [
+      "A cell's identity is set by which genes are on. Drugs often target a feature of that identity, such as the androgen receptor in prostate cancer. Under that pressure, some cells can switch their gene programs and lose the feature the drug needs.",
+      "Today's prostate study shows one brake on this switch. Signals from the surrounding matrix keep YAP and TEAD active, and losing them lets neuroendocrine genes turn on. Knowing the brake makes it a possible target, as the study suggests."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Drug targets identity"
+        },
+        {
+          "label": "Matrix signal lost"
+        },
+        {
+          "label": "New genes switch on"
+        },
+        {
+          "label": "Drug target gone"
+        }
+      ],
+      "links": [
+        "pressure",
+        "flips",
+        "hides"
+      ],
+      "caption": "How treatment pressure can push a tumour cell into a new identity that the drug no longer sees."
+    },
+    "terms": [],
+    "seenIn": [
+      "ecm-yap-tead-prostate-lineage-plasticity-science"
+    ],
+    "sources": [
+      {
+        "label": "Science: extracellular matrix regulates lineage plasticity in prostate cancer",
+        "url": "https://doi.org/10.1126/science.aee0783",
+        "doi": "10.1126/science.aee0783"
+      },
+      {
+        "label": "Oncology Reports: EMT and stemness in prostate neuroendocrine change",
+        "url": "https://doi.org/10.3892/or.2025.8942",
+        "doi": "10.3892/or.2025.8942"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "nct03179930-entinostat-pembrolizumab-lymphoma",
+        "area": "cancer",
+        "title": "Entinostat plus pembrolizumab in relapsed and refractory lymphomas",
+        "nct": "NCT03179930",
+        "phase": "2",
+        "status": "Active, not recruiting",
+        "change": "results-posted",
+        "what": "Results were posted on 8 December. The 12-month progression-free rate was 52 percent (95% CI 38 to 71) and the overall response rate was 63 percent (46 to 78). Serious adverse events occurred in 9 of 39 people in the safety table.",
+        "who": "47 people with relapsed or refractory lymphoma, single arm",
+        "sponsor": "Memorial Sloan Kettering Cancer Center",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT03179930",
+            "url": "https://clinicaltrials.gov/study/NCT03179930"
+          }
+        ]
+      },
+      {
+        "id": "nct05023655-tazemetostat-arid1a-solid-tumours",
+        "area": "cancer",
+        "title": "Tazemetostat in solid tumours with an ARID1A mutation",
+        "nct": "NCT05023655",
+        "phase": "2",
+        "status": "Terminated",
+        "change": "results-posted",
+        "what": "Results were posted on 10 December after the trial ended early. The record says the drug's maker stopped all active tazemetostat trials over an unfavourable benefit risk profile in a different combination. 5 of 20 people had serious adverse events.",
+        "who": "20 people with ARID1A-mutated solid tumours, single arm",
+        "sponsor": "Prisma Health-Upstate",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05023655",
+            "url": "https://clinicaltrials.gov/study/NCT05023655"
+          }
+        ]
+      },
+      {
+        "id": "nct05169346-neurofeedback-depression",
+        "area": "mind",
+        "title": "Real-time fMRI neurofeedback to reduce depressive symptoms",
+        "nct": "NCT05169346",
+        "phase": "n/a",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results were posted on 15 December. The primary outcome table lists 9.4 for active and 8.9 for sham neurofeedback on an unspecified scale, with wide ranges, and no serious adverse events in either arm.",
+        "who": "71 adults with major depression, active versus sham neurofeedback",
+        "sponsor": "University of Pennsylvania",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05169346",
+            "url": "https://clinicaltrials.gov/study/NCT05169346"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "chatter-lancet-comment-medical-leaders-sales-pitch",
+      "area": "other",
+      "kind": "debate",
+      "title": "A Lancet comment urges medical science leaders not to amplify the sales pitch",
+      "where": "The Lancet",
+      "signal": "Lancet comment by Bode and Bewley, indexed 15 to 21 December",
+      "gist": "A Lancet comment by Bode and Bewley argues that medical science leaders should not amplify the sales pitch around new products. Read from the title only: the argument and examples were not seen.",
+      "sources": [
+        {
+          "label": "The Lancet: medical science leaders should not amplify the sales pitch",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02452-9"
+        }
+      ]
+    },
+    {
+      "id": "chatter-cancer-cell-survivorship-bias-missing-denominator",
+      "area": "cancer",
+      "kind": "debate",
+      "title": "A Cancer Cell perspective says cancer evolution studies miss the failed trajectories",
+      "where": "Cancer Cell",
+      "signal": "Cancer Cell perspective indexed on PubMed between 15 and 21 December",
+      "gist": "The authors argue that cancer evolution is inferred from surviving cells, so extinction, regression and dormancy are under-observed. They suggest that long-term cohorts, error-corrected sequencing and ctDNA could reveal some missing paths.",
+      "sources": [
+        {
+          "label": "Cancer Cell: the missing denominator and survivorship bias",
+          "url": "https://doi.org/10.1016/j.ccell.2026.11.012"
+        }
+      ]
+    },
+    {
+      "id": "chatter-ema-epi-voluntary-submissions-open",
+      "area": "other",
+      "kind": "tool",
+      "title": "EU opens voluntary submissions of electronic product information, starting with vaccines",
+      "where": "European Medicines Agency",
+      "signal": "Joint EMA, HMA and European Commission news item of 14 December",
+      "gist": "EMA, the Heads of Medicines Agencies and the European Commission opened voluntary submissions of electronic product information, beginning with vaccines. EMA calls it a first step toward digital medicines information in the EU.",
+      "sources": [
+        {
+          "label": "EMA: electronic product information goes live",
+          "url": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "swallowing-quenches-thirst-pharynx-forebrain-neuron",
+    "area": "mind",
+    "title": "Swallowing alone switches off thirst within seconds, before any water reaches the blood",
+    "gist": "A Neuron study found that stretch sensing in the throat during rapid swallowing inhibits thirst neurons through a pathway to the forebrain. It explains why thirst fades within seconds of drinking.",
+    "body": [
+      "Water takes a long time to restore the body's balance, yet drinking quenches thirst almost at once. The authors separated the linked parts of drinking and found that the swallow itself is a signal. It depends on the touch-sensing protein PIEZO2 in sensory ganglia.",
+      "The signal passes through the nucleus of the solitary tract, the parabrachial nucleus and the median preoptic area to inhibit thirst neurons in the subfornical organ. Modelling and experiments showed the circuit acts as a filter that responds mainly when swallows come in quick succession, as in real drinking."
+    ],
+    "evidence": {
+      "type": "animal",
+      "model": "Animal experiments (species not stated in the abstract)",
+      "limitation": "Read from the abstract only: group sizes were not seen, and the findings are not shown in people."
+    },
+    "terms": [
+      {
+        "term": "PIEZO2",
+        "def": "A protein in nerve endings that senses touch and stretch."
+      },
+      {
+        "term": "Subfornical organ",
+        "def": "A small brain region that senses the body's fluid state and drives thirst."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Neuron: pharynx-to-forebrain circuit and rapid thirst satiation",
+        "url": "https://doi.org/10.1016/j.neuron.2026.10.025",
+        "doi": "10.1016/j.neuron.2026.10.025"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first. Papers were read through PubMed abstracts and several cards say abstract only. No helpers were used, and no jobs or funding calls were verified."
+}
