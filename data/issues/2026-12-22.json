@@ -1,0 +1,674 @@
+{
+ "date": "2026-12-22",
+ "number": 36,
+ "title": "Six-year toripalimab survival gain; a metabolite behind epilepsy drug resistance",
+ "dek": "Toripalimab plus chemotherapy kept a survival edge at six years in nasopharyngeal cancer. Also: a metabolite that blunts seizure drugs, antidepressants stopped in pregnancy, a brain map of opioid and withdrawal cells, and pancreatic cancer nanoparticles.",
+ "palette": "berry-green",
+ "tldr": [
+  {
+   "text": "In 289 people with nasopharyngeal cancer, toripalimab plus chemotherapy gave a median survival of 64.8 versus 33.7 months at six years.",
+   "area": "cancer"
+  },
+  {
+   "text": "A metabolite called N1-acetylspermidine blocks sodium channel seizure drugs; restoring one enzyme brought drug sensitivity back in models.",
+   "area": "mind"
+  },
+  {
+   "text": "In 1,462 insured people on antidepressants, those who stopped in pregnancy had more mental health emergency visits.",
+   "area": "women"
+  },
+  {
+   "text": "In mice, opioid use and withdrawal switch on different, interleaved sets of brain cells, even in the same region.",
+   "area": "mind"
+  },
+  {
+   "text": "In cell culture and mice, a platelet-coated silica nanoparticle plus hydroxychloroquine worked against pancreatic cancer cells.",
+   "area": "cancer"
+  }
+ ],
+ "top": [
+  {
+   "id": "ovarian-nanodiamond-bms202-gamma-delta-t",
+   "area": "cancer",
+   "title": "Nanodiamonds carrying a PD-L1 blocker help gamma delta T cells kill ovarian cancer cells",
+   "gist": "In patient-derived ovarian cancer cells coated with platelets, a PD-L1 blocker attached to nanodiamonds boosted killing by gamma delta T cells more than the free drug did.",
+   "evidence": {
+    "type": "in-vitro",
+    "model": "Patient-derived ovarian cancer cells with platelets",
+    "limitation": "Read from the abstract only. The authors say PD-L1 binding was not shown directly, so this is proof of principle for the carrier.",
+    "conflicts": "The authors declare no competing interests."
+   },
+   "why": "Checkpoint drugs work poorly in ovarian cancer. Platelets can coat tumour cells and shield them. A carrier that helps a small molecule get to those cells is a design worth testing.",
+   "details": [
+    "The team attached a small PD-L1 inhibitor, BMS202, to nanodiamonds. They exposed cancer cells from patient ascites fluid to activated platelets, to mimic the cloaking seen in metastatic disease.",
+    "Killing by expanded gamma delta T cells rose with dose and beat the free inhibitor. T cells released more granzyme B and showed more degranulation, and the cancer cells showed more caspase cleavage and DNA damage."
+   ],
+   "didNotShow": "It did not show that PD-L1 was bound, and it did not use organoids, animals or people.",
+   "terms": [
+    {
+     "term": "PD-L1",
+     "def": "A protein on tumour cells that tells T cells to hold back."
+    },
+    {
+     "term": "Gamma delta T cells",
+     "def": "A type of T cell that can kill tumour cells without the usual antigen matching."
+    },
+    {
+     "term": "Nanodiamonds",
+     "def": "Tiny carbon particles used as carriers for drugs."
+    },
+    {
+     "term": "Platelet cloaking",
+     "def": "Coating of tumour cells by blood platelets, which can shield them from immune attack."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Pathology Research and Practice: nanodiamond delivery of BMS202",
+     "url": "https://doi.org/10.1016/j.prp.2026.156795",
+     "doi": "10.1016/j.prp.2026.156795",
+     "access": "paywall"
+    }
+   ],
+   "forYou": "Relevant to nanoparticle carriers for immunotherapy."
+  },
+  {
+   "id": "polyamine-sms-sodium-channel-drug-resistance-science",
+   "area": "mind",
+   "title": "A polyamine metabolite blocks sodium channel seizure drugs, and restoring one enzyme restores sensitivity",
+   "gist": "Low spermine synthase let N1-acetylspermidine build up, which stopped common seizure drugs from binding sodium channels. Restoring the enzyme brought drug sensitivity back in human and mouse models.",
+   "evidence": {
+    "type": "animal",
+    "model": "Human and mouse models",
+    "limitation": "Read from the abstract only: sample sizes, effect sizes and the models used were not seen. No patient data were seen."
+   },
+   "why": "About 30 percent of people with epilepsy keep having seizures on medication. A metabolic cause of drug resistance suggests a new way to look for who will not respond.",
+   "details": [
+    "Widely used seizure drugs act on voltage-gated sodium channels. The study found that in resistant tissue the enzyme spermine synthase (SMS) was reduced.",
+    "With less SMS, the metabolite N1-acetylspermidine accumulated and interfered with drug binding. Putting SMS back reinstated drug sensitivity."
+   ],
+   "didNotShow": "It did not show a treatment for people, and the abstract gives no effect sizes.",
+   "terms": [
+    {
+     "term": "Spermine synthase",
+     "def": "An enzyme that makes the small molecule spermine inside cells."
+    },
+    {
+     "term": "Sodium channel",
+     "def": "A pore in nerve cell membranes that lets sodium in and drives electrical signals."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Science: polyamine dysregulation and antiseizure drug resistance",
+     "url": "https://doi.org/10.1126/science.aef6278",
+     "doi": "10.1126/science.aef6278",
+     "access": "paywall"
+    }
+   ],
+   "forYou": "Relevant to metabolic drivers of drug resistance."
+  },
+  {
+   "id": "antidepressant-discontinuation-pregnancy-ed-visits",
+   "area": "women",
+   "title": "Most people on antidepressants stopped them in pregnancy, and emergency visits were higher",
+   "gist": "In 1,462 privately insured people in Pennsylvania, many stopped antidepressants in pregnancy. Those who stopped had more mental health emergency visits, for example 32 versus 21 per 1,000 after birth.",
+   "evidence": {
+    "type": "human-observational",
+    "n": "1,462 people in a claims database",
+    "limitation": "A claims study: it cannot show cause, and doses, severity and reasons for stopping were not seen. Tests were simple comparisons.",
+    "conflicts": "The lead author reports consulting for and equity in a digital health firm that had no role."
+   },
+   "why": "Stopping a medicine in pregnancy is often a choice made out of caution. The data suggest that the choice carries its own risk that clinicians and patients need to weigh.",
+   "details": [
+    "The group had depression or anxiety and an active SSRI or SNRI prescription before pregnancy. 260 (17.8 percent) filled none during pregnancy and 945 (64.6 percent) had a gap of over 60 days.",
+    "Rates of emergency visits peaked in the second month (58 versus 37 per 1,000) and the ninth month (59 versus 29 per 1,000). After delivery, rates were 32 versus 21 per 1,000."
+   ],
+   "didNotShow": "It did not show that stopping caused the visits, and it covered only privately insured people in one state.",
+   "diagram": {
+    "layout": "compare",
+    "nodes": [
+     {
+      "label": "32",
+      "note": "Per 1,000 after birth, stopped"
+     },
+     {
+      "label": "21",
+      "note": "Per 1,000 after birth, continued",
+      "key": true
+     }
+    ],
+    "caption": "Mental health emergency visits per 1,000 people within 8 months after delivery."
+   },
+   "terms": [
+    {
+     "term": "SSRI",
+     "def": "A common antidepressant type that raises serotonin signalling in the brain."
+    },
+    {
+     "term": "Claims database",
+     "def": "A set of insurance billing records used to study treatment and outcomes."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Obstetrics and Gynecology: antidepressant discontinuation in pregnancy",
+     "url": "https://doi.org/10.1097/aog.0000000000006455",
+     "doi": "10.1097/aog.0000000000006455",
+     "access": "paywall"
+    },
+    {
+     "label": "Medical Xpress: news report",
+     "url": "https://medicalxpress.com/news/2026-12-pregnant-patients-antidepressants-mental-health.html"
+    }
+   ],
+   "forYou": "Relevant to perinatal mental health and treatment continuity."
+  },
+  {
+   "id": "apoe4-carbohydrate-fat-ratio-cognition-snack",
+   "area": "mind",
+   "title": "In APOE4 carriers, a lower carbohydrate to fat ratio went with slower cognitive decline",
+   "gist": "In 1,680 dementia-free older Swedes followed up to 15 years, a lower carbohydrate to fat ratio went with better cognition in carriers of two risk gene forms, especially women.",
+   "evidence": {
+    "type": "human-observational",
+    "n": "1,680 adults, up to 15 years",
+    "limitation": "Self-reported diet, an observational design and one Swedish cohort. It cannot show that a diet change causes a benefit.",
+    "conflicts": "One author reports consulting for drug companies."
+   },
+   "why": "It is a hint that dietary advice for brain health may depend on genotype. Randomised trials would be needed before any advice follows.",
+   "details": [
+    "Diet was measured with validated food frequency questionnaires. Among female APOE34/44 carriers, a higher carbohydrate to fat ratio went with worse 10-year change in a global cognition score (beta -0.17, 95% CI -0.29 to -0.05).",
+    "Fibre showed an inverse link with cognition in carriers, which the authors say needs follow-up by food source."
+   ],
+   "didNotShow": "It did not show causation, and it found no link in non-carriers.",
+   "terms": [
+    {
+     "term": "APOE4",
+     "def": "A gene variant that raises the risk of Alzheimer's disease."
+    },
+    {
+     "term": "Food frequency questionnaire",
+     "def": "A survey that asks how often a person eats listed foods."
+    }
+   ],
+   "sources": [
+    {
+     "label": "American Journal of Clinical Nutrition: APOE genotype and macronutrients",
+     "url": "https://doi.org/10.1016/j.ajcnut.2026.101658",
+     "doi": "10.1016/j.ajcnut.2026.101658",
+     "access": "paywall"
+    },
+    {
+     "label": "The Conversation: genes and diet for the brain",
+     "url": "https://theconversation.com/genes-might-determine-which-diet-is-best-for-your-brain-299142"
+    }
+   ],
+   "forYou": "Relevant to gene by environment effects in cognition."
+  },
+  {
+   "id": "mpv-early-pregnancy-preeclampsia-meta-analysis",
+   "area": "women",
+   "title": "Slightly larger platelets early in pregnancy went with later preeclampsia in a meta-analysis",
+   "gist": "Pooling 20 studies of 3,050 women with preeclampsia and 12,522 without, mean platelet volume before 20 weeks was 0.57 femtolitres higher in those who later developed it.",
+   "evidence": {
+    "type": "meta-analysis",
+    "n": "20 studies, 15,572 women",
+    "limitation": "The effect is small and no cutoff exists. It is not known how much it would add to current screening.",
+    "conflicts": "The authors declare no conflicts."
+   },
+   "why": "Mean platelet volume comes free with a routine blood count. A cheap marker could help, but it is far from a test.",
+   "details": [
+    "The pooled mean difference was 0.57 fL (95% CI 0.21 to 0.92). Differences were larger for severe disease (0.42 fL, CI 0.12 to 0.72) than the early-onset estimate, which was imprecise (CI -0.24 to 1.62)."
+   ],
+   "didNotShow": "It did not set a usable cutoff or test improvement over current risk scoring.",
+   "terms": [
+    {
+     "term": "Mean platelet volume",
+     "def": "The average size of platelets in a blood sample."
+    },
+    {
+     "term": "Preeclampsia",
+     "def": "A pregnancy condition with high blood pressure and organ strain."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Acta Obstetricia et Gynecologica Scandinavica: early-pregnancy MPV",
+     "url": "https://doi.org/10.1111/aogs.70338",
+     "doi": "10.1111/aogs.70338",
+     "access": "paywall"
+    },
+    {
+     "label": "Medical Xpress: news report",
+     "url": "https://medicalxpress.com/news/2026-12-routine-blood-pregnancy-complication.html"
+    }
+   ],
+   "forYou": "Relevant to cheap early biomarkers in obstetrics."
+  },
+  {
+   "id": "eif2a-lactylation-lenvatinib-resistance-hcc-gut",
+   "area": "cancer",
+   "title": "Lactate tags eIF2A and helps liver cancer cells resist lenvatinib in models",
+   "gist": "In resistant liver cancer models, a lactate-based tag on eIF2A kept some protein production going under stress. A compound that blocked the tag made lenvatinib work better in organoids and xenografts.",
+   "evidence": {
+    "type": "organoid",
+    "model": "Cell lines, organoids and xenografts",
+    "limitation": "Human tissue links were exploratory and not significant after stage adjustment. The compound is a lab tool.",
+    "conflicts": "The authors declare no competing interests."
+   },
+   "why": "Resistance to targeted drugs is a main reason liver cancer treatment fails. A metabolic route to resistance is a possible target.",
+   "details": [
+    "The tag sits on one lysine of eIF2A and is added by AARS1. It helped cancer cells translate stemness genes such as LGR4 despite stress signalling.",
+    "The compound T9219 bound AARS1 and cut the tag."
+   ],
+   "didNotShow": "It did not show a benefit in patients.",
+   "terms": [
+    {
+     "term": "eIF2A",
+     "def": "A protein involved in starting protein production in cells."
+    },
+    {
+     "term": "Lactylation",
+     "def": "A chemical tag derived from lactate, attached to proteins."
+    },
+    {
+     "term": "Xenograft",
+     "def": "A tumour from human cells grown in a mouse."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Gut: eIF2A K486 lactylation and lenvatinib resistance",
+     "url": "https://doi.org/10.1136/gutjnl-2026-338553",
+     "doi": "10.1136/gutjnl-2026-338553",
+     "access": "paywall"
+    }
+   ],
+   "forYou": "Relevant to metabolic resistance mechanisms."
+  }
+ ],
+ "bench": [
+  {
+   "id": "jupiter-02-toripalimab-six-year-os-jco",
+   "area": "cancer",
+   "title": "First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study",
+   "headline": "Six years on, adding toripalimab to chemotherapy kept a survival gain in nasopharyngeal cancer: 64.8 versus 33.7 months median survival.",
+   "authors": "Chen QY, Chen D, Hu C, et al.",
+   "venue": "Journal of Clinical Oncology",
+   "published": "2026-12-21",
+   "evidence": {
+    "type": "human-rct",
+    "n": "289 people (146 vs 143)",
+    "limitation": "Read from the abstract only. The P value is nominal and the toripalimab upper confidence limit was not estimable.",
+    "conflicts": "Funding and conflicts were not seen."
+   },
+   "question": "Does the survival benefit of adding a PD-1 blocker to first-line chemotherapy last for years?",
+   "approach": "The authors followed a randomised, placebo-controlled trial to June 2025, 68 months after the last enrolment. They also tracked EBV DNA in blood and quality of life.",
+   "model": "289 people with recurrent or metastatic nasopharyngeal cancer: 146 on toripalimab plus gemcitabine and cisplatin, 143 on placebo plus chemotherapy.",
+   "result": "Median overall survival was 64.8 months (95% CI 38.8 to not estimable) versus 33.7 months (26.7 to 44.2). Hazard ratio 0.62 (0.45 to 0.85). Early EBV DNA clearance went with longer survival in both arms.",
+   "limitations": "It is an abstract-level read. The nominal P value is not adjusted for repeated looks and the toripalimab median is imprecise.",
+   "meaning": "It supports durable benefit from checkpoint blockade added to chemotherapy in this cancer, and EBV DNA as an early marker.",
+   "diagram": {
+    "layout": "compare",
+    "nodes": [
+     {
+      "label": "64.8 months",
+      "note": "Toripalimab plus chemo",
+      "key": true
+     },
+     {
+      "label": "33.7 months",
+      "note": "Placebo plus chemo"
+     }
+    ],
+    "caption": "Median overall survival at six years in JUPITER-02."
+   },
+   "terms": [
+    {
+     "term": "Toripalimab",
+     "def": "An antibody drug that blocks PD-1 so T cells can attack tumours."
+    },
+    {
+     "term": "Nasopharyngeal carcinoma",
+     "def": "A cancer of the upper throat behind the nose."
+    },
+    {
+     "term": "EBV DNA",
+     "def": "Viral DNA from Epstein-Barr virus that can be measured in blood."
+    }
+   ],
+   "sources": [
+    {
+     "label": "JCO: JUPITER-02 six-year follow-up",
+     "url": "https://doi.org/10.1200/JCO-26-01366",
+     "doi": "10.1200/JCO-26-01366",
+     "access": "paywall"
+    }
+   ],
+   "forYou": "Relevant to long-term immunotherapy follow-up readouts."
+  },
+  {
+   "id": "brain-wide-cfos-opioid-withdrawal-neuron",
+   "area": "mind",
+   "title": "Whole-brain c-Fos map reveals spatially interdigitated and molecularly distinct opioid and withdrawal neuronal ensembles",
+   "headline": "In mice, morphine and withdrawal switch on different, interleaved sets of brain cells in the same regions, each with its own molecular markers.",
+   "authors": "Ishii KK, Zhang Y, Ren L, et al.",
+   "venue": "Neuron",
+   "published": "2026-12-21",
+   "evidence": {
+    "type": "animal",
+    "model": "Mice",
+    "limitation": "Read from the abstract only: animal numbers and effect sizes were not seen. Mouse morphine exposure, not human use.",
+    "conflicts": "The authors declare no competing interests."
+   },
+   "question": "Do opioid use and withdrawal recruit the same brain cells or different ones?",
+   "approach": "The team mapped c-Fos across the whole brain at cellular resolution, analysed with a nested statistical method, and confirmed it with genetic tagging of active cells.",
+   "model": "Mice given morphine or put through withdrawal.",
+   "result": "The two states made interleaved, largely non-overlapping cell groups inside shared regions. Markers included Kcnip1 and Calcr in the nucleus accumbens and Prkcd in the amygdala. Deleting midbrain mu-opioid receptors blocked activation by morphine in accumbens and thalamus.",
+   "limitations": "Mouse work, and c-Fos reports activity only in a window of time. Group sizes were not seen.",
+   "meaning": "Distinct molecular markers give a way to reach drug and withdrawal cells separately in animal studies.",
+   "terms": [
+    {
+     "term": "c-Fos",
+     "def": "A gene whose protein builds up in recently active neurons."
+    },
+    {
+     "term": "Nucleus accumbens",
+     "def": "A brain region involved in reward and motivation."
+    },
+    {
+     "term": "Mu-opioid receptor",
+     "def": "The receptor that morphine acts on in neurons."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Neuron: whole-brain c-Fos map of opioid and withdrawal ensembles",
+     "url": "https://doi.org/10.1016/j.neuron.2026.11.019",
+     "doi": "10.1016/j.neuron.2026.11.019",
+     "access": "paywall"
+    }
+   ],
+   "forYou": "Relevant to brain-wide activity mapping methods."
+  },
+  {
+   "id": "hcq-platelet-msn-pancreatic-pyroptosis-cancer-letters",
+   "area": "cancer",
+   "title": "Hydroxychloroquine and Platelet Membrane-Coated Nanoparticles Combined Therapy Promoted Drug Uptake via Macropinocytosis and Stimulated Pyroptosis in Pancreatic Cancer",
+   "headline": "A platelet-coated silica nanoparticle carrying two chemotherapy drugs, plus hydroxychloroquine, worked against pancreatic cancer cells with low toxicity in lab and animal tests.",
+   "authors": "Qin C, Sun Y, Li Z, et al.",
+   "venue": "Cancer Letters",
+   "published": "2026-12-18",
+   "evidence": {
+    "type": "animal",
+    "model": "Pancreatic cancer cells and mice",
+    "limitation": "Read from the abstract only: group sizes, tumour numbers and the mouse model were not seen.",
+    "conflicts": "The authors declare no competing financial interests."
+   },
+   "question": "Can making pancreatic cancer cells drink in nanoparticles help deliver two chemotherapy drugs safely?",
+   "approach": "The team loaded gemcitabine and cisplatin into mesoporous silica nanoparticles, coated them in platelet membrane, and added hydroxychloroquine to raise macropinocytosis.",
+   "model": "Pancreatic cancer cells in culture and tumour-bearing animals.",
+   "result": "Hydroxychloroquine was the most effective approved autophagy blocker at inducing macropinocytosis. The combination increased pyroptosis in cancer cells with low toxicity, according to the abstract.",
+   "limitations": "No numbers could be read from the abstract. Mouse tumours lack the dense stroma of human tumours.",
+   "meaning": "It tests an idea for dense-stroma tumours: use a cell uptake route that cancer cells already favour.",
+   "terms": [
+    {
+     "term": "Macropinocytosis",
+     "def": "A way cells gulp in fluid and particles from their surroundings."
+    },
+    {
+     "term": "Pyroptosis",
+     "def": "An inflammatory form of programmed cell death."
+    },
+    {
+     "term": "Mesoporous silica",
+     "def": "A porous silica material used to carry drugs."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Cancer Letters: HCQ with platelet-coated nanoparticles",
+     "url": "https://doi.org/10.1016/j.canlet.2026.219044",
+     "doi": "10.1016/j.canlet.2026.219044",
+     "access": "paywall"
+    }
+   ],
+   "forYou": "Relevant to nanoparticle uptake in pancreatic tumours."
+  }
+ ],
+ "method": {
+  "id": "social-decision-making-operant-mice-star-protocols",
+  "title": "Test prosocial versus selfish choices in mice with an operant task",
+  "gist": "A STAR Protocols method pairs an Actor mouse with a Recipient mouse in chambers where a nose poke either rewards both or only the Actor.",
+  "field": "mind",
+  "useWhen": "You want to measure social preference in mice and sync it with neural recordings or manipulations.",
+  "steps": [
+   {
+    "title": "Acclimatise the animals",
+    "text": "Move mice in their home cages to the test room and leave them undisturbed for at least 1 hour under the same lighting as the session."
+   },
+   {
+    "title": "Load the program",
+    "text": "In MED-PC V, load Prosocial left or Prosocial right and alternate them across pairs. Enter Actor then Recipient ID in Subject."
+   },
+   {
+    "title": "Prepare the chambers",
+    "text": "Wipe both chambers with 50 percent ethanol on a paper towel, let them dry, then place Actor and Recipient in their compartments."
+   },
+   {
+    "title": "Habituate on day 1",
+    "text": "On the first day only, put one reward pellet into each food receptacle before the session."
+   },
+   {
+    "title": "Run 40 minute sessions",
+    "text": "Start the session from MED-PC V. A prosocial poke rewards both mice and a selfish poke rewards only the Actor. Repeat daily for five days."
+   },
+   {
+    "title": "Keep food restriction steady",
+    "text": "Weigh animals daily, away from session times, and keep body weight at 85 to 90 percent of baseline."
+   },
+   {
+    "title": "Export the data",
+    "text": "Use the MED-PC to Excel utility to transfer the saved session data into a workbook."
+   }
+  ],
+  "pitfalls": [
+   "Remove animals as soon as the program ends, since later pokes earn nothing and can disturb learning.",
+   "Mild food restriction affects motivation and may add variability between animals."
+  ],
+  "safety": "Follow your institution's rules and ethics approvals for animal work and food restriction, and for any surgery or recording hardware you add.",
+  "source": {
+   "label": "STAR Protocols: assessing social decision-making in mice",
+   "url": "https://doi.org/10.1016/j.xpro.2026.105011",
+   "doi": "10.1016/j.xpro.2026.105011",
+   "access": "open"
+  },
+  "terms": [
+   {
+    "term": "Operant conditioning",
+    "def": "Learning in which an action is shaped by its reward."
+   },
+   {
+    "term": "Nose poke",
+    "def": "An animal pushing its nose into a port, used as a response."
+   }
+  ],
+  "forYou": "Relevant to behavioural paradigms paired with neural recording."
+ },
+ "learn": {
+  "question": "What is c-Fos, and why do scientists use it to map active brain cells?",
+  "answer": "c-Fos is a gene that switches on soon after a neuron is strongly active. Its protein builds up in the cell, so stained tissue shows which cells were active in a past window of time.",
+  "analogy": "Like a stamp on a hand at a venue: it shows who came through, not what they did inside.",
+  "body": [
+   "When a neuron fires a lot, calcium enters the cell and starts a signalling chain. This turns on a set of fast genes, and c-Fos is the best known.",
+   "A researcher can then slice the brain, stain for the c-Fos protein, and count labelled cells. Modern methods do this for the whole brain and compare conditions, as in today's opioid study.",
+   "The limits matter. c-Fos shows activity only over roughly an hour, and some active cells never make it."
+  ],
+  "diagram": {
+   "layout": "flow",
+   "nodes": [
+    {
+     "label": "Neuron fires"
+    },
+    {
+     "label": "Fast genes on"
+    },
+    {
+     "label": "c-Fos builds up"
+    },
+    {
+     "label": "Tissue stained"
+    },
+    {
+     "label": "Active cells counted"
+    }
+   ],
+   "links": [
+    "triggers",
+    "makes",
+    "marks",
+    "reveals"
+   ],
+   "caption": "How a burst of neural activity leaves a c-Fos trace that can be counted."
+  },
+  "seenIn": [
+   "brain-wide-cfos-opioid-withdrawal-neuron"
+  ],
+  "sources": [
+   {
+    "label": "Neuron: whole-brain c-Fos map",
+    "url": "https://doi.org/10.1016/j.neuron.2026.11.019",
+    "doi": "10.1016/j.neuron.2026.11.019",
+    "access": "paywall"
+   },
+   {
+    "label": "Wikipedia: c-Fos",
+    "url": "https://en.wikipedia.org/wiki/C-Fos"
+   }
+  ]
+ },
+ "trials": {
+  "trials": [
+   {
+    "id": "nct05111626-bemarituzumab-gastric-fgfr2b",
+    "area": "cancer",
+    "title": "Bemarituzumab plus chemotherapy and nivolumab in FGFR2b overexpressing gastric cancer",
+    "nct": "NCT05111626",
+    "phase": "3",
+    "status": "Terminated",
+    "change": "results-posted",
+    "what": "Results were posted on 21 December. The record says the sponsor terminated the study. It enrolled 515 people, and the main Part 2 outcome was overall survival.",
+    "who": "515 people with untreated advanced gastric or junction cancer with FGFR2b overexpression",
+    "sponsor": "Amgen",
+    "sources": [
+     {
+      "label": "ClinicalTrials.gov NCT05111626",
+      "url": "https://clinicaltrials.gov/study/NCT05111626"
+     }
+    ]
+   },
+   {
+    "id": "nct06617455-fezolinetant-breast-cancer-hot-flashes",
+    "area": "women",
+    "title": "Fezolinetant for hot flashes in people with breast cancer on endocrine therapy",
+    "nct": "NCT06617455",
+    "phase": "2",
+    "status": "Terminated",
+    "change": "results-posted",
+    "what": "Results were posted on 21 December. The trial ended early with the stated reason lack of patient interest, and enrolled only 9 people.",
+    "who": "9 people with breast cancer taking endocrine therapy and having vasomotor symptoms",
+    "sponsor": "University of Michigan Rogel Cancer Center",
+    "sources": [
+     {
+      "label": "ClinicalTrials.gov NCT06617455",
+      "url": "https://clinicaltrials.gov/study/NCT06617455"
+     }
+    ]
+   }
+  ],
+  "funding": []
+ },
+ "chatter": [
+  {
+   "id": "chatter-rw-lund-misconduct-board-prasad",
+   "area": "cancer",
+   "kind": "retraction",
+   "title": "Swedish board finds a former Lund researcher guilty of misconduct over a breast cancer figure",
+   "where": "Retraction Watch",
+   "signal": "Retraction Watch report of 21 December",
+   "gist": "Sweden's misconduct board found Chandra Prakash Prasad guilty of falsifying a figure in a 2016 paper and cleared three colleagues. He plans to appeal, and another paper is under scrutiny.",
+   "sources": [
+    {
+     "label": "Retraction Watch: Sweden misconduct board finding",
+     "url": "https://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/"
+    }
+   ]
+  },
+  {
+   "id": "chatter-aacr-sabcs-ai-superconvergence",
+   "area": "cancer",
+   "kind": "conference",
+   "title": "SABCS 2026 sessions looked at AI in pathology and cancer care",
+   "where": "San Antonio Breast Cancer Symposium",
+   "signal": "AACR blog post of 21 December on the 8 to 11 December meeting",
+   "gist": "Speakers described AI that helps junior pathologists and sorts patients for sequencing. One talk showed hidden text in images can fool general AI models into calling cancer images healthy.",
+   "sources": [
+    {
+     "label": "AACR blog: Eye on AI at SABCS 2026",
+     "url": "https://www.aacr.org/blog/2026/12/21/eye-on-ai-superconvergence-of-artificial-intelligence-and-cancer-care-at-sabcs-2026/"
+    }
+   ]
+  },
+  {
+   "id": "chatter-nano-letters-correction-caf-nanoagent",
+   "area": "cancer",
+   "kind": "correction",
+   "title": "Nano Letters corrects a paper on a carrier-free nanoagent targeting fibroblast metabolism",
+   "where": "Nano Letters",
+   "signal": "Correction notice indexed on 21 December",
+   "gist": "A correction was issued for a paper on a carrier-free nanoagent that targets cancer-associated fibroblasts to improve chemotherapy penetration. Read from the title only: what changed was not seen.",
+   "sources": [
+    {
+     "label": "Nano Letters: correction notice",
+     "url": "https://doi.org/10.1021/acs.nanolett.6c05883",
+     "doi": "10.1021/acs.nanolett.6c05883"
+    }
+   ]
+  }
+ ],
+ "curiosity": {
+  "id": "motive-enzyme-powered-vesicles-tumour-lymph-node",
+  "area": "cancer",
+  "title": "Enzymes turn cell vesicles into tiny swimmers that steer toward a signal",
+  "gist": "In mice, vesicles made to carry enzymes moved on their own toward chemical cues, delivering a chemotherapy drug to tumours or an immune activator to lymph nodes.",
+  "body": [
+   "Extracellular vesicles are small packets cells release. The authors assembled enzymes on them so that the enzymes break down chemicals nearby and push the vesicle along, in the manner of a micromotor.",
+   "A catalase version carried a chemotherapy drug to tumour tissue. A urease version carried an immune agonist to lymph nodes, matured dendritic cells and activated CD8 T cells. Survival of tumour-bearing mice improved."
+  ],
+  "evidence": {
+   "type": "animal",
+   "model": "Tumour-bearing mice",
+   "limitation": "Read from the abstract only: group sizes and effect sizes were not seen, and the findings are not shown in people."
+  },
+  "terms": [
+   {
+    "term": "Extracellular vesicle",
+    "def": "A small membrane packet that cells release to send material to other cells."
+   },
+   {
+    "term": "Dendritic cell",
+    "def": "An immune cell that presents targets to T cells."
+   }
+  ],
+  "sources": [
+   {
+    "label": "ACS Nano: MOTIVE enzyme-driven vesicle motors",
+    "url": "https://doi.org/10.1021/acsnano.6c17208",
+    "doi": "10.1021/acsnano.6c17208",
+    "access": "paywall"
+   }
+  ]
+ },
+ "jobs": [],
+ "note": "The sweep brief was missing, so the run swept first. Papers rest on PubMed abstracts and several cards say abstract only. No helpers used. No jobs or funding calls were verified."
+}
