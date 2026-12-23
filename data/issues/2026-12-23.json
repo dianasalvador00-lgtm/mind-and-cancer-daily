@@ -1,0 +1,749 @@
+{
+  "date": "2026-12-23",
+  "number": 37,
+  "title": "Osimertinib after progression delays lung cancer; blood DNA tracks a childhood tumour",
+  "dek": "Continuing a targeted pill with chemotherapy bought 2.4 more months before progression in EGFR lung cancer. Also: a safe but inactive IL-6 plus PD-1 pancreatic trial, a CAR-T approval, brain charts, a light-driven nanorobot and neon tetra lasers.",
+  "palette": "ocean-ember",
+  "tldr": [
+    {
+      "text": "In 90 people with EGFR lung cancer, adding chemotherapy to osimertinib gave 6.2 versus 3.8 months without progression.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 35 people with metastatic pancreatic cancer, blocking IL-6 and PD-1 together was safe but gave no tumour responses.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 73 children with a rare lung tumour, blood tests for tumour DNA flagged progression a median of 5.3 weeks early.",
+      "area": "rare"
+    },
+    {
+      "text": "Brain charts built from 43,037 scans show Chinese cortex development differs from charts built on mostly white cohorts.",
+      "area": "mind"
+    },
+    {
+      "text": "In 261 women with preterm labour, amniotic fluid testing cut full steroid courses from 96.3% to 44.9%.",
+      "area": "women"
+    }
+  ],
+  "top": [
+    {
+      "id": "epona-osimertinib-continuation-egfr-nsclc-jco",
+      "area": "cancer",
+      "title": "Continuing osimertinib with chemotherapy delayed progression in EGFR lung cancer with brain metastases",
+      "gist": "In 90 people with EGFR-mutant lung cancer whose spread had progressed outside the brain, adding chemotherapy to continued osimertinib gave 6.2 versus 3.8 months without progression. Overall survival was the same.",
+      "evidence": {
+        "type": "human-rct",
+        "model": "Randomised phase II trial (TORG1938)",
+        "n": "90 (45 per group)",
+        "limitation": "Overall survival came from an interim look (61 deaths) and showed no difference. Severe side effects were more common with osimertinib added."
+      },
+      "why": "It tests a common choice after a targeted pill stops working: keep it or stop it. Continuing it delayed brain progression, at the price of more side effects.",
+      "details": [
+        "People had EGFR-mutated nonsquamous lung cancer, brain metastases that had been controlled for at least 32 weeks on osimertinib, and growth outside the brain. They were randomly assigned 1 to 1 to platinum-pemetrexed chemotherapy with or without continued osimertinib, between 2020 and 2025.",
+        "Median time without progression was 6.2 months with osimertinib versus 3.8 months with chemotherapy alone (hazard ratio 0.49, 95% CI 0.31 to 0.76). Brain progression without earlier progression elsewhere occurred in 6 versus 19 people; the 12-month cumulative incidence was 11.1% versus 40.0%.",
+        "Grade 3 or worse adverse events occurred in 80.0% versus 53.3% of people, including a low neutrophil count (51.1% versus 33.3%) and anaemia (44.4% versus 15.6%)."
+      ],
+      "didNotShow": "It did not show longer survival: median overall survival was 17.6 versus 17.4 months at an interim look (hazard ratio 0.83, 95% CI 0.50 to 1.39).",
+      "terms": [
+        {
+          "term": "EGFR",
+          "def": "A protein on the cell surface that sends growth signals; certain mutations in its gene drive some lung cancers."
+        },
+        {
+          "term": "osimertinib",
+          "def": "A daily pill that blocks the mutated growth-signal protein found in some lung cancers."
+        },
+        {
+          "term": "hazard ratio",
+          "def": "A number comparing how fast events happen in two groups; below 1 means fewer events in the treated group."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "6.2 months",
+            "note": "With osimertinib added",
+            "key": true
+          },
+          {
+            "label": "3.8 months",
+            "note": "Chemotherapy alone"
+          }
+        ],
+        "caption": "Median time without progression in 90 people (45 per group)."
+      },
+      "sources": [
+        {
+          "label": "Journal of Clinical Oncology: EPONA (TORG1938) trial",
+          "url": "https://doi.org/10.1200/jco-26-02795",
+          "doi": "10.1200/jco-26-02795"
+        }
+      ],
+      "forYou": "Relevant to what happens after targeted therapy resistance and to brain metastasis control."
+    },
+    {
+      "id": "il6-pd1-siltuximab-spartalizumab-pdac-phase-ib-ii",
+      "area": "cancer",
+      "title": "Blocking IL-6 and PD-1 together was safe in pancreatic cancer but gave no responses",
+      "gist": "In 35 heavily treated people with metastatic pancreatic cancer, an IL-6 blocker plus a PD-1 blocker was safe. No tumour shrank. Median survival was 2.8 months in the expansion group.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "1/2",
+        "status": "Completed, published",
+        "n": "35 people",
+        "limitation": "Single centre, open label, no control group, in heavily pretreated people. Tumour biopsies were few."
+      },
+      "why": "Pancreatic tumours are dense and hold few T cells. Blocking IL-6 shifted blood signals but did not bring T cells into the tumour, so other combinations are needed.",
+      "details": [
+        "Phase Ib dose escalation enrolled 10 people. The phase II expansion enrolled 25, who received one cycle of spartalizumab alone or with siltuximab, then crossed over.",
+        "No dose-limiting toxicity was seen. Median progression-free and overall survival were 2.0 and 6.2 months in escalation and 1.9 and 2.8 months in expansion. There were no objective responses, and stable disease in 9.7% at the recommended dose.",
+        "In the blood, IL-9, IL-12p40, IP-10 and ENA-78 rose with the combination but not with spartalizumab alone. Regulatory T cells and B cells rose later. Paired liver biopsies showed sparse lymphocytes and little change in tumour T cells."
+      ],
+      "didNotShow": "It did not show tumour responses or more T cells inside the tumour. The biopsy samples were too few to be conclusive.",
+      "terms": [
+        {
+          "term": "IL-6",
+          "def": "A signalling protein made by many cells that drives inflammation and can dampen immune attack on tumours."
+        },
+        {
+          "term": "PD-1",
+          "def": "A brake protein on T cells that some cancers use to avoid being attacked."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Clinical Cancer Research: IL-6 and PD-1 blockade in pancreatic cancer",
+          "url": "https://doi.org/10.1158/1078-0432.CCR-26-2645",
+          "doi": "10.1158/1078-0432.CCR-26-2645"
+        }
+      ],
+      "forYou": "Relevant to pancreatic cancer stroma, fibroblast signalling and immunotherapy resistance."
+    },
+    {
+      "id": "anito-cel-fda-approval-myeloma-gilead-news",
+      "area": "cancer",
+      "title": "FDA approves Gilead's anito-cel CAR-T therapy for multiple myeloma",
+      "gist": "News outlets report that the FDA approved Gilead's CAR-T cell therapy anito-cel for multiple myeloma, setting up competition with J&J and Legend's Carvykti.",
+      "evidence": {
+        "type": "news",
+        "limitation": "Read from news summaries only. The approved indication, label and trial numbers were not seen."
+      },
+      "why": "The decision was due on 23 December. A second CAR-T option in myeloma will compete with Carvykti, with safety and access likely to matter.",
+      "details": [
+        "An earlier issue covered the pivotal data and the pending decision. Today's reports confirm the approval and frame it as a contest with the current market leader."
+      ],
+      "didNotShow": "The approved patient group, price and label warnings were not confirmed from the regulator.",
+      "terms": [
+        {
+          "term": "CAR-T",
+          "def": "A treatment in which a person's own immune cells are engineered to recognise and attack cancer cells."
+        },
+        {
+          "term": "multiple myeloma",
+          "def": "A cancer of plasma cells, a type of antibody-making cell, in the bone marrow."
+        }
+      ],
+      "sources": [
+        {
+          "label": "STAT: FDA approves Gilead's multiple myeloma cell therapy",
+          "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/",
+          "access": "paywall"
+        },
+        {
+          "label": "Endpoints: Gilead's CAR-T approval sets up battle with Carvykti",
+          "url": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/"
+        }
+      ]
+    },
+    {
+      "id": "ppb-dicer1-ctdna-registry-clin-cancer-res",
+      "area": "rare",
+      "title": "Tumour DNA in blood tracked childhood pleuropulmonary blastoma and flagged progression about 5 weeks early",
+      "gist": "In 73 children with a rare lung tumour, circulating tumour DNA was found before treatment in 11 of 13 with advanced disease (85%), and in none of 8 after surgery.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "73 patients, 482 samples",
+        "limitation": "Small subgroups (13 and 8 people), a moderate link to tumour size (p=0.051), and each assay needs the tumour sequenced first."
+      },
+      "why": "It shows a blood test can follow a rare childhood cancer in real time, including the short rise after chemotherapy starts, a possible early read on response.",
+      "details": [
+        "The tumour, pleuropulmonary blastoma, nearly always carries DICER1 changes. A hotspot change in each tumour was used to build a personalised droplet digital PCR assay, then blood was tested over time in the International PPB/DICER1 Registry.",
+        "After chemotherapy began, DNA levels spiked within 1 to 2 days before falling quickly. In surveillance, it was detectable a median of 5.3 weeks before clinical progression.",
+        "In type I tumours, the DICER1 change was detectable only in people with somatic mosaicism."
+      ],
+      "didNotShow": "It did not show that acting on the blood result improves outcomes; the authors call for more study.",
+      "terms": [
+        {
+          "term": "circulating tumour DNA",
+          "def": "Fragments of tumour DNA in the blood that a test can detect and measure."
+        },
+        {
+          "term": "droplet digital PCR",
+          "def": "A test that splits a sample into thousands of droplets to count rare DNA copies."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Clinical Cancer Research: ctDNA in pleuropulmonary blastoma",
+          "url": "https://doi.org/10.1158/1078-0432.ccr-26-1981",
+          "doi": "10.1158/1078-0432.ccr-26-1981"
+        }
+      ],
+      "forYou": "Relevant to liquid biopsy design for rare tumours."
+    },
+    {
+      "id": "crispr-sensitizer-screens-drug-hypersensitivity-cancer-discov",
+      "area": "cancer",
+      "title": "CRISPR screens link recurrent gene losses to unexpected cancer drug sensitivities",
+      "gist": "Screens of 59 cancer drugs found gene losses that recur across human cancers and predict sensitivity, for example to cytarabine and decitabine in colorectal cancer.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "CRISPR drug modifier screens",
+        "n": "59 compounds",
+        "limitation": "Read from the abstract only. It reports no patient validation or sample numbers."
+      },
+      "why": "Rare mutations that add up across many cancers could guide use of existing drugs beyond their approved cancers.",
+      "didNotShow": "The abstract does not show that these predictions work in patients.",
+      "terms": [
+        {
+          "term": "CRISPR screens",
+          "def": "Lab experiments that switch off genes one at a time to see which change how cells respond to a drug."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Discovery: CRISPR sensitizer screens",
+          "url": "https://doi.org/10.1158/2159-8290.cd-25-1847",
+          "doi": "10.1158/2159-8290.cd-25-1847"
+        }
+      ],
+      "forYou": "Relevant to biomarker-guided drug repurposing."
+    },
+    {
+      "id": "proteocoro-sal-saliva-protein-corona-npc-adv-sci",
+      "area": "cancer",
+      "title": "Silica particles that capture saliva proteins gave a 20-protein panel for nasopharyngeal cancer",
+      "gist": "Silica particles enriched scarce saliva proteins, then a 20-protein panel separated nasopharyngeal cancer patients from healthy controls with an AUC of 0.972.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "Human saliva proteomics plus two cell lines",
+        "limitation": "The abstract compares patients with healthy controls only and gives no group sizes. The panel needs independent validation."
+      },
+      "why": "It applies a nanoparticle protein corona as a sample-prep tool, finding more disease proteins in a fluid that is easy to collect.",
+      "details": [
+        "Of 15 particles tested, 10 micrometre silica worked best, raising protein identifications by 89% and covering 24% more FDA-approved biomarker proteins than untreated saliva. In patient samples it found over 7,000 proteins."
+      ],
+      "didNotShow": "It did not show the panel separates cancer from other diseases, or works in an early-stage cohort.",
+      "terms": [
+        {
+          "term": "AUC",
+          "def": "A score from 0.5 to 1 for how well a test separates two groups; 1 is perfect."
+        },
+        {
+          "term": "protein corona",
+          "def": "The layer of proteins that coats a particle once it meets a biological fluid such as saliva."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Advanced Science: protein corona salivary proteomics",
+          "url": "https://doi.org/10.1002/advs.79244",
+          "doi": "10.1002/advs.79244"
+        }
+      ],
+      "forYou": "Relevant to nanoparticle protein corona effects and liquid biopsy."
+    },
+    {
+      "id": "population-specific-brain-charts-chinese-nat-hum-behav",
+      "area": "mind",
+      "title": "Brain charts from 43,037 Chinese participants differ from charts built on mostly white cohorts",
+      "gist": "Compared with 56,339 mostly white participants, Chinese brain charts show longer development of association cortex and faster growth of primary visual cortex.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "43,037 vs 56,339 scans",
+        "limitation": "Pooled scans from many sites. The abstract gives no effect sizes."
+      },
+      "why": "Reference curves set the benchmark for what counts as typical. Charts built on one population can misjudge another.",
+      "didNotShow": "It did not show whether chart differences change diagnoses or treatment.",
+      "terms": [
+        {
+          "term": "brain chart",
+          "def": "A set of reference curves showing how a brain measure changes with age, like a child growth chart."
+        },
+        {
+          "term": "association cortex",
+          "def": "Brain regions that combine information from several senses and support planning and thinking."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Human Behaviour: population-specific brain charts",
+          "url": "https://doi.org/10.1038/s41562-026-02581-7",
+          "doi": "10.1038/s41562-026-02581-7"
+        }
+      ],
+      "forYou": "Relevant to normative modelling and diversity in neuroimaging reference data."
+    }
+  ],
+  "bench": [
+    {
+      "id": "ir-controlled-bite-nanorobot-nucleolin-nat-cancer",
+      "area": "cancer",
+      "title": "An infrared-controlled T cell-engaging nanorobot targets nucleolin for mechanically controlled immunotherapy in solid tumors",
+      "headline": "A light-driven gold and copper oxide particle links T cells to tumour cells, applies force on cue and slowed tumour growth in mice.",
+      "authors": "Zhang Y, Cui T, Zhao H, et al.",
+      "venue": "Nature Cancer",
+      "published": "2026-12-21",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse tumour models (not specified in abstract)",
+        "limitation": "Read from the abstract only (paywalled). No group sizes, tumour types or effect sizes were seen."
+      },
+      "question": "Can a particle that moves and pulls on cells help bispecific T cell engagers reach and activate T cells inside solid tumours?",
+      "approach": "The team coated Janus gold and copper oxide particles with two aptamers, one for CD3 on T cells and one for nucleolin on tumour cells. Near-infrared light drives movement and applies force.",
+      "model": "Cell experiments and in vivo tumour-bearing animals. The abstract does not name the models.",
+      "result": "Self-driven motion improved tumour accumulation and penetration. Under light, the robot pulled on the T cell receptor and tumour cells, switching on co-stimulation and T cell function. Treatment significantly slowed tumour growth without apparent adverse effects.",
+      "limitations": "Animal data only, from an abstract. Safety, scale-up and delivery to deep or human tumours are open questions.",
+      "meaning": "It suggests light and mechanical force could serve as a switch for T cell engagement in dense solid tumours.",
+      "terms": [
+        {
+          "term": "T cell engager",
+          "def": "A molecule with one arm for a T cell and one for a tumour cell, bringing them together."
+        },
+        {
+          "term": "aptamer",
+          "def": "A short strand of DNA or RNA that folds to bind one target molecule."
+        },
+        {
+          "term": "nucleolin",
+          "def": "A protein on the tumour cell surface that the robot's aptamer targets."
+        },
+        {
+          "term": "Janus particle",
+          "def": "A particle whose two sides are made of different materials."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Robot enters tumour"
+          },
+          {
+            "label": "Binds both cells"
+          },
+          {
+            "label": "Light applies force"
+          },
+          {
+            "label": "T cell activates"
+          }
+        ],
+        "links": [
+          "moves",
+          "links",
+          "pulls"
+        ],
+        "caption": "How the light-driven robot is described to engage T cells, from the abstract."
+      },
+      "sources": [
+        {
+          "label": "Nature Cancer: BiTE-robot nanorobot",
+          "url": "https://doi.org/10.1038/s43018-026-01288-y",
+          "doi": "10.1038/s43018-026-01288-y",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to nanoparticle penetration of dense stroma and light-controlled immunotherapy."
+    },
+    {
+      "id": "smart-brain-resistance-training-menopause-bmc-med",
+      "area": "mind",
+      "title": "Study of Menopause and Resistance Training for Brain Health (SMART brain): a randomized controlled trial",
+      "headline": "In 35 midlife women, strength training improved memory in perimenopause and task switching after menopause, in a small pilot.",
+      "authors": "Faridi W, Burma SJ, Nel HJ, et al.",
+      "venue": "BMC Medicine",
+      "published": "2026-12-22",
+      "evidence": {
+        "type": "human-rct",
+        "n": "35 (17 training, 18 wait-list)",
+        "limitation": "Small pilot with a wait-list control. Findings rest on interaction tests (p<0.05); the abstract gives no effect sizes."
+      },
+      "question": "Does resistance training help cognition, and does the stage of menopause change the response?",
+      "approach": "Women aged 45 to 60 were randomised to 9 months of supervised twice-weekly progressive training or a wait-list, stratified by hormone therapy use and stage.",
+      "model": "Assessor-blinded pilot sub-study of the STOP-EM trial: 40 recruited, 35 took part. Cognition was primary; brain blood flow by fNIRS was secondary.",
+      "result": "Group-by-stage interactions appeared for episodic memory and set-shifting. Training improved memory in perimenopause and set-shifting after menopause. Task-related haemoglobin rose in left prefrontal cortex after menopause only.",
+      "limitations": "Pilot size, wait-list design, no effect sizes in the abstract, and many outcomes tested.",
+      "meaning": "The menopausal stage may shape how exercise helps the brain, so trials should record it.",
+      "terms": [
+        {
+          "term": "perimenopause",
+          "def": "The years before the final period when hormone levels begin to swing."
+        },
+        {
+          "term": "set-shifting",
+          "def": "The ability to switch between rules or tasks."
+        },
+        {
+          "term": "fNIRS",
+          "def": "A method that uses near-infrared light on the scalp to track blood oxygen changes in the brain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "BMC Medicine: SMART brain trial",
+          "url": "https://doi.org/10.1186/s12916-026-05258-0",
+          "doi": "10.1186/s12916-026-05258-0",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to midlife brain health, hormones and exercise trial design."
+    },
+    {
+      "id": "optim-amniocentesis-preterm-labour-rct-ajog",
+      "area": "women",
+      "title": "Amniocentesis-informed management strategy reduces completion of the initial antenatal corticosteroid course and hospital stay in preterm labor: the OPTIM randomized controlled trial",
+      "headline": "Testing amniotic fluid to guide care cut full steroid courses from 96.3% to 44.9% and hospital stay from 5.1 to 3.5 days in threatened preterm labour.",
+      "authors": "Cobo T, Boada D, Herraiz I, et al.",
+      "venue": "American Journal of Obstetrics and Gynecology",
+      "published": "2026-12-22",
+      "evidence": {
+        "type": "human-rct",
+        "n": "261 analysed (134 vs 127)",
+        "limitation": "Not powered for maternal or neonatal safety or noninferiority, so benefit or harm cannot be excluded."
+      },
+      "question": "Can amniocentesis-based risk prediction spare low-risk people from unneeded steroids and hospital stays in preterm labour?",
+      "approach": "People were randomised 1 to 1 to standard care or an amniocentesis-informed strategy. Low-risk people skipped the full steroid course and went home within 24 hours; high-risk people got steroids plus antibiotics.",
+      "model": "Pragmatic multicentre randomised trial at 15 Spanish hospitals, singleton pregnancies at 23+0 to 34+6 weeks with intact membranes; 278 randomised.",
+      "result": "Full steroid course: 96.3% versus 44.9% (RR 0.47, 95% CI 0.39 to 0.57). Mean stay: 5.1 versus 3.5 days. Antibiotics: 34.3% versus 55.6%. Chorioamnionitis: 5% versus 3%. Delivery timing did not differ.",
+      "limitations": "No power to judge safety. Doctors chose care in the standard group. Neonatal outcomes were not the main aim.",
+      "meaning": "It supports testing whether fluid-based risk models can trim unneeded interventions, in larger safety trials.",
+      "terms": [
+        {
+          "term": "amniocentesis",
+          "def": "A procedure that takes a sample of the fluid around the fetus with a needle."
+        },
+        {
+          "term": "antenatal corticosteroids",
+          "def": "Steroid drugs given in pregnancy to speed up fetal lung development before preterm birth."
+        },
+        {
+          "term": "chorioamnionitis",
+          "def": "An infection or inflammation of the membranes around the fetus."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "44.9%",
+            "note": "Amniocentesis-informed care",
+            "key": true
+          },
+          {
+            "label": "96.3%",
+            "note": "Standard care"
+          }
+        ],
+        "caption": "Share who completed the full steroid course."
+      },
+      "sources": [
+        {
+          "label": "American Journal of Obstetrics and Gynecology: OPTIM trial",
+          "url": "https://doi.org/10.1016/j.ajog.2026.10.029",
+          "doi": "10.1016/j.ajog.2026.10.029"
+        }
+      ],
+      "forYou": "Relevant to risk-guided de-escalation trial design."
+    }
+  ],
+  "method": {
+    "id": "replenishable-tpu-implant-star-protocols",
+    "title": "Build a refillable soft implant for repeated local drug delivery in mice",
+    "gist": "A STAR Protocols method builds a soft plastic reservoir with a laser-cut porous membrane and a catheter, refilled to deliver therapy to the abdomen of mice.",
+    "field": "cancer",
+    "useWhen": "You need to give a therapy locally several times in a mouse model of peritoneal cancer through one implant.",
+    "steps": [
+      {
+        "title": "Design the molds",
+        "text": "In design software, make a 100 by 150 mm positive mold with a 6.5 mm wide, 2 mm high dome (2.5 mm fillet) in a 5 by 4 array, a catheter inlet strip and 2.5 mm vacuum holes. Make the matching negative mold. Export both as STL."
+      },
+      {
+        "title": "Print the molds",
+        "text": "Print in heat-resistant resin (the authors used photopolymer resin on a Form 4 printer). Tilt negative molds so resin does not pool, avoid internal supports, then wash off resin and finish in the curing unit with the resin maker's settings. Check for warping before each use."
+      },
+      {
+        "title": "Laser cut the membrane",
+        "text": "Design a 5.5 mm circle of 100 micrometre pores, 0.28 mm centre to centre (10% porosity). Refocus, then cut 0.15 mm TPU at 0.4% speed, 2000 Hz and 18% power. Check pores by microscope, and by SEM for in vivo use."
+      },
+      {
+        "title": "Thermoform the domes",
+        "text": "Clamp 0.15 mm TPU in a vacuum thermoformer over the positive mold. Heat about 60 s until it sags, apply vacuum, cool 60 s, peel off and cut out the domes. This thermoforming step sets the dome shape."
+      },
+      {
+        "title": "Heat seal the reservoir",
+        "text": "Put a dome in the negative mold and press 1 s at 165 C under Teflon. Add a Teflon strip in the catheter channel, lay the porous membrane over the dome with pores centred, press 3 to 4 s, remove the strip and trim."
+      },
+      {
+        "title": "Attach the catheter",
+        "text": "Cut 5 cm of micro-renathane tubing (0.84 mm outer diameter). Hold it on a 0.31 mm PTFE mandrel, advance it to the reservoir opening and slide 10 mm of 2.4 mm heat shrink tubing over the junction."
+      },
+      {
+        "title": "Seal with heat shrink",
+        "text": "Preheat an aluminium block in the heat press for 192 s. Pass the junction through the 5 mm hole and heat for 192 s to seal the catheter to the reservoir. The paper then covers testing implant function."
+      }
+    ],
+    "pitfalls": [
+      "Uneven domes: once the TPU sags, remove heat and apply vacuum. Overheating thin 0.08 mm TPU makes it fragile.",
+      "Partial seals: centre the membrane and keep heat press time and temperature constant.",
+      "Re-check pore diameter whenever laser settings or TPU thickness change."
+    ],
+    "safety": "The laser and the 165 C heat press are burn and eye hazards: keep the laser cover shut until the run ends. Follow your institution's rules for lasers, animal work and implant sterility.",
+    "source": {
+      "label": "STAR Protocols (CC BY-NC-ND): fabricating a replenishable implant",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105020",
+      "doi": "10.1016/j.xpro.2026.105020",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "TPU",
+        "def": "A flexible plastic that softens with heat and can be shaped and sealed."
+      },
+      {
+        "term": "thermoforming",
+        "def": "Shaping a heated plastic sheet over a mold, here pulled down by vacuum."
+      }
+    ],
+    "forYou": "Relevant to localised drug delivery devices and peritoneal cancer models."
+  },
+  "learn": {
+    "question": "What is progression-free survival, and why is it not overall survival?",
+    "answer": "Progression-free survival is the time until a tumour grows or the person dies. Overall survival is the time until death from any cause. A drug can lengthen the first and leave the second unchanged.",
+    "analogy": "Progression-free survival is how long a car runs before the warning light; overall survival is how long until the journey ends.",
+    "body": [
+      "Trials use progression-free survival because it ends sooner, so results arrive earlier. It counts the first sign that the treatment has stopped working: a scan showing growth, or death.",
+      "Overall survival is harder to move. After the first treatment fails, people get other treatments that blur differences between groups. A gain in the first may never show up in the second.",
+      "The osimertinib trial in today's issue shows the pattern. Median progression-free survival was 6.2 versus 3.8 months, but median overall survival was 17.6 versus 17.4 months at an interim look. Both numbers matter, along with side effects."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Treatment starts"
+        },
+        {
+          "label": "Tumour stable"
+        },
+        {
+          "label": "Tumour grows",
+          "note": "Progression-free survival ends"
+        },
+        {
+          "label": "Death",
+          "note": "Overall survival ends"
+        }
+      ],
+      "links": [
+        "holds",
+        "progresses",
+        "later"
+      ],
+      "caption": "Progression-free survival stops at growth; overall survival stops at death."
+    },
+    "terms": [
+      {
+        "term": "median",
+        "def": "The middle value: half of people had a longer time and half a shorter time."
+      }
+    ],
+    "seenIn": [
+      "epona-osimertinib-continuation-egfr-nsclc-jco"
+    ],
+    "sources": [
+      {
+        "label": "NCI dictionary: progression-free survival",
+        "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/progression-free-survival"
+      },
+      {
+        "label": "NCI dictionary: overall survival",
+        "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/overall-survival"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "mitazalimab-mfolfirinox-pancreatic-nct04888312",
+        "area": "cancer",
+        "title": "Mitazalimab with mFOLFIRINOX in untreated metastatic pancreatic cancer",
+        "nct": "NCT04888312",
+        "phase": "1/2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted. In 95 people, objective response was 42.1% at 900 micrograms per kg in the phase 2 expansion and 22.7% at 450. One dose-limiting toxicity occurred in the 900 cohort.",
+        "who": "Adults with previously untreated metastatic pancreatic ductal adenocarcinoma",
+        "sponsor": "Alligator Bioscience AB",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov record NCT04888312",
+            "url": "https://clinicaltrials.gov/study/NCT04888312"
+          }
+        ]
+      },
+      {
+        "id": "centanafadine-escitalopram-mdd-nct05536414",
+        "area": "mind",
+        "title": "Centanafadine alone or with escitalopram in major depression",
+        "nct": "NCT05536414",
+        "phase": "2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted. In 337 adults, the MADRS depression score fell 16.70 points with combined drugs, 14.23 with centanafadine, 16.57 with escitalopram and 14.89 with placebo at week 6.",
+        "who": "Adults aged 18 to 65 with major depression and inadequate response to prior antidepressants",
+        "sponsor": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov record NCT05536414",
+            "url": "https://clinicaltrials.gov/study/NCT05536414"
+          }
+        ]
+      },
+      {
+        "id": "late-onset-epilepsy-neurodegeneration-nct08008793",
+        "area": "mind",
+        "title": "Neurodegenerative disease in new epilepsy after age 55",
+        "nct": "NCT08008793",
+        "phase": "n/a",
+        "status": "Active, not recruiting",
+        "change": "new",
+        "what": "New record, first posted 22 December 2026. 60 people diagnosed with epilepsy after 55 are tested for dementia causes and followed for 2 years with cognitive tests, EEG and MRI.",
+        "who": "People with new late-onset focal epilepsy of unknown cause",
+        "sponsor": "University Hospital, Strasbourg, France",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov record NCT08008793",
+            "url": "https://clinicaltrials.gov/study/NCT08008793"
+          }
+        ]
+      }
+    ],
+    "funding": [
+      {
+        "id": "damon-runyon-postdoc-fellowship-spring-2027",
+        "area": "cancer",
+        "title": "Damon Runyon Postdoctoral Fellowship Award, spring 2027 round",
+        "funder": "Damon Runyon Cancer Research Foundation",
+        "deadline": "2027-03-15",
+        "amount": "US$300,000 over four years",
+        "eligibility": "MD, PhD or equivalent degree and a mentor in a tenured or tenure-track post. Non-US citizens must work at a US institution.",
+        "sources": [
+          {
+            "label": "OncoDaily grant listing",
+            "url": "https://oncodaily.com/grant/damon-runyon-656094"
+          }
+        ]
+      }
+    ]
+  },
+  "chatter": [
+    {
+      "id": "rw-authorship-swap-environmental-research",
+      "area": "other",
+      "kind": "retraction",
+      "title": "Journal retracts a paper whose author list changed twice",
+      "where": "Retraction Watch",
+      "signal": "Retraction Watch report of 22 December 2026; the paper had 5 citations",
+      "gist": "Environmental Research retracted a paper on 26 September after all 11 authors were replaced, then their affiliations changed. Elsevier cited an unauthorised authorship change.",
+      "sources": [
+        {
+          "label": "Retraction Watch: how did 11 authors become 11 different people?",
+          "url": "https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/"
+        }
+      ]
+    },
+    {
+      "id": "nci-26-advances-cancer-research-2026",
+      "area": "cancer",
+      "kind": "debate",
+      "title": "NCI director lists 26 advances that shaped cancer research in 2026",
+      "where": "NCI Cancer Currents blog",
+      "signal": "Blog post of 22 December 2026 listing 26 items",
+      "gist": "The list includes FDA approval of daraxonrasib for metastatic pancreatic cancer in August, falling US cancer death rates and an NCI-supported blood test for pancreatic cancer.",
+      "sources": [
+        {
+          "label": "NCI: 26 advances that shaped cancer research in 2026",
+          "url": "https://www.cancer.gov/news-events/cancer-currents-blog/2026/26-advances-shaped-cancer-research-2026"
+        }
+      ]
+    },
+    {
+      "id": "mastodon-robotic-third-thumb-brain-adaptation",
+      "area": "mind",
+      "kind": "tool",
+      "title": "Mastodon post on a robotic third thumb study",
+      "where": "Mastodon #neuroscience",
+      "signal": "0 favourites and 4 boosts on Mastodon (#neuroscience)",
+      "gist": "A post shares a news article saying the brain adapts to a robotic third thumb almost instantly. The poster says the article never explains the device and names its designer, Dani Clode.",
+      "sources": [
+        {
+          "label": "Mastodon post on the third thumb",
+          "url": "https://hear-me.social/@Jerry/117826273718725720"
+        }
+      ]
+    },
+    {
+      "id": "mastodon-surgical-robotics-review-injury-rates",
+      "area": "other",
+      "kind": "debate",
+      "title": "Mastodon post: robotic precision is not the same as safer surgery",
+      "where": "Mastodon #neuroscience",
+      "signal": "2 favourites and 3 boosts on Mastodon (#neuroscience)",
+      "gist": "A post on a review says robotic help cut positioning errors and procedure time by 54.7 percent in experimental craniotomies, while tissue injury rates stayed stable.",
+      "sources": [
+        {
+          "label": "Mastodon post on surgical robotics",
+          "url": "https://mastodon.social/@aishaahmed1994/117827143088786545"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "neon-tetra-iridophore-laser",
+    "area": "curiosity",
+    "title": "Colour cells from a neon tetra can be made to emit laser light",
+    "gist": "With a fluorescent dye and a pulse of light, the stripe cells of neon tetra fish emitted directional laser light, a manuscript reports.",
+    "body": [
+      "The stripe cells, called iridophores, hold stacks of guanine crystal plates that are spaced almost regularly, like a natural photonic crystal. The team doped the cells with fluorophores and pumped them above threshold. The cells emitted directional coherent light, and a model of the structure explained key features.",
+      "The authors call it the first known laser from the periodicity of photonic crystals in fish cells. The effect needs added dye and a strong pump, and the order is partial, so the cavity is weak."
+    ],
+    "evidence": {
+      "type": "preprint",
+      "limitation": "A manuscript dated 13 August 2026 from an author-hosted PDF; peer review is not confirmed."
+    },
+    "terms": [
+      {
+        "term": "iridophores",
+        "def": "Skin cells that hold stacked crystal plates and reflect light to give shimmering colour."
+      },
+      {
+        "term": "photonic crystal",
+        "def": "A material with a repeating structure that controls how light travels through it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Liu et al.: laser arrays from neon tetra iridophores (manuscript)",
+        "url": "https://mail.mjcrescimanno.people.ysu.edu/recentpapers/laserFish.pdf"
+      },
+      {
+        "label": "Science News: this fish's cells can be turned into tiny lasers",
+        "url": "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "Sweep brief was missing, so the run swept first. Several publisher and news pages block bots, so some items rest on abstracts or news summaries. No jobs were verified."
+}
