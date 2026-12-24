@@ -1,0 +1,696 @@
+{
+  "date": "2026-12-24",
+  "number": 38,
+  "title": "No dementia benefit from menopause hormones; pancreatic cancer pain traced to nerve cells",
+  "dek": "A 13-study review finds no clear dementia link to hormone therapy started near menopause. Also: pancreatic tumours cause pain by stretching nerve support cells, glioblastoma recurs along two paths, and blood markers track low mood in older adults.",
+  "palette": "slate-gold",
+  "tldr": [
+    {
+      "text": "In 353,711 women across 13 studies, starting hormone therapy near menopause showed no clear link to dementia (hazard ratio 1.04).",
+      "area": "mind"
+    },
+    {
+      "text": "In mice with glioblastoma, a light-absorbing nanoparticle guided surgery and all treated mice were alive at day 100.",
+      "area": "cancer"
+    },
+    {
+      "text": "In mice, stretching of nerve-support cells by pancreatic tumours switches on pain signals through PIEZO1 and FGF9.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 11,947 older adults, higher blood NfL or GFAP went with a greater rise in depressive symptoms.",
+      "area": "mind"
+    },
+    {
+      "text": "In 56,179 Danish women starting fertility treatment, about 80 percent had a live birth within five years.",
+      "area": "women"
+    }
+  ],
+  "top": [
+    {
+      "id": "mht-dementia-meta-analysis-alzheimers-dementia",
+      "area": "mind",
+      "title": "Hormone therapy started near menopause showed no clear link to dementia in a 13-study review",
+      "gist": "A review pooled 13 studies and 353,711 women. Starting hormone therapy near menopause was not clearly linked to dementia (hazard ratio 1.04, 95% CI 0.87 to 1.23, in women with a uterus).",
+      "evidence": {
+        "type": "meta-analysis",
+        "model": "Systematic review of trials and cohorts",
+        "n": "13 studies, 353,711 women",
+        "limitation": "Studies disagreed a lot (I2 95.7%), there are few high-quality studies, and in-person follow-up lost more people than record-based follow-up."
+      },
+      "why": "People ask whether hormones given early protect the brain. This review, which added unpublished data from six studies, found no sign of that, so it should not guide treatment for dementia prevention.",
+      "details": [
+        "The authors searched databases up to 8 September 2026. They kept studies of systemic hormone therapy started between ages 45 and 60, or within five years of menopause, compared with placebo or no therapy.",
+        "For all-cause dementia, the pooled hazard ratio was 1.04 (95% CI 0.87 to 1.23) in women with a uterus. For Alzheimer's disease it was 1.08 (0.97 to 1.21). Results were similar when women without a uterus were added. Certainty was rated moderate. Results for cognitive decline were variable."
+      ],
+      "didNotShow": "It did not show that hormone therapy raises or lowers dementia risk, and it did not test treatment started late in life.",
+      "terms": [
+        {
+          "term": "meta-analysis",
+          "def": "A study that combines the results of several earlier studies into one pooled estimate."
+        },
+        {
+          "term": "hazard ratio",
+          "def": "A number comparing how fast events happen in two groups; 1.0 means no difference."
+        },
+        {
+          "term": "hormone therapy",
+          "def": "Treatment with oestrogen, often with a second hormone, to ease symptoms of menopause."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alzheimer's & Dementia: hormone therapy near menopause and dementia",
+          "url": "https://doi.org/10.1002/alz.72067",
+          "doi": "10.1002/alz.72067",
+          "access": "open"
+        },
+        {
+          "label": "Medical Xpress: no clear dementia benefit",
+          "url": "https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html"
+        }
+      ],
+      "forYou": "Relevant to how pooled observational and trial data are weighed when heterogeneity is high."
+    },
+    {
+      "id": "parp11-mhc-i-immune-resistance-cancer-research",
+      "area": "cancer",
+      "title": "Blocking the enzyme PARP11 restored immune recognition of pancreatic cancer cells in mouse and cell models",
+      "gist": "Signals such as adenosine raised PARP11 in cancer cells, which marked MHC-I for destruction. A PARP11 inhibitor restored MHC-I, helped T cells kill pancreatic cancer cells and slowed tumours in mice.",
+      "evidence": {
+        "type": "animal",
+        "model": "Cancer cell lines and mouse tumour models",
+        "n": "Not stated in abstract",
+        "limitation": "Read from the abstract only. Group sizes and effect sizes were not seen, and no human trial data exist for this idea."
+      },
+      "why": "Cancers hide from T cells by losing MHC-I. This work names an enzyme that does it and a drug route that reverses it, including in pancreatic cancer.",
+      "details": [
+        "PARP11 adds a single ADP-ribose unit to MHC-I. That tag triggers ubiquitin attachment and breakdown of MHC-I through the autophagy-lysosome pathway.",
+        "Genetic loss of PARP11 reduced these tags. A PARP11 inhibitor restored MHC-I, made pancreatic cancer cells easier for T cells to kill, curbed tumour growth and slowed resistance to chemotherapy and to RAS inhibitors. In a mouse melanoma model it prevented hyperprogressive disease on checkpoint blockade."
+      ],
+      "didNotShow": "It did not show benefit in people, and it did not report how long the effects lasted or how toxic the inhibitor was.",
+      "terms": [
+        {
+          "term": "PARP11",
+          "def": "An enzyme that attaches a single ADP-ribose tag to other proteins."
+        },
+        {
+          "term": "MHC-I",
+          "def": "A surface molecule that displays pieces of internal proteins so killer T cells can spot sick cells."
+        },
+        {
+          "term": "hyperprogressive disease",
+          "def": "A rapid worsening of a tumour after starting immunotherapy."
+        },
+        {
+          "term": "RAS inhibitor",
+          "def": "A drug that blocks the RAS growth protein, which is mutated in many pancreatic cancers."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Research: PARP11, MHC-I and immunosuppression",
+          "url": "https://doi.org/10.1158/0008-5472.can-26-2402",
+          "doi": "10.1158/0008-5472.can-26-2402",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to combining immune recognition drugs with chemotherapy in pancreatic cancer models."
+    },
+    {
+      "id": "nir-ii-mn-nanonetwork-glioblastoma-acs-nano",
+      "area": "cancer",
+      "title": "A light-absorbing nanoparticle guided glioblastoma surgery and prevented regrowth in mice",
+      "gist": "In mice with glioblastoma, a NIR-II dye nanoparticle lit up tumours for surgery, then heat and manganese release killed leftover cells. All treated mice were alive at day 100.",
+      "evidence": {
+        "type": "animal",
+        "model": "Orthotopic GL261-Luc glioblastoma in mice",
+        "n": "Not stated in abstract",
+        "limitation": "Read from the abstract only. One mouse tumour model, group sizes not seen, and mouse glioma is easier to treat than human glioblastoma."
+      },
+      "why": "Glioblastoma returns near the surgical margin. One agent that images, guides surgery, heats leftover cells and wakes the immune system tackles that gap, and it reports a photothermal efficiency near 74 percent.",
+      "details": [
+        "The authors loosened the packing of aggregation-induced emission molecules, which kept bright NIR-II fluorescence while reaching a photothermal conversion efficiency of about 74 percent. They bound manganese ions with tannic acid in a nanonetwork and added ApoE to help cross the blood-brain barrier.",
+        "The heat from near-infrared light triggered a burst of Mn2+, which strengthened cGAS-STING signalling and immune cell death. Treatment raised splenic central memory T cells, suppressed recurrence after surgery and gave 100% survival at day 100."
+      ],
+      "didNotShow": "It did not show safety in larger animals, the number of mice per group or any test in human tissue.",
+      "terms": [
+        {
+          "term": "NIR-II",
+          "def": "Light at 1000 to 1700 nanometres, which passes deeper through tissue than visible light."
+        },
+        {
+          "term": "photothermal conversion efficiency",
+          "def": "The share of absorbed light that a material turns into heat."
+        },
+        {
+          "term": "cGAS-STING",
+          "def": "An alarm pathway in cells that senses stray DNA and starts an immune response."
+        },
+        {
+          "term": "orthotopic",
+          "def": "Placed in the organ where the tumour normally arises, such as the brain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ACS Nano: NIR-II metal nanotheranostics for glioblastoma",
+          "url": "https://doi.org/10.1021/acsnano.6c16901",
+          "doi": "10.1021/acsnano.6c16901"
+        }
+      ],
+      "forYou": "Relevant to nanoparticle design, near-infrared phototherapy and light dosimetry in brain tumour models."
+    },
+    {
+      "id": "blood-nfl-gfap-depressive-symptoms-aspree",
+      "area": "mind",
+      "title": "Higher blood NfL and GFAP went with worsening depressive symptoms in older adults",
+      "gist": "In 11,947 older adults without dementia, higher blood NfL or GFAP at baseline went with larger rises in depressive symptoms over time. Amyloid and p-tau markers showed no consistent link.",
+      "evidence": {
+        "type": "human-observational",
+        "model": "ASPREE cohort, mixed effects models",
+        "n": "11,947 (4,212 with follow-up)",
+        "limitation": "Observational, so the link may not be causal, and the abstract gives no effect sizes."
+      },
+      "why": "Late-life depression is tied to dementia risk. Markers of nerve damage and glial activation may flag a brain-based form of worsening mood.",
+      "details": [
+        "Symptoms were scored with the 10-item CES-D-10 scale. Baseline NfL or GFAP predicted greater increases in symptoms and a higher chance of following a persistent depressive symptom trajectory.",
+        "In the 4,212 people with follow-up samples, rises in NfL over 7 to 13 years went with rises in symptoms."
+      ],
+      "didNotShow": "It did not show that these markers cause depression, or that a blood test can diagnose depression in one person.",
+      "terms": [
+        {
+          "term": "NfL",
+          "def": "Neurofilament light, a protein released into blood when nerve fibres are damaged."
+        },
+        {
+          "term": "GFAP",
+          "def": "A protein in astrocytes that rises in blood when these brain cells are activated or injured."
+        },
+        {
+          "term": "p-tau181",
+          "def": "A form of the tau protein in blood that tracks Alzheimer's changes in the brain."
+        },
+        {
+          "term": "CES-D-10",
+          "def": "A 10-question scale that scores depressive symptoms."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Biological Psychiatry: blood biomarkers and depressive symptoms",
+          "url": "https://doi.org/10.1016/j.biopsych.2026.12.010",
+          "doi": "10.1016/j.biopsych.2026.12.010"
+        }
+      ],
+      "forYou": "Relevant to using blood markers of neurodegeneration as covariates in psychiatric cohorts."
+    },
+    {
+      "id": "task-optimised-uncertainty-confidence-nat-hum-behav",
+      "area": "mind",
+      "title": "A neural network that estimates its own uncertainty predicted human confidence in sound judgements",
+      "gist": "Models trained to locate sounds and judge pitch produced uncertainty estimates. In people, confidence was lower where the model's estimates varied more across trials.",
+      "evidence": {
+        "type": "computational",
+        "model": "Task-optimised models compared with human judgements",
+        "n": "Not stated in abstract",
+        "limitation": "Read from the abstract only. Two tasks, both hearing, so other senses are untested."
+      },
+      "why": "It suggests the brain's sense of how sure it is may track real uncertainty in perception, and gives a way to test this in other senses.",
+      "details": [
+        "The authors built models that output a probability distribution over a perceptual estimate, instead of a single answer. They compared the spread of that distribution with human confidence ratings.",
+        "Human confidence tracked model confidence across conditions in both sound localisation and pitch perception."
+      ],
+      "didNotShow": "It did not show that the brain computes probability distributions in the same way as the model.",
+      "terms": [
+        {
+          "term": "task-optimised model",
+          "def": "A neural network trained only to do a task well, then compared with human behaviour."
+        },
+        {
+          "term": "confidence judgement",
+          "def": "A person's rating of how sure they are that an answer is right."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Human Behaviour: task-optimised models of sensory uncertainty",
+          "url": "https://doi.org/10.1038/s41562-026-02624-z",
+          "doi": "10.1038/s41562-026-02624-z",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to uncertainty estimation in computational models of perception."
+    },
+    {
+      "id": "fertility-treatment-trajectories-denmark-fertil-steril",
+      "area": "women",
+      "title": "About 80 percent of Danish women starting fertility treatment had a live birth within five years",
+      "gist": "Among 56,179 Danish women who began fertility treatment in 2010 to 2019, 79.8% had a live birth within five years: 65.4% after treatment and 14.3% without it.",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Nationwide register cohort, Denmark",
+        "n": "56,179 women, 236,709 cycles",
+        "limitation": "Register data do not record why people stopped treatment, and Denmark's public system may not match other countries."
+      },
+      "why": "It shows the whole path, not single cycles. Live birth per cycle stayed at 17.6% to 20.0% over 12 cycles. Over one in four women were treated for more than a year.",
+      "details": [
+        "69.5% began with intrauterine insemination and 30.5% with assisted reproductive technology. More than 20% switched to the second after each cycle from cycle three.",
+        "Median treatment time was six months. Five-year reinitiation was 35.7% after a live birth and 19.4% after stopping without one."
+      ],
+      "didNotShow": "It did not measure the psychological or physical cost of treatment, which the authors call for.",
+      "terms": [
+        {
+          "term": "intrauterine insemination",
+          "def": "A treatment in which sperm are placed inside the uterus around ovulation."
+        },
+        {
+          "term": "assisted reproductive technology",
+          "def": "Treatments such as IVF, in which eggs or embryos are handled outside the body."
+        },
+        {
+          "term": "register-based cohort",
+          "def": "A study that follows everyone recorded in national health registers."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "65.4%",
+            "note": "Live birth after treatment",
+            "key": true
+          },
+          {
+            "label": "14.3%",
+            "note": "Live birth without treatment"
+          }
+        ],
+        "caption": "Share of 56,179 women with a live birth within five years, by route."
+      },
+      "sources": [
+        {
+          "label": "Fertility and Sterility: treatment trajectories in Denmark",
+          "url": "https://doi.org/10.1016/j.fertnstert.2026.12.017",
+          "doi": "10.1016/j.fertnstert.2026.12.017"
+        }
+      ],
+      "forYou": "Relevant to survival-style analysis of repeated treatment cycles in registry data."
+    }
+  ],
+  "bench": [
+    {
+      "id": "piezo1-fgf9-perineural-invasion-pain-nat-neurosci",
+      "area": "cancer",
+      "title": "Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling",
+      "headline": "Pancreatic tumour cells invading nerves stretch support cells, which trigger pain through PIEZO1, FGF9 and acid-sensing in sensory neurons.",
+      "authors": "Marini M, Bellantoni E, Chieca M, et al.",
+      "venue": "Nature Neuroscience",
+      "published": "2026-12-22",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse model of nerve invasion plus human samples",
+        "n": "Not stated in abstract",
+        "limitation": "Read from the abstract only. Pain was tested in mice, and the human link is a correlation between FGF9 and pain in tumour samples."
+      },
+      "question": "Why does pancreatic cancer that invades nerves hurt so much, and which cells carry the signal?",
+      "approach": "The team injected pancreatic cancer cells into a nerve in mice, tested pain behaviour, switched PIEZO1 off by silencing or deletion, read gene activity by RNA sequencing and checked human tumour samples.",
+      "model": "Mouse model of perineural invasion by pancreatic ductal adenocarcinoma cells; mouse and human Schwann cells; human pancreatic cancer samples.",
+      "result": "Stretching Schwann cells opened PIEZO1 and caused mechanical allodynia in mice. PIEZO1 silencing or deletion prevented it. PIEZO1 raised FGF9. In human samples, FGF9 was higher in invaded nerves and tumour FGF9 matched pain intensity. In sensory neurons, FGF9 signalling raised carbonic anhydrase and made neurons fire more through acid-sensing channels.",
+      "limitations": "Mouse pain behaviour stands in for human pain. Effect sizes were not in the abstract. The human data show a link, not a cause.",
+      "meaning": "It names a cell route and a target for pancreatic cancer pain that could be tested in drug studies.",
+      "terms": [
+        {
+          "term": "perineural invasion",
+          "def": "Spread of tumour cells along or into nerves."
+        },
+        {
+          "term": "Schwann cell",
+          "def": "A support cell that wraps and feeds peripheral nerve fibres."
+        },
+        {
+          "term": "PIEZO1",
+          "def": "A channel in the cell membrane that opens when the membrane is stretched."
+        },
+        {
+          "term": "allodynia",
+          "def": "Pain caused by a touch that is normally painless."
+        },
+        {
+          "term": "FGF9",
+          "def": "A growth-factor protein that signals through FGF receptors."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Tumour invades nerve"
+          },
+          {
+            "label": "Schwann cell stretched"
+          },
+          {
+            "label": "PIEZO1 opens"
+          },
+          {
+            "label": "FGF9 rises"
+          },
+          {
+            "label": "Neuron signals pain"
+          }
+        ],
+        "links": [
+          "stretches",
+          "opens",
+          "raises",
+          "excites"
+        ],
+        "caption": "The pain route the authors describe in mice, from the abstract."
+      },
+      "sources": [
+        {
+          "label": "Nature Neuroscience: PIEZO1 and tumour nerve invasion pain",
+          "url": "https://doi.org/10.1038/s41593-026-02532-5",
+          "doi": "10.1038/s41593-026-02532-5",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to pancreatic cancer microenvironment, nerve-tumour crosstalk and local drug delivery."
+    },
+    {
+      "id": "glioblastoma-recurrence-surgical-margin-cancer-discov",
+      "area": "cancer",
+      "title": "Genomic alterations and treatment define spatiotemporal patterns of glioblastoma recurrence",
+      "headline": "Glioblastoma regrows at the surgical margin by two paths, set by TP53 status and temozolomide exposure.",
+      "authors": "Artzi SB, Harwood DSL, Locallo A, et al.",
+      "venue": "Cancer Discovery",
+      "published": "2026-12-22",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Patient tumour samples, spatial transcriptomics, patient-derived model",
+        "n": "40 patients",
+        "limitation": "Small cohort from tumour samples, and only one patient-derived model tested resistance."
+      },
+      "question": "What does the tissue at the surgical margin look like, and how does it change when glioblastoma returns?",
+      "approach": "The team took histology-guided samples from the surgical margin and nearby recurrent tumour, with matched primary tumours, and read single-cell spatial gene activity.",
+      "model": "Matched primary, margin and recurrent tumour samples from 40 patients, plus one patient-derived glioblastoma model.",
+      "result": "The margin acted like a wound-healing environment after treatment. A mesenchymal-like \"stromal\" subtype was enriched there. Patients who moved to it at recurrence had early TP53 mutation, kept dividing during temozolomide and survived less. TP53 wild-type tumours that recurred on temozolomide moved to the mesenchymal subtype with more p53 activity and less division. TP53 loss increased temozolomide resistance in the patient-derived model.",
+      "limitations": "Survival differences come from a small cohort, and the abstract gives no hazard ratios or p-values.",
+      "meaning": "It points to recurrence routes that could be treated differently and to the margin as a target for local therapy.",
+      "terms": [
+        {
+          "term": "glioblastoma",
+          "def": "The most common aggressive brain tumour in adults."
+        },
+        {
+          "term": "spatial transcriptomics",
+          "def": "A method that reads which genes are active at each location in a tissue slice."
+        },
+        {
+          "term": "temozolomide",
+          "def": "A chemotherapy pill used after surgery for glioblastoma."
+        },
+        {
+          "term": "TP53",
+          "def": "A gene whose protein, p53, stops damaged cells from dividing."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Discovery: patterns of glioblastoma recurrence",
+          "url": "https://doi.org/10.1158/2159-8290.cd-25-2302",
+          "doi": "10.1158/2159-8290.cd-25-2302",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to local delivery and light-based therapy aimed at residual cells at the surgical margin."
+    },
+    {
+      "id": "zinc-redox-nanoplatform-myeloma-nk-acs-nano",
+      "area": "cancer",
+      "title": "A Zinc Homeostasis-Reprogramming Redox Nanoplatform for NK-Cell-Mediated Anti-Myeloma Immunity",
+      "headline": "A targeted nanoparticle that makes reactive oxygen under light or ultrasound and traps zinc made myeloma cells easier for NK cells to kill in mice.",
+      "authors": "Liu Z, Liu X, Yang C, et al.",
+      "venue": "ACS Nano",
+      "published": "2026-12-23",
+      "evidence": {
+        "type": "animal",
+        "model": "Humanized myeloma mice plus patient-derived immune cell cocultures",
+        "n": "Not stated in abstract",
+        "limitation": "Read from the abstract only. Group sizes and effect sizes were not seen, and the immune system in humanized mice is partial."
+      },
+      "question": "Can pushing myeloma cells out of zinc and redox balance make them visible to natural killer cells?",
+      "approach": "Single-cell data from patients pointed to high zinc uptake in high-risk myeloma. The team built a BCMA-targeted particle that holds a photosensitizer and a zinc chelator, then tested light and ultrasound activation.",
+      "model": "Myeloma cells, patient-derived immune cell cocultures and humanized myeloma mouse models.",
+      "result": "The particle made reactive oxygen species on light or ultrasound and bound intracellular zinc. This caused redox collapse and DNA damage, raised MICA and MICB, and improved NKG2D-dependent NK cell recognition and killing. Both photodynamic and sonodynamic activation slowed tumour growth and extended survival in mice.",
+      "limitations": "Animal and coculture data only. Light and ultrasound reach deep marrow disease poorly, and no safety data were in the abstract.",
+      "meaning": "It shows how a photosensitizer can be paired with metal handling to prime innate immune killing.",
+      "terms": [
+        {
+          "term": "photosensitizer",
+          "def": "A molecule that makes reactive oxygen when it absorbs light."
+        },
+        {
+          "term": "sonodynamic",
+          "def": "Using ultrasound, not light, to activate a drug that makes reactive oxygen."
+        },
+        {
+          "term": "BCMA",
+          "def": "A surface protein found on myeloma cells, used to aim drugs at them."
+        },
+        {
+          "term": "NK cell",
+          "def": "A natural killer cell, an immune cell that kills stressed or tumour cells without prior training."
+        },
+        {
+          "term": "chelator",
+          "def": "A molecule that grabs a metal ion and holds it."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ACS Nano: zinc redox nanoplatform for anti-myeloma immunity",
+          "url": "https://doi.org/10.1021/acsnano.6c15322",
+          "doi": "10.1021/acsnano.6c15322",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to photosensitizer design, targeted nanoparticle delivery and ultrasound or light activation."
+    }
+  ],
+  "method": {
+    "id": "gsc-organoid-invasion-live-imaging-star-protocols",
+    "title": "Track glioblastoma cell invasion into brain organoids with live imaging",
+    "gist": "A STAR Protocols method puts glioma stem-like cells into human forebrain organoids and follows each cell's movement by time-lapse imaging and Fiji.",
+    "field": "cancer",
+    "useWhen": "You want to test how a treatment changes the way glioblastoma stem-like cells move and invade human brain-like tissue.",
+    "steps": [
+      {
+        "title": "Build assembloids",
+        "text": "Combine glioma stem-like cells with human dorsal forebrain organoids to form GSC-DFO assembloids."
+      },
+      {
+        "title": "Attach to plates",
+        "text": "Attach the assembloids to laminin-coated plates so they stay stable for live-cell time-lapse imaging."
+      },
+      {
+        "title": "Apply treatment",
+        "text": "Add the treatment you want to test to the assembloids."
+      },
+      {
+        "title": "Image over time",
+        "text": "Acquire time-lapse images with the CELLCYTE X, following the same assembloids over time."
+      },
+      {
+        "title": "Track cells in Fiji",
+        "text": "Use Fiji to rebuild each cell's path and quantify single-cell migration parameters."
+      }
+    ],
+    "pitfalls": [
+      "This card follows the published abstract only. Cell numbers, timings, media and imaging settings are in the full protocol, so read it before starting.",
+      "Check that assembloids stay attached through the whole imaging run, since movement of the organoid itself can look like cell movement."
+    ],
+    "safety": "Follow your institution's rules for human-derived tissue, patient-derived cells and cell culture biosafety. Check the full protocol for reagent hazards.",
+    "source": {
+      "label": "STAR Protocols: glioblastoma invasion into brain organoids",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105066",
+      "doi": "10.1016/j.xpro.2026.105066"
+    },
+    "terms": [
+      {
+        "term": "assembloid",
+        "def": "A model made by joining two or more cell types or organoids so that they interact."
+      },
+      {
+        "term": "organoid",
+        "def": "A small three-dimensional cluster of cells grown in a dish that mimics part of an organ."
+      },
+      {
+        "term": "Fiji",
+        "def": "Free software for analysing microscope images."
+      }
+    ],
+    "forYou": "Relevant to 3D invasion models for testing delivery and treatment effects on tumour cell movement."
+  },
+  "learn": {
+    "question": "What does a high I-squared tell you about a meta-analysis?",
+    "answer": "I-squared is the share of the differences between study results that comes from real differences, not chance. A high value means the pooled number averages over studies that disagree, so it needs careful reading.",
+    "analogy": "Averaging the speed of cars on one road is easy. Averaging cars, bicycles and trains tells you much less.",
+    "body": [
+      "A meta-analysis pools results from several studies into one estimate. Each study has its own error, so some spread is expected from chance alone.",
+      "I-squared estimates how much of the spread goes beyond chance. Roughly, low values mean the studies agree, and values above about 75 percent mean the studies differ a lot, because of different people, doses, timing or methods.",
+      "In today's hormone therapy review, I-squared was 95.7% for all-cause dementia. The pooled hazard ratio of 1.04 is therefore an average over very different studies. The authors rated certainty as moderate and still found no sign of benefit."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Many studies"
+        },
+        {
+          "label": "Pool the results",
+          "note": "One average"
+        },
+        {
+          "label": "Check the spread",
+          "note": "I-squared"
+        },
+        {
+          "label": "Judge certainty"
+        }
+      ],
+      "links": [
+        "combined",
+        "measure",
+        "decide"
+      ],
+      "caption": "A high I-squared lowers trust in the pooled average."
+    },
+    "terms": [
+      {
+        "term": "I-squared",
+        "def": "The share of the spread between study results that goes beyond chance."
+      }
+    ],
+    "seenIn": [
+      "mht-dementia-meta-analysis-alzheimers-dementia"
+    ],
+    "sources": [
+      {
+        "label": "Cochrane Handbook: heterogeneity",
+        "url": "https://training.cochrane.org/handbook/current/chapter-10"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "ketogenic-diet-metformin-glioma-nct04691960",
+        "area": "cancer",
+        "title": "Ketogenic diet and metformin in high-grade glioma",
+        "nct": "NCT04691960",
+        "phase": "2",
+        "status": "Terminated",
+        "change": "terminated",
+        "what": "Ended early for low accrual, with 18 people enrolled. Results posted on 22 December: ketosis was reached and kept by 89% of participants, and metformin was tolerated by all.",
+        "who": "Adults with high-grade glioma",
+        "sponsor": "Weill Medical College of Cornell University",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov record NCT04691960",
+            "url": "https://clinicaltrials.gov/study/NCT04691960"
+          }
+        ]
+      },
+      {
+        "id": "radiation-plasma-exchange-immunotherapy-melanoma-nct04581382",
+        "area": "cancer",
+        "title": "Radiation, plasma exchange and immunotherapy for melanoma",
+        "nct": "NCT04581382",
+        "phase": "1",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted on 15 December for 18 people. One grade 3 or worse adverse event was reported. Plasma exchange removal of soluble PD-L1 was reported as 78 percent (62.1 to 93.2).",
+        "who": "Adults with melanoma",
+        "sponsor": "Mayo Clinic",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov record NCT04581382",
+            "url": "https://clinicaltrials.gov/study/NCT04581382"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "kind": "debate",
+      "where": "Mastodon #neuroscience",
+      "signal": "3 boosts on Mastodon (#neuroscience), 23 December",
+      "gist": "A neuroscientist flagged a study that reports a rubber-hand-like body ownership illusion in octopus, noting that the experimental details need a close read.",
+      "sources": [
+        {
+          "label": "Mastodon post on the octopus rubber arm illusion",
+          "url": "https://mastodon.social/@brembs/117836069008776440"
+        }
+      ],
+      "id": "octopus-rubber-arm-illusion",
+      "area": "mind",
+      "title": "Octopus study reports a rubber arm illusion"
+    },
+    {
+      "kind": "dataset",
+      "where": "Mastodon #neuroscience",
+      "signal": "4 favourites and 3 boosts on Mastodon (#neuroscience), 23 December",
+      "gist": "A researcher shared a summary of the prior knowledge needed to make sense of a whole mouse brain connectome, saying the imaging technology is nearly ready and funding is the gap.",
+      "sources": [
+        {
+          "label": "Mastodon post on the mouse brain connectome",
+          "url": "https://mathstodon.xyz/@albertcardona/117835274795880988"
+        }
+      ],
+      "id": "mouse-connectome-prior-knowledge",
+      "area": "mind",
+      "title": "What the mouse brain connectome still needs"
+    },
+    {
+      "kind": "retraction",
+      "where": "Retraction Watch",
+      "signal": "Retraction Watch report of 23 December 2026",
+      "gist": "Researchers say sham journals still list their names as editors or authors without consent. Two named editors-in-chief of one journal told Retraction Watch they do not work for it.",
+      "sources": [
+        {
+          "label": "Retraction Watch: researchers impersonated in sham journals",
+          "url": "https://retractionwatch.com/2026/12/23/they-stole-my-identity-researchers-are-still-being-impersonated-in-sham-journals/"
+        }
+      ],
+      "id": "sham-journals-impersonate-researchers",
+      "area": "other",
+      "title": "Sham journals still impersonate researchers"
+    }
+  ],
+  "curiosity": {
+    "id": "christmas-tree-medical-names",
+    "area": "curiosity",
+    "title": "Four medical conditions are named after Christmas trees, and only one involves a real tree",
+    "gist": "A rash, an allergy-like syndrome, a bladder shape on X-ray and a sparkly cataract all carry the name, a medical explainer notes.",
+    "body": [
+      "Christmas tree rash is another name for pityriasis rosea and has nothing to do with trees. Christmas tree syndrome is the runny nose, sneezing, itchy eyes and worse asthma some people get when a tree comes indoors.",
+      "Christmas tree bladder is a narrow, pointed bladder outline seen on a cystogram, caused by a thickened, stiff bladder wall. Christmas tree cataract is a rare polychromatic cataract with glistening multi-coloured patches, linked to needle-shaped crystals from broken-down lens proteins."
+    ],
+    "evidence": {
+      "type": "commentary",
+      "limitation": "An explainer article, not a study. The article names five conditions and this card describes the four that were read."
+    },
+    "sources": [
+      {
+        "label": "The Conversation: conditions named after Christmas trees",
+        "url": "https://theconversation.com/cataracts-bladders-and-rashes-the-medical-conditions-named-after-christmas-trees-297757"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "Sweep brief was missing, so the run swept first. Most items rest on PubMed abstracts and news summaries, and no helpers were used. No jobs or funding calls were verified."
+}
