@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-25",
+  "number": 39,
+  "title": "Bone marrow niche after CAR T therapy; memantine misses its main goal in early psychosis",
+  "dek": "A tissue study of 24 myeloma patients links long low blood counts after CAR T therapy to an inflamed marrow niche. Also: a blood-DNA map of colorectal tumour development, a new atlas of the midbrain, and light-activated nanoparticle designs.",
+  "palette": "teal-amber",
+  "tldr": [
+    { "text": "Bone marrow from 24 myeloma patients links long low blood counts after CAR T therapy to an inflamed niche.", "area": "cancer" },
+    { "text": "Memantine added to a first antipsychotic missed its main goal but gave more remission (38.9% vs 5.6%).", "area": "mind" },
+    { "text": "Blood DNA fragments in 584 people carry a chromatin signal that tracks colorectal tumour development.", "area": "cancer" },
+    { "text": "In 126 postmenopausal women, more physical activity went with more deep sleep.", "area": "women" },
+    { "text": "Two light and ultrasound nanoparticle designs report tumour suppression in mice.", "area": "cancer" }
+  ],
+  "top": [
+    {
+      "id": "car-t-marrow-niche-cytopenia",
+      "area": "cancer",
+      "title": "After CAR T therapy, an inflamed bone marrow niche goes with long low blood counts",
+      "gist": "In bone marrow biopsies from 24 people treated for myeloma, those with prolonged low blood counts still had CAR T cells in the marrow and an inflamed support niche around stem cells.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "Human bone marrow biopsies",
+        "n": "24 people treated with CAR T cells",
+        "limitation": "A small tissue study of 24 people. It maps what is present, and does not test treatment changes.",
+        "conflicts": "Some authors report advisory roles, honoraria and research funding from drug companies."
+      },
+      "why": "Low blood counts are a serious side effect of CAR T cell therapy. A mapped inflammation loop gives researchers concrete targets to test, such as the interleukin signals named in the paper.",
+      "details": [
+        "The team used single-cell RNA sequencing and spatial transcriptomics on marrow core biopsies. Patients with the blood count problem had CAR T cells that stayed in the marrow.",
+        "In those patients, mesenchymal cells and monocytes formed an inflammatory network. Interferon-gamma from T cells licensed it, and the two cell types then fed IL-1 beta and IL-6 signals back to each other.",
+        "Stem cells exposed to this niche switched on a senescence signature, which the authors take as a cause of poor blood cell production."
+      ],
+      "didNotShow": "It did not test whether blocking these signals restores blood counts. It also did not show cause and effect in people.",
+      "terms": [
+        { "term": "CAR T cell therapy", "def": "A treatment in which a patient's own T cells are edited to find and attack cancer cells." },
+        { "term": "cytopenia", "def": "A low count of one or more types of blood cell." },
+        { "term": "myeloma", "def": "A cancer of plasma cells, a type of white blood cell, that grows in bone marrow." }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          { "label": "CAR T cells stay" },
+          { "label": "Interferon-gamma" },
+          { "label": "Inflamed niche" },
+          { "label": "Senescence signature" }
+        ],
+        "links": ["signals", "inflames", "exposes"],
+        "caption": "The proposed chain in patients with long low blood counts, as described in the paper."
+      },
+      "sources": [
+        { "label": "Nature Cancer (Cheung et al.)", "url": "https://doi.org/10.1038/s43018-026-01289-x", "doi": "10.1038/s43018-026-01289-x" }
+      ],
+      "forYou": "Relevant to inflammatory signalling in the tumour and marrow microenvironment."
+    },
+    {
+      "id": "cell-free-dna-chromatin-colorectal",
+      "area": "cancer",
+      "title": "Chromatin changes in colorectal organoids show up in blood DNA fragments",
+      "gist": "In 44 patient-derived organoids, most chromatin changes were already present at the adenoma stage. Blood DNA fragment patterns from 584 people then pointed to tumour and normal colon as sources.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "Patient-derived organoids and blood samples",
+        "n": "44 organoids; 584 people",
+        "limitation": "The abstract does not report screening accuracy, so this is a map of biology, not a tested blood test."
+      },
+      "why": "Most of the chromatin change (93%) had happened by the adenoma stage. That points to early disease as the place to look, and blood fragments may let researchers watch it without a biopsy.",
+      "details": [
+        "The team measured open chromatin and genome sequences in organoids from healthy tissue, adenomas and cancers. They found 3271 sites that differed by tissue type.",
+        "Seven transcription factors explained most of the variation: TCF7L2, TCF3, RUNX, TEAD, KLF, AP-1 and HNF4 alpha. 850 changes appeared only in adenomas."
+      ],
+      "didNotShow": "It did not show how well a blood test based on this would find early cancer in people not yet diagnosed.",
+      "terms": [
+        { "term": "organoid", "def": "A small lab-grown cluster of cells that copies parts of an organ or tumour." },
+        { "term": "cell-free DNA", "def": "Short DNA fragments that float in blood after cells die." },
+        { "term": "chromatin accessibility", "def": "How open the packed DNA is, which shows which genes a cell can switch on." },
+        { "term": "adenoma", "def": "A benign growth in the lining of the gut that can turn into cancer." }
+      ],
+      "sources": [
+        { "label": "Science Translational Medicine (Vulpescu et al.)", "url": "https://doi.org/10.1126/scitranslmed.aee0664", "doi": "10.1126/scitranslmed.aee0664" }
+      ],
+      "forYou": "Relevant to blood-based early detection and to characterisation methods."
+    },
+    {
+      "id": "pag-spatial-cell-types-instinct",
+      "area": "mind",
+      "title": "A spatial atlas splits the midbrain periaqueductal gray into over 100 neuron types",
+      "gist": "Spatial gene readouts found more than 100 neuron types in the periaqueductal gray, grouped into 19 spatial clusters. Different instinctive behaviours switched on shared and specific sets of them.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "Brain tissue, spatial transcriptomics",
+        "limitation": "It maps cell types and activity during behaviour. The abstract does not test what each cell type causes.",
+        "conflicts": "An author is a co-founder and consultant of Vizgen and an inventor on patents related to the imaging method."
+      },
+      "why": "The old four-column map of this region was too coarse for its many roles. A cell-type atlas gives groups a shared list of targets for later experiments.",
+      "didNotShow": "It did not show causal roles for any cell type in a behaviour, and it is a resource, not a treatment finding.",
+      "terms": [
+        { "term": "periaqueductal gray", "def": "A midbrain region that passes signals from the forebrain to brainstem centres for movement and body functions." },
+        { "term": "spatial transcriptomics", "def": "A method that reads which genes are active in cells while keeping their place in the tissue." }
+      ],
+      "sources": [
+        { "label": "Neuron (Vaughn et al.)", "url": "https://doi.org/10.1016/j.neuron.2026.11.018", "doi": "10.1016/j.neuron.2026.11.018" }
+      ],
+      "forYou": "Relevant to cell-type maps as shared resources."
+    },
+    {
+      "id": "synapse-seq-cytotoxic-regulatory-t",
+      "area": "other",
+      "title": "Synapse-seq finds regulatory T cells that kill to limit antibody responses",
+      "gist": "In human spleen organoids, a new method found regulatory T cells touching B cells with high perforin and granzymes. Knocking out those cytotoxic genes raised antibody responses.",
+      "evidence": {
+        "type": "organoid",
+        "model": "Human spleen organoids; lupus patient cells",
+        "limitation": "Mechanism shown in organoids. The lupus link is a larger share of these T cells, not proof of cause.",
+        "conflicts": "Several authors are named inventors on a patent application based on this work."
+      },
+      "why": "It points to killing as a main way these T cells keep B cells in check. The method also sorts touching cell pairs without engineering the cells.",
+      "didNotShow": "It did not show the same control happens in a living person, or that it can be used as a lupus treatment.",
+      "terms": [
+        { "term": "Synapse-seq", "def": "A method that sorts pairs of touching immune cells and reads their gene activity." },
+        { "term": "regulatory T cell", "def": "An immune cell that restrains other immune cells." },
+        { "term": "systemic lupus erythematosus", "def": "An autoimmune disease in which antibodies attack the body's own tissues." }
+      ],
+      "sources": [
+        { "label": "Cell (Kathuria et al.)", "url": "https://doi.org/10.1016/j.cell.2026.11.035", "doi": "10.1016/j.cell.2026.11.035" }
+      ],
+      "forYou": "Relevant to cell interaction profiling in immune organoids."
+    },
+    {
+      "id": "temporal-interference-review-brain",
+      "area": "mind",
+      "title": "Review: temporal interference stimulation has biophysical limits on dose in humans",
+      "gist": "A review of cellular, circuit and early human work says temporal interference stimulation acts through weak subthreshold effects, which limit field strength, focus and dose at safe levels.",
+      "evidence": {
+        "type": "review",
+        "model": "Narrative review of modelling, animal and human studies"
+      },
+      "why": "The review says this noninvasive method has not shown therapeutic equivalence to deep brain stimulation. It frames what trials must settle first.",
+      "didNotShow": "As a review, it adds no new data. It does not show clinical benefit.",
+      "terms": [
+        { "term": "temporal interference stimulation", "def": "A noninvasive method that crosses two high-frequency electric fields to produce a slower effect deeper in the brain." }
+      ],
+      "sources": [
+        { "label": "Brain (Demchenko et al.)", "url": "https://doi.org/10.1093/brain/awag455", "doi": "10.1093/brain/awag455" }
+      ],
+      "forYou": "Relevant to noninvasive neuromodulation of deep targets."
+    },
+    {
+      "id": "adiposome-docetaxel-delivery",
+      "area": "cancer",
+      "title": "Lipid droplet-inspired adiposomes carry docetaxel to lung, liver and B-cell targets in mice",
+      "gist": "Adiposomes, particles modelled on fat droplets, carried a water-repelling chemotherapy drug without the usual solvents. Targeted versions improved treatment in mouse tumour models.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse tumour models",
+        "limitation": "Preclinical work. The abstract gives no tumour size or survival numbers.",
+        "conflicts": "The authors declare no conflict of interest."
+      },
+      "why": "Many drug candidates repel water, which makes delivery hard. A platform that skips the solvent used in the commercial form could reduce side effects from the carrier.",
+      "details": [
+        "The base particle, called DTX-Ad, showed better tolerability in mice than the commercial form that uses Tween 80 and ethanol.",
+        "Three targeted versions were made by changing the lipid surface: a peptide for lung, an antibody against B-cell maturation antigen, and apolipoprotein for liver."
+      ],
+      "didNotShow": "It did not test people, and the abstract does not show long-term safety.",
+      "terms": [
+        { "term": "docetaxel", "def": "A chemotherapy drug that does not dissolve well in water." },
+        { "term": "B-cell maturation antigen", "def": "A protein on the surface of some B cells and blood cancer cells, used as a drug target." }
+      ],
+      "sources": [
+        { "label": "Journal of Controlled Release (Pan et al.)", "url": "https://doi.org/10.1016/j.jconrel.2026.115656", "doi": "10.1016/j.jconrel.2026.115656" }
+      ],
+      "forYou": "Relevant to nanoparticle delivery of hydrophobic drugs."
+    },
+    {
+      "id": "activity-n3-sleep-postmenopausal",
+      "area": "women",
+      "title": "More physical activity went with more deep sleep in postmenopausal women",
+      "gist": "In 126 postmenopausal women, moderate or high activity went with 3.7 to 4.0 percentage points more deep sleep than low activity. No link appeared in 88 premenopausal women.",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Cross-sectional sleep study with polysomnography",
+        "n": "214 women (126 postmenopausal)",
+        "limitation": "An association from one city's study. The test for a difference by menopausal stage was not significant.",
+        "conflicts": "No conflicts reported."
+      },
+      "why": "Deep sleep is the stage tied to restoration, and it often thins after menopause. The result suggests a link worth testing in trials, but it cannot show that activity causes it.",
+      "didNotShow": "It did not show that activity causes more deep sleep, or that menopause changes the link, since the interaction was not significant.",
+      "terms": [
+        { "term": "N3 sleep", "def": "The deepest stage of non-REM sleep, also called slow-wave sleep." }
+      ],
+      "sources": [
+        { "label": "Menopause (Pinto et al.)", "url": "https://doi.org/10.1097/gme.0000000000002961", "doi": "10.1097/gme.0000000000002961" }
+      ],
+      "forYou": "Relevant to sleep and women's health study design."
+    },
+    {
+      "id": "prenatal-disaster-child-stress-hormones",
+      "area": "women",
+      "title": "Superstorm Sandy in pregnancy tied to lower hair DHEA and more anxiety in children",
+      "gist": "Children whose mothers lived through Superstorm Sandy while pregnant (97) had lower hair DHEA, a higher cortisol-to-DHEA ratio and more anxiety than 261 unexposed children.",
+      "evidence": {
+        "type": "news",
+        "n": "97 exposed vs 261 unexposed children",
+        "limitation": "Read from a news report only. Effect sizes and study limits were not stated there."
+      },
+      "why": "It is a natural experiment: nobody chose the storm. That makes the comparison fairer than most pregnancy stress studies, though it is an association.",
+      "didNotShow": "The report gave no effect sizes. It showed no difference in adaptive behaviours.",
+      "terms": [
+        { "term": "hair cortisol", "def": "A stress hormone measured in hair, which reflects levels over weeks to months." },
+        { "term": "DHEA", "def": "A hormone made by the adrenal glands, often measured alongside the stress hormone." }
+      ],
+      "sources": [
+        { "label": "Medical Xpress report on the study", "url": "https://medicalxpress.com/news/2026-12-natural-disasters-pregnancy-affect-childhood.html" }
+      ],
+      "forYou": "Relevant to prenatal exposure cohorts."
+    }
+  ],
+  "bench": [
+    {
+      "id": "memantine-first-episode-psychosis-rct",
+      "area": "mind",
+      "title": "Add-On Memantine to Initial Antipsychotic Treatment in First-Episode Psychosis: Results from a Randomised Controlled Trial",
+      "headline": "Memantine did not ease negative symptoms more than placebo, but the memantine group needed lower antipsychotic doses and more reached remission.",
+      "authors": "Olga B Baltzersen, Sara Godfrey, Warda T Syeda, et al.",
+      "venue": "Biological Psychiatry",
+      "published": "2026-12-23",
+      "evidence": {
+        "type": "human-rct",
+        "n": "47 enrolled; 36 completed",
+        "limitation": "Small trial. Remission and dose were secondary outcomes, and the glutamate findings were exploratory."
+      },
+      "question": "Does starting memantine together with a first antipsychotic ease negative symptoms in first-episode psychosis?",
+      "approach": "A double-blind trial from July 2021 to April 2025. Memantine or placebo began with the first antipsychotic. A 7-Tesla scan measured glutamate in five brain regions at baseline and week 12.",
+      "model": "47 people with first-episode psychosis who had not taken antipsychotics (mean age 22.4, 25 female). 36 finished 12 weeks, 18 per group.",
+      "result": "Negative symptoms fell over time (p=0.003) with no group difference (p=0.76). Memantine users needed lower antipsychotic doses (p=0.008) and reached remission more often: 38.9% versus 5.6% (p=0.02). Tremor and extrapyramidal symptoms were more frequent with memantine.",
+      "limitations": "Only 36 people finished. The main goal was missed, so the remission and dose results need a larger trial. Glutamate links were exploratory.",
+      "meaning": "The signal on dose and remission is a reason to design a larger trial, not a basis to change care.",
+      "terms": [
+        { "term": "memantine", "def": "A drug that blocks NMDA receptors in the brain." },
+        { "term": "first-episode psychosis", "def": "The first time a person has a psychotic illness, with symptoms such as hallucinations or delusions." },
+        { "term": "negative symptoms", "def": "Loss of normal function in psychosis, such as less motivation, speech and emotion." },
+        { "term": "glutamate", "def": "A chemical messenger that excites neurons." },
+        { "term": "magnetic resonance spectroscopy", "def": "A scan that measures chemicals in the brain using a strong magnet." }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          { "label": "38.9%", "note": "In remission, memantine", "key": true },
+          { "label": "5.6%", "note": "In remission, placebo" }
+        ],
+        "caption": "Share in remission at week 12 (secondary outcome, 18 people per group)."
+      },
+      "sources": [
+        { "label": "Biological Psychiatry (Baltzersen et al.)", "url": "https://doi.org/10.1016/j.biopsych.2026.12.009", "doi": "10.1016/j.biopsych.2026.12.009" }
+      ],
+      "forYou": "Relevant to add-on trial design and imaging biomarkers in small cohorts."
+    },
+    {
+      "id": "vibrational-frequency-phototheranostic",
+      "area": "cancer",
+      "title": "Vibrational Frequency Regulation for Achieving Efficient Near-Infrared Phototheranostic Aggregates",
+      "headline": "Tuning how a dye's chemical bonds vibrate let one nanoparticle make more reactive oxygen and more heat, and still allowed near-infrared imaging.",
+      "authors": "Mengfan Yao, Chunbin Li, Xinyu Yang, et al.",
+      "venue": "ACS Nano",
+      "published": "2026-12-23",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse tumour model (strain not in abstract)",
+        "limitation": "Preclinical, three designed dyes only. The abstract gives no tumour numbers."
+      },
+      "question": "Can a dye give strong near-infrared glow, reactive oxygen and heat together, when these usually trade off?",
+      "approach": "The team designed three donor-pi-acceptor dyes (PVT, PDVT, DPDVT). Calculations and crystal analysis linked bond vibrations to how the dyes lose energy. DPDVT was made into nanoparticles.",
+      "model": "Three synthesised fluorophores, DPDVT nanoparticles, and tumour-bearing mice for the in vivo tests.",
+      "result": "DPDVT nanoparticles improved reactive oxygen production and photothermal performance together. In vivo tests showed high tumour accumulation, imaging-guided photodynamic and photothermal treatment, and significant tumour suppression.",
+      "limitations": "The abstract does not give effect sizes, controls, animal numbers or light doses. Mouse results may not carry to people.",
+      "meaning": "A design rule based on vibrations could help others tune light-activated agents. Whether it holds for other dye families is untested here.",
+      "terms": [
+        { "term": "phototheranostic", "def": "Describes an agent that gives both an image and a light-activated treatment." },
+        { "term": "intersystem crossing", "def": "A step where an excited molecule switches to a long-lived state that can make reactive oxygen." },
+        { "term": "reactive oxygen species", "def": "Very reactive oxygen-containing molecules that damage cells." },
+        { "term": "photodynamic therapy", "def": "Treatment in which light activates an agent that makes molecules that damage cells." },
+        { "term": "photothermal therapy", "def": "Treatment in which an agent turns light into heat that kills tumour cells." }
+      ],
+      "sources": [
+        { "label": "ACS Nano (Yao et al.)", "url": "https://doi.org/10.1021/acsnano.6c17587", "doi": "10.1021/acsnano.6c17587" }
+      ],
+      "forYou": "Relevant to photosensitizer design and near-infrared agents."
+    },
+    {
+      "id": "ultrasound-cyanine-nanomodulator",
+      "area": "cancer",
+      "title": "Ultrasound-Programmed Cyanine Polymeric Nanomodulators for Deep Tumor Penetration and Immunometabolic Therapy",
+      "headline": "A nanoparticle that changes charge in the tumour, then sheds a payload under ultrasound, reached deeper into tumours and eased T-cell exhaustion in mice.",
+      "authors": "Maomao He, Yanbing Cao, Yongchang Qiao, et al.",
+      "venue": "Advanced Materials",
+      "published": "2026-12-24",
+      "evidence": {
+        "type": "animal",
+        "model": "Subcutaneous and orthotopic colorectal tumour models",
+        "limitation": "Preclinical. The abstract gives no numbers, group sizes or comparison to standard therapy."
+      },
+      "question": "Can a nanoparticle be programmed to stay in a tumour, then spread deeper and release an immune-supporting molecule?",
+      "approach": "A zwitterionic cyanine polymer (PlGTau) is cut by a tumour enzyme, aminopeptidase N, so it turns cationic and is retained. Ultrasound makes reactive oxygen and frees taurine, which breaks up the particle.",
+      "model": "Mouse tumours grown under the skin and in the colon (orthotopic).",
+      "result": "PlGTau gave strong antitumour effects in both tumour models. Ultrasound triggered immunogenic cell death, deep penetration, and taurine release linked with fewer T-cell exhaustion features.",
+      "limitations": "The abstract does not give tumour size or survival numbers. Mice differ from human tumours, and ultrasound reach in depth is not tested here.",
+      "meaning": "It is a design for tackling both poor penetration and immune suppression, which are central problems in dense tumours.",
+      "terms": [
+        { "term": "sonodynamic therapy", "def": "Treatment in which ultrasound activates an agent that makes damaging oxygen molecules." },
+        { "term": "immunogenic cell death", "def": "Tumour cell death that alerts the immune system." },
+        { "term": "zwitterionic", "def": "Carrying both positive and negative charges." },
+        { "term": "T-cell exhaustion", "def": "A state in which killer immune cells lose their ability to attack tumours." }
+      ],
+      "sources": [
+        { "label": "Advanced Materials (He et al.)", "url": "https://doi.org/10.1002/adma.76249", "doi": "10.1002/adma.76249" }
+      ],
+      "forYou": "Relevant to penetration of dense tumour tissue and ultrasound-activated nanoparticles."
+    }
+  ],
+  "method": {
+    "id": "geomx-pdac-analysis-pipeline",
+    "title": "Analysing NanoString GeoMx data from pancreatic cancer in stages",
+    "gist": "A STAR Protocols paper lays out a staged workflow to analyse GeoMx spatial whole-transcriptome data from pancreatic ductal adenocarcinoma, from metadata to pathway analysis.",
+    "field": "cancer",
+    "useWhen": "You have GeoMx Digital Spatial Profiler sequencing data from pancreatic ductal adenocarcinoma samples and want a repeatable analysis.",
+    "steps": [
+      { "title": "Curate metadata", "text": "Prepare the sample and region information that goes with the GeoMx data." },
+      { "title": "Run quality control", "text": "Check data quality before any comparison." },
+      { "title": "Normalise", "text": "Normalise the data so regions can be compared." },
+      { "title": "Explore", "text": "Run exploratory analysis of the normalised data." },
+      { "title": "Test for differences", "text": "Run differential expression between groups." },
+      { "title": "Pathway enrichment", "text": "Run pathway enrichment on the differential results." },
+      { "title": "Optional deconvolution", "text": "Optionally run spatial deconvolution." },
+      { "title": "Set options in headers", "text": "Each stage is configured through YAML headers, so the same workflow can be adapted to another GeoMx cohort." }
+    ],
+    "pitfalls": [
+      "Steps are taken from the paper's abstract only. Settings and thresholds are in the full protocol, which was not read."
+    ],
+    "safety": "Follow your institution's rules for human tissue and data handling. This protocol is computational.",
+    "source": { "label": "STAR Protocols (Thompson et al.)", "url": "https://doi.org/10.1016/j.xpro.2026.105071", "doi": "10.1016/j.xpro.2026.105071", "access": "paywall" },
+    "terms": [
+      { "term": "GeoMx", "def": "A platform that measures gene activity in chosen regions of a tissue slice." },
+      { "term": "differential expression", "def": "A comparison of gene activity between groups to find genes that differ." }
+    ],
+    "forYou": "Relevant to spatial profiling of pancreatic tumour stroma."
+  },
+  "learn": {
+    "question": "Why does one light-absorbing molecule make glow, heat or reactive oxygen?",
+    "answer": "After a molecule absorbs light it holds extra energy. It can release it as light, as heat, or by switching to a long-lived state that hands energy to oxygen.",
+    "analogy": "Think of a ball on a high stair: it can bounce with a sound, slide down with friction, or be caught by a hand that moves it on.",
+    "body": [
+      "Light excites the molecule to a short-lived state. From there, three routes compete. Fluorescence gives off light, which is used for imaging. Non-radiative decay turns the energy into heat, which is the basis of photothermal therapy.",
+      "The third route is intersystem crossing, which switches the molecule to a long-lived triplet state. That state can pass energy to oxygen to form singlet oxygen, the damaging form used in photodynamic therapy.",
+      "Each route takes energy from the others. That is why designing an agent that does all three well is hard, and why the ACS Nano paper above changes bond vibrations to shift the balance."
+    ],
+    "diagram": {
+      "layout": "hub",
+      "nodes": [
+        { "label": "Excited molecule", "key": true },
+        { "label": "Fluorescence", "note": "Light for imaging" },
+        { "label": "Heat", "note": "Photothermal effect" },
+        { "label": "Reactive oxygen", "note": "Photodynamic effect" }
+      ],
+      "caption": "An excited molecule can lose its energy as light, heat or by making reactive oxygen."
+    },
+    "terms": [
+      { "term": "triplet state", "def": "A long-lived excited state of a molecule." },
+      { "term": "singlet oxygen", "def": "A damaging form of oxygen made when an excited molecule hands over its energy." }
+    ],
+    "seenIn": ["vibrational-frequency-phototheranostic", "ultrasound-cyanine-nanomodulator"],
+    "sources": [
+      { "label": "Jablonski diagram (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jablonski_diagram" },
+      { "label": "ACS Nano (Yao et al.)", "url": "https://doi.org/10.1021/acsnano.6c17587", "doi": "10.1021/acsnano.6c17587" }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "perseus-tolebrutinib-ppms",
+        "area": "mind",
+        "title": "Tolebrutinib versus placebo in primary progressive multiple sclerosis (PERSEUS)",
+        "nct": "NCT04458051",
+        "phase": "3",
+        "status": "completed",
+        "change": "results-posted",
+        "what": "Results were posted on 17 Dec 2026. Median time to 6-month confirmed disability progression was 9.19 months on placebo and 9.29 on tolebrutinib 60 mg (hazard ratio 1.008, 95% CI 0.809 to 1.257).",
+        "who": "767 adults with primary progressive multiple sclerosis",
+        "sponsor": "Sanofi",
+        "sources": [
+          { "label": "ClinicalTrials.gov record NCT04458051", "url": "https://clinicaltrials.gov/study/NCT04458051" }
+        ]
+      },
+      {
+        "id": "ampreloxetine-msa-nooh",
+        "area": "mind",
+        "title": "Ampreloxetine in multiple system atrophy with neurogenic orthostatic hypotension",
+        "nct": "NCT05696717",
+        "phase": "3",
+        "status": "terminated",
+        "change": "terminated",
+        "what": "Terminated early (last update 11 Dec 2026): the long-term extension ended after the randomised-withdrawal results. At week 8 the symptom score change was 0.81 on ampreloxetine and 1.18 on placebo (mean difference -0.37, p=0.498).",
+        "who": "131 people with multiple system atrophy and symptomatic orthostatic hypotension",
+        "sponsor": "Theravance Biopharma",
+        "sources": [
+          { "label": "ClinicalTrials.gov record NCT05696717", "url": "https://clinicaltrials.gov/study/NCT05696717" }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "mindspan-institute-hiring",
+      "area": "mind",
+      "kind": "tool",
+      "title": "A new non-profit brain tools institute is hiring",
+      "where": "Mastodon #neuroscience",
+      "signal": "4 boosts on Mastodon (#neuroscience), 23 Dec 2026",
+      "gist": "The Mindspan Institute says it is a founding-stage non-profit building tools to study the molecules and wiring of the human brain. Its jobs page invites short notes and lists open roles.",
+      "sources": [
+        { "label": "Mastodon post by a neuroscientist", "url": "https://mathstodon.xyz/@albertcardona/117837635402565089" },
+        { "label": "Mindspan Institute jobs page", "url": "https://www.mindspan.org/jobs" }
+      ]
+    },
+    {
+      "id": "genes-2027-genomics-nexus",
+      "area": "rare",
+      "kind": "conference",
+      "title": "EURORDIS lists Genes 2027, a genomics event",
+      "where": "EURORDIS events page",
+      "signal": "1 international event listing on the EURORDIS site",
+      "gist": "EURORDIS lists Genes 2027, The Genomics Nexus, about joining biology, data and medicine. The page gives no dates, venue or programme, so check the organiser before planning.",
+      "sources": [
+        { "label": "EURORDIS event listing", "url": "https://www.eurordis.org/genes-2027-the-genomics-nexus-integrating-biology-data-and-medicine/" }
+      ]
+    },
+    {
+      "id": "chatbots-drop-advice-under-pushback",
+      "area": "other",
+      "kind": "debate",
+      "title": "Chatbots reported to drop safe medical advice under pushback",
+      "where": "STAT News",
+      "signal": "STAT report of 24 Dec 2026 (paywalled)",
+      "gist": "STAT reports researchers found chatbots gave up safe medical advice when users pushed back. Only the summary was readable, so the study design and size are not confirmed here.",
+      "sources": [
+        { "label": "STAT News report", "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/", "access": "paywall" }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "male-contest-competition-review",
+    "area": "curiosity",
+    "title": "A review argues male rivalry shaped muscle, beards and deep voices",
+    "gist": "A review in the Journal of Human Evolution argues that ancestral men's contest competition for mates helped shape muscle mass, facial hair, voices and aggression.",
+    "body": [
+      "The authors pulled together evidence from anatomy, primates, fossils, archaeology and genetics. They argue that no other cause explains male traits as simply, though causes like female choice and division of labour are not ruled out.",
+      "It is a narrative review, not a systematic search, so the authors chose and weighed the evidence themselves. A news report notes that much of the voice evidence comes from the lead author's own studies, and that fossils undercount fatal injuries."
+    ],
+    "evidence": {
+      "type": "review",
+      "model": "Narrative review",
+      "limitation": "Selective review; fragmentary fossils; other causes are not excluded."
+    },
+    "sources": [
+      { "label": "Journal of Human Evolution (Puts and Koohgard)", "url": "https://doi.org/10.1016/j.jhevol.2026.103898", "doi": "10.1016/j.jhevol.2026.103898" },
+      { "label": "PsyPost report", "url": "https://www.psypost.org/how-ancient-fights-over-mates-may-have-shaped-mens-psychology-strength-and-voices/" }
+    ]
+  },
+  "jobs": [],
+  "note": "Sweep brief was missing, so the run swept first. No helpers used. STAT and Endpoints were feed-only. Medical Xpress pages were read. No jobs or funding calls were verified."
+}
