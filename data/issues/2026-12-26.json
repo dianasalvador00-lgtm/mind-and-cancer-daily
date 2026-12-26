@@ -1,0 +1,833 @@
+{
+  "date": "2026-12-26",
+  "number": 40,
+  "title": "A rare light-sensitivity drug passes phase 3; most psychiatry listings lead nowhere",
+  "dek": "Also today: a gut bacterium that keeps immune cells out of colon tumours in mice, a gel depot that holds drug carriers in the colon for weeks, mechanical stress in melanoma, and dopamine dips linked to misjudged time.",
+  "palette": "brick-azure",
+  "tldr": [
+    {
+      "text": "Bitopertin gave 12.2 more pain-free sun hours a month than placebo in 183 people with a rare light-sensitivity disease.",
+      "area": "rare"
+    },
+    {
+      "text": "Secret-shopper calls found about 1 in 10 listed psychiatrists and psychologists in one US state offered an appointment.",
+      "area": "mind"
+    },
+    {
+      "text": "In mice, a gut bacterium raised succinate and kept immune cells out of colorectal tumours.",
+      "area": "cancer"
+    },
+    {
+      "text": "A gel depot in the colon wall kept drug-carrying vesicles in place for weeks in mice, and survival at least doubled.",
+      "area": "cancer"
+    },
+    {
+      "text": "A weekend course for 80 couples affected by ADHD did not beat a waitlist on relationship quality.",
+      "area": "mind"
+    }
+  ],
+  "top": [
+    {
+      "id": "bitopertin-epp-xlp-phase3-nejm",
+      "area": "rare",
+      "title": "Bitopertin raises pain-free sun time in erythropoietic protoporphyria in a phase 3 trial",
+      "gist": "In 183 people aged 12 or older with a rare inherited light-sensitivity disease, daily bitopertin gave 41.1 hours of pain-free sun time in the last month, against 28.9 hours with placebo.",
+      "evidence": {
+        "type": "human-rct",
+        "phase": "3",
+        "n": "183 (91 bitopertin, 92 placebo)",
+        "limitation": "Treatment lasted 24 weeks, so longer-term benefit and safety are not covered.",
+        "conflicts": "Funded by Disc Medicine, the company developing the drug."
+      },
+      "why": "It is a phase 3 pill aimed at the cause of the disease, and it reports both a daily-life outcome and a blood marker that moved in the same direction.",
+      "details": [
+        "Participants had erythropoietic protoporphyria or X-linked protoporphyria. They took 60 mg of bitopertin or placebo once a day for 24 weeks in a double-blind trial.",
+        "The two main outcomes were time in sunlight between 10 a.m. and 6 p.m. on days without pain from a phototoxic reaction, and the change in blood protoporphyrin IX. The sun-time gain was 12.2 hours (95% confidence interval 5.0 to 19.5). Protoporphyrin IX fell by 41.4 percentage points more than with placebo.",
+        "The most common side effect was dizziness. 78% of those events were mild and 22% moderate."
+      ],
+      "didNotShow": "It did not show benefit beyond 24 weeks, or an effect on liver disease, a possible long-term problem of these conditions.",
+      "terms": [
+        {
+          "term": "erythropoietic protoporphyria",
+          "def": "A rare inherited disease of heme production in which light exposure causes burning skin pain."
+        },
+        {
+          "term": "bitopertin",
+          "def": "A once-daily pill that blocks a glycine transporter, a protein that moves the amino acid glycine into cells."
+        },
+        {
+          "term": "protoporphyrin IX",
+          "def": "A light-sensitive molecule that builds up in the blood in these diseases and causes pain in sunlight."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "41.1 h",
+            "note": "Pain-free sun time, bitopertin",
+            "key": true
+          },
+          {
+            "label": "28.9 h",
+            "note": "Pain-free sun time, placebo"
+          }
+        ],
+        "caption": "Hours in sunlight on pain-free days in the last month of treatment, by group."
+      },
+      "sources": [
+        {
+          "label": "NEJM (Yeung et al.)",
+          "url": "https://doi.org/10.1056/NEJMoa2613896",
+          "doi": "10.1056/NEJMoa2613896"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT06910358",
+          "url": "https://clinicaltrials.gov/study/NCT06910358"
+        }
+      ],
+      "forYou": "Relevant to photosensitivity biology and small-population trial design."
+    },
+    {
+      "id": "ghost-networks-psychiatry-aca-jama-psychiatry",
+      "area": "mind",
+      "title": "Only about 1 in 10 insurance-listed psychiatrists and psychologists offered an appointment",
+      "gist": "Trained callers posing as patients got an appointment offer on about 10 percent of evaluable calls to listed mental health clinicians in one US state, and waited 6 to 7 weeks.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "6,488 calls, 8 insurers",
+        "limitation": "One US state, with calls made in 2023, so other states and years may differ."
+      },
+      "why": "Directories that list clinicians who cannot take patients shift the cost of delay onto patients and the clinicians who refer them.",
+      "details": [
+        "The study called every insurer in Pennsylvania's ACA marketplace between 30 March and 18 August 2023. There were 3,068 calls to psychiatrists and 3,420 to psychologists.",
+        "Among calls with a clear outcome, 10.7% (psychiatrists) and 10.3% (psychologists) ended with an appointment offer. Directory errors affected 73.8% and 74.6% of those calls. Full schedules explained 28.2% and 32.7%.",
+        "People who got an offer waited a mean of 52.2 days for a psychiatrist and 40.8 days for a psychologist. Access differed by insurer, language preference and rurality."
+      ],
+      "didNotShow": "It did not test why directories are wrong or what would fix them, and it covers only one state.",
+      "terms": [
+        {
+          "term": "secret shopper",
+          "def": "A study design in which trained callers pose as patients to see how a service really responds."
+        },
+        {
+          "term": "ghost networks",
+          "def": "Insurer directories that list clinicians who are not actually available to new patients."
+        },
+        {
+          "term": "ACA marketplace",
+          "def": "The US online market where people buy insurance plans created under the Affordable Care Act."
+        }
+      ],
+      "sources": [
+        {
+          "label": "JAMA Psychiatry (Haeder and Hogan)",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2026.4312",
+          "doi": "10.1001/jamapsychiatry.2026.4312"
+        }
+      ],
+      "forYou": "Relevant to access and health services research for mental health."
+    },
+    {
+      "id": "oocyte-maturity-fertilization-method-bmc-womens-health",
+      "area": "women",
+      "title": "Immature eggs can mature during longer culture, so fertilization method changes how many look mature",
+      "gist": "In 2,059 first fresh cycles at one clinic, overnight culture turned many day-0 immature eggs into mature ones, yet fertilization method did not predict pregnancy or live birth.",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Retrospective cohort, one centre, 2020 to 2024",
+        "n": "2,059 cycles in 4 groups",
+        "limitation": "Retrospective and from one centre, so unmeasured differences between groups remain possible."
+      },
+      "why": "Lab differences in when eggs are checked can look like differences in egg quality. Comparing methods fairly means matching the time of assessment.",
+      "details": [
+        "Cycles were grouped as short-term fertilization (958), overnight fertilization (467), ICSI (404) and rescue ICSI (230). The team adjusted for age, BMI, egg number, infertility type and hormone levels.",
+        "In the short-term group, 774 eggs that were immature on day 0 reached the mature MII stage after overnight culture (odds ratio 1.62, 95% CI 1.54 to 1.71). At day 0, ICSI cycles had higher odds of mature eggs (adjusted odds ratio 1.69).",
+        "After adjustment, no independent link was found between fertilization method and clinical pregnancy or live birth (all P above 0.05)."
+      ],
+      "didNotShow": "It did not show that any method improves live birth, and it was not a randomised comparison.",
+      "terms": [
+        {
+          "term": "IVF",
+          "def": "A fertility treatment in which eggs and sperm are combined in a lab dish."
+        },
+        {
+          "term": "ICSI",
+          "def": "A fertility treatment in which a single sperm is injected directly into an egg."
+        },
+        {
+          "term": "MII",
+          "def": "The mature stage of a human egg, ready to be fertilized."
+        }
+      ],
+      "sources": [
+        {
+          "label": "BMC Women's Health (Zhang et al.)",
+          "url": "https://doi.org/10.1186/s12905-026-04971-5",
+          "doi": "10.1186/s12905-026-04971-5",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to assessment timing as a confounder in observational lab data."
+    },
+    {
+      "id": "adhd-couples-weekend-course-rct-cbt",
+      "area": "mind",
+      "title": "A weekend course for couples affected by ADHD did not beat a waitlist on relationship quality",
+      "gist": "In a randomised trial of 80 couples, a weekend course did not improve relationship quality, stress or mood more than waiting, although participants rated it highly.",
+      "evidence": {
+        "type": "human-rct",
+        "n": "80 couples (160 people)",
+        "limitation": "Outcomes were self-reported, follow-up lasted three months, and about 20% of people changed treatment during the study."
+      },
+      "why": "A well-liked course can still fail to move its main outcome, which is why a control group matters. The authors suggest that follow-up support may be needed.",
+      "details": [
+        "At least one partner in each couple had an ADHD diagnosis. Half of the couples took a Swedish adaptation of the \"You and Me and ADHD\" course, eight hours over one weekend. The rest waited.",
+        "Questionnaires were collected before, right after and three months later. There was no between-group difference in relationship quality, stress, depression, anxiety or quality of life.",
+        "ADHD symptoms did differ between groups, but in favour of the waitlist group, which improved more. The authors call this unexpected."
+      ],
+      "didNotShow": "It did not test the original weekly-session format, longer follow-up or partner-observed outcomes.",
+      "terms": [
+        {
+          "term": "ADHD",
+          "def": "A condition marked by trouble with attention, impulse control and restlessness."
+        },
+        {
+          "term": "waitlist",
+          "def": "A comparison group that gets the course only after the study period ends."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cognitive Behaviour Therapy (Anderbro et al.)",
+          "url": "https://doi.org/10.1080/16506073.2026.2758876",
+          "doi": "10.1080/16506073.2026.2758876",
+          "access": "open"
+        },
+        {
+          "label": "PsyPost report",
+          "url": "https://www.psypost.org/can-a-weekend-workshop-ease-adhd-relationship-strain-a-new-clinical-trial-suggests-it-takes-more/"
+        }
+      ],
+      "forYou": "Relevant to trial design with waitlist controls and self-reported outcomes."
+    },
+    {
+      "id": "colex-exosome-hydrogel-depot-colon-biomaterials",
+      "area": "cancer",
+      "title": "A gel depot in the colon wall keeps drug-carrying vesicles in place for weeks in mice",
+      "gist": "In mice with colon tumours, engineered vesicles in a gel depot stayed for weeks instead of hours, and one depot plus one free dose at least doubled survival.",
+      "evidence": {
+        "type": "animal",
+        "model": "Orthotopic CT-26 colon tumours in mice",
+        "limitation": "Mouse study in one tumour model, with no human data and no long-term safety follow-up in the abstract.",
+        "conflicts": "A patent application is pending; authors report NIH funding."
+      },
+      "why": "Carriers cleared from blood within hours limit nanoparticle drugs. A local depot plus a systemic dose is a way to extend exposure while sparing other tissues.",
+      "details": [
+        "The team made exosomes from human colon cancer cells and added two surface signals. They then placed the exosomes in a temperature-responsive hydrogel and injected it into the colon wall with a miniature colonoscopy system.",
+        "Retention rose from hours to weeks. Survival at least doubled when one gel dose was combined with one intraperitoneal dose of free particles in an orthotopic, syngeneic CT-26 model."
+      ],
+      "didNotShow": "It did not test other tumour types, human tissue or how the depot behaves over a long period.",
+      "terms": [
+        {
+          "term": "exosome",
+          "def": "A small membrane-bound packet that cells release, carrying proteins and RNA."
+        },
+        {
+          "term": "hydrogel",
+          "def": "A water-rich polymer network that forms a soft gel."
+        },
+        {
+          "term": "orthotopic",
+          "def": "Grown in the organ where the tumour normally arises, not under the skin."
+        },
+        {
+          "term": "syngeneic",
+          "def": "Using tumour cells and mice from the same genetic strain, so the immune system is intact."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Biomaterials (Han et al.)",
+          "url": "https://doi.org/10.1016/j.biomaterials.2026.124866",
+          "doi": "10.1016/j.biomaterials.2026.124866",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to nanoparticle retention and local delivery."
+    },
+    {
+      "id": "in-vivo-car-t-engineering-review-sci-transl-med",
+      "area": "cancer",
+      "title": "Review: CAR T cells made inside the body could replace ex vivo manufacturing",
+      "gist": "A review weighs delivery routes, efficacy and safety for making CAR T cells inside the body with targeted lentiviral vectors or lipid nanoparticles.",
+      "evidence": {
+        "type": "review",
+        "conflicts": "Not checked beyond the abstract."
+      },
+      "why": "Making the cells inside the patient would skip the complex lab step that today limits access, so the delivery carrier becomes the key design choice.",
+      "details": [
+        "The abstract describes two main delivery strategies: targeted lentiviral vectors and lipid nanoparticles. It discusses efficacy and safety trade-offs of each.",
+        "It also covers the clinical and regulatory changes needed for a living drug that is made in situ rather than in a manufacturing facility. Only the abstract was read."
+      ],
+      "didNotShow": "As a review, it adds no new patient data.",
+      "terms": [
+        {
+          "term": "CAR T cells",
+          "def": "T cells edited to carry a receptor that finds and attacks cancer cells."
+        },
+        {
+          "term": "ex vivo",
+          "def": "Done outside the body, in a lab dish."
+        },
+        {
+          "term": "lentiviral vectors",
+          "def": "Virus-based carriers that deliver genes into cells."
+        },
+        {
+          "term": "lipid nanoparticles",
+          "def": "Tiny fat-based bubbles that carry drugs or RNA into cells."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Science Translational Medicine (Rossari et al.)",
+          "url": "https://doi.org/10.1126/scitranslmed.aej0841",
+          "doi": "10.1126/scitranslmed.aej0841",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to lipid nanoparticle delivery to immune cells."
+    },
+    {
+      "id": "oral-bifidobacterium-wt1-vaccine-urothelial-qa",
+      "area": "cancer",
+      "title": "An oral cancer vaccine from engineered gut bacteria triggered immune responses in 6 of 12 people",
+      "gist": "In a phase 1 trial in 12 people with metastatic bladder-tract cancer, an oral WT1 vaccine in engineered bacteria produced WT1 T-cell responses in 6, without clear tumour shrinkage alone.",
+      "evidence": {
+        "type": "news",
+        "n": "12 people, phase 1",
+        "limitation": "Based on an interview report; the trial paper itself was not read."
+      },
+      "why": "Checkpoint drugs help only 20 to 30 percent of treated people, so adding a vaccine that primes T cells is being tested, here with a mesothelioma trial of 25 people under way.",
+      "details": [
+        "The vaccine, B440, uses genetically engineered Bifidobacterium that makes the WT1 protein. Per the Q&A, the six people with immune responses had cancer that stayed stable for longer than the six without.",
+        "Professor Shirakawa Toshiro of Kobe University says 12 people are too few to judge effectiveness. The next step combines the vaccine with checkpoint inhibitors in 25 people with inoperable pleural mesothelioma.",
+        "WT1 is present in more than 90% of mesothelioma cases, versus about 40% of urothelial cancers. Mass production still needs developing."
+      ],
+      "didNotShow": "It did not show that the vaccine shrinks tumours alone or extends survival.",
+      "terms": [
+        {
+          "term": "Bifidobacterium",
+          "def": "A group of bacteria that live in the human gut."
+        },
+        {
+          "term": "WT1",
+          "def": "A protein found on many cancer cells that the immune system can learn to target."
+        },
+        {
+          "term": "checkpoint inhibitors",
+          "def": "Drugs that release a brake on T cells so they can attack cancer."
+        },
+        {
+          "term": "urothelial cancer",
+          "def": "A cancer of the lining of the bladder and urinary tract."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Medical Xpress Q&A with Kobe University",
+          "url": "https://medicalxpress.com/news/2026-12-qa-oral-cancer-vaccines.html",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to mucosal delivery and vaccine design for immunotherapy."
+    }
+  ],
+  "bench": [
+    {
+      "id": "prevotella-succinate-stip1-colorectal-gut",
+      "area": "cancer",
+      "title": "Prevotella intermedia rewires tumour proteostasis through STIP1 succinylation to drive immune exclusion in colorectal cancer",
+      "headline": "A gut bacterium raised succinate, which kept immune cells out of colorectal tumours in mice; the antibiotic metronidazole helped PD-1 treatment work.",
+      "authors": "Wang C, Yang C, Xu X, et al.",
+      "venue": "Gut",
+      "published": "2026-12-25",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse tumours, organoids, human tissue",
+        "limitation": "Mostly mouse and tissue work. Human data are spatial associations, not proof of cause.",
+        "conflicts": "No competing interests declared."
+      },
+      "question": "How could a bacterium in colorectal tumours change how tumour cells handle proteins and block immune attack?",
+      "approach": "The team combined microbial profiling, transcriptomics, metabolomics and protein-modification proteomics, then tested the pathway in cell models, organoids and mouse tumours. They also tried metronidazole with PD-1 blockade.",
+      "model": "Colorectal cancer cell models, patient-derived organoids, mouse tumour models and human colorectal cancer tissue.",
+      "result": "P. intermedia was linked to tumour promotion. Its associated succinate added a succinyl tag to STIP1 at K277, which strengthened binding to HSP90a and kept YAP1 from being degraded. Metronidazole cut the bacterium and slowed tumours, and improved PD-1 blockade in mice.",
+      "limitations": "Group sizes were not read. Succinate only partly restored tumour growth after metronidazole, so other routes may matter.",
+      "meaning": "It points to microbes as a testable cause of immune exclusion and supports trials of microbe-directed treatment with immunotherapy.",
+      "terms": [
+        {
+          "term": "succinylation",
+          "def": "A chemical tag added to a protein that can change how it behaves."
+        },
+        {
+          "term": "proteostasis",
+          "def": "The cell's balance of making, folding and breaking down proteins."
+        },
+        {
+          "term": "YAP1",
+          "def": "A protein that switches on genes for cell growth and survival."
+        },
+        {
+          "term": "immune exclusion",
+          "def": "A tumour state in which immune cells stay at the edge and do not enter."
+        },
+        {
+          "term": "PD-1 blockade",
+          "def": "Treatment that blocks the PD-1 protein on T cells so they can attack tumours."
+        },
+        {
+          "term": "metronidazole",
+          "def": "An antibiotic that kills many oxygen-avoiding bacteria."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Bacterium present"
+          },
+          {
+            "label": "Succinate rises"
+          },
+          {
+            "label": "STIP1 tagged"
+          },
+          {
+            "label": "YAP1 stays stable"
+          },
+          {
+            "label": "Immune cells kept out"
+          }
+        ],
+        "links": [
+          "makes",
+          "tags",
+          "protects",
+          "limits"
+        ],
+        "caption": "The pathway proposed in the paper, from the bacterium to immune exclusion."
+      },
+      "sources": [
+        {
+          "label": "Gut (Wang et al.)",
+          "url": "https://doi.org/10.1136/gutjnl-2026-340191",
+          "doi": "10.1136/gutjnl-2026-340191"
+        }
+      ],
+      "forYou": "Relevant to tumour microenvironment barriers to immune cells."
+    },
+    {
+      "id": "cthrc1-sirna-lipid-nanoparticle-tnbc-sci-adv",
+      "area": "cancer",
+      "title": "Targeting CTHRC1 in tumor cells and cancer-associated fibroblasts reprograms the immune microenvironment to suppress TNBC progression",
+      "headline": "A lipid nanoparticle carrying siRNA against CTHRC1 and an ultrasound-activated agent reduced tumour growth and fibrosis in breast cancer models.",
+      "authors": "Feng Z, Gao Y, Wu X, et al.",
+      "venue": "Science Advances",
+      "published": "2026-12-16",
+      "evidence": {
+        "type": "animal",
+        "model": "Preclinical tumour models, species not stated in abstract",
+        "limitation": "Only the abstract was read, so model, group sizes and statistics are unchecked.",
+        "conflicts": "No competing interests declared."
+      },
+      "question": "Does CTHRC1 link fibrotic stroma and immune suppression in triple-negative breast cancer, and can it be targeted?",
+      "approach": "The team analysed multiomics datasets, then built a dual-targeting lipid nanoparticle that delivers CTHRC1 siRNA with the ultrasound-activated agent protoporphyrin IX to tumour cells and fibroblasts.",
+      "model": "Public and integrated multiomics datasets, then preclinical tumour models.",
+      "result": "CTHRC1 was consistently raised, especially in immunotherapy-resistant tumours. The nanoparticle reduced tumour growth, stromal fibrosis and immune suppression and triggered immunogenic cell death. With anti-PD-1 it raised CD8 T cell activity and restrained distant tumours.",
+      "limitations": "The abstract gives no numbers, so effect sizes are unknown to this summary. Translation to people was not tested.",
+      "meaning": "It shows a way to hit both tumour cells and the stroma at once, a design idea for dense, fibrotic tumours.",
+      "terms": [
+        {
+          "term": "CTHRC1",
+          "def": "A protein made by tumour cells and tumour-supporting cells, found at high levels in this cancer."
+        },
+        {
+          "term": "siRNA",
+          "def": "A short RNA that switches off a chosen gene."
+        },
+        {
+          "term": "TNBC",
+          "def": "Triple-negative breast cancer, a subtype that lacks three common drug targets."
+        },
+        {
+          "term": "cancer-associated fibroblasts",
+          "def": "Connective tissue cells in a tumour that help it grow and shape its surroundings."
+        },
+        {
+          "term": "immunogenic cell death",
+          "def": "Cell death that alerts the immune system to nearby tumour cells."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Science Advances (Feng et al.)",
+          "url": "https://doi.org/10.1126/sciadv.aeh6188",
+          "doi": "10.1126/sciadv.aeh6188",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to nanoparticle delivery to fibrotic stroma and ultrasound- or light-activated agents."
+    },
+    {
+      "id": "melanoma-mechanical-stress-nuclear-envelope-cancer-res",
+      "area": "cancer",
+      "title": "Mechanical Stress Induces Nuclear Envelope Rupture in Melanoma Cells to Reorganize Tumor-Stromal Interactions",
+      "headline": "Repeated pressure on mouse foot melanoma damaged the cell nucleus wall and raised a tumour-supporting fibroblast type, with more spread to lymph nodes.",
+      "authors": "Kim H, Kim W, Kim M, et al.",
+      "venue": "Cancer Research",
+      "published": "2026-10-19",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse plantar melanoma, plus human melanoma samples",
+        "limitation": "Mostly mouse work. In people, the stress link did not significantly track overall survival."
+      },
+      "question": "Can outside mechanical force on a tumour change its nucleus and its surrounding tissue?",
+      "approach": "The team applied recurrent macroscopic stress to mouse foot-pad melanoma, deleted Lmna to weaken nuclear envelopes, co-cultured melanoma cells with myofibroblasts in 3D, and examined human melanoma samples.",
+      "model": "Mouse plantar melanoma, 3D co-culture and human melanoma samples.",
+      "result": "Stress ruptured the nuclear envelope and increased LRRC15-positive myofibroblasts. Deleting Lmna did the same. Co-culture suggested a feedback loop. Stress also went with more lymph node metastasis and immunotherapy resistance in mice.",
+      "limitations": "Group sizes were not read. The human link was to lymph node metastasis, not survival.",
+      "meaning": "It suggests tumour location and physical forces can shape the stroma, a factor in dense-tumour drug delivery research.",
+      "terms": [
+        {
+          "term": "nuclear envelope",
+          "def": "The double membrane that wraps around a cell's DNA."
+        },
+        {
+          "term": "myofibroblasts",
+          "def": "Contractile connective tissue cells that remodel tissue and build scar-like stroma."
+        },
+        {
+          "term": "LRRC15",
+          "def": "A surface protein that marks a type of tumour-supporting cell."
+        },
+        {
+          "term": "Lmna",
+          "def": "The gene for lamin A and C, proteins that support the nuclear envelope."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Research (Kim et al.)",
+          "url": "https://doi.org/10.1158/0008-5472.can-25-2084",
+          "doi": "10.1158/0008-5472.can-25-2084"
+        }
+      ],
+      "forYou": "Relevant to mechanical forces and stroma in drug penetration."
+    },
+    {
+      "id": "dopamine-time-perception-parkinson-brain",
+      "area": "mind",
+      "title": "Sub-second and multi-second dopamine dynamics underlie variability in human time perception",
+      "headline": "In five people with Parkinson's, a dopamine blip during a timing task went with fewer overestimates, and low background dopamine went with less steady timing.",
+      "authors": "Sadibolova R, DiMarco EK, Jiang A, et al.",
+      "venue": "Brain",
+      "published": "2026-09-28",
+      "evidence": {
+        "type": "human-observational",
+        "n": "5 patients, 17 healthy controls",
+        "limitation": "Five patients, off medication, with recordings from one brain region. Cause and effect are not shown."
+      },
+      "question": "Which dopamine changes in the human striatum go with errors in judging short time intervals?",
+      "approach": "During awake deep brain stimulation surgery, patients judged whether a circle lasted closer to 500 or 1,100 ms over 300 trials. Dopamine and serotonin were recorded in the caudate nucleus 10 times a second.",
+      "model": "Five people with Parkinson's disease (aged 62 to 73) in surgery, compared with 17 healthy adults aged 50 to 66.",
+      "result": "Higher fast dopamine 625 to 670 ms after the circle appeared went with more short judgements and less overestimation. Lower slow dopamine went with poorer timing precision. No such effects were seen for serotonin.",
+      "limitations": "The fast dopamine evidence was borderline in single patients. Controls were younger on average and tested seated at a desk.",
+      "meaning": "It shows that human dopamine can be tracked at sub-second speed in awake people, though broader claims need larger studies.",
+      "terms": [
+        {
+          "term": "caudate nucleus",
+          "def": "A deep brain structure involved in movement, learning and timing."
+        },
+        {
+          "term": "deep brain stimulation",
+          "def": "Surgery that places electrodes in the brain to treat movement disorders."
+        },
+        {
+          "term": "fast dopamine",
+          "def": "Brief, second-scale changes in dopamine, also called phasic dopamine."
+        },
+        {
+          "term": "timing precision",
+          "def": "How consistently a person judges the length of a time interval."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Brain (Sadibolova et al.)",
+          "url": "https://doi.org/10.1093/brain/awag336",
+          "doi": "10.1093/brain/awag336"
+        },
+        {
+          "label": "PsyPost report",
+          "url": "https://www.psypost.org/real-time-dopamine-measurements-in-awake-patients-challenge-how-scientists-think-the-brain-tracks-time/"
+        }
+      ],
+      "forYou": "Relevant to human neurochemical recording and small-sample inference."
+    }
+  ],
+  "method": {
+    "id": "tumour-identity-single-cell-nmi-protocol",
+    "title": "Testing how strongly single-cell tumour data encode patient identity",
+    "gist": "A STAR Protocols paper gives a computational workflow to test whether each patient's tumour cells keep a distinct transcriptional identity in single-cell RNA data.",
+    "field": "cancer",
+    "useWhen": "You have single-cell RNA sequencing data from tumours of several patients and want to check how much cell clusters reflect patient identity versus other features.",
+    "steps": [
+      {
+        "title": "Prepare the matrix",
+        "text": "Normalise and transform the gene expression matrix."
+      },
+      {
+        "title": "Filter genes",
+        "text": "Apply gene filtering as the first of the matrix preparation steps."
+      },
+      {
+        "title": "Binarize",
+        "text": "Binarize expression values."
+      },
+      {
+        "title": "Impute",
+        "text": "Impute missing values in the data."
+      },
+      {
+        "title": "Select features",
+        "text": "Select the features used for clustering."
+      },
+      {
+        "title": "Cluster cells",
+        "text": "Run unsupervised clustering of the cells."
+      },
+      {
+        "title": "Score the match",
+        "text": "Use normalised mutual information to quantify how well clusters match tumour identity and other biological or technical features."
+      }
+    ],
+    "pitfalls": [
+      "The steps come from the paper's abstract only. Thresholds, packages and settings are in the full protocol, which was not read."
+    ],
+    "safety": "This protocol is computational. Follow your institution's rules for handling patient-derived data and consent.",
+    "source": {
+      "label": "STAR Protocols (Saurty-Seerunghen et al.)",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105060",
+      "doi": "10.1016/j.xpro.2026.105060"
+    },
+    "terms": [
+      {
+        "term": "normalised mutual information",
+        "def": "A score from 0 to 1 of how much knowing one grouping tells you about another."
+      },
+      {
+        "term": "binarization",
+        "def": "Turning gene expression values into on or off calls."
+      }
+    ],
+    "forYou": "Relevant to patient-level batch and identity effects in single-cell tumour data."
+  },
+  "learn": {
+    "question": "Why do some tumours keep immune cells out?",
+    "answer": "A tumour can block immune cells with a dense, fibrous support tissue, with macrophages that switch immunity off, with microbial signals or with physical pressure. Treatments must open the door first.",
+    "analogy": "Think of a castle: the wall, the guards and the moat can each stop an army before the fight starts.",
+    "body": [
+      "Immune cells can only kill what they reach. In an immune-excluded tumour, T cells gather at the edge. Three papers in this issue name different causes.",
+      "In triple-negative breast cancer models, the protein CTHRC1 went with fibrotic stroma and macrophages pushed toward immune suppression. In colorectal cancer in mice, bacterial succinate kept a growth protein stable and went with immune-excluded regions. In melanoma, mechanical stress raised a fibroblast type that reshaped the tumour edge.",
+      "Targeting any of these in animals eased exclusion or helped checkpoint treatment. None has yet been shown to work in people."
+    ],
+    "diagram": {
+      "layout": "hub",
+      "nodes": [
+        {
+          "label": "Immune cells kept out",
+          "key": true
+        },
+        {
+          "label": "Fibrotic stroma"
+        },
+        {
+          "label": "Suppressive macrophages"
+        },
+        {
+          "label": "Microbial succinate"
+        },
+        {
+          "label": "Mechanical stress"
+        }
+      ],
+      "caption": "Causes of immune exclusion named in three papers in this issue, each from animal or tissue work."
+    },
+    "terms": [
+      {
+        "term": "stroma",
+        "def": "The supporting tissue of a tumour, made of connective cells, fibres and vessels."
+      },
+      {
+        "term": "macrophages",
+        "def": "Immune cells that engulf debris and can either help or block immune attacks."
+      }
+    ],
+    "seenIn": [
+      "prevotella-succinate-stip1-colorectal-gut",
+      "cthrc1-sirna-lipid-nanoparticle-tnbc-sci-adv",
+      "melanoma-mechanical-stress-nuclear-envelope-cancer-res"
+    ],
+    "sources": [
+      {
+        "label": "Gut (Wang et al.)",
+        "url": "https://doi.org/10.1136/gutjnl-2026-340191",
+        "doi": "10.1136/gutjnl-2026-340191"
+      },
+      {
+        "label": "Science Advances (Feng et al.)",
+        "url": "https://doi.org/10.1126/sciadv.aeh6188",
+        "doi": "10.1126/sciadv.aeh6188",
+        "access": "open"
+      },
+      {
+        "label": "Cancer Research (Kim et al.)",
+        "url": "https://doi.org/10.1158/0008-5472.can-25-2084",
+        "doi": "10.1158/0008-5472.can-25-2084"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "nct06400225-ulixertinib-match-z1l-results",
+        "area": "cancer",
+        "title": "Ulixertinib in cancers with BRAF changes (MATCH, subprotocol Z1L)",
+        "nct": "NCT06400225",
+        "phase": "2",
+        "status": "Active, not recruiting",
+        "change": "results-posted",
+        "what": "Results posted for 35 people. No objective responses were recorded, 6-month progression-free survival was 5 percent, and progression-free survival was reported as 1.7 months.",
+        "who": "35 people with cancers carrying a mutated BRAF gene",
+        "sponsor": "National Cancer Institute",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT06400225",
+            "url": "https://clinicaltrials.gov/study/NCT06400225"
+          }
+        ]
+      },
+      {
+        "id": "nct04614129-firefighters-lung-ct-results",
+        "area": "cancer",
+        "title": "Lung cancer risk and early detection in firefighters",
+        "nct": "NCT04614129",
+        "phase": "n/a",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted. The record lists 279 nodule detections and 20 high-risk nodule detections at 12 months among the 734 people enrolled.",
+        "who": "Current and retired firefighters aged 40 to 80 or with 10 years of service, no history of lung cancer",
+        "sponsor": "Massachusetts General Hospital",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT04614129",
+            "url": "https://clinicaltrials.gov/study/NCT04614129"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "synapse-map-pv-interneurons-neuron",
+      "area": "mind",
+      "kind": "dataset",
+      "title": "A protein map of synapses onto fast-spiking interneurons lists 174 proteins",
+      "where": "Medical Xpress, Neuron",
+      "signal": "174 proteins mapped, 45 from autism-linked genes (Neuron, 9 December 2026)",
+      "gist": "MIT-led work used proximity labeling and expansion microscopy in mouse brain tissue to map excitatory synapses onto parvalbumin interneurons. Weakening dense AMPA receptor clusters impaired their inhibition in rodents.",
+      "sources": [
+        {
+          "label": "Medical Xpress report",
+          "url": "https://medicalxpress.com/news/2026-12-synapse-reveals-hidden-architecture-brain.html"
+        },
+        {
+          "label": "Neuron (Zeng et al.)",
+          "url": "https://doi.org/10.1016/j.neuron.2026.11.005",
+          "doi": "10.1016/j.neuron.2026.11.005"
+        }
+      ]
+    },
+    {
+      "id": "ema-year-end-message-darwin-eu",
+      "area": "other",
+      "kind": "tool",
+      "title": "EMA year-end message cites a 40-partner real-world data network",
+      "where": "EMA news",
+      "signal": "EMA statement of 21 December 2026: 40 data partners in 18 countries",
+      "gist": "The EMA director says DARWIN EU now links 40 data partners in 18 countries. Six medicines got positive opinions within 180 days. A phased review shortened the timeline for a pancreatic cancer medicine.",
+      "sources": [
+        {
+          "label": "EMA end-of-year message",
+          "url": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message"
+        }
+      ]
+    },
+    {
+      "id": "ionis-wainua-withdrawal-astrazeneca",
+      "area": "rare",
+      "kind": "debate",
+      "title": "Ionis withdraws from its Wainua partnership with AstraZeneca",
+      "where": "Endpoints News",
+      "signal": "AstraZeneca to take a $374M hit (Endpoints News, 24 December 2026)",
+      "gist": "Per the Endpoints feed summary, Ionis set out terms for leaving the partnership on its gene-silencing rare disease drug after a clinical trial failure. The full article was not readable.",
+      "sources": [
+        {
+          "label": "Endpoints News",
+          "url": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "postpartum-exercise-breast-milk-vesicles",
+    "area": "women",
+    "title": "One treadmill walk changed the vesicles in breast milk in 11 mothers",
+    "gist": "After a 30-minute moderate treadmill walk, breast milk of 11 mothers held more small vesicles, and these raised energy use in cultured human cells.",
+    "body": [
+      "Each mother took part on two days, one resting and one with exercise. Milk was sampled before and 30 and 120 minutes after the walk. By 30 minutes, 44% of identified vesicle proteins had risen, and 71% by 120 minutes. The vesicles carried more of 132 microRNAs and of acylcarnitines.",
+      "In human stem cells grown in the lab, milk vesicles from after exercise raised maximal mitochondrial respiration. The authors say the data cannot tell whether this reflects more vesicles, different cargo, or both."
+    ],
+    "evidence": {
+      "type": "human-observational",
+      "model": "Crossover design, 11 lactating mothers",
+      "n": "11 mothers",
+      "limitation": "Very small, one exercise type, and effects on infants were not measured."
+    },
+    "terms": [
+      {
+        "term": "small extracellular vesicles",
+        "def": "Tiny membrane-bound packets that cells release to carry proteins and RNA between cells."
+      },
+      {
+        "term": "microRNAs",
+        "def": "Short RNA molecules that tune how active genes are."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science Advances (Gupta et al.)",
+        "url": "https://doi.org/10.1126/sciadv.aej8798",
+        "doi": "10.1126/sciadv.aej8798"
+      },
+      {
+        "label": "Medical Xpress report",
+        "url": "https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "Quiet day: the brief had no usable jobs or funding calls, and several abstracts were not yet indexed, so some cards rest on abstracts only."
+}

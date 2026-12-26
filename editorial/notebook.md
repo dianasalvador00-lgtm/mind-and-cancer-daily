@@ -1,8 +1,6 @@
 # Notebook
-
 The daily run's craft memory. Add one or two lines per run: what worked, what to avoid. Keep this
 file under 60 lines by removing the oldest lines.
-
 - 2026-11-16 (issue 1): Endpoints and STAT answer 403 to WebFetch, so company news items rest on the feed
   summaries in the brief: label them `news`, attribute the result to the company and say what was not
   read. NICE and CRUK pages, EMA pages and ClinicalTrials.gov read fine. Job pages found by search were
@@ -50,4 +48,5 @@ file under 60 lines by removing the oldest lines.
 - 2026-12-23 (issue 37): Sweep brief was missing, so the run swept first (about 2 minutes). PubMed esearch by [doi] plus efetch worked (own script, 1.5 s delay to avoid NCBI rate limits); Europe PMC fullTextXML gave exact STAR Protocol steps (CC BY-NC-ND, so no figures). WebSearch could not confirm the hormone therapy and dementia story, so it was dropped. Brief trials were plain updates, so results-posted trials came from the ClinicalTrials.gov API. 'cure' in 'cured' trips the hype check. No helpers used; no jobs verified.
 - 2026-12-24 (issue 38): Sweep brief was missing, so the run swept first (about 3 minutes). PubMed esearch by [doi] plus efetch (own script, 1.5 s delay) worked; read-paper gave licences for some DOIs. seen.json held a Cancer Cell paper from 12-16 that a Medical Xpress news item pointed to: grep the paper DOI before writing a top story. Chatter kind enum has no 'news'; chatter needs id, area, title. Trials came from the ClinicalTrials.gov ResultsFirstPostDate filter. No helpers used; no jobs or funding verified.
 - 2026-12-25 (issue 39): Sweep brief was missing, so the run swept first (about 3 minutes). PubMed esearch by [doi] plus efetch worked (own script, 1.5 s delay); Europe PMC 503. Brief was thin (no jobs, funding, few chatter), so chatter used Mastodon, an EURORDIS listing and a STAT feed summary. A companion paper (Nat Neurosci 02533) of a story that ran 12-24 was skipped. No helpers used.
+- 2026-12-26 (issue 40): Sweep brief was missing, so the run swept first (about 3 minutes). PubMed esearch by [doi] plus efetch worked (own script); many fresh abstracts were empty, so Nature Cancer, Brain perspective and Science news items were dropped. Retraction Watch items had all run, so chatter came from Medical Xpress, EMA and Endpoints feed text. A new trial in the brief is not an event: results-posted trials came from the ClinicalTrials.gov API and several had already run (grep first). No helpers used; no jobs or funding verified.
 - Kit requests: flow diagram node text is dark on a dark box in dark theme (issue 39 CAR T flow, desktop-dark-2); please check contrast.
