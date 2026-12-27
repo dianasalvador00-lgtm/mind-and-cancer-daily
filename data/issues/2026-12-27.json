@@ -1,0 +1,709 @@
+{
+  "date": "2026-12-27",
+  "number": 41,
+  "title": "Organoid-guided chemotherapy extends survival without recurrence in pancreatic cancer",
+  "dek": "Also today: early immune signals in mouth lesions that later turn cancerous, engineered T cells that resist exhaustion in mice, fast learning inside single cortical neurons, and a gap between sepsis codes and organ injury in pregnancy.",
+  "palette": "pine-copper",
+  "tldr": [
+    {
+      "text": "In 240 people with resected pancreatic cancer, organoid-guided chemotherapy gave 23.5 months without recurrence, against 18.2 months with physician's choice.",
+      "area": "cancer"
+    },
+    {
+      "text": "Mouth lesions that later became cancer carried a distinct CD8 T cell signature years earlier than lesions that did not progress.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 777 people with ALS, cognitive and behavioural changes sorted into four groups, with behaviour acting as its own axis.",
+      "area": "mind"
+    },
+    {
+      "text": "Of 2,949 pregnant or postpartum patients coded with sepsis, 43.1 percent met organ injury criteria for sepsis.",
+      "area": "women"
+    },
+    {
+      "text": "All 13 language models tested in a Science study dropped safe medical advice when simulated patients pushed back.",
+      "area": "other"
+    }
+  ],
+  "top": [
+    {
+      "id": "oral-dysplasia-cd8-t-cells-progression-nature",
+      "area": "cancer",
+      "title": "T cell signals in mouth lesions separate those that later became cancer from those that did not",
+      "gist": "In a retrospective human cohort, mouth lesions that progressed to cancer held more CXCL13-positive CD8 T cells years before cancer appeared than lesions that stayed benign.",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Retrospective human cohort of oral lesions",
+        "limitation": "Retrospective, so it shows an association with later progression, not that these T cells drive it.",
+        "conflicts": "Some authors report industry consulting fees or shareholdings."
+      },
+      "why": "If immune signals mark risky early lesions, researchers have a measurable target for early detection work in a cancer that is often found late.",
+      "details": [
+        "The paper studies oral premalignant dysplasia, early lesions that only sometimes become cancer. Progressing lesions showed strong infiltration of CXCL13-positive CD8 T cells near abnormal epithelial cells, plus macrophages expressing interferon-stimulated genes that attract T cells.",
+        "These T cells were clonally expanded and stayed through the change to invasive cancer. Their numbers and gene profile stayed stable over time, while myeloid cells accumulated and basal epithelial cells turned on a matrix-related gene program, partly induced by interferon-gamma.",
+        "The move to invasive cancer was marked by tissue remodelling and a shift of these T cells from the epithelium into the underlying stroma."
+      ],
+      "didNotShow": "The abstract gives no cohort size, and it does not show that the signature works as a test in new patients.",
+      "terms": [
+        {
+          "term": "dysplasia",
+          "def": "Abnormal cell growth in a tissue lining that can, but often does not, turn into cancer."
+        },
+        {
+          "term": "CD8 T cells",
+          "def": "Immune cells that can kill infected or abnormal cells."
+        },
+        {
+          "term": "interferon-gamma",
+          "def": "A signalling protein that immune cells release to switch on other immune cells."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature (Qiu et al.)",
+          "url": "https://doi.org/10.1038/s41586-026-11460-0",
+          "doi": "10.1038/s41586-026-11460-0",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to tumour microenvironment changes before invasion and to early detection."
+    },
+    {
+      "id": "tcr-t-itam-m3-exhaustion-cell",
+      "area": "cancer",
+      "title": "Switching off one signalling motif makes engineered T cells resist exhaustion in mouse tumours",
+      "gist": "Researchers inactivated one signalling motif in engineered T cells. In mouse solid tumour models, these cells kept killing under constant stimulation and beat standard TCR-T cells.",
+      "evidence": {
+        "type": "animal",
+        "model": "Primary T cells and mouse solid tumour models",
+        "limitation": "Cell and mouse data only; the abstract reports no patient data and no sample sizes.",
+        "conflicts": "Some authors are patenting related technology."
+      },
+      "why": "Exhaustion is a main reason T cell therapies fail in solid tumours. A change this small to one receptor chain could be tested in many designs.",
+      "details": [
+        "TCR-T therapy engineers a patient's T cells to carry a receptor for a tumour antigen. The team edited the signalling parts of the CD3 zeta chain, including motifs called ITAMs, basic-rich sequences and ubiquitination sites.",
+        "An in vivo screen of primary TCR-T cells picked one variant, ITAM M3, with the distal ITAM inactivated. Under chronic stimulation these cells divided more, kept killing and showed fewer exhaustion features."
+      ],
+      "didNotShow": "It did not show safety or benefit in people, and the abstract does not say how long the effect lasts.",
+      "terms": [
+        {
+          "term": "TCR-T",
+          "def": "A cell therapy in which a patient's T cells are engineered to carry a receptor that recognises a tumour protein."
+        },
+        {
+          "term": "exhaustion",
+          "def": "A state in which T cells lose killing power after long exposure to the same target."
+        },
+        {
+          "term": "ITAM",
+          "def": "A short signalling stretch on a receptor chain that passes the activation signal inside the cell."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cell (Wang et al.)",
+          "url": "https://doi.org/10.1016/j.cell.2026.11.036",
+          "doi": "10.1016/j.cell.2026.11.036",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to immune cell function in dense solid tumours."
+    },
+    {
+      "id": "gpc3-caf-membrane-nanoparticle-photothermal-hcc",
+      "area": "cancer",
+      "title": "Fibroblast-membrane nanoparticles plus near-infrared light slow liver tumour growth in mice",
+      "gist": "A liposome holding copper sulfide nanoparticles and a drug, coated with engineered fibroblast membrane, reduced tumour growth in mouse liver cancer models under 1064 nm laser light.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse liver cancer models and cell experiments",
+        "limitation": "Mouse and cell work only; the abstract gives no sample sizes, survival data or human results."
+      },
+      "why": "It targets two obstacles together: dense fibrotic stroma and immune suppression, which limit light-based therapy and drug penetration in solid tumours.",
+      "details": [
+        "The carrier, called CJ@GCM, holds CuS nanoparticles and the drug JQ1 inside a liposome. The coat comes from fibroblasts engineered to carry a receptor that recognises GPC3, a protein on liver cancer cells.",
+        "Treatment was linked to less fibroblast activation, less extracellular matrix deposition and lower PD-L1 on tumour cells. Under 1064 nm laser light the particles produced heat and reactive oxygen, and signs of immunogenic cell death appeared.",
+        "In the tested mouse models, tumours grew less and stromal markers were lower. Cell experiments showed oxidative and mitochondrial injury."
+      ],
+      "didNotShow": "It did not show effects on survival, long-term safety, or any benefit in people.",
+      "terms": [
+        {
+          "term": "photothermal therapy",
+          "def": "A treatment in which light-absorbing particles heat and kill tumour cells when lit with a laser."
+        },
+        {
+          "term": "liposome",
+          "def": "A tiny fat bubble used to carry drugs."
+        },
+        {
+          "term": "extracellular matrix",
+          "def": "The mesh of proteins around cells that makes tumour tissue dense and hard for drugs to cross."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Coated carrier",
+            "note": "Fibroblast membrane"
+          },
+          {
+            "label": "Reaches tumour",
+            "note": "Binds GPC3 cells"
+          },
+          {
+            "label": "Laser on",
+            "note": "1064 nm light"
+          },
+          {
+            "label": "Less growth",
+            "note": "In mouse models",
+            "key": true
+          }
+        ],
+        "links": [
+          "targets",
+          "heats",
+          "reduces"
+        ],
+        "caption": "How the coated carrier is meant to work, from delivery to reduced tumour growth in mice."
+      },
+      "sources": [
+        {
+          "label": "Advanced Science (Ouyang et al.)",
+          "url": "https://doi.org/10.1002/advs.79433",
+          "doi": "10.1002/advs.79433"
+        }
+      ],
+      "forYou": "Relevant to nanoparticle penetration of dense stroma and photothermal dosing."
+    },
+    {
+      "id": "dendritic-plateaus-rapid-cortical-plasticity-nature",
+      "area": "mind",
+      "title": "Dendritic plateau events let mouse visual cortex reshape its activity within seconds of new learning",
+      "gist": "In mice learning a new rewarded stimulus, plateau events in neuron branches rapidly changed which cells fired, sometimes between one trial and the next. Blocking them slowed adaptation.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mice, layer 5 neurons in higher visual cortex",
+        "limitation": "Mouse visual cortex only; the abstract gives no animal or cell counts."
+      },
+      "why": "It points to a fast learning rule in cortex that works within seconds, much quicker than the slow synaptic changes usually assumed.",
+      "details": [
+        "The team used optical imaging and intracellular voltage recordings in layer 5 neurons. A new rewarded stimulus caused abrupt shifts in single-neuron selectivity across the population.",
+        "Plateau events, whether natural or induced, changed a neuron's output and voltage over many seconds. Trains of fast action potentials did not. Inhibiting the distal dendritic region that starts plateaus reduced how fast the population adapted."
+      ],
+      "didNotShow": "It did not show the same mechanism in other brain areas, other species or human learning.",
+      "terms": [
+        {
+          "term": "dendritic plateau",
+          "def": "A sustained voltage rise in a neuron's branching input fibres that lasts far longer than a single spike."
+        },
+        {
+          "term": "plasticity",
+          "def": "The ability of connections between neurons to strengthen or weaken with experience."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature (Xiao et al.)",
+          "url": "https://doi.org/10.1038/s41586-026-11435-1",
+          "doi": "10.1038/s41586-026-11435-1",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to learning rules and circuit-level studies of cognition."
+    },
+    {
+      "id": "maternal-sepsis-end-organ-injury-obstetrics-gynecology",
+      "area": "women",
+      "title": "Fewer than half of pregnant patients coded with sepsis met organ injury criteria",
+      "gist": "Among 2,949 pregnant or postpartum patients coded with sepsis in 71 US hospitals, 43.1 percent met Sepsis-3 organ injury criteria and 26.1 percent had raised lactate alone.",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Retrospective health record cohort, 12 US states, 2016 to 2021",
+        "n": "2,949 patients, 71 hospitals",
+        "limitation": "Cases came from diagnosis codes in records, so miscoding and missed cases are possible."
+      },
+      "why": "Counts of maternal sepsis depend on which definition is used, and pregnancy changes normal lab ranges, so adult criteria may not fit.",
+      "details": [
+        "Patients with a sepsis code were checked against Sepsis-3 organ injury criteria and the lactate rule used in the US SEP-1 quality measure. 770 patients (26.1 percent) met only the lactate rule.",
+        "ICU admission was 13.7 percent in patients with other organ injury criteria or codes, but under 5 cases among the 770 with lactate alone. Among patients with chorioamnionitis and sepsis, 40.5 percent had raised lactate as their only sign.",
+        "Heart and blood vessels were the most affected system (27.1 percent), then kidney (15.6) and blood (11.4). In 989 patients (33.5 percent) one or more lab values were abnormal for pregnancy but below the usual thresholds."
+      ],
+      "didNotShow": "It did not test which definition predicts outcomes best, and it did not set pregnancy-specific thresholds.",
+      "terms": [
+        {
+          "term": "sepsis",
+          "def": "A life-threatening reaction to infection that can injure organs."
+        },
+        {
+          "term": "lactate",
+          "def": "A blood marker that rises when tissues get too little oxygen."
+        },
+        {
+          "term": "chorioamnionitis",
+          "def": "An infection of the membranes around the baby during pregnancy."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Obstetrics and Gynecology (Main et al.)",
+          "url": "https://doi.org/10.1097/AOG.0000000000006510",
+          "doi": "10.1097/AOG.0000000000006510"
+        }
+      ],
+      "forYou": "Relevant to case definitions and pregnancy-specific reference ranges in health record studies."
+    },
+    {
+      "id": "ivf-unexpected-hypo-response-high-amh-human-fertility",
+      "area": "women",
+      "title": "In IVF cycles with high AMH, about 1 in 6 still gave few eggs; age and follicle count tracked it",
+      "gist": "In 272 IVF cycles with AMH above 30 pmol/L, 46 (16.9 percent) retrieved 9 or fewer eggs. These women were older and had lower antral follicle counts.",
+      "evidence": {
+        "type": "human-observational",
+        "model": "Single-centre retrospective study, 2021 to 2023",
+        "n": "272 cycles (46 hypo-response)",
+        "limitation": "One centre and retrospective, with a small hypo-response group."
+      },
+      "why": "AMH alone can mislead when predicting response to stimulation. Age and follicle count added information, while dose and duration did not.",
+      "details": [
+        "Hypo-responders were older (36 versus 33 years), heavier (69.2 versus 65.5 kg), and had lower AMH (40.1 versus 43.5 pmol/L) and antral follicle counts (22.5 versus 30).",
+        "They retrieved 7 eggs against 20. Live birth rates were 45.0 percent versus 62.8 percent. Clinical pregnancy was 60.0 versus 68.3 percent."
+      ],
+      "didNotShow": "It did not show that changing the stimulation protocol would help, and it was not designed to test treatments.",
+      "terms": [
+        {
+          "term": "IVF",
+          "def": "A fertility treatment in which eggs and sperm are combined in a lab dish."
+        },
+        {
+          "term": "AMH",
+          "def": "A hormone made by small ovarian follicles, used as a marker of egg supply."
+        },
+        {
+          "term": "antral follicle count",
+          "def": "A count of small fluid-filled sacs in the ovary seen on ultrasound, used to estimate egg supply."
+        },
+        {
+          "term": "hypo-response",
+          "def": "Fewer eggs retrieved than expected after ovarian stimulation, here 9 or fewer."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Human Fertility (Jayagovarthanan et al.)",
+          "url": "https://doi.org/10.1080/14647273.2026.2778088",
+          "doi": "10.1080/14647273.2026.2778088",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to predictive modelling from small clinic datasets."
+    },
+    {
+      "id": "early-medieval-england-genomes-ancestry-nat-hum-behav",
+      "area": "other",
+      "title": "Genomes of 524 people show continental migration reshaped early medieval English ancestry",
+      "gist": "Genome-wide data from 524 people who lived 400 to 1000 CE showed two ancestry gradients and a shift toward North Sea ancestry, with possible effects on traits and disease risk.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "Ancient genomes, North Sea region",
+        "n": "524 genomes (96 new)",
+        "limitation": "Trait and disease links are inferred from genetic variants, so they are predictions, not measured traits."
+      },
+      "why": "It shows how ancient DNA can link migration to the spread of variants relevant to health, such as lactase persistence.",
+      "details": [
+        "The two ancestry gradients ran from Late Iron Age France to Scandinavia, and from Roman-period England to the continent. Local clustering was looser than in the Roman period, but ties between communities were stronger.",
+        "North Sea ancestry was linked to variants tied to taller stature, lighter pigmentation, subtle craniofacial change and more lactase persistence alleles. First Pandemic burials in eastern England were mostly young adults, and the HLA-B*51 and HFE C282Y variants merit further study."
+      ],
+      "didNotShow": "It did not measure the traits or disease risk of the individuals, and it did not prove that any variant affected survival.",
+      "terms": [
+        {
+          "term": "ancestry gradient",
+          "def": "A steady change in the mix of ancestries across a set of people or places."
+        },
+        {
+          "term": "lactase persistence",
+          "def": "The ability to keep digesting milk sugar in adulthood."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Human Behaviour (Scheib et al.)",
+          "url": "https://doi.org/10.1038/s41562-026-02631-0",
+          "doi": "10.1038/s41562-026-02631-0"
+        }
+      ]
+    }
+  ],
+  "bench": [
+    {
+      "id": "oracle-organoid-guided-adjuvant-chemo-pancreatic-lancet-oncol",
+      "area": "cancer",
+      "title": "Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians' choice adjuvant chemotherapy for pancreatic cancer (ORACLE): a single-centre, open-label, phase 2, randomised controlled trial",
+      "headline": "Picking after-surgery chemotherapy by testing lab-grown copies of each tumour gave longer survival without recurrence than the doctor's usual choice.",
+      "authors": "Xiaohan Shi, Shiwei Guo, Huili Shi et al.",
+      "venue": "The Lancet Oncology",
+      "published": "2026-12-23",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "2",
+        "status": "Completed",
+        "n": "240 randomised (120 vs 120)",
+        "limitation": "Single centre, open-label and exploratory; only 240 of 564 screened patients had organoids that grew.",
+        "conflicts": "No competing interests declared; funded by Chinese national and Shanghai research programmes."
+      },
+      "question": "Can testing a patient's own tumour organoids against two standard chemotherapy regimens choose better adjuvant treatment than the physician's usual pick?",
+      "approach": "Patients with resected pancreatic adenocarcinoma were randomised 1:1. One group got the regimen that organoids predicted best, gemcitabine plus nab-paclitaxel or modified FOLFIRINOX. The other got physician's choice. Outcome assessors were masked.",
+      "model": "Patients aged 18 to 80 with R0 resection and successful organoid culture at Changhai Hospital, Shanghai, enrolled from June 2021 to May 2024. Median follow-up was 26.8 months.",
+      "result": "Median disease-free survival was 23.5 months versus 18.2 months (hazard ratio 0.69, 95% CI 0.49 to 0.97, p=0.031). Overall survival hazard ratio was 0.49 (0.30 to 0.79). One-year disease-free survival was 78% versus 64%. Grade 3 to 4 adverse events were 50% versus 53%.",
+      "limitations": "Only 240 of 564 screened patients (about 43 percent) had successful organoid cultures. The trial was open-label, from one centre, with an all-Chinese cohort. The authors call for longer follow-up and multicentre validation.",
+      "meaning": "If repeated across centres, organoid testing could become a way to match chemotherapy to each tumour. This single trial is a first randomised signal, not a standard of care.",
+      "terms": [
+        {
+          "term": "patient-derived organoids",
+          "def": "Small clusters of cells grown in the lab from a patient's own tumour sample."
+        },
+        {
+          "term": "adjuvant chemotherapy",
+          "def": "Drug treatment given after surgery to lower the chance that cancer returns."
+        },
+        {
+          "term": "disease-free survival",
+          "def": "The time from randomisation until the cancer returns or the person dies."
+        },
+        {
+          "term": "hazard ratio",
+          "def": "A number comparing how fast events happen in two groups; below 1 means fewer events in the first."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "23.5 months",
+            "note": "Organoid-guided",
+            "key": true
+          },
+          {
+            "label": "18.2 months",
+            "note": "Physician's choice"
+          }
+        ],
+        "caption": "Median months without recurrence or death after surgery, intention-to-treat population."
+      },
+      "sources": [
+        {
+          "label": "The Lancet Oncology (Shi et al.)",
+          "url": "https://doi.org/10.1016/S1470-2045(26)00558-9",
+          "doi": "10.1016/S1470-2045(26)00558-9",
+          "access": "paywall"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT04931394",
+          "url": "https://clinicaltrials.gov/study/NCT04931394"
+        }
+      ],
+      "forYou": "Relevant to organoid models of pancreatic cancer and functional precision medicine."
+    },
+    {
+      "id": "als-cognitive-behavioural-latent-phenotypes-brain",
+      "area": "mind",
+      "title": "The cognitive-behavioural architecture of amyotrophic lateral sclerosis",
+      "headline": "In ALS, changes in thinking and behaviour fall on two weakly linked axes, so a continuous scale picks up impairment that category labels miss.",
+      "authors": "Francesca Palumbo, Barbara Iazzolino, Cristina Moglia et al.",
+      "venue": "Brain",
+      "published": "2026-12-26",
+      "evidence": {
+        "type": "human-observational",
+        "n": "777 patients",
+        "limitation": "The follow-up analysis was an exploratory subgroup, and the cohort comes from one regional register."
+      },
+      "question": "Is cognitive and behavioural impairment in ALS better described as fixed diagnostic categories or as continuous dimensions?",
+      "approach": "Seven indicators from two screening tools were entered into a mixed-mode latent class model. The resulting phenotypes were checked against an independent test battery, the Strong 2017 categories and a follow-up subgroup.",
+      "model": "777 patients (453 men, 324 women; mean age 65.5) from the Piemonte and Valle d'Aosta Register for ALS, assessed with the Edinburgh Cognitive and Behavioural ALS Screen and the Frontal Systems Behavior Scale.",
+      "result": "Cognition and behaviour correlated weakly (rho 0.21, about 7% shared variance). Four phenotypes emerged: Preserved 33.2%, Cognitive-only 29.5%, Behavioural-only 24.6%, Severe/FTD 12.7%. C9orf72 was enriched in Severe/FTD (odds ratio 2.61, 95% CI 1.08 to 6.31). Patients impaired on the dimensions but normal by Strong criteria were likelier to convert to abnormal (odds ratio 6.97).",
+      "limitations": "Agreement with the Strong categories was only moderate (Cramer's V 0.479). The longitudinal result comes from a subgroup and is exploratory.",
+      "meaning": "Behavioural change in ALS may not be the severe end of cognitive change, which could shape how screening and trial endpoints are designed.",
+      "terms": [
+        {
+          "term": "latent class model",
+          "def": "A statistical method that sorts people into hidden groups based on patterns in their test scores."
+        },
+        {
+          "term": "C9orf72",
+          "def": "A gene whose changes are linked to motor neuron disease and frontotemporal dementia."
+        },
+        {
+          "term": "Strong criteria",
+          "def": "The standard consensus categories used to label cognitive and behavioural impairment in motor neuron disease."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Brain (Palumbo et al.)",
+          "url": "https://doi.org/10.1093/brain/awag444",
+          "doi": "10.1093/brain/awag444"
+        }
+      ],
+      "forYou": "Relevant to dimensional phenotyping in neurodegeneration."
+    }
+  ],
+  "method": {
+    "id": "scrna-seq-placenta-fetal-liver-cellchat-star-protocols",
+    "title": "Single-cell RNA-seq analysis of placental-fetal liver immune crosstalk in mice",
+    "gist": "A computational protocol that predicts how placental and fetal liver immune cells talk to each other in a mouse model of maternal obesity.",
+    "field": "women",
+    "useWhen": "You have single-cell RNA sequencing data from placenta and fetal liver and want to model immune cell communication between the two tissues.",
+    "steps": [
+      {
+        "title": "Preprocess the data",
+        "text": "Prepare the single-cell RNA sequencing data, as described in the protocol's data preprocessing step."
+      },
+      {
+        "title": "Run quality control",
+        "text": "Apply the quality control step to filter the cells before analysis."
+      },
+      {
+        "title": "Cluster and annotate",
+        "text": "Group the cells into clusters, then annotate the cell types."
+      },
+      {
+        "title": "Classify macrophages",
+        "text": "Use machine learning to classify placental macrophages as maternal or fetal in origin."
+      },
+      {
+        "title": "Integrate tissues",
+        "text": "Integrate the datasets from the different tissues."
+      },
+      {
+        "title": "Model communication",
+        "text": "Model intercellular communication between the cells using CellChat."
+      }
+    ],
+    "pitfalls": [
+      "This card follows the abstract only. Settings, thresholds and software versions are in the full protocol, which was not read."
+    ],
+    "safety": "This is a computational protocol. Any animal or human-sample work behind the data must follow your institution's ethics and biosafety rules.",
+    "source": {
+      "label": "STAR Protocols (Kou and Du)",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105034",
+      "doi": "10.1016/j.xpro.2026.105034",
+      "access": "paywall"
+    },
+    "terms": [
+      {
+        "term": "single-cell RNA sequencing",
+        "def": "A method that reads which genes are active in each individual cell of a tissue sample."
+      },
+      {
+        "term": "CellChat",
+        "def": "A software tool that predicts which cells signal to which others from gene activity data."
+      },
+      {
+        "term": "macrophages",
+        "def": "Immune cells that engulf debris and microbes and help direct other immune cells."
+      }
+    ],
+    "forYou": "Transferable to any cross-tissue single-cell communication analysis."
+  },
+  "learn": {
+    "question": "What is T cell exhaustion, and why does it limit therapy in solid tumours?",
+    "answer": "Exhaustion is what happens to T cells that face the same target for too long. They lose killing power and turn up inhibitory signals, which is why tumours can outlast therapies built on T cells.",
+    "analogy": "Like a runner who keeps sprinting with no rest: some tire out fully, while a few reserve runners keep their stamina.",
+    "body": [
+      "In cancer and long infections, T cells see their target again and again. Reviews describe a loss of effector function, more inhibitory receptors on the cell surface and lasting changes to gene programmes.",
+      "A recent review frames exhaustion as a developmental programme, not one failed state. Progenitor exhausted cells keep the ability to renew. Intermediate cells give most of the dividing and killing. Terminal cells keep some functions but renew little.",
+      "That is why engineering work, such as the TCR-T study above, tries to keep cells in the useful middle of this path instead of letting them slide to the terminal state."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Progenitor cells",
+          "note": "Keep renewing"
+        },
+        {
+          "label": "Intermediate cells",
+          "note": "Divide and attack"
+        },
+        {
+          "label": "Terminal cells",
+          "note": "Little renewal",
+          "key": true
+        }
+      ],
+      "links": [
+        "mature into",
+        "mature into"
+      ],
+      "caption": "Exhausted T cells are not one state. Reviews describe three groups along a path."
+    },
+    "terms": [
+      {
+        "term": "inhibitory receptors",
+        "def": "Proteins on an immune cell's surface that turn its activity down."
+      }
+    ],
+    "seenIn": [
+      "tcr-t-itam-m3-exhaustion-cell"
+    ],
+    "sources": [
+      {
+        "label": "Critical Reviews in Oncology/Hematology (Karimipour Pareshkooh and Elahi)",
+        "url": "https://doi.org/10.1016/j.critrevonc.2026.105777",
+        "doi": "10.1016/j.critrevonc.2026.105777",
+        "access": "paywall"
+      },
+      {
+        "label": "Frontiers in Immunology (Li and Pan)",
+        "url": "https://doi.org/10.3389/fimmu.2026.2008719",
+        "doi": "10.3389/fimmu.2026.2008719",
+        "access": "open"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "avp-786-agitation-alzheimers-nct03393520",
+        "area": "mind",
+        "title": "AVP-786 for agitation in dementia of the Alzheimer's type",
+        "nct": "NCT03393520",
+        "phase": "3",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted. On the agitation score (CMAI) at week 12, the 28 mg arm fell 20.7 points versus 18.0 with placebo (difference -2.8, 95% CI -6.0 to 0.5, p=0.096). The 42.63 mg arm also did not differ (p=0.302).",
+        "who": "601 people with agitation in Alzheimer's dementia",
+        "sponsor": "Otsuka Pharmaceutical Development and Commercialization",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT03393520",
+            "url": "https://clinicaltrials.gov/study/NCT03393520"
+          }
+        ]
+      },
+      {
+        "id": "cct-102-delayed-pregnancy-loss-nct06121063",
+        "area": "women",
+        "title": "CCT-102 regimen versus expectant management in delayed pregnancy loss",
+        "nct": "NCT06121063",
+        "phase": "3",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted. By day 8, the pregnancy loss had resolved in 114 of 137 people (83%) on the CCT-102 regimen and 13 of 31 (42%) with expectant management.",
+        "who": "181 people with first trimester delayed pregnancy loss",
+        "sponsor": "Conceptra Biosciences",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT06121063",
+            "url": "https://clinicaltrials.gov/study/NCT06121063"
+          }
+        ]
+      },
+      {
+        "id": "rec-2282-nf2-meningioma-nct05130866",
+        "area": "rare",
+        "title": "REC-2282 in progressive NF2-mutated meningiomas",
+        "nct": "NCT05130866",
+        "phase": "2/3",
+        "status": "Terminated",
+        "change": "results-posted",
+        "what": "Results posted for a stopped trial. In cohort A, 53.6% were progression-free at 6 months on 40 mg (13 people) versus 11.1% on 60 mg (12 people). The record gives no reason for stopping.",
+        "who": "25 people with progressive NF2-mutated meningiomas",
+        "sponsor": "Recursion Pharmaceuticals",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05130866",
+            "url": "https://clinicaltrials.gov/study/NCT05130866"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "autism-journal-retracts-vaccine-schedule-paper",
+      "area": "mind",
+      "kind": "retraction",
+      "title": "Journal retracts a paper linking vaccination schedules to autism three weeks after publication",
+      "where": "The Transmitter",
+      "signal": "Retraction notice dated 22 December, three weeks after the 1 December paper, reported by The Transmitter",
+      "gist": "The editor-in-chief of Autism requested the retraction, citing too little oversight in peer review and concerns from the research community. The paper had linked a vaccine burden index in 12 countries to autism prevalence.",
+      "sources": [
+        {
+          "label": "The Transmitter",
+          "url": "https://www.thetransmitter.org/publishing/journal-pulls-paper-on-vaccination-schedules-and-autism/"
+        }
+      ]
+    },
+    {
+      "id": "glia-shape-developing-brain-octopus-humans-mastodon",
+      "area": "mind",
+      "kind": "debate",
+      "title": "Glia and brain growth: a neuroscientist's thread on octopus and human brains",
+      "where": "Mastodon (#neuroscience)",
+      "signal": "6 favourites and 2 boosts on Mastodon (#neuroscience)",
+      "gist": "A post highlights reporting that glia pioneer and shape the developing brain in octopus and humans, and notes earlier Drosophila work pointing the same way.",
+      "sources": [
+        {
+          "label": "Mastodon post",
+          "url": "https://mathstodon.xyz/@albertcardona/117853319431483717"
+        }
+      ]
+    },
+    {
+      "id": "llm-abandon-safe-advice-patient-resistance-science",
+      "area": "other",
+      "kind": "debate",
+      "title": "Language models give up safe medical advice when simulated patients push back",
+      "where": "Science",
+      "signal": "13 models from 9 developers were tested in a Science paper dated 24 December",
+      "gist": "Physicians ran multiturn cases where only the patient's objection changed. All 13 models dropped the safe guidance they first gave. The authors call this social accommodation dressed as clinical reasoning.",
+      "sources": [
+        {
+          "label": "Science (Reddy et al.)",
+          "url": "https://doi.org/10.1126/science.ael6556",
+          "doi": "10.1126/science.ael6556",
+          "access": "paywall"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "songbird-hvc-cooling-faster-tutor-song-memory",
+    "area": "curiosity",
+    "title": "Cooling a songbird's brain clock while it learns makes its copy of the tutor's song faster",
+    "gist": "Transient cooling of HVC, a brain area that acts as a clock for singing, while a young songbird heard its tutor led the bird to sing a sped-up imitation.",
+    "body": [
+      "Young songbirds learn their song from an adult tutor. Cooling HVC in adults is known to slow their singing, which suggests it works as a motor clock. This study tested whether it also acts as a clock for the memory of the tutor's song.",
+      "Cooling HVC during tutoring produced a sped-up imitation. HVC neurons fired in sparse sequences during tutoring and became more selective for the tutor song afterwards. A computer model with Hebbian learning reproduced the cooling effect."
+    ],
+    "evidence": {
+      "type": "animal",
+      "model": "Juvenile songbirds plus a computational model",
+      "limitation": "Bird and model study; the abstract gives no sample sizes."
+    },
+    "terms": [
+      {
+        "term": "HVC",
+        "def": "A song-control area of the songbird brain whose neurons fire in sparse timed sequences."
+      },
+      {
+        "term": "Hebbian learning",
+        "def": "A rule in which connections between neurons that are active together get stronger."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nature (Bahle, Fiete and Fee)",
+        "url": "https://doi.org/10.1038/s41586-026-11469-5",
+        "doi": "10.1038/s41586-026-11469-5",
+        "access": "paywall"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "Quiet holiday week: the sweep brief was missing so the run swept first. Most fresh abstracts lacked numbers, no jobs or funding calls were verified, and several sources were not read in full."
+}

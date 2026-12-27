@@ -1,0 +1,149 @@
+{
+  "id": "2026-W52",
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "title": "A week of tumour environment, hormone and dementia data, and organoid-guided chemotherapy",
+  "dek": "Cancer items looked at how tumours shape their surroundings and how nanoparticles and immune cells might get past them. Mind items tested drugs and hormones. The week ended with a randomised trial of organoid-guided chemotherapy.",
+  "palette": "pine-copper",
+  "threads": [
+    {
+      "title": "Tumour surroundings decide what therapy can do",
+      "text": "Matrix signalling restrained prostate cancer from switching cell identity, astrocytes first helped and then hindered T cells in brain metastases, and an inflamed marrow niche followed CAR T therapy. Mouth lesions that later turned cancerous carried a distinct T cell signal.",
+      "area": "cancer",
+      "refs": [
+        "ecm-yap-tead-prostate-lineage-plasticity-science",
+        "astrocytes-antigen-presenting-brain-metastasis-cancer-cell",
+        "car-t-marrow-niche-cytopenia",
+        "oral-dysplasia-cd8-t-cells-progression-nature"
+      ]
+    },
+    {
+      "title": "Nanoparticles for light and radiation therapy",
+      "text": "Nanodiamonds, light-absorbing nanoparticles and fibroblast-coated carriers all aimed to get past dense tissue and immune suppression. Every result was in cells or mice, so human benefit is untested.",
+      "area": "cancer",
+      "refs": [
+        "ovarian-nanodiamond-bms202-gamma-delta-t",
+        "nir-ii-mn-nanonetwork-glioblastoma-acs-nano",
+        "gpc3-caf-membrane-nanoparticle-photothermal-hcc"
+      ]
+    },
+    {
+      "title": "Pancreatic cancer: pain, drugs and trial design",
+      "text": "Tumour cells invading nerves stretched support cells and triggered pain in mice. Blocking IL-6 and PD-1 together was safe but gave no responses, while a randomised trial of organoid-guided chemotherapy lengthened time without recurrence.",
+      "area": "cancer",
+      "refs": [
+        "il6-pd1-siltuximab-spartalizumab-pdac-phase-ib-ii",
+        "oracle-organoid-guided-adjuvant-chemo-pancreatic-lancet-oncol"
+      ]
+    },
+    {
+      "title": "Brain drugs and hormones: mostly null or mixed results",
+      "text": "Hormone therapy near menopause showed no clear dementia link in 13 pooled studies. Memantine did not ease negative symptoms in early psychosis but lowered antipsychotic doses. A weekend course for couples with ADHD did not beat a waitlist.",
+      "area": "mind",
+      "refs": [
+        "mht-dementia-meta-analysis-alzheimers-dementia",
+        "memantine-first-episode-psychosis-rct",
+        "adhd-couples-weekend-course-rct-cbt"
+      ]
+    },
+    {
+      "title": "Women's health: access, timing and definitions",
+      "text": "Insurance directories rarely led to a mental health appointment, egg maturity depended on when eggs were checked, and sepsis codes in pregnancy often lacked organ injury criteria. Each shows how definitions shape the numbers.",
+      "area": "women",
+      "refs": [
+        "ghost-networks-psychiatry-aca-jama-psychiatry",
+        "oocyte-maturity-fertilization-method-bmc-womens-health",
+        "maternal-sepsis-end-organ-injury-obstetrics-gynecology"
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "value": "23.5 vs 18.2",
+      "label": "Median months without recurrence, organoid-guided versus physician's choice chemotherapy in resected pancreatic cancer",
+      "source": {
+        "label": "The Lancet Oncology: ORACLE trial",
+        "url": "https://doi.org/10.1016/S1470-2045(26)00558-9",
+        "doi": "10.1016/S1470-2045(26)00558-9",
+        "access": "paywall"
+      }
+    },
+    {
+      "value": "64.8 vs 33.7",
+      "label": "Months of median survival at six years, toripalimab plus chemotherapy versus chemotherapy in nasopharyngeal cancer",
+      "source": {
+        "label": "JCO: JUPITER-02 six-year follow-up",
+        "url": "https://doi.org/10.1200/JCO-26-01366",
+        "doi": "10.1200/JCO-26-01366",
+        "access": "paywall"
+      }
+    },
+    {
+      "value": "41.1 vs 28.9",
+      "label": "Hours of pain-free sun time in the last month, bitopertin versus placebo",
+      "source": {
+        "label": "NEJM: bitopertin phase 3",
+        "url": "https://doi.org/10.1056/NEJMoa2613896",
+        "doi": "10.1056/NEJMoa2613896"
+      }
+    },
+    {
+      "value": "353,711",
+      "label": "Women pooled across 13 studies of hormone therapy near menopause and dementia",
+      "source": {
+        "label": "Alzheimer's and Dementia: hormone therapy and dementia",
+        "url": "https://doi.org/10.1002/alz.72067",
+        "doi": "10.1002/alz.72067",
+        "access": "open"
+      }
+    },
+    {
+      "value": "43.1%",
+      "label": "Pregnant or postpartum patients coded with sepsis who met Sepsis-3 organ injury criteria",
+      "source": {
+        "label": "Obstetrics and Gynecology: maternal sepsis",
+        "url": "https://doi.org/10.1097/AOG.0000000000006510",
+        "doi": "10.1097/AOG.0000000000006510"
+      }
+    }
+  ],
+  "deepRead": {
+    "title": "Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians' choice for pancreatic cancer (ORACLE)",
+    "authors": "Xiaohan Shi, Shiwei Guo, Huili Shi et al.",
+    "venue": "The Lancet Oncology",
+    "evidence": {
+      "type": "clinical-trial",
+      "phase": "2",
+      "status": "Completed",
+      "n": "240 randomised (120 vs 120)",
+      "limitation": "Single centre, open-label and exploratory; only 240 of 564 screened patients had organoids that grew."
+    },
+    "body": [
+      "Pancreatic cancer is often treated with chemotherapy after surgery, but patients respond very differently. ORACLE asked whether growing a small copy of each patient's tumour in the lab, an organoid, and testing two standard regimens on it could pick the better one.",
+      "Patients with resected pancreatic adenocarcinoma at one Shanghai hospital were randomised 1:1 to organoid-guided or physician's choice treatment. The choices were gemcitabine plus nab-paclitaxel or modified FOLFIRINOX. Assessors of outcomes were masked, but patients and doctors were not.",
+      "Median disease-free survival was 23.5 months versus 18.2 months (hazard ratio 0.69, 95% CI 0.49 to 0.97). The overall survival hazard ratio was 0.49 (0.30 to 0.79). Serious side effects were similar, at 50 percent versus 53 percent.",
+      "Patients who got a regimen the organoids called sensitive did best, with 31.3 months without recurrence, against 14.8 months for resistant regimens. Organoid guidance raised the share getting a sensitive regimen from 13 percent to 33 percent.",
+      "Caveats matter. Only 240 of 564 screened patients had organoids that grew, the trial ran at one centre and the authors ask for longer follow-up and multicentre validation. It is a first randomised signal for functional precision medicine, not a new standard."
+    ],
+    "terms": [
+      {
+        "term": "organoid",
+        "def": "A small cluster of lab-grown cells that mimics a tissue or tumour."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Lancet Oncology (Shi et al.)",
+        "url": "https://doi.org/10.1016/S1470-2045(26)00558-9",
+        "doi": "10.1016/S1470-2045(26)00558-9",
+        "access": "paywall"
+      }
+    ]
+  },
+  "watch": [
+    "Whether organoid-guided chemotherapy is repeated in a multicentre trial.",
+    "Longer follow-up of the ORACLE trial and its overall survival data.",
+    "Whether engineered T cells that resist exhaustion move from mice to early human trials.",
+    "Further results from trials of hormone therapy and dementia after the pooled analysis."
+  ]
+}
