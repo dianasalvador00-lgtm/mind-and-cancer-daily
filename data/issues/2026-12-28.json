@@ -1,0 +1,808 @@
+{
+  "date": "2026-12-28",
+  "number": 42,
+  "title": "A PET tracer for senescent cells in tumours; a brain network target for verbal memory",
+  "dek": "Also today: an X-ray nanoparticle that brings its own oxygen, a large genetic study of exercise and mental health, HIV and dementia risk, and three trials that posted results.",
+  "palette": "indigo-coral",
+  "tldr": [
+    {
+      "text": "A first PET tracer for senescent cells showed uneven senescence inside tumours of people with cancer after therapy.",
+      "area": "cancer"
+    },
+    {
+      "text": "Lesions and brain stimulation sites that change verbal memory in 1,247 patients converge on one brain network.",
+      "area": "mind"
+    },
+    {
+      "text": "A genetic study of over 500,000 people links more leisure-time exercise with lower risk of depression, anxiety and PTSD.",
+      "area": "mind"
+    },
+    {
+      "text": "An X-ray-triggered nanoparticle releases its own oxygen to boost radiotherapy in low-oxygen tumours, in mice.",
+      "area": "cancer"
+    },
+    {
+      "text": "Results posted for a trial of three treatments for cervical precancer in 1,154 women.",
+      "area": "women"
+    }
+  ],
+  "top": [
+    {
+      "id": "senescence-pet-tracer-fpygal-cell",
+      "area": "cancer",
+      "title": "A PET tracer reveals senescent cells inside tumours of people with cancer",
+      "gist": "A new PET tracer, [18F]FPyGal, marks senescent cells. In an interim look at a phase 1/2 trial, its signal matched tissue markers and varied widely within tumours after therapy.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "1/2",
+        "status": "Interim analysis",
+        "limitation": "Only an interim analysis is described in the abstract, with no patient numbers given there, and the trial is early phase.",
+        "conflicts": "The abstract lists no funding. Some authors have moved to industry roles since the work."
+      },
+      "why": "If senescent cells can be counted non-invasively, doctors could one day check whether drugs that remove or calm them reach the right tumours. Today that needs a biopsy.",
+      "details": [
+        "Senescent cells have stopped dividing but stay active and release signals. After cancer therapy they can pile up in tumours and calm the immune attack on the cancer.",
+        "The tracer is a radioactive sugar-like molecule that an enzyme active in senescent cells cleaves and traps. The authors tested it in lab models and in patients.",
+        "The report says the PET signal correlated with senescence markers in tissue samples and that senescence was very uneven inside a single patient's tumours after treatment."
+      ],
+      "didNotShow": "The abstract gives no sample size, no survival data, and no test of whether treating senescence improves outcomes for patients.",
+      "terms": [
+        {
+          "term": "senescent cells",
+          "def": "Cells that have permanently stopped dividing but stay alive and keep releasing chemical signals."
+        },
+        {
+          "term": "PET",
+          "def": "Positron emission tomography, a scan that shows where a radioactive marker collects in the body."
+        },
+        {
+          "term": "tracer",
+          "def": "A molecule tagged with a radioactive atom so a scanner can follow where it goes."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cell (Cotton et al.)",
+          "url": "https://doi.org/10.1016/j.cell.2026.11.032",
+          "doi": "10.1016/j.cell.2026.11.032",
+          "access": "paywall"
+        },
+        {
+          "label": "Science news summary (Leslie)",
+          "url": "https://doi.org/10.1126/science.aep2565",
+          "doi": "10.1126/science.aep2565",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to imaging of treatment-induced changes in the tumour microenvironment and to non-invasive readouts of therapy response."
+    },
+    {
+      "id": "verbal-memory-network-target-lesions-stimulation-nat-commun",
+      "area": "mind",
+      "title": "Lesions and stimulation sites that alter verbal memory converge on one brain network",
+      "gist": "Across 1,247 patients with brain lesions, deep brain stimulation or magnetic stimulation, sites that changed verbal memory lay in one connected network. Overlap with it tracked effect size in 21 Alzheimer's trials.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "n": "1,247 patients in 12 datasets",
+        "model": "Lesion, DBS and TMS datasets with brain connectivity maps",
+        "limitation": "Retrospective pooling of existing datasets. Connectivity maps come from healthy-brain data, and the trial meta-analysis is correlational.",
+        "conflicts": "One author holds a leadership role in CogNet Inc. and has intellectual property on connectome-guided stimulation."
+      },
+      "why": "Brain stimulation trials for memory give mixed results, and a poor target may be one reason. A shared network gives trialists a concrete place to aim.",
+      "details": [
+        "The datasets held 985 patients with focal lesions, 180 with deep brain stimulation (DBS) sites and 82 with transcranial magnetic stimulation (TMS) sites.",
+        "In 3 held-out datasets, connectivity to the convergent network explained more variance than modality-specific maps or other regions linked to memory. In a meta-analysis of 21 stimulation trials in Alzheimer's disease, overlap between stimulation site and the network correlated with trial effect size."
+      ],
+      "didNotShow": "It did not run a prospective trial aimed at this network, and it shows correlation with effect size, not that targeting it improves memory.",
+      "terms": [
+        {
+          "term": "deep brain stimulation",
+          "def": "A treatment in which electrodes implanted in the brain deliver small electrical pulses."
+        },
+        {
+          "term": "TMS",
+          "def": "A way to stimulate the brain from outside the head using magnetic pulses."
+        },
+        {
+          "term": "focal lesions",
+          "def": "Damage to one small area of the brain, for example from a stroke."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Communications (Howard et al.)",
+          "url": "https://doi.org/10.1038/s41467-026-80528-2",
+          "doi": "10.1038/s41467-026-80528-2",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to network-guided targeting of neuromodulation and to pooling lesion and stimulation data."
+    },
+    {
+      "id": "legumain-progranulin-tdp43-ftld-nat-commun",
+      "area": "rare",
+      "title": "An enzyme called legumain links progranulin loss to TDP-43 build-up in a rare dementia",
+      "gist": "In mice, human stem cell-derived immune cells and patient brain tissue, losing progranulin raised the activity of the enzyme legumain. Boosting legumain in mouse brain promoted TDP-43 clumping and motor problems.",
+      "evidence": {
+        "type": "animal",
+        "model": "Grn knockout mice, stem cell-derived microglia, patient brain",
+        "limitation": "Mostly mouse and cell models; the abstract gives no patient numbers, and a drug against legumain was not tested in people.",
+        "conflicts": "Some authors report industry collaborations or advisory roles, for example with Denali Therapeutics and AviadoBio."
+      },
+      "why": "Frontotemporal lobar degeneration caused by GRN mutations is rare and has no disease-modifying treatment. A named enzyme gives researchers a new target to test.",
+      "details": [
+        "Progranulin (PGRN) slows how legumain matures and limits its activity. When PGRN is missing, legumain activity rises in mouse brain, in human stem cell-derived microglia and in tissue from patients with GRN-related disease.",
+        "Raising legumain with a viral vector in mouse brain increased processing and clumping of phosphorylated TDP-43, switched on microglia and caused motor deficits. A blood marker of nerve damage, neurofilament light chain, also rose."
+      ],
+      "didNotShow": "It did not show that blocking legumain slows disease, and it does not explain which cells matter most in patients.",
+      "terms": [
+        {
+          "term": "legumain",
+          "def": "An enzyme in the cell's recycling compartments that cuts other proteins."
+        },
+        {
+          "term": "TDP-43",
+          "def": "A protein that forms harmful clumps in several nerve-cell diseases."
+        },
+        {
+          "term": "microglia",
+          "def": "The immune cells that live in the brain and clear debris."
+        },
+        {
+          "term": "neurofilament light chain",
+          "def": "A protein that leaks from damaged nerve cells into blood and is used as a marker of damage."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nature Communications (Muhlhofer et al.)",
+          "url": "https://doi.org/10.1038/s41467-026-80518-4",
+          "doi": "10.1038/s41467-026-80518-4",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to lysosomal biology and to protease targets in neurodegeneration."
+    },
+    {
+      "id": "azithromycin-1-day-vs-7-day-pprom-pharmacotherapy",
+      "area": "women",
+      "title": "One-day and seven-day azithromycin gave similar latency in preterm membrane rupture",
+      "gist": "In 185 pregnant patients with preterm prelabor rupture of membranes, mean latency was 5.2 days with a 1-day azithromycin course and 6.3 days with a 7-day course. The difference was not significant.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "185 patients (41 one-day, 69 seven-day)",
+        "model": "Single-centre retrospective chart review, 2019 to 2024",
+        "limitation": "Retrospective and single centre, 75 patients had non-standard regimens, and the confidence interval is wide."
+      },
+      "why": "Dosing for azithromycin in this setting is unclear. A signal that a short course may do as well is worth testing in a randomised trial. It is not guidance for care.",
+      "details": [
+        "The study included patients 18 or older whose membranes ruptured between 23 weeks and 33 weeks 6 days. Latency means the time from rupture to delivery.",
+        "Mean latency did not differ across dosing groups (p = 0.48). Amoxicillin given alongside azithromycin was strongly linked to longer latency after adjusting for age and regimen."
+      ],
+      "didNotShow": "It did not randomise patients, so groups may differ in ways that were not measured, and it did not report newborn outcomes in the abstract.",
+      "terms": [
+        {
+          "term": "preterm prelabor rupture of membranes",
+          "def": "Breaking of the waters before 37 weeks of pregnancy and before labour begins."
+        },
+        {
+          "term": "latency",
+          "def": "The time between the membranes breaking and the baby being born."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "5.2 days",
+            "note": "1-day course",
+            "key": true
+          },
+          {
+            "label": "6.3 days",
+            "note": "7-day course"
+          }
+        ],
+        "caption": "Mean latency in each group. The difference was not statistically significant (p = 0.48)."
+      },
+      "sources": [
+        {
+          "label": "Pharmacotherapy (Dingeldein et al.)",
+          "url": "https://doi.org/10.1002/phar.70232",
+          "doi": "10.1002/phar.70232",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to design of dosing trials in obstetric infection."
+    },
+    {
+      "id": "glra3-breast-cancer-metastasis-adv-sci",
+      "area": "cancer",
+      "title": "Loss of a glycine receptor subunit, GLRA3, drives breast cancer spread in mice",
+      "gist": "In mice and patient data, breast tumours lacking the channel protein GLRA3 spread more. Blocking the signalling chain it restrains helped anti-PD-1 treatment in mice.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mouse breast cancer models and patient datasets",
+        "limitation": "The abstract gives no sample sizes. Results come from mouse models and database analysis, not from treated patients."
+      },
+      "why": "Metastasis causes most breast cancer deaths. A loss-of-function gene is hard to drug, but the signalling chain it switches on may offer targets.",
+      "details": [
+        "GLRA3 is a chloride channel. Without it, calcium enters cells through voltage-gated channels and switches on NF-kB, IL-6 and STAT3 signalling, which pushes cells toward a mesenchymal, more mobile state and helps them survive blood flow.",
+        "Inside the primary tumour, GLRA3 loss also builds an immune-suppressive niche rich in SPP1."
+      ],
+      "didNotShow": "It did not test any treatment in patients, and the abstract does not say how common GLRA3 loss is in breast cancer.",
+      "terms": [
+        {
+          "term": "GLRA3",
+          "def": "A glycine receptor subunit that forms a channel letting chloride ions cross the cell membrane."
+        },
+        {
+          "term": "metastasis",
+          "def": "The spread of cancer cells from the first tumour to other organs."
+        },
+        {
+          "term": "anti-PD-1",
+          "def": "A drug that releases a brake on T cells so they can attack tumours."
+        },
+        {
+          "term": "mesenchymal",
+          "def": "A cell state that is more mobile and more able to invade other tissue."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Advanced Science (Li et al.)",
+          "url": "https://doi.org/10.1002/advs.79416",
+          "doi": "10.1002/advs.79416",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to mechanics of dissemination and to immune niches that shape response to checkpoint drugs."
+    },
+    {
+      "id": "vitamin-b2-competition-cd8-t-cells-cell-preview",
+      "area": "cancer",
+      "title": "Tumours may starve T cells of vitamin B2, a Cell commentary reports",
+      "gist": "A Cell commentary describes tumour cells outcompeting CD8 T cells for vitamin B2. The T cells then lose antioxidant defences and become prone to ferroptosis.",
+      "evidence": {
+        "type": "commentary",
+        "limitation": "This is a short commentary on a paper that was not read for this item, so no numbers or models are given here."
+      },
+      "why": "It adds a nutrient to the list of ways tumours escape the immune system. Nutrient uptake is a tractable thing to change.",
+      "details": [
+        "The commentary says tumour cells and CD8 T cells differ in how much of the vitamin B2 transporters they make. That difference limits how much vitamin B2 the T cells can take in.",
+        "Weaker antioxidant defences make T cells more likely to die by ferroptosis, a form of cell death driven by damaged fats. The author sees openings to support antitumour immunity."
+      ],
+      "didNotShow": "This item does not say which tumours, how large the effect is, or whether it works in people.",
+      "terms": [
+        {
+          "term": "ferroptosis",
+          "def": "A type of cell death driven by iron and damage to fats in the cell membrane."
+        },
+        {
+          "term": "CD8 T cells",
+          "def": "Immune cells that can kill infected or cancerous cells."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cell preview (Elia)",
+          "url": "https://doi.org/10.1016/j.cell.2026.11.041",
+          "doi": "10.1016/j.cell.2026.11.041",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to metabolic competition in the tumour microenvironment."
+    },
+    {
+      "id": "parent-child-sleep-anxiety-depression-transl-psychiatry",
+      "area": "mind",
+      "title": "Parents' sleep length predicted their children's later sleep in 6,612 family pairs",
+      "gist": "In surveys of 6,612 parent and child pairs, how long parents slept predicted how long their children later slept. Parental anxiety linked most strongly to later symptoms. These are associations, not causes.",
+      "evidence": {
+        "type": "news",
+        "n": "6,612 parent-child pairs",
+        "limitation": "Read through a news report, not the full paper. Survey-based and observational, so it cannot show cause."
+      },
+      "why": "Sleep problems, anxiety and depression cluster in families. Looking at the whole family over time may help design support for more than one member.",
+      "details": [
+        "The report says researchers at South China Normal University analysed survey responses collected at different points in time and published the work in Translational Psychiatry.",
+        "It says child depression linked most strongly to symptoms measured at the same time, while parental anxiety showed the strongest links with later symptoms."
+      ],
+      "didNotShow": "The news report does not show that changing parents' sleep changes children's sleep or mood.",
+      "sources": [
+        {
+          "label": "Translational Psychiatry (Ma, Yu et al.)",
+          "url": "https://doi.org/10.1038/s41398-026-04577-3",
+          "doi": "10.1038/s41398-026-04577-3",
+          "access": "open"
+        },
+        {
+          "label": "Medical Xpress report",
+          "url": "https://medicalxpress.com/news/2026-12-parents-children.html"
+        }
+      ],
+      "forYou": "Relevant to family-level longitudinal designs in sleep and mental health."
+    }
+  ],
+  "bench": [
+    {
+      "id": "osteolysin-tpm3p9-breast-cancer-bone-metastasis-cancer-res",
+      "area": "cancer",
+      "title": "Osteolysin Drives a Therapeutically Targetable RANKL-Independent Tumor-Osteoclast Signaling Axis that Promotes Breast Cancer Bone Metastasis",
+      "headline": "A tiny protein made by breast cancer cells helps bone-eating cells destroy bone, even when the usual RANKL route is blocked.",
+      "authors": "Shuxia Zhang, Suwen Chen, Wanying Qian et al.",
+      "venue": "Cancer Research",
+      "published": "2026-12-23",
+      "evidence": {
+        "type": "animal",
+        "model": "Breast cancer cells and mouse bone metastasis models",
+        "limitation": "The abstract reports no sample sizes. Results come from experimental models and clinical association, not from drug treatment of patients."
+      },
+      "question": "Why does anti-RANKL therapy give only partial benefit in breast cancer bone metastasis, and what else links tumour cells to bone destruction?",
+      "approach": "The authors identified a microprotein secreted by breast cancer cells, tested it by forced expression and by injection in models, and mapped how cells make it and how it acts on bone-resorbing cells.",
+      "model": "Human breast cancer cells, bone-resorbing osteoclasts and mouse models of bone metastasis, plus clinical samples linking expression to bone metastasis.",
+      "result": "Osteolysin, encoded by the pseudogene TPM3P9, was higher in clinical bone metastasis. It caused bone lesions without RANKL, limited anti-RANKL benefit in models and stabilised branched actin networks. Blocking its production reduced metastasis.",
+      "limitations": "No numbers are given in the abstract. The drug used to block translation was shown in mice only, and human bone disease was not treated.",
+      "meaning": "A microprotein from a so-called pseudogene is a new tumour-bone signal. It suggests that blocking protein synthesis of one transcript could complement anti-RANKL drugs.",
+      "terms": [
+        {
+          "term": "RANKL",
+          "def": "A signal protein that tells bone cells to become active bone-resorbing cells."
+        },
+        {
+          "term": "osteoclasts",
+          "def": "Large cells that break down bone."
+        },
+        {
+          "term": "pseudogene",
+          "def": "A stretch of DNA that looks like a gene but was thought not to make a working protein."
+        },
+        {
+          "term": "microprotein",
+          "def": "A very small protein, often missed by standard gene searches."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Research (Zhang et al.)",
+          "url": "https://doi.org/10.1158/0008-5472.can-26-2596",
+          "doi": "10.1158/0008-5472.can-26-2596",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to tumour-stroma crosstalk and to translation control as a drug target."
+    },
+    {
+      "id": "nabio3-tio2-heterojunction-radiosensitizer-acs-nano",
+      "area": "cancer",
+      "title": "X-ray-Triggered Lattice Oxygen Release and Evolution in NaBiO3/TiO2 Heterojunctions for Enhanced Oxygen-Independent Radiotherapy of Hypoxic Solid Tumors",
+      "headline": "A nanoparticle that makes reactive oxygen under X-rays using its own stored oxygen, so radiotherapy may work better in low-oxygen tumours.",
+      "authors": "Yizhang Tang, Xujiang Yu, Yuqing Wang et al.",
+      "venue": "ACS Nano",
+      "published": "2026-12-23",
+      "evidence": {
+        "type": "animal",
+        "model": "Four cancer cell lines and CT26 mouse tumours",
+        "limitation": "Cell lines and one mouse tumour model, with no sample sizes in the abstract. No safety, clearance or dosimetry data are given there."
+      },
+      "question": "Can a radiosensitiser keep making reactive oxygen when a tumour has too little oxygen for ordinary radiotherapy to work well?",
+      "approach": "The authors built core-shell particles with NaBiO3 as an electron sink and oxygen store inside a TiO2 shell. X-rays move electrons and holes apart across the interface, as theory also predicted.",
+      "model": "Four cancer cell lines (including CT26) and CT26 tumours of about 100 and 300 cubic millimetres in mice.",
+      "result": "Cells showed radiosensitisation with little oxygen dependence (OER10 of 1.07 to 1.09), with lipid damage and mitochondrial dysfunction. Tumours of both sizes were suppressed in mice.",
+      "limitations": "Only one tumour type was tested in vivo. Long-term fate of bismuth particles, immune effects and effects on healthy tissue are not described in the abstract.",
+      "meaning": "It points to a design rule: pair an electron scavenger with stored lattice oxygen. Whether this holds in larger animals or across tumour types is open.",
+      "terms": [
+        {
+          "term": "radiosensitiser",
+          "def": "A material or drug that makes cancer cells more sensitive to radiation."
+        },
+        {
+          "term": "heterojunction",
+          "def": "An interface between two different semiconductor materials where charges can be steered."
+        },
+        {
+          "term": "hypoxic",
+          "def": "Having low oxygen, as in the core of many solid tumours."
+        },
+        {
+          "term": "OER10",
+          "def": "A ratio comparing the radiation needed with and without oxygen. Values near 1 mean little dependence on oxygen."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "X-rays hit particle",
+            "note": "Charges separate"
+          },
+          {
+            "label": "Electrons stay",
+            "note": "Held in NaBiO3"
+          },
+          {
+            "label": "Lattice oxygen out",
+            "note": "Own oxygen supply"
+          },
+          {
+            "label": "ROS made",
+            "note": "Without tumour oxygen"
+          }
+        ],
+        "links": [
+          "split",
+          "release",
+          "form"
+        ],
+        "caption": "The particle makes reactive oxygen species (ROS) from its own stored oxygen, as the authors propose."
+      },
+      "sources": [
+        {
+          "label": "ACS Nano (Tang et al.)",
+          "url": "https://doi.org/10.1021/acsnano.6c20117",
+          "doi": "10.1021/acsnano.6c20117",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to oxygen-independent reactive oxygen generation and nanoparticle radiosensitisation in hypoxic tumours."
+    },
+    {
+      "id": "hiv-cumulative-neuropsychiatric-disorders-brain",
+      "area": "mind",
+      "title": "Cumulative neuropsychiatric disorders in HIV: a case-control study",
+      "headline": "People with HIV on modern treatment had more dementia, depression and substance use disorder than matched people without HIV, and developed several of them at younger ages.",
+      "authors": "Samantha Dolter, Yuan Dong, Raynell Lang et al.",
+      "venue": "Brain",
+      "published": "2026-12-26",
+      "evidence": {
+        "type": "human-observational",
+        "n": "6,301 with HIV vs 25,134 without",
+        "model": "Retrospective matched case-control, health records 2004 to 2023",
+        "limitation": "Records-based diagnosis codes can miss or mislabel disorders, and matching cannot remove all differences in lifestyle or care."
+      },
+      "question": "Even with access to antiretroviral therapy, do people with HIV still have more nervous system disorders, and at what age do they appear?",
+      "approach": "Cases with HIV were matched 1 to 4 to people without HIV by age, sex, time and comorbidity. The authors counted dementia, depression, substance use and other mental health disorders as a NeuroPsychiatric Index.",
+      "model": "Population-based electronic medical records. Median age 38 years and 67 percent male.",
+      "result": "People with HIV had higher odds of dementia, depression, substance use disorder, other mental health disorders, seizures, polyneuropathy and death. Low CD4 nadir (below 200 x 10^6 per litre) and viral load of 200 copies per ml or more raised the risk of two or more disorders.",
+      "limitations": "Observational design. The abstract does not give effect sizes, and the records cover one health system, which may not reflect other settings.",
+      "meaning": "It supports mental health and neurological screening as part of long-term HIV care, and links earlier viral control to fewer combined disorders.",
+      "terms": [
+        {
+          "term": "CD4 nadir",
+          "def": "The lowest count of CD4 immune cells ever recorded in a person, a marker of how far HIV had damaged immunity."
+        },
+        {
+          "term": "viremia",
+          "def": "The amount of virus found in the blood."
+        },
+        {
+          "term": "case-control study",
+          "def": "A study that compares people with a condition to matched people without it."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Brain (Dolter et al.)",
+          "url": "https://doi.org/10.1093/brain/awag453",
+          "doi": "10.1093/brain/awag453",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to chronic infection, inflammation and long-term brain health."
+    },
+    {
+      "id": "physical-activity-psychiatric-genetics-mol-psychiatry",
+      "area": "mind",
+      "title": "Multi-ancestry phenotypic and genetic analyses demonstrate a pervasive role of physical activity in mental health",
+      "headline": "More leisure-time exercise went with lower risk of depression, anxiety, PTSD and ADHD, and genetic tests were consistent with a protective effect.",
+      "authors": "Marco Galimberti, Priya Gupta, Joseph D Deak et al.",
+      "venue": "Molecular Psychiatry",
+      "published": "2026-12-08",
+      "evidence": {
+        "type": "human-observational",
+        "n": "511,310 in the main genetic analysis",
+        "model": "Biobank questionnaires and genome-wide association data",
+        "limitation": "Exercise was self-reported, and the genetic analyses used mainly European-ancestry data. Genetic methods can be biased by pleiotropy."
+      },
+      "question": "Is leisure-time physical activity linked to lower risk of psychiatric disorders, and does the genetics point to a causal effect?",
+      "approach": "The authors combined multi-ancestry phenotype analyses with genetic correlation, polygenic scores, colocalisation and two-way Mendelian randomisation using summary data from the Million Veteran Program and UK Biobank.",
+      "model": "Self-reported leisure-time activity in people from two large biobanks. Genetic work used the European-ancestry meta-analysis.",
+      "result": "Activity was inversely linked to nearly every psychiatric trait studied. Protective effects were supported for ADHD, anxiety, depression, PTSD, cannabis and opioid use disorders and smoking. Eighteen loci colocalised, the strongest at PDIA6 rs1734338 for depression.",
+      "limitations": "Mendelian randomisation relies on assumptions that cannot be proved. Self-reported activity is noisy and the abstract gives no effect sizes.",
+      "meaning": "It strengthens the case for trials of exercise programmes across several psychiatric conditions, but the genetics alone do not settle cause.",
+      "terms": [
+        {
+          "term": "genome-wide association study",
+          "def": "A search across the genome for small DNA differences that go with a trait or disease."
+        },
+        {
+          "term": "colocalisation",
+          "def": "A test of whether two traits share the same DNA variant as the likely cause of their signals."
+        },
+        {
+          "term": "polygenic score",
+          "def": "A single number that adds up the small effects of many DNA variants on a trait."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Molecular Psychiatry (Galimberti et al.)",
+          "url": "https://doi.org/10.1038/s41380-026-03942-4",
+          "doi": "10.1038/s41380-026-03942-4",
+          "access": "open"
+        },
+        {
+          "label": "Medical Xpress report",
+          "url": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html"
+        }
+      ],
+      "forYou": "Relevant to causal inference methods in psychiatry."
+    }
+  ],
+  "method": {
+    "id": "mait-cell-expansion-feeder-cells-liver-cancer-star-protocols",
+    "title": "Expanding MAIT cells from blood with feeder cells and testing them on liver tumour cells",
+    "gist": "A STAR Protocols method that grows MAIT cells from donor blood. It checks them by flow cytometry and tests how well they kill liver tumour cells in a dish.",
+    "field": "cancer",
+    "useWhen": "You want large numbers of MAIT cells from healthy donors to study their ability to attack tumour cells in vitro.",
+    "steps": [
+      {
+        "title": "Isolate PBMCs",
+        "text": "Prepare peripheral blood mononuclear cells (PBMCs) from donor blood, as the protocol describes."
+      },
+      {
+        "title": "Stimulate and expand",
+        "text": "Stimulate the MAIT cells and expand them with cytokines and feeder-cell support, using the authors' artificial antigen-presenting cells."
+      },
+      {
+        "title": "Check by flow cytometry",
+        "text": "Measure purity, yield and phenotype of the expanded cells with flow cytometry."
+      },
+      {
+        "title": "Run a killing assay",
+        "text": "Co-culture the expanded cells with human liver tumour cell lines in an in vitro killing assay."
+      }
+    ],
+    "pitfalls": [
+      "This card follows the abstract only. Doses, timing, antibodies and gating are not given here, so use the full protocol.",
+      "Donor-to-donor variation in blood cells may change yield."
+    ],
+    "safety": "Follow your institution's rules for human blood, biosafety and tissue culture. Use approved donor consent and ethics procedures.",
+    "source": {
+      "label": "STAR Protocols (Li et al.)",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105093",
+      "doi": "10.1016/j.xpro.2026.105093",
+      "access": "paywall"
+    },
+    "terms": [
+      {
+        "term": "MAIT cells",
+        "def": "T cells that recognise small molecules made from vitamin B2 and can kill some tumour cells."
+      },
+      {
+        "term": "PBMCs",
+        "def": "Blood cells with a single round nucleus, such as T cells, B cells and monocytes."
+      },
+      {
+        "term": "flow cytometry",
+        "def": "A method that counts and sorts single cells by the fluorescent labels they carry."
+      }
+    ],
+    "forYou": "Transferable to ex vivo immune cell expansion and in vitro cytotoxicity assays."
+  },
+  "learn": {
+    "question": "How does Mendelian randomisation test cause and effect?",
+    "answer": "It uses DNA variants that nudge a trait, like exercise level, as a natural experiment. Because genes are fixed at conception, they are less muddled by lifestyle than ordinary surveys.",
+    "analogy": "Like a coin toss at conception that hands some people a slightly higher exercise level, so groups differ only in that nudge.",
+    "body": [
+      "Surveys often find that active people are less depressed. But healthier people may also exercise more, and depression can reduce activity. Such mix-ups are called confounding and reverse causation.",
+      "Mendelian randomisation looks for genetic variants linked to exercise. If people who carry more of them also have less depression, that supports an effect of exercise. The variants are shuffled at conception, so they are not chosen by lifestyle.",
+      "It has limits. A variant may affect depression by another route, which is called pleiotropy. Checks across several variants and both directions help, but cannot prove cause."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Gene variants",
+          "note": "Fixed at conception"
+        },
+        {
+          "label": "Exercise level",
+          "note": "Nudged by genes"
+        },
+        {
+          "label": "Mental health",
+          "note": "Risk may change"
+        }
+      ],
+      "links": [
+        "nudge",
+        "may lower"
+      ],
+      "caption": "Variants act as a natural experiment. If they affect mental health only through exercise, the effect is causal."
+    },
+    "terms": [
+      {
+        "term": "confounding",
+        "def": "A mix-up in which a third factor drives both the exposure and the outcome."
+      },
+      {
+        "term": "pleiotropy",
+        "def": "When one DNA variant affects more than one trait through different routes."
+      }
+    ],
+    "seenIn": [
+      "physical-activity-psychiatric-genetics-mol-psychiatry"
+    ],
+    "sources": [
+      {
+        "label": "Human Molecular Genetics (Davey Smith and Hemani)",
+        "url": "https://doi.org/10.1093/hmg/ddu328",
+        "doi": "10.1093/hmg/ddu328"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "thermoablation-vs-cryotherapy-cin2-nct03429582",
+        "area": "women",
+        "title": "Two thermal ablation devices versus cryotherapy for cervical precancer (CIN2 or worse)",
+        "nct": "NCT03429582",
+        "phase": "n/a",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted on 14 December 2026. For residual CIN2+ at 12 months, the record lists 300 of 315 (cryotherapy), 302 of 316 (single tip) and 316 of 326 (multiple tip) women as treatment success fractions.",
+        "who": "1,154 women with cervical precancer enrolled across three arms in low and middle income settings.",
+        "sponsor": "The Cleveland Clinic",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT03429582",
+            "url": "https://clinicaltrials.gov/study/NCT03429582"
+          }
+        ]
+      },
+      {
+        "id": "centanafadine-children-adhd-nct05428033",
+        "area": "mind",
+        "title": "Centanafadine extended-release for ADHD in children aged 4 to 12",
+        "nct": "NCT05428033",
+        "phase": "3",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted. ADHD-RS-5 score fell 16.3 points on the high dose versus 10.8 on placebo (difference 5.56, p = 0.0008). The low dose and a second cohort did not reach significance.",
+        "who": "Children aged 4 to 12 with ADHD, in two cohorts (448 and 89 analysed on the primary measure).",
+        "sponsor": "Otsuka Pharmaceutical Development and Commercialization",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05428033",
+            "url": "https://clinicaltrials.gov/study/NCT05428033"
+          }
+        ]
+      },
+      {
+        "id": "sebetralstat-adolescent-hae-pk-nct05511922",
+        "area": "rare",
+        "title": "Sebetralstat blood levels in adolescents with hereditary angioedema",
+        "nct": "NCT05511922",
+        "phase": "3",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted. In 5 adolescents, geometric mean peak blood level (Cmax) after a 600 mg dose was 4,490 ng/mL, from samples taken while treating one attack.",
+        "who": "5 adolescents aged 12 to 17 with hereditary angioedema type I or II.",
+        "sponsor": "KalVista Pharmaceuticals",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05511922",
+            "url": "https://clinicaltrials.gov/study/NCT05511922"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "rw-weekend-reads-hijacked-journal-checker-dec-26",
+      "area": "other",
+      "kind": "dataset",
+      "title": "Retraction Watch tallies: over 70,000 retractions and 450 hijacked journals",
+      "where": "Retraction Watch",
+      "signal": "Retraction Watch weekend roundup of 26 December 2026, with database counts",
+      "gist": "The roundup says its Hijacked Journal Checker has more than 450 entries and its retractions database holds over 70,000 retractions. It also covers impersonated authors in sham journals.",
+      "sources": [
+        {
+          "label": "Retraction Watch weekend reads",
+          "url": "https://retractionwatch.com/2026/12/26/weekend-reads-vaccine-autism-paper-retracted-the-legacy-of-a-1978-joke-more-stolen-identities/"
+        }
+      ]
+    },
+    {
+      "id": "neurotester-open-source-stimulus-tool-mastodon",
+      "area": "mind",
+      "kind": "tool",
+      "title": "NeuroTester, an open-source stimulus tool for EEG and psychology, seeks testers",
+      "where": "Mastodon #neuroscience",
+      "signal": "1 favourite and 3 boosts on Mastodon (#neuroscience), 27 December",
+      "gist": "A developer asks colleagues to test NeuroTester, the part of the free, open-source NeuroAnalyzer toolbox (written in Julia) that presents stimuli. It works on Linux and one Windows 10 computer so far.",
+      "sources": [
+        {
+          "label": "Mastodon post",
+          "url": "https://fediscience.org/@adam_wysokinski/117858903898768957"
+        }
+      ]
+    },
+    {
+      "id": "acs-prostate-screening-guidance-jama-news",
+      "area": "cancer",
+      "kind": "debate",
+      "title": "American Cancer Society now recommends routine prostate cancer screening",
+      "where": "JAMA Medical News",
+      "signal": "JAMA Medical News feature (Rubin) on the updated guidance",
+      "gist": "JAMA's news feature says the society now recommends screening for all men from age 45 or 50 through age 69, instead of leaving the decision to the individual. I read only the summary.",
+      "sources": [
+        {
+          "label": "JAMA Medical News (Rubin)",
+          "url": "https://doi.org/10.1001/jama.2026.26412",
+          "doi": "10.1001/jama.2026.26412",
+          "access": "paywall"
+        }
+      ]
+    },
+    {
+      "id": "lancet-world-report-iran-mental-health-burden",
+      "area": "mind",
+      "kind": "debate",
+      "title": "Lancet report: Iran faces a large mental health burden",
+      "where": "The Lancet World Report",
+      "signal": "Lancet World Report by Sharmila Devi, 19 December 2026",
+      "gist": "The report says people in Iran are reporting depression and suicide after economic crises, war and repression. Only the feed summary was read, so figures are not repeated here.",
+      "sources": [
+        {
+          "label": "The Lancet World Report",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02590-0",
+          "doi": "10.1016/S0140-6736(26)02590-0",
+          "access": "paywall"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "blood-aging-clocks-daily-swing-preprint",
+    "area": "curiosity",
+    "title": "Your blood's biological age can swing by years within a day",
+    "gist": "A preprint scored 34 aging clocks on over 2,000 serial blood samples. Many epigenetic clocks rose and fell over 24 hours, apparently because mixes of immune cells shift through the day.",
+    "body": [
+      "Fifteen epigenetic clocks oscillated over 24 hours, peaking in the day alongside neutrophils. None stayed rhythmic in purified neutrophils or after adjusting for cell mix, so the swing reflects shifting cell proportions, not DNA tags cycling inside cells.",
+      "Collection time alone shifted predicted age by several years within a normal day. Sleep and bed-rest interventions left the 24-hour mean unchanged. The authors suggest matching the time of day of blood draws when comparing clock results."
+    ],
+    "evidence": {
+      "type": "preprint",
+      "n": "Over 2,000 serial blood samples",
+      "limitation": "A preprint that has not been peer reviewed, built on data from existing time-series studies."
+    },
+    "terms": [
+      {
+        "term": "epigenetic clocks",
+        "def": "Statistical models that guess biological age from chemical tags on DNA."
+      },
+      {
+        "term": "neutrophils",
+        "def": "The most common white blood cells, which are first responders to infection."
+      }
+    ],
+    "sources": [
+      {
+        "label": "arXiv preprint",
+        "url": "https://arxiv.org/abs/2612.17687"
+      },
+      {
+        "label": "Medical Xpress report",
+        "url": "https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first (about 2 minutes). Paper facts come from PubMed abstracts. No jobs or funding calls could be verified, so those lists are empty."
+}
