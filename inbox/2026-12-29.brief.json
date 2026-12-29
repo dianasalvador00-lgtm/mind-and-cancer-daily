@@ -1,0 +1,815 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T07:05:00.729Z",
+ "note": "Shortlist for the daily run. Scores are deterministic (see scripts/sweep.mjs). area is a keyword guess.",
+ "areaMix": {
+  "cancer": 19,
+  "women": 3,
+  "other": 3,
+  "mind": 10,
+  "curiosity": 1
+ },
+ "failedSources": [
+  {
+   "source": "Reddit: labs and biology",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Nature Medicine",
+   "error": "returned no items"
+  },
+  {
+   "source": "Europe PMC: nano and phototherapy",
+   "error": "HTTP 503"
+  },
+  {
+   "source": "Europe PMC: cancer preprints",
+   "error": "HTTP 503"
+  },
+  {
+   "source": "Europe PMC: pancreatic cancer preprints",
+   "error": "HTTP 503"
+  },
+  {
+   "source": "Europe PMC: mind preprints",
+   "error": "HTTP 503"
+  },
+  {
+   "source": "Nature Reviews Cancer",
+   "error": "returned no items"
+  },
+  {
+   "source": "Nature Cancer",
+   "error": "returned no items"
+  },
+  {
+   "source": "Nature Human Behaviour",
+   "error": "returned no items"
+  },
+  {
+   "source": "Orphanet Journal of Rare Diseases",
+   "error": "returned no items"
+  },
+  {
+   "source": "Nature Nanotechnology",
+   "error": "returned no items"
+  },
+  {
+   "source": "Genetics in Medicine",
+   "error": "returned no items"
+  },
+  {
+   "source": "Molecular Psychiatry",
+   "error": "returned no items"
+  },
+  {
+   "source": "Pancreas",
+   "error": "returned no items"
+  },
+  {
+   "source": "Fierce Biotech",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "NORD",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Nature news in medicine",
+   "error": "HTTP 503"
+  },
+  {
+   "source": "New Scientist",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Europe PMC: women's health preprints",
+   "error": "HTTP 503"
+  },
+  {
+   "source": "arXiv q-bio.TO",
+   "error": "HTTP 429"
+  },
+  {
+   "source": "arXiv physics.med-ph",
+   "error": "HTTP 429"
+  },
+  {
+   "source": "Reddit: neuroscience and psychology",
+   "error": "HTTP 403"
+  },
+  {
+   "source": "Reddit: cancer and rare disease",
+   "error": "HTTP 403"
+  }
+ ],
+ "items": [
+  {
+   "id": "r001",
+   "section": "research",
+   "area": "cancer",
+   "title": "Bridging traditional medicine and immuno-oncology: dual potential of natural photosensitizers in photodynamic diagnosis and therapy.",
+   "url": "https://doi.org/10.3389/fimmu.2026.1965093",
+   "doi": "10.3389/fimmu.2026.1965093",
+   "source": "Frontiers in immunology",
+   "published": "2026-12-28",
+   "score": 13.27,
+   "niche": true,
+   "summary": "Cancer immunotherapy has revolutionized oncology, and yet durable responses remain limited to a subset of patients, underscoring the need for predictive biomarkers and novel therapeutic strategies. Photodynamic diagnosis (PDD) and photodynamic therapy (PDT) represent promising modalities that are i..."
+  },
+  {
+   "id": "r004",
+   "section": "research",
+   "area": "cancer",
+   "title": "ProAgio, a novel integrin αvβ3 targeted cytotoxin, suppresses tumor growth and reprograms the PDAC microenvironment.",
+   "url": "https://doi.org/10.1016/j.isci.2026.118507",
+   "doi": "10.1016/j.isci.2026.118507",
+   "source": "iScience",
+   "published": "2026-12-28",
+   "score": 11.71,
+   "niche": true,
+   "summary": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by a dense, hypoxic, and immune-suppressive tumor microenvironment (TME) driven by Integrin αvβ3-expressing endothelial cells and cancer-associated fibroblasts (CAFs). ProAgio is a cytotoxin targeting integrin αvβ3 and is currently in clinica..."
+  },
+  {
+   "id": "r009",
+   "section": "research",
+   "area": "cancer",
+   "title": "Immunotherapy for peritoneal metastases from gastric cancer: compartmental immunobiology, biomarker discordance, and rational trial design.",
+   "url": "https://doi.org/10.3389/fimmu.2026.2048552",
+   "doi": "10.3389/fimmu.2026.2048552",
+   "source": "Frontiers in immunology",
+   "published": "2026-12-28",
+   "score": 10.27,
+   "niche": true,
+   "summary": "Peritoneal metastases from gastric cancer encompass solid serosal implants, free-floating malignant cells and malignant ascites, creating distinct anatomical and immunological niches that shape treatment resistance and complicate response evaluation. In this review, we bridge compartmental peritone..."
+  },
+  {
+   "id": "r012",
+   "section": "research",
+   "area": "women",
+   "title": "Severe Maternal Obesity and Perinatal Risk: A Population-Based Cohort Study of 30 Million Births.",
+   "url": "https://doi.org/10.1111/1471-0528.70408",
+   "doi": "10.1111/1471-0528.70408",
+   "source": "BJOG : an international journal of obstetrics and gynaecology",
+   "published": "2026-12-28",
+   "score": 9.46,
+   "summary": "To determine whether maternal and neonatal risks continue to increase across severe maternal obesity categories (body mass index [BMI] 40-49.9, 50-59.9 and ≥ 60 kg/m). Retrospective population-based cohort study. United States, 2016-2024. 29 984 269 singleton hospital live births with pre-pregnancy..."
+  },
+  {
+   "id": "r013",
+   "section": "research",
+   "area": "cancer",
+   "title": "Consulting the organoid ORACLE in pancreatic cancer.",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00662-5",
+   "doi": "10.1016/S1470-2045(26)00662-5",
+   "source": "The Lancet. Oncology",
+   "published": "2026-12-23",
+   "score": 9.4,
+   "niche": true,
+   "summary": ""
+  },
+  {
+   "id": "r014",
+   "section": "research",
+   "area": "cancer",
+   "title": "Pyrvinium Pamoate Suppresses ESCC by Targeting CPT2-Mediated Mitochondrial Metabolism and Blocking CAF-to-Tumor Mitochondrial Transfer.",
+   "url": "https://doi.org/10.1002/advs.79478",
+   "doi": "10.1002/advs.79478",
+   "source": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "published": "2026-12-28",
+   "score": 9.31,
+   "niche": true,
+   "summary": "Esophageal squamous cell carcinoma (ESCC) remains highly lethal with limited effective therapies. Using a hierarchical screening approach that integrates 2D cultures, 3D spheroids, and patient-derived organoids, we identify pyrvinium pamoate (PP), an FDA-approved anthelmintic, as a potent anti-ESCC..."
+  },
+  {
+   "id": "r015",
+   "section": "research",
+   "area": "other",
+   "title": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
+   "url": "https://doi.org/10.1001/jama.2026.26777",
+   "doi": "10.1001/jama.2026.26777",
+   "source": "JAMA",
+   "published": "2026-12-28",
+   "score": 9.2,
+   "summary": ""
+  },
+  {
+   "id": "r016",
+   "section": "research",
+   "area": "cancer",
+   "title": "In Vivo CAR‐T Cell Generation Through Combined Chemical and Lentiviral Engineering for Hematologic and Solid Tumor Therapy",
+   "url": "https://doi.org/10.1002/advs.79163",
+   "doi": "10.1002/advs.79163",
+   "source": "Advanced Science",
+   "authors": "Jingyu Zhao, Limei Shen, Elisa Landoni",
+   "published": "2026-12-25",
+   "score": 9.18,
+   "alsoIn": [
+    "Advanced science (Weinheim, Baden-Wurttemberg, Germany)"
+   ],
+   "summary": "Chimeric Antigen Receptor T cell (CAR-T) therapy has shown remarkable clinical efficacy across various hematological malignancies. However, the conventional ex vivo CAR-T manufacturing process is time-consuming, costly, and promotes T cell differentiation, leading to reduced T cell persistence. Her..."
+  },
+  {
+   "id": "r017",
+   "section": "research",
+   "area": "cancer",
+   "title": "The gut microbiome: A window to the cancer-bearing host",
+   "url": "https://doi.org/10.1016/j.cell.2026.11.040",
+   "doi": "10.1016/j.cell.2026.11.040",
+   "source": "Cell (journal feed)",
+   "venue": "Cell",
+   "published": "2026-12-24",
+   "score": 9.13,
+   "alsoIn": [
+    "Cell"
+   ],
+   "summary": "In this issue of Cell, Yang et al. establish a large, real-world, pan-cancer microbiome cohort, distinguishing shared and cancer-specific microbial alterations and extending clinical relevance beyond immune checkpoint inhibitors. Their findings motivate prospective studies evaluating microbiome pro..."
+  },
+  {
+   "id": "r021",
+   "section": "research",
+   "area": "women",
+   "title": "Association of IVF/ICSI conception with preterm birth in singleton pregnancies complicated by diabetes.",
+   "url": "https://doi.org/10.3389/fendo.2026.2030240",
+   "doi": "10.3389/fendo.2026.2030240",
+   "source": "Frontiers in endocrinology",
+   "published": "2026-12-28",
+   "score": 8.72,
+   "summary": "Assisted reproductive technology and diabetes in pregnancy are associated with adverse perinatal outcomes. However, differences in outcomes between assisted and spontaneous conception in pregnancies complicated by hyperglycemia remain incompletely characterized. We evaluated these differences, focu..."
+  },
+  {
+   "id": "r025",
+   "section": "research",
+   "area": "cancer",
+   "title": "Ultrasound-Activated Bioengineered Microbubbles Enable In Situ Vaccination for Photoimmunotherapy of Hepatocellular Carcinoma",
+   "url": "https://doi.org/10.1021/acsnano.6c18715",
+   "doi": "10.1021/acsnano.6c18715",
+   "source": "ACS Nano",
+   "authors": "Mei Zhou, Xue Yang, Dehong Hu",
+   "published": "2026-12-24",
+   "score": 8.32,
+   "niche": true,
+   "alsoIn": [
+    "ACS nano"
+   ],
+   "summary": "In situ vaccination is a strategy for hepatocellular carcinoma (HCC) in which endogenous tumor antigens elicit personalized antitumor immunity. However, tumor antigen release alone is often insufficient to induce effective T-cell responses because of limited dendritic cell (DC) activation and antig..."
+  },
+  {
+   "id": "r026",
+   "section": "research",
+   "area": "mind",
+   "title": "Multimodal ageing signatures identify prediagnostic brain ageing and proteomic biomarkers in multiple sclerosis",
+   "url": "https://doi.org/10.1093/brain/awag462",
+   "doi": "10.1093/brain/awag462",
+   "source": "Brain",
+   "authors": "Dylan Hamitouche, Alejandro Mejía‐García, Yuan Ding",
+   "published": "2026-12-26",
+   "score": 8.29,
+   "alsoIn": [
+    "Brain : a journal of neurology"
+   ],
+   "summary": "Chronological age is among the strongest predictors of disability progression and diminished therapeutic response in multiple sclerosis (MS), yet it is a static measure that does not capture the heterogeneity of biological decline among individuals of the same age. While evidence suggests premature..."
+  },
+  {
+   "id": "r029",
+   "section": "research",
+   "area": "mind",
+   "title": "Comparative efficacy of antidepressants, noninvasive brain stimulation, and their combination for major depressive disorder in young people: A network meta-analysis of randomized controlled trials.",
+   "url": "https://doi.org/10.1017/S0033291726106825",
+   "doi": "10.1017/S0033291726106825",
+   "source": "Psychological medicine",
+   "published": "2026-12-28",
+   "score": 8.28,
+   "summary": "Major depressive disorder (MDD) in adolescents is common and is associated with substantial functional impairment. Although antidepressants are widely used as first-line treatment, noninvasive brain stimulation (NIBS) has been proposed as an alternative or adjunctive approach, but its comparative e..."
+  },
+  {
+   "id": "r030",
+   "section": "research",
+   "area": "mind",
+   "title": "[Personal View] Psychiatric advance directives at the transition to adult mental health care",
+   "url": "https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(26)00306-8/fulltext?rss=yes",
+   "doi": "10.1016/S2215-0366(26)00306-8",
+   "source": "Lancet Psychiatry (journal feed)",
+   "published": "2026-12-07",
+   "score": 8.27,
+   "summary": "Psychiatric advance directives allow people with severe mental illness to record treatment preferences, refusals, crisis contacts, and a proxy for periods when illness compromises decision making. In adults, meta-analyses of randomised controlled trials associate advance-statement and crisis-planni..."
+  },
+  {
+   "id": "r031",
+   "section": "research",
+   "area": "cancer",
+   "title": "[Correspondence] STAR-TREC trial: early findings in context",
+   "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00596-6/fulltext?rss=yes",
+   "doi": "10.1016/S1470-2045(26)00596-6",
+   "source": "Lancet Oncology (journal feed)",
+   "published": "2026-12-01",
+   "score": 8.27,
+   "summary": "Simon P Bach and colleagues report the 12-month results of STAR-TREC trial, the first randomised trial to directly compare long-course chemoradiotherapy-based organ preservation (LCCRT-OP) with short-course radiotherapy-based organ preservation (SCRT-OP) in early-stage and intermediate-stage rectal..."
+  },
+  {
+   "id": "r032",
+   "section": "research",
+   "area": "mind",
+   "title": "Association between prenatal exposure to antiseizure medications and DNA methylation in cord blood.",
+   "url": "https://doi.org/10.1093/brain/awag466",
+   "doi": "10.1093/brain/awag466",
+   "source": "Brain : a journal of neurology",
+   "published": "2026-12-28",
+   "score": 8.22,
+   "summary": "Prenatal exposure to certain antiseizure medications, particularly valproate, is associated with an increased risk of adverse neurodevelopmental outcomes. Epigenetic mechanisms, including altered DNA methylation, may contribute to these effects. We conducted an epigenome-wide association study of p..."
+  },
+  {
+   "id": "r034",
+   "section": "research",
+   "area": "other",
+   "title": "International Physicians and the U.S. Medical Workforce — A Vulnerable Pipeline",
+   "url": "https://doi.org/10.1056/nejmp2612756",
+   "doi": "10.1056/nejmp2612756",
+   "source": "NEJM",
+   "authors": "Oliver J. McElvaney, Graham T. McMahon",
+   "published": "2026-12-26",
+   "score": 8.2,
+   "alsoIn": [
+    "The New England journal of medicine"
+   ],
+   "summary": "International physicians contribute to U.S. health care in important ways. But recent policy disputes highlight vulnerabilities in pathways for training and working in the United States."
+  },
+  {
+   "id": "r036",
+   "section": "research",
+   "area": "cancer",
+   "title": "Imatinib’s Approval 25 Years Ago Deemed “Watershed Moment”",
+   "url": "https://doi.org/10.1158/2159-8290.cd-nw2026-0117",
+   "doi": "10.1158/2159-8290.cd-nw2026-0117",
+   "source": "Cancer Discovery",
+   "published": "2026-12-23",
+   "score": 8.17,
+   "alsoIn": [
+    "Cancer discovery"
+   ],
+   "summary": "Prior to 2001, oncologists had little to offer patients diagnosed with chronic myeloid leukemia. Absent a suitable bone marrow donor, patients received interferon and lived about 3 to 5 years before the disease progressed to acute leukemia, at which point nothing could be done. However, all that ch..."
+  },
+  {
+   "id": "r051",
+   "section": "research",
+   "area": "mind",
+   "title": "Suicide Surveillance and Online Dissemination of Lethal Methods",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2026.4210",
+   "doi": "10.1001/jamapsychiatry.2026.4210",
+   "source": "JAMA Psychiatry",
+   "authors": "Ling San Lau, Katherine M. Keyes",
+   "published": "2026-12-23",
+   "score": 7.65,
+   "alsoIn": [
+    "JAMA psychiatry"
+   ],
+   "summary": "This Viewpoint explores suicide trends among young people and potential considerations for suicide prevention."
+  },
+  {
+   "id": "r062",
+   "section": "research",
+   "area": "cancer",
+   "title": "Biomimetic Cu@Ru Nanoplatform with Pt(IV) Prodrug Drives a Photothermally Amplified Cuproptosis‐Oncosis Cascade for Osteosarcoma Chemo‐Metalloimmunotherapy",
+   "url": "https://doi.org/10.1002/smll.77370",
+   "doi": "10.1002/smll.77370",
+   "source": "Small",
+   "authors": "Yuhang Tang, Zhenxin Wang, Ronghao Yue",
+   "published": "2026-12-24",
+   "score": 7.52,
+   "niche": true,
+   "alsoIn": [
+    "Small (Weinheim an der Bergstrasse, Germany)"
+   ],
+   "summary": "Osteosarcoma (OS) remains highly refractory to therapy due to chemoresistance, poor immunogenicity, and frequent metastatic recurrence. Herein, a homologous OS cell-membrane-coated Cu@Ru nanoplatform loaded with a Pt(IV) prodrug (Cu@Ru-Pt@M) is developed for near-infrared (NIR)-amplified chemo-meta..."
+  },
+  {
+   "id": "r066",
+   "section": "research",
+   "area": "other",
+   "title": "U.S. firm aims to fix sickle cell gene inside patients",
+   "url": "https://doi.org/10.1126/science.aep2560",
+   "doi": "10.1126/science.aep2560",
+   "source": "Science",
+   "authors": "Jocelyn Kaiser",
+   "published": "2026-12-24",
+   "score": 7.35,
+   "alsoIn": [
+    "Science (New York, N.Y.)"
+   ],
+   "summary": "Proposed trial would test in vivo gene-editing method that could make treating blood disorder cheaper and easier."
+  },
+  {
+   "id": "r069",
+   "section": "research",
+   "area": "cancer",
+   "title": "Durability of survival benefit with daraxonrasib in metastatic pancreatic cancer: a secondary analysis of the RASolute 302 trial",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26370869v1",
+   "doi": "10.64898/2026.12.23.26370869",
+   "source": "medrxiv (oncology)",
+   "published": "2026-12-28",
+   "score": 7.2,
+   "preprint": true,
+   "niche": true,
+   "summary": "Results of the phase III randomized RASolute 302 trial showed substantial improvements with daraxonrasib compared with standard chemotherapy in both progression-free survival (PFS) and overall survival (OS) among patients with metastatic pancreatic ductal adenocarcinoma. Using publicly available da..."
+  },
+  {
+   "id": "r078",
+   "section": "research",
+   "area": "cancer",
+   "title": "Carbon Nanoreactor-Driven Synthesis of Color-Tunable Upconversion Nanoparticles",
+   "url": "https://doi.org/10.1021/acs.nanolett.6c05079",
+   "doi": "10.1021/acs.nanolett.6c05079",
+   "source": "Nano Letters",
+   "authors": "Jiaze Wu, Rixin Bao, Weixiang Ben",
+   "published": "2026-12-23",
+   "score": 6.9,
+   "niche": true,
+   "alsoIn": [
+    "Nano letters"
+   ],
+   "summary": "Lanthanide-doped upconversion nanoparticles (UCNPs) offer unique optical functionalities for applications ranging from bioimaging to optical encoding. Adding independently addressable optical parameters beyond intensity and wavelength can greatly expand their information capacity. Previous strategi..."
+  },
+  {
+   "id": "r082",
+   "section": "research",
+   "area": "cancer",
+   "title": "Metabolic Competition for Proline Between Tumor and CD8⁺ T Cells Drives Immune Dysfunction in BRAFV600E Mutant Cancers",
+   "url": "https://doi.org/10.1158/0008-5472.can-26-1255",
+   "doi": "10.1158/0008-5472.can-26-1255",
+   "source": "Cancer Research",
+   "authors": "Yuanxing Dong, Xinyue Liu, Ying Zhang",
+   "published": "2026-12-23",
+   "score": 6.89,
+   "alsoIn": [
+    "Cancer research"
+   ],
+   "summary": "The BRAFV600E mutation is a key driver event across multiple malignancies. Accumulating evidence shows metabolic reprogramming is critical for sustaining malignant phenotypes and therapeutic resistance in BRAF mutant tumors, highlighting the need to elucidate the intrinsic mechanisms by which BRAFV..."
+  },
+  {
+   "id": "r115",
+   "section": "research",
+   "area": "mind",
+   "title": "Decoding image categories with low-density EEG and fNIRS",
+   "url": "https://arxiv.org/abs/2612.43525",
+   "source": "arXiv",
+   "published": "2026-12-27",
+   "score": 6.23,
+   "preprint": true,
+   "niche": true,
+   "summary": "Noninvasive brain decoding, such as classifying seen images from brain activity, is relatively well developed with functional magnetic resonance imaging (fMRI) and to some extent also with magnetoencephalography (MEG). However, both technologies come with limitations in their accessibility, operati..."
+  },
+  {
+   "id": "n001",
+   "section": "news",
+   "area": "mind",
+   "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+   "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-29",
+   "score": 8.25,
+   "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish."
+  },
+  {
+   "id": "n002",
+   "section": "news",
+   "area": "women",
+   "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+   "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-28",
+   "score": 7.63,
+   "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”"
+  },
+  {
+   "id": "n003",
+   "section": "news",
+   "area": "cancer",
+   "title": "Scientists develop nanoparticle treatment to activate immune attack on cancer",
+   "url": "https://medicalxpress.com/news/2026-12-scientists-nanoparticle-treatment-immune-cancer.html",
+   "source": "Medical Xpress",
+   "published": "2026-12-28",
+   "score": 6.14,
+   "niche": true,
+   "summary": "Researchers from the National University of Singapore have developed a novel approach to overcome cancer's immune defenses while attacking tumors directly. The breakthrough could enhance cancer immunotherapy, an emerging treatment that harnesses the body's immune system to fight cancer. By overcomi..."
+  },
+  {
+   "id": "n004",
+   "section": "news",
+   "area": "cancer",
+   "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
+   "source": "ScienceDaily: women's health",
+   "published": "2026-12-28",
+   "score": 5.99,
+   "summary": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that correcting vitamin D deficiency could reduce cancer mortality by approximately 13% among people with insufficient levels."
+  },
+  {
+   "id": "n005",
+   "section": "news",
+   "area": "cancer",
+   "title": "FAQs: The Tobacco and Vapes Act and the legal age of sale of tobacco",
+   "url": "https://news.cancerresearchuk.org/2026/12/28/tobacco-and-vapes-act-frequently-asked-questions-mythbusting/",
+   "source": "Cancer Research UK news",
+   "published": "2026-12-28",
+   "score": 5.91,
+   "summary": "We’re answering the biggest questions around the Tobacco and Vapes Act, which is set to create the UK's first ever smokefree generation. The post FAQs: The Tobacco and Vapes Act and the legal age of sale of tobacco appeared first on Cancer Research UK - Cancer News ."
+  },
+  {
+   "id": "n006",
+   "section": "news",
+   "area": "cancer",
+   "title": "Scientists uncover natural safety mechanism in cancer-fighting immune cells",
+   "url": "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html",
+   "source": "Medical Xpress",
+   "published": "2026-12-28",
+   "score": 5.48,
+   "summary": "UCLA scientists have uncovered a biological mechanism that helps explain why a promising type of cancer immunotherapy may be safer than conventional CAR T cell therapy without sacrificing its ability to fight cancer. The researchers found that genetically engineered natural killer T cells, known as..."
+  },
+  {
+   "id": "n007",
+   "section": "news",
+   "area": "cancer",
+   "title": "CAR T-cell therapy: New insights into processes in the bone marrow",
+   "url": "https://medicalxpress.com/news/2026-12-car-cell-therapy-insights-bone.html",
+   "source": "Medical Xpress",
+   "published": "2026-12-28",
+   "score": 5.41,
+   "summary": "CAR T-cell therapy has achieved remarkable success, even in patients with cancers that are difficult to treat. However, some patients experience a serious and persistent side effect: their bone marrow fails to fully recover, leaving blood cell production impaired over the long term."
+  },
+  {
+   "id": "n009",
+   "section": "news",
+   "area": "curiosity",
+   "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+   "source": "ScienceDaily: women's health",
+   "published": "2026-12-27",
+   "score": 5.28,
+   "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits."
+  },
+  {
+   "id": "n010",
+   "section": "news",
+   "area": "mind",
+   "title": "Mild electrical brain stimulation paired with brain training eases anxiety and sleepiness after COVID-19, small trial suggests",
+   "url": "https://www.psypost.org/mild-electrical-brain-stimulation-paired-with-brain-training-eases-anxiety-and-sleepiness-after-covid-19-small-trial-suggests/",
+   "source": "PsyPost",
+   "published": "2026-12-27",
+   "score": 5.19,
+   "summary": "A small trial of 30 women suggests that adding mild frontal brain stimulation to three weeks of cognitive training may ease post-COVID anxiety and daytime sleepiness while improving memory and reaction speed, though larger studies are needed."
+  },
+  {
+   "id": "n011",
+   "section": "news",
+   "area": "mind",
+   "title": "Brain scans and clinical tests may help identify profound autism risk years before age 8",
+   "url": "https://www.psypost.org/brain-scans-and-clinical-tests-may-help-identify-profound-autism-risk-years-before-age-8/",
+   "source": "PsyPost",
+   "published": "2026-12-28",
+   "score": 4.94,
+   "summary": "Guidelines advise waiting until age 8 to apply the label profound autism. A JAMA Network Open study suggests pairing clinical tests with brain scans of sleeping toddlers could help flag severe risk years sooner."
+  },
+  {
+   "id": "n013",
+   "section": "news",
+   "area": "mind",
+   "title": "Fifteen minutes of mindfulness may boost teamwork and brain responses to feedback",
+   "url": "https://www.psypost.org/fifteen-minutes-of-mindfulness-may-boost-teamwork-and-brain-responses-to-feedback/",
+   "source": "PsyPost",
+   "published": "2026-12-28",
+   "score": 4.56,
+   "summary": "A 15-minute guided mindfulness exercise helped pairs of strangers synchronize better on a cooperative computer game and heightened brainwave signals tied to processing feedback and rewards, new EEG research suggests."
+  },
+  {
+   "id": "t001",
+   "section": "trials",
+   "area": "cancer",
+   "title": "APOLLO: A Randomized Phase II Double-Blind Study of Olaparib Versus Placebo Following Curative Intent Therapy in Patients With Resected Pancreatic Cancer and a Pathogenic BRCA1, BRCA2 or PALB2 Mutati...",
+   "url": "https://clinicaltrials.gov/study/NCT04858334",
+   "nct": "NCT04858334",
+   "source": "ClinicalTrials.gov: pancreatic cancer",
+   "published": "2026-12-28",
+   "score": 11.72,
+   "phase": "2",
+   "status": "recruiting",
+   "sponsor": "National Cancer Institute (NCI)",
+   "change": "updated",
+   "conditions": "Pancreatic Acinar Cell Carcinoma, Pancreatic Adenosquamous Carcinoma, Pancreatic Squamous Cell Carcinoma, Resectable Pancreatic Acinar Cell Carcinoma",
+   "niche": true,
+   "summary": "This phase II trial investigates how well the addition of olaparib following completion of surgery and chemotherapy works in treating patients with pancreatic cancer that has been surgically removed (resected) and has a pathogenic mutation in BRCA1, BRCA2, or PALB2. Olaparib is an inhibitor of PARP..."
+  },
+  {
+   "id": "t004",
+   "section": "trials",
+   "area": "cancer",
+   "title": "Testing the Role of DNA Released From Tumor Cells Into the Blood in Guiding the Use of Immunotherapy After Surgical Removal of the Bladder, Kidney, Ureter, and Urethra for Urothelial Cancer Treatment...",
+   "url": "https://clinicaltrials.gov/study/NCT05987241",
+   "nct": "NCT05987241",
+   "source": "ClinicalTrials.gov: nanoparticles and phototherapy",
+   "published": "2026-12-28",
+   "score": 10.72,
+   "phase": "2/3",
+   "status": "recruiting",
+   "sponsor": "National Cancer Institute (NCI)",
+   "change": "updated",
+   "conditions": "Muscle Invasive Bladder Urothelial Carcinoma, Muscle Invasive Renal Pelvis Urothelial Carcinoma, Muscle Invasive Ureter Urothelial Carcinoma, Muscle Invasive Urethral Urothelial Carcinoma",
+   "alsoIn": [
+    "ClinicalTrials.gov: cancer immunotherapy phase 3"
+   ],
+   "summary": "This phase II/III trial examines whether patients who have undergone surgical removal of bladder, kidney, ureter or urethra, but require an additional treatment called immunotherapy to help prevent their urinary tract (urothelial) cancer from coming back, can be identified by a blood test. Many typ..."
+  },
+  {
+   "id": "t007",
+   "section": "trials",
+   "area": "cancer",
+   "title": "A Clinical Trial of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) to Treat Urothelial Cancer (MK-2870-031)",
+   "url": "https://clinicaltrials.gov/study/NCT07419295",
+   "nct": "NCT07419295",
+   "source": "ClinicalTrials.gov: cancer immunotherapy phase 3",
+   "published": "2026-12-28",
+   "score": 8.22,
+   "phase": "3",
+   "status": "recruiting",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "change": "updated",
+   "conditions": "Bladder Cancer",
+   "summary": "Researchers are looking for new ways to treat locally advanced or metastatic urothelial cancer (UC). Current treatments for locally advanced or metastatic UC include chemotherapy, immunotherapy, and targeted therapy. Researchers want to know if giving sacituzumab tirumotecan (sac-TMT), the trial me..."
+  },
+  {
+   "id": "t008",
+   "section": "trials",
+   "area": "mind",
+   "title": "Does Abnormal Insulin Action in the Brain Underlie Cognitive and Metabolic Dysfunction in Schizophrenia",
+   "url": "https://clinicaltrials.gov/study/NCT05748990",
+   "nct": "NCT05748990",
+   "source": "ClinicalTrials.gov: depression and psychosis",
+   "published": "2026-12-28",
+   "score": 8.22,
+   "phase": "n/a",
+   "status": "completed",
+   "sponsor": "Centre for Addiction and Mental Health",
+   "change": "completed",
+   "conditions": "Schizophrenia, Healthy",
+   "summary": "Cognitive impairment (such as challenges in thinking and memory) is a core aspect of schizophrenia (SCZ), contributing to disability and poor functional outcomes. Additionally, almost half of the patients with SCZ are obese, the prevalence of type 2 diabetes is 3-6 times higher, and life expectancy..."
+  },
+  {
+   "id": "f001",
+   "section": "funding",
+   "area": "cancer",
+   "title": "Notice of Early Expiration of PAR-25-059 \"Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Neurotherapeutic Agent Identification (R61/R33 Clinical Trial Not...",
+   "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-005.html",
+   "source": "NIH Guide: funding opportunities",
+   "published": "2026-12-22",
+   "score": 7.15,
+   "summary": "Notice NOT-NS-27-005 from the NIH Guide for Grants and Contracts"
+  },
+  {
+   "id": "f002",
+   "section": "funding",
+   "area": "cancer",
+   "title": "Notice of Early Expiration of PAR-25-225 \"Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Neurotherapeutic Agent Characterization and In vivo Efficacy Studies (R61/R33 Clinical T...",
+   "url": "http://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-006.html",
+   "source": "NIH Guide: funding opportunities",
+   "published": "2026-12-22",
+   "score": 7.15,
+   "summary": "Notice NOT-NS-27-006 from the NIH Guide for Grants and Contracts"
+  },
+  {
+   "id": "m001",
+   "section": "methods",
+   "area": "rare",
+   "title": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness",
+   "url": "https://doi.org/10.1038/s41596-026-01456-5",
+   "doi": "10.1038/s41596-026-01456-5",
+   "source": "Nature Protocols",
+   "authors": "Zahir Ali, Ahmed Mahas, Fatimah Saeed Alhamlan",
+   "published": "2026-12-01",
+   "score": 8.07,
+   "review": true,
+   "summary": ""
+  },
+  {
+   "id": "m002",
+   "section": "methods",
+   "area": "cancer",
+   "title": "Protocol for the generation of 3D primary basal epithelial organoids from rat airways",
+   "url": "https://doi.org/10.1016/j.xpro.2026.105054",
+   "doi": "10.1016/j.xpro.2026.105054",
+   "source": "STAR Protocols",
+   "authors": "So-Young Kim, Angela M. Groves, Carl J. Johnston",
+   "published": "2026-12-22",
+   "score": 8.02,
+   "niche": true,
+   "summary": "Organoids are valuable tools for studying the form and function of airway epithelial basal cells. Here, we present a protocol for generating 3D primary basal epithelial organoids from Sprague-Dawley rat airways. We describe steps for isolating, culturing, and characterizing primary airway epithelia..."
+  },
+  {
+   "id": "m003",
+   "section": "methods",
+   "area": "cancer",
+   "title": "Tunably-Adhesive Granular Hydrogels to Control Matrix Yield Stress in 3D Organoid Cultures",
+   "url": "https://doi.org/10.21769/bioprotoc.5947",
+   "doi": "10.21769/bioprotoc.5947",
+   "source": "Bio-protocol",
+   "authors": "Sabra Rostami, Paula Lépine, Thomas Durcan",
+   "published": "2026-12-17",
+   "score": 7.89,
+   "niche": true,
+   "summary": ""
+  },
+  {
+   "id": "m006",
+   "section": "methods",
+   "area": "mind",
+   "title": "Cognitive Neuroscience Experiments for Management Behaviors and Business Education",
+   "url": "https://doi.org/10.3791/78296",
+   "doi": "10.3791/78296",
+   "source": "JoVE",
+   "authors": "Chen Wang, Jun Wu, Shinan Zhao",
+   "published": "2026-12-24",
+   "score": 7.77,
+   "summary": ""
+  },
+  {
+   "id": "c001",
+   "section": "chatter",
+   "area": "mind",
+   "title": "Methylphenidate (the active component in Ritalin) ​seems to have some cognitive enhancement in adults without ADHD at the cost of other adverse effects. This m...",
+   "url": "https://mastodon.world/@ombialik/117862692251571846",
+   "source": "Mastodon #neuroscience",
+   "published": "2026-12-28",
+   "score": 6.57,
+   "signal": "1 favourites and 5 boosts on Mastodon (#neuroscience)",
+   "summary": "Methylphenidate (the active component in Ritalin) ​seems to have some cognitive enhancement in adults without ADHD at the cost of other adverse effects. This makes its use as a performance enhancer a bit of a prickly ethical issue. Link: https://www.ovid.com/jnls/psychopharmacology/abstract/10.1097..."
+  },
+  {
+   "id": "c002",
+   "section": "chatter",
+   "area": "cancer",
+   "title": "Rather, today is a special occasion, Massa's birthday. Good day. I hope you are well and healthy. I don't want to take up too much of your time, but my daughte...",
+   "url": "https://mastodon.social/@noorwaj/117862666540624931",
+   "source": "Mastodon #cancer",
+   "published": "2026-12-28",
+   "score": 5.39,
+   "signal": "1 favourites and 10 boosts on Mastodon (#cancer)",
+   "summary": "Rather, today is a special occasion, Massa's birthday. Good day. I hope you are well and healthy. I don't want to take up too much of your time, but my daughter has cancer and needs surgery to remove the tumor. Need 1200$❤️https://chuffed.org/project/massagazasave #Fediverse #Gaza #palestine @Heath..."
+  },
+  {
+   "id": "c003",
+   "section": "chatter",
+   "area": "other",
+   "title": "more quotes \"The reason it is so threatening to big pharma and the oligarchs who love them that Cuba has invented this drug is simple. Cuba doesn’t make drugs...",
+   "url": "https://techhub.social/@rayckeith/117860915378887288",
+   "source": "Mastodon #cancer",
+   "published": "2026-12-27",
+   "score": 4.79,
+   "signal": "0 favourites and 13 boosts on Mastodon (#cancer)",
+   "summary": "more quotes \"The reason it is so threatening to big pharma and the oligarchs who love them that Cuba has invented this drug is simple. Cuba doesn’t make drugs for profit or for shareholders. They make drugs for people, and they give them away to their own people, for free. Just like Jonas Salk did..."
+  },
+  {
+   "id": "j001",
+   "section": "jobs",
+   "area": "curiosity",
+   "title": "PhD student (f, m, div.) in the Field of Microbiome-Informed Crop Breeding and Bioinoculants. #science #career #jobs #sciencejobs #job #jobsearch #phd #phdposi...",
+   "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:tf5jd43pywionew7suwgd2un/post/3n4nldlpoqs2y",
+   "source": "Mastodon #phdposition",
+   "published": "2026-12-14",
+   "score": 4.46,
+   "signal": "1 favourites and 1 boosts on Mastodon (#phdposition)",
+   "summary": "PhD student (f, m, div.) in the Field of Microbiome-Informed Crop Breeding and Bioinoculants. #science #career #jobs #sciencejobs #job #jobsearch #phd #phdposition www.science.hr/jobs/252087/... Link: PhD student (f, m, div.) in the Field of Microbiome-Informed Crop Breeding and Bioinoculants (http..."
+  },
+  {
+   "id": "j002",
+   "section": "jobs",
+   "area": "mind",
+   "title": "#AcademicJob | #PostDoc Senior Research Fellow in Cultural Studies and European Ethnology (60%) 📍University of Basel, Switzerland Two-year position (with poss...",
+   "url": "https://mastodon.world/@petrnuska/117716267058088485",
+   "source": "Mastodon #postdoc",
+   "published": "2026-12-02",
+   "score": 4.46,
+   "signal": "0 favourites and 2 boosts on Mastodon (#postdoc)",
+   "summary": "#AcademicJob | #PostDoc Senior Research Fellow in Cultural Studies and European Ethnology (60%) 📍University of Basel, Switzerland Two-year position (with possible extension up to four further years), supporting research towards a habilitation. Focus on visual, material, media and digital culture,..."
+  },
+  {
+   "id": "u001",
+   "section": "curiosity",
+   "area": "women",
+   "title": "Cold water swimming while pregnant: what the limited research says",
+   "url": "https://theconversation.com/cold-water-swimming-while-pregnant-what-the-limited-research-says-298521",
+   "source": "The Conversation: health",
+   "published": "2026-12-27",
+   "score": 5.57,
+   "summary": "Cold water swimming during pregnancy is becoming more popular, but little research has been done on its safety. Here’s what we do know."
+  },
+  {
+   "id": "u002",
+   "section": "curiosity",
+   "area": "curiosity",
+   "title": "What day is it? The science of losing track of time between Christmas and New Year",
+   "url": "https://theconversation.com/what-day-is-it-the-science-of-losing-track-of-time-between-christmas-and-new-year-297773",
+   "source": "The Conversation: health",
+   "published": "2026-12-28",
+   "score": 5.18,
+   "summary": "During the aptly named ‘Twixmas’ period, one day can easily blur into the next."
+  }
+ ]
+}

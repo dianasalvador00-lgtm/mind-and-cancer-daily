@@ -1,0 +1,702 @@
+{
+ "date": "2026-12-29",
+ "number": 43,
+ "title": "Brain ageing shows in MS a decade before diagnosis; tumours that starve T cells of proline",
+ "dek": "Also today: a network meta-analysis of youth depression treatments, valproate marks on newborn DNA, severe obesity in pregnancy, an ultrasound-triggered photoimmunotherapy particle, and three trials that posted results.",
+ "palette": "cobalt-saffron",
+ "tldr": [
+  {
+   "text": "Blood proteins suggest an older brain in people with MS, and the gap shows about 11 years before diagnosis.",
+   "area": "mind"
+  },
+  {
+   "text": "In 27 analytic units of youth depression trials, antidepressants plus brain stimulation beat antidepressants alone, but the link is indirect.",
+   "area": "mind"
+  },
+  {
+   "text": "Tumours with BRAF V600E mutations may drain proline from CD8 T cells, and a proline transporter helped CAR-T cells in mice.",
+   "area": "cancer"
+  },
+  {
+   "text": "Across 30 million US births, risks rose step by step with severe obesity, steepest at a BMI of 50 or more.",
+   "area": "women"
+  },
+  {
+   "text": "A selinexor maintenance trial in endometrial cancer posted results: median progression-free survival was 6.9 versus 5.3 months.",
+   "area": "cancer"
+  }
+ ],
+ "top": [
+  {
+   "id": "ms-brain-proteomic-ageing-prediagnostic-brain",
+   "area": "mind",
+   "title": "Blood proteins show an older brain in multiple sclerosis, years before diagnosis",
+   "gist": "In 451 people with multiple sclerosis and 4,510 matched controls, blood proteins pointed to a brain about 2.5 years older. The gap appeared roughly 11 years before diagnosis.",
+   "evidence": {
+    "type": "human-observational",
+    "n": "451 MS cases, 4,510 controls",
+    "model": "UK Biobank proteomics and MRI, replicated in a second cohort",
+    "limitation": "Observational cohorts. Brain age is a model estimate, so the work shows association and not cause."
+   },
+   "why": "A blood signal that moves a decade before diagnosis gives researchers a way to study early disease. It also ties ageing biology to MS.",
+   "details": [
+    "The team trained ageing models on 2,919 plasma proteins from 40,467 UK Biobank people without MS. They then applied them to MS cases, and to 111 people who were diagnosed later.",
+    "Brain proteomic ageing was higher by 2.54 years (95% CI 2.05 to 3.02), and MRI brain age by 3.51 years (95% CI 3.05 to 3.98). The two measures correlated in MS (r = 0.46) but not in controls. The finding replicated in a second cohort of 314 samples from 213 people, including samples taken before diagnosis.",
+    "Proteins that differed in MS pointed to axon development, cell adhesion and remodelling of the extracellular matrix. Proteomic ageing also predicted death and brain volume."
+   ],
+   "didNotShow": "It did not show that this ageing signal causes MS, or that slowing it would change the disease. The paper calls it potentially modifiable only as a suggestion.",
+   "terms": [
+    {
+     "term": "multiple sclerosis",
+     "def": "A disease in which the immune system damages the coating of nerve fibres in the brain and spinal cord."
+    },
+    {
+     "term": "proteomic",
+     "def": "Based on measuring thousands of proteins in one sample at once."
+    },
+    {
+     "term": "UK Biobank",
+     "def": "A large research resource holding health records, scans and blood samples from volunteers in the UK."
+    },
+    {
+     "term": "extracellular matrix",
+     "def": "The mesh of proteins and sugars that surrounds cells and holds tissue together."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Brain (Hamitouche et al.)",
+     "url": "https://doi.org/10.1093/brain/awag462",
+     "doi": "10.1093/brain/awag462"
+    }
+   ],
+   "forYou": "Relevant to blood biomarkers of neurodegeneration and to organ-specific ageing clocks."
+  },
+  {
+   "id": "youth-mdd-network-meta-analysis-antidepressant-nibs",
+   "area": "mind",
+   "title": "Antidepressants plus brain stimulation beat antidepressants alone in youth depression, with caveats",
+   "gist": "A network meta-analysis of 36 trial reports (7,783 young people) found brain stimulation plus an antidepressant beat the antidepressant alone. Stimulation by itself showed no clear benefit.",
+   "evidence": {
+    "type": "meta-analysis",
+    "n": "36 reports, 7,783 young people",
+    "model": "Frequentist network meta-analysis of randomised trials",
+    "limitation": "The key comparison of combined treatment against control rests entirely on indirect evidence.",
+    "conflicts": "Funded by Chinese national and provincial research programmes."
+   },
+   "why": "Brain stimulation is used more and more for depression in young people, but head-to-head evidence is thin. This sets out what the pooled trials do and do not show.",
+   "details": [
+    "The analysis grouped each trial arm by its full regimen: antidepressant, stimulation, both, or control. Of the 36 reports, 27 analytic units (6,508 people) fed the main network.",
+    "An antidepressant lowered symptom severity versus control (SMD -0.15, 95% CI -0.23 to -0.08). Combined treatment lowered it more than the antidepressant alone (SMD -1.08, 95% CI -1.33 to -0.82). Stimulation alone did not differ from control.",
+    "The combined-versus-control estimate (SMD -1.23) was entirely indirect, and an effect this large across heterogeneous trials calls for caution."
+   ],
+   "didNotShow": "It did not run a direct trial of combined treatment against antidepressants, and the abstract gives no safety or suicidality results.",
+   "terms": [
+    {
+     "term": "network meta-analysis",
+     "def": "A method that pools many trials of different treatments to rank them, even when some pairs were never compared directly."
+    },
+    {
+     "term": "noninvasive brain stimulation",
+     "def": "Treatments such as magnetic pulses or weak currents applied from outside the head to change brain activity."
+    },
+    {
+     "term": "SMD",
+     "def": "A way to express a treatment effect in standard deviation units so different symptom scales can be compared."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Psychological Medicine (Wang et al.)",
+     "url": "https://doi.org/10.1017/S0033291726106825",
+     "doi": "10.1017/S0033291726106825"
+    }
+   ],
+   "forYou": "Relevant to evidence synthesis for neuromodulation and to reading indirect comparisons."
+  },
+  {
+   "id": "prodh-proline-cd8-t-cells-braf-v600e-cancer-res",
+   "area": "cancer",
+   "title": "BRAF V600E tumours may starve T cells of proline, and a transporter helped CAR-T cells in mice",
+   "gist": "In BRAF V600E mutant tumours, the enzyme PRODH burned through proline. CD8 T cells then lost proline, and CAR-T cells with an added proline transporter worked better in mice.",
+   "evidence": {
+    "type": "animal",
+    "model": "Tumour cells, CD8 T cells, mouse solid tumour models, patient data",
+    "limitation": "The abstract gives no sample sizes. Results come from cells, mice and database analysis, not from treated patients."
+   },
+   "why": "It adds a nutrient fight to the ways tumours escape the immune system. It also suggests a design fix: give engineered T cells the means to take up what the tumour takes away.",
+   "details": [
+    "PRODH was high in many BRAF V600E tumours and tracked with advanced stage, spread and poor prognosis. BRAF-ERK signalling switched it on through the transcription factor ATF4.",
+    "Using up proline changed histone marks and boosted cancer stem cell traits. It also left CD8 T cells short of proline, which they take up through SLC6A20. The shortage cut their glutathione, caused ferroptosis and left them dysfunctional.",
+    "CAR-T cells made to express SLC6A20 showed stronger antitumour effects and longer survival in several mouse tumour models."
+   ],
+   "didNotShow": "It did not test a PRODH blocker or the engineered CAR-T cells in people, and the abstract does not say how often the pathway matters across BRAF-mutant cancers.",
+   "terms": [
+    {
+     "term": "BRAF",
+     "def": "A gene whose V600E mutation drives growth in several cancers."
+    },
+    {
+     "term": "PRODH",
+     "def": "An enzyme that breaks down the amino acid proline."
+    },
+    {
+     "term": "ferroptosis",
+     "def": "A form of cell death driven by iron and damaged fats."
+    },
+    {
+     "term": "SLC6A20",
+     "def": "A channel protein that brings proline into cells."
+    },
+    {
+     "term": "CAR-T",
+     "def": "A treatment in which a patient's T cells are engineered to carry a receptor that targets cancer."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Cancer Research (Dong et al.)",
+     "url": "https://doi.org/10.1158/0008-5472.can-26-1255",
+     "doi": "10.1158/0008-5472.can-26-1255"
+    }
+   ],
+   "forYou": "Relevant to nutrient competition in the tumour microenvironment and to engineering of adoptive cells."
+  },
+  {
+   "id": "severe-maternal-obesity-30-million-births-bjog",
+   "area": "women",
+   "title": "Risks in pregnancy rise step by step with severe obesity, steepest at a BMI of 50 or more",
+   "gist": "In about 30 million US births, severe obesity raised the odds of eclampsia 2.25 times at a BMI of 40 to 49.9. At a BMI of 60 or more, 2.77 times.",
+   "evidence": {
+    "type": "human-observational",
+    "n": "29,984,269 singleton births",
+    "model": "US birth certificate data, 2016 to 2024",
+    "limitation": "Retrospective registry data. Adjusted odds ratios show association, and BMI is recorded before pregnancy."
+   },
+   "why": "Severe obesity is usually treated as one group. The data suggest risk keeps climbing within it, which matters for how studies and services are designed.",
+   "details": [
+    "The analysis covered births to women with a BMI over 18.5. Of these, 1,778,765 births (5.9%) were to women with severe obesity.",
+    "Maternal ICU admission rose mainly at BMI 50 or more (adjusted odds ratio 1.84 at 50 to 59.9 and 3.12 at 60 or more). Low 5-minute Apgar score (1.54, 1.91 and 2.44) and an infant not living at the time of the birth certificate (1.58, 1.59 and 1.69) rose stepwise."
+   ],
+   "didNotShow": "It did not test whether lowering BMI before pregnancy changes these risks, and it cannot separate obesity itself from linked conditions.",
+   "terms": [
+    {
+     "term": "BMI",
+     "def": "Body mass index, weight in kilograms divided by height in metres squared."
+    },
+    {
+     "term": "eclampsia",
+     "def": "Seizures in pregnancy linked to high blood pressure."
+    },
+    {
+     "term": "adjusted odds ratio",
+     "def": "A measure of how much more likely an outcome is in one group, after allowing for other factors."
+    }
+   ],
+   "diagram": {
+    "layout": "compare",
+    "nodes": [
+     {
+      "label": "2.25x",
+      "note": "BMI 40 to 49.9"
+     },
+     {
+      "label": "2.63x",
+      "note": "BMI 50 to 59.9"
+     },
+     {
+      "label": "2.77x",
+      "note": "BMI 60 or more",
+      "key": true
+     }
+    ],
+    "caption": "Adjusted odds of eclampsia compared with a BMI under 30. Risk rose with each severe-obesity category."
+   },
+   "sources": [
+    {
+     "label": "BJOG (Hazan et al.)",
+     "url": "https://doi.org/10.1111/1471-0528.70408",
+     "doi": "10.1111/1471-0528.70408"
+    }
+   ],
+   "forYou": "Relevant to risk stratification at extreme exposure levels in population cohorts."
+  },
+  {
+   "id": "valproate-dna-methylation-cord-blood-moba-brain",
+   "area": "mind",
+   "title": "Valproate in pregnancy leaves wide DNA methylation marks in newborns, other epilepsy drugs far fewer",
+   "gist": "In 1,062 children, cord blood from valproate exposure showed 2,468 differing DNA methylation sites. Lamotrigine showed one and carbamazepine none, against mothers with epilepsy not on drugs.",
+   "evidence": {
+    "type": "human-observational",
+    "n": "1,062 children",
+    "model": "Epigenome-wide study in a Norwegian birth cohort",
+    "limitation": "Methylation in cord blood may not reflect the brain, and the study did not link marks to later child outcomes."
+   },
+   "why": "Valproate is linked to neurodevelopmental problems. Methylation marks give researchers a measurable trace to study how it acts, and to compare with safer drugs.",
+   "details": [
+    "Children were grouped by maternal use of antiseizure drugs: 319 exposed, 149 with epilepsy but no drug, and 594 healthy controls. Valproate alone was 41 children, carbamazepine 99 and lamotrigine 75.",
+    "Valproate alone differed at 2,468 sites against epilepsy without drugs and 4,909 against healthy controls. Valproate with other drugs differed at 130 and 224 sites. Sites mapped to genes active in neurodevelopment."
+   ],
+   "didNotShow": "It did not show that the methylation changes cause developmental problems, since children were not followed in this analysis.",
+   "terms": [
+    {
+     "term": "DNA methylation",
+     "def": "Chemical tags on DNA that help switch genes on or off without changing the DNA code."
+    },
+    {
+     "term": "cord blood",
+     "def": "Blood taken from the umbilical cord at birth."
+    },
+    {
+     "term": "valproate",
+     "def": "An antiseizure drug that carries known risks for a developing baby."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Brain (Kinge-Rasmussen et al.)",
+     "url": "https://doi.org/10.1093/brain/awag466",
+     "doi": "10.1093/brain/awag466"
+    }
+   ],
+   "forYou": "Relevant to epigenetic readouts of drug exposure and to cohort designs with exposure subgroups."
+  },
+  {
+   "id": "in-vivo-car-t-nipah-lentivirus-transduction-enhancers",
+   "area": "cancer",
+   "title": "Making CAR-T cells inside mice cleared leukaemia, pancreatic and lung tumours in xenograft models",
+   "gist": "A Nipah-pseudotyped lentivirus aimed at CD3, plus enhancers, made CAR-T cells inside mice carrying human blood cells. The cells cleared B cell leukaemia, pancreatic and lung tumour xenografts.",
+   "evidence": {
+    "type": "animal",
+    "model": "Immunodeficient mice with human blood cells and tumour xenografts",
+    "limitation": "Mouse xenografts only. The abstract gives no sample sizes and nothing about safety or off-target engineering.",
+    "conflicts": "One author founded a company that licenses in vivo CAR-T platforms, and holds equity."
+   },
+   "why": "CAR-T cells made inside the body skip weeks of lab manufacturing and cost. Pancreatic tumours are among the targets, where cell therapy has struggled.",
+   "details": [
+    "The virus is steered to T cells through CD3, and its natural tropism was removed. Added transduction enhancers let it work in T cells that had not been activated first.",
+    "Mice grafted with human blood cells made CAR-T cells directly. The abstract reports tumour eradication in models of B cell leukaemia, pancreatic ductal adenocarcinoma and non-small cell lung cancer."
+   ],
+   "didNotShow": "It did not test the approach in people or in mice with a full immune system, and it does not report the number of animals or the safety of the virus.",
+   "terms": [
+    {
+     "term": "lentivirus",
+     "def": "A virus used as a tool to insert genes into cells."
+    },
+    {
+     "term": "xenograft",
+     "def": "A tumour made by transplanting human cancer cells into a mouse."
+    },
+    {
+     "term": "CD3",
+     "def": "A protein on the surface of T cells, used here as a target."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Advanced Science (Zhao et al.)",
+     "url": "https://doi.org/10.1002/advs.79163",
+     "doi": "10.1002/advs.79163"
+    }
+   ],
+   "forYou": "Relevant to in vivo cell engineering and to delivery to dense solid tumours."
+  }
+ ],
+ "bench": [
+  {
+   "id": "proagio-gph-pdac-microenvironment-isci",
+   "area": "cancer",
+   "title": "ProAgio, a novel integrin αvβ3 targeted cytotoxin, suppresses tumor growth and reprograms the PDAC microenvironment",
+   "headline": "A drug aimed at blood vessel and scar-like cells in pancreatic tumours improved blood flow and oxygen, and added to chemotherapy in mice.",
+   "authors": "Reddy Bandi, Sarvesh, Khaliq et al.",
+   "venue": "iScience",
+   "published": "2026-12-15",
+   "evidence": {
+    "type": "animal",
+    "model": "Patient-derived xenograft and orthotopic mouse models",
+    "limitation": "The abstract gives no sample sizes or tumour numbers, and results come from mouse models of pancreatic cancer.",
+    "conflicts": "One author holds a patent on ProAgio and shares in the company that licenses it."
+   },
+   "question": "Can a drug that targets the integrin αvβ3 on vessel and stromal cells make a dense, low-oxygen pancreatic tumour easier to treat?",
+   "approach": "The authors added ProAgio to GPH, their earlier mix of gemcitabine, paricalcitol and hydroxychloroquine, and looked at tumour growth, the scaffold around cells, leaky vessels, oxygen and immune cells.",
+   "model": "Patient-derived xenografts and orthotopic pancreatic tumour models in mice.",
+   "result": "ProAgio boosted GPH's growth inhibition. Tumours showed remodelled matrix, less vessel leakage, better oxygen and a reversal of the EMT state. Gamma-delta T cells, NKT cells, CD4 effector T cells and M1-like macrophages rose.",
+   "limitations": "No numbers appear in the abstract, so effect sizes are unknown. Mouse tumours differ from human pancreatic tumours in stroma and immune make-up.",
+   "meaning": "It supports targeting stromal and vessel cells to ease drug and immune cell entry in dense tumours. The authors say ProAgio is already in clinical trials for PDAC.",
+   "terms": [
+    {
+     "term": "integrin αvβ3",
+     "def": "A protein on the surface of vessel and scar-like cells that helps them attach and move."
+    },
+    {
+     "term": "PDAC",
+     "def": "Pancreatic ductal adenocarcinoma, the most common and deadly form of pancreatic cancer."
+    },
+    {
+     "term": "orthotopic",
+     "def": "Placed in the organ where the cancer normally arises, such as a pancreas tumour grown in a mouse pancreas."
+    },
+    {
+     "term": "EMT",
+     "def": "A change in which tumour cells lose their tight structure and become more mobile."
+    }
+   ],
+   "sources": [
+    {
+     "label": "iScience (Reddy Bandi et al.)",
+     "url": "https://doi.org/10.1016/j.isci.2026.118507",
+     "doi": "10.1016/j.isci.2026.118507"
+    }
+   ],
+   "forYou": "Relevant to stromal remodelling, perfusion and hypoxia as barriers to nanoparticle and drug penetration in PDAC."
+  },
+  {
+   "id": "omi-ultrasound-microbubble-photoimmunotherapy-hcc-acs-nano",
+   "area": "cancer",
+   "title": "Ultrasound-Activated Bioengineered Microbubbles Enable In Situ Vaccination for Photoimmunotherapy of Hepatocellular Carcinoma",
+   "headline": "A microbubble that turns into a particle under ultrasound, then heats under laser light, cleared liver tumours in mice and slowed untreated ones.",
+   "authors": "Zhou, Yang, Hu et al.",
+   "venue": "ACS Nano",
+   "published": "2026-12-24",
+   "evidence": {
+    "type": "animal",
+    "model": "Mouse model with two liver tumours (bilateral HCC)",
+    "limitation": "The abstract gives no sample sizes. Mouse tumours only, and long-term immune memory and safety were not described."
+   },
+   "question": "Can releasing a tumour's own antigens be paired with a signal that matures dendritic cells, so killing one tumour trains the body against another?",
+   "approach": "The team built a microbubble (OMI) carrying the dye indocyanine green and bacterial outer membrane vesicles. Focused ultrasound turned it into nanoparticles that enter the tumour. A near-infrared laser then heated the dye.",
+   "model": "Mice with two liver tumours, one treated and one left alone.",
+   "result": "The treatment eradicated treated tumours. Untreated distant tumours weighed 1.7% of control. Tumour CD8 T cells rose from 8.2% to 32.8%, and regulatory T cells fell from 8.1% to 2.5%.",
+   "limitations": "The abstract does not give group sizes or follow-up time. Heating by laser reaches tissue only to limited depth, and mouse skin is thin.",
+   "meaning": "It shows a way to couple nanoparticle delivery, heat and an immune adjuvant in one design built from components with clinical use. Human tumours sit deeper and are bigger.",
+   "terms": [
+    {
+     "term": "in situ vaccination",
+     "def": "Using a tumour's own released antigens inside the body to train the immune system against it."
+    },
+    {
+     "term": "indocyanine green",
+     "def": "A dye that absorbs near-infrared light and is already used in medical imaging."
+    },
+    {
+     "term": "outer membrane vesicles",
+     "def": "Tiny bubbles shed by bacteria that can stimulate immune cells."
+    },
+    {
+     "term": "immunogenic cell death",
+     "def": "A kind of cell death that alerts the immune system to the dying cell's contents."
+    }
+   ],
+   "diagram": {
+    "layout": "flow",
+    "nodes": [
+     {
+      "label": "Ultrasound",
+      "note": "Focused on tumour"
+     },
+     {
+      "label": "Particles form",
+      "note": "Microbubble to nanoparticle"
+     },
+     {
+      "label": "Laser heats",
+      "note": "Near-infrared light"
+     },
+     {
+      "label": "Antigens release",
+      "note": "Cells die, vesicles prime"
+     },
+     {
+      "label": "T cells enter",
+      "note": "CD8 rose 8.2 to 32.8%"
+     }
+    ],
+    "links": [
+     "activates",
+     "enters",
+     "irradiates",
+     "primes"
+    ],
+    "caption": "The sequence reported in the paper, from ultrasound to a larger immune response in the tumour."
+   },
+   "sources": [
+    {
+     "label": "ACS Nano (Zhou et al.)",
+     "url": "https://doi.org/10.1021/acsnano.6c18715",
+     "doi": "10.1021/acsnano.6c18715"
+    }
+   ],
+   "forYou": "Relevant to stimulus-triggered nanoparticle size change, photothermal dosing and immune priming after phototherapy."
+  }
+ ],
+ "method": {
+  "id": "microglia-respirometry-o2k-star-protocols",
+  "title": "Measuring oxygen use in mouse microglia with high-resolution respirometry",
+  "gist": "A STAR Protocols method that isolates microglia from mouse brain and measures their oxygen use. Added substrates and inhibitors test the separate parts of the energy chain.",
+  "field": "mind",
+  "useWhen": "You want to compare mitochondrial function of freshly isolated microglia between conditions, in intact or permeabilised cells.",
+  "steps": [
+   {
+    "title": "Perfuse and collect brain",
+    "text": "After anaesthesia, perfuse through the heart with 15 to 20 mL of ice-cold PBS to wash out blood. Remove the brain, take off the olfactory bulb and cerebellum, and mince the rest into pieces under 0.5 mm."
+   },
+   {
+    "title": "Dissociate the tissue",
+    "text": "Place the pieces in a dissociation tube with the digestion mix, and run the matching gentleMACS Octo programme (about 25 to 30 minutes)."
+   },
+   {
+    "title": "Remove myelin and debris",
+    "text": "Use either the Percoll method or the debris removal solution. In the Percoll method, underlay a 22.5% Percoll cell suspension beneath PBS and spin at 3000 g for 10 minutes at 6 °C."
+   },
+   {
+    "title": "Select CD11b-positive cells",
+    "text": "Label cells with CD11b microbeads for 15 minutes in the fridge, load on an LS column on a magnet, wash three times and flush out the labelled cells. Count them with a hemocytometer."
+   },
+   {
+    "title": "Load the oxygraph",
+    "text": "Resuspend the cells in prewarmed respiration buffer, with a small excess over the chamber volume. Load an O2k chamber, close it and make sure no air bubble remains."
+   },
+   {
+    "title": "Titrate substrates and inhibitors",
+    "text": "Wait for a steady baseline. Add digitonin to permeabilise if needed, then substrates such as pyruvate, glutamate and malate, then FCCP or CCCP in small steps to find maximal respiration, then rotenone and antimycin A. Wait for a steady flux before each addition."
+   }
+  ],
+  "pitfalls": [
+   "Incomplete perfusion leaves blood immune cells in the sample and lowers microglial purity. A pale liver after perfusion is a sign it worked.",
+   "A blurred boundary between Percoll and PBS layers cuts myelin removal. Practise the underlay before real samples.",
+   "Some automated cell counters read small microglia as debris, so validate counts. Exclude sharp flux artefacts after loading and after each injection."
+  ],
+  "safety": "Follow your institution's rules and approvals for animal work, anaesthetics and handling of chemicals such as uncouplers and inhibitors. Use the protocol's own notes for local regulations.",
+  "source": {
+   "label": "STAR Protocols (microglia mitochondrial respirometry in mice)",
+   "url": "https://doi.org/10.1016/j.xpro.2026.105024",
+   "doi": "10.1016/j.xpro.2026.105024",
+   "access": "open"
+  },
+  "terms": [
+   {
+    "term": "microglia",
+    "def": "The immune cells that live in the brain and clear debris."
+   },
+   {
+    "term": "respirometry",
+    "def": "A way of measuring how fast cells use oxygen."
+   },
+   {
+    "term": "permeabilised",
+    "def": "Treated so that substances can cross the cell membrane."
+   },
+   {
+    "term": "FCCP",
+    "def": "A chemical that uncouples respiration so it runs at its maximum rate."
+   }
+  ],
+  "forYou": "Transferable to mitochondrial profiling of immune and tumour cells."
+ },
+ "learn": {
+  "question": "What is a network meta-analysis, and why are indirect comparisons weaker?",
+  "answer": "It pools trials of many treatments into one map, so two treatments never tested head to head can still be ranked. The ranking is less reliable when it rests on indirect links.",
+  "analogy": "Like judging two runners who never raced by comparing each with the same third runner.",
+  "body": [
+   "A standard meta-analysis pools trials that compare the same two treatments. A network meta-analysis links trials that share a comparator, often a placebo or control. If A beat control and B beat control, it can estimate A against B.",
+   "Direct evidence comes from a head-to-head trial. Indirect evidence comes from linking through a shared comparator. Indirect estimates assume the trials are alike in patients and methods. When they differ, the estimate can mislead.",
+   "In today's youth depression analysis, combined treatment against control rested entirely on indirect links. Read such results as a map of where to run a direct trial."
+  ],
+  "diagram": {
+   "layout": "flow",
+   "nodes": [
+    {
+     "label": "Trials of A",
+     "note": "A against control"
+    },
+    {
+     "label": "Shared control",
+     "note": "Common comparator"
+    },
+    {
+     "label": "Trials of B",
+     "note": "B against control"
+    },
+    {
+     "label": "A versus B",
+     "note": "Indirect estimate"
+    }
+   ],
+   "links": [
+    "links to",
+    "links to",
+    "gives"
+   ],
+   "caption": "Two sets of trials share a control arm. That link lets the method estimate A against B without a head-to-head trial."
+  },
+  "terms": [
+   {
+    "term": "head-to-head trial",
+    "def": "A trial in which two active treatments are compared with each other."
+   },
+   {
+    "term": "comparator",
+    "def": "The treatment or placebo that a new treatment is measured against."
+   }
+  ],
+  "seenIn": [
+   "youth-mdd-network-meta-analysis-antidepressant-nibs"
+  ],
+  "sources": [
+   {
+    "label": "Psychological Medicine network meta-analysis (Wang et al.)",
+    "url": "https://doi.org/10.1017/S0033291726106825",
+    "doi": "10.1017/S0033291726106825"
+   }
+  ]
+ },
+ "trials": {
+  "trials": [
+   {
+    "id": "selinexor-maintenance-endometrial-siendo-nct03555422",
+    "area": "cancer",
+    "title": "SIENDO: selinexor maintenance after chemotherapy in advanced or recurrent endometrial cancer",
+    "nct": "NCT03555422",
+    "phase": "3",
+    "status": "Completed",
+    "change": "results-posted",
+    "what": "Results posted on 28 December 2026. Median progression-free survival was 6.87 months with selinexor and 5.26 months with placebo (hazard ratio 0.85, 95% CI 0.63 to 1.14, p = 0.14). Median overall survival was 37.2 versus 35.2 months.",
+    "who": "263 women with advanced or recurrent endometrial cancer who had responded to taxane and platinum chemotherapy, randomised 2:1 to selinexor or placebo.",
+    "sponsor": "Karyopharm Therapeutics Inc",
+    "sources": [
+     {
+      "label": "ClinicalTrials.gov NCT03555422",
+      "url": "https://clinicaltrials.gov/study/NCT03555422"
+     }
+    ]
+   },
+   {
+    "id": "metformin-fragile-x-nct03479476",
+    "area": "rare",
+    "title": "Metformin for language and behaviour in fragile X syndrome",
+    "nct": "NCT03479476",
+    "phase": "2/3",
+    "status": "Completed",
+    "change": "results-posted",
+    "what": "Results posted on 28 December 2026. The two primary language scores did not differ from placebo (narrative p = 0.25, conversation p = 0.46). A secondary behaviour checklist improved more with metformin (difference -6.71, p = 0.016).",
+    "who": "125 people with fragile X syndrome, aged 6 to 25 years, treated for 16 weeks in a double-blind trial.",
+    "sponsor": "University of California, Davis",
+    "sources": [
+     {
+      "label": "ClinicalTrials.gov NCT03479476",
+      "url": "https://clinicaltrials.gov/study/NCT03479476"
+     }
+    ]
+   },
+   {
+    "id": "brii-296-severe-postpartum-depression-nct06057012",
+    "area": "women",
+    "title": "BRII-296 injections in severe postpartum depression, a phase 2a safety study",
+    "nct": "NCT06057012",
+    "phase": "2",
+    "status": "Completed",
+    "change": "results-posted",
+    "what": "Results posted on 28 December 2026. This open-label study's primary outcomes are safety measures such as adverse events, vital signs and suicidal ideation scores. The summary figures were not read for this item.",
+    "who": "11 adults with severe postpartum depression who received two injections of BRII-296 with Depo Medrol.",
+    "sponsor": "Brii Biosciences Limited",
+    "sources": [
+     {
+      "label": "ClinicalTrials.gov NCT06057012",
+      "url": "https://clinicaltrials.gov/study/NCT06057012"
+     }
+    ]
+   }
+  ],
+  "funding": []
+ },
+ "chatter": [
+  {
+   "id": "rw-china-nhc-paper-mill-lifetime-bans-dec-28",
+   "area": "other",
+   "kind": "retraction",
+   "title": "China's health agency penalised nearly 200 researchers over paper mill activity in 2026",
+   "where": "Retraction Watch",
+   "signal": "Retraction Watch report of 28 December 2026 on notices about 95 papers",
+   "gist": "The report says penalties range from a misconduct database listing to funding bans of one to 10 years, and three lifetime bans. The 6 batches this year follow a three-year campaign against publication fraud.",
+   "sources": [
+    {
+     "label": "Retraction Watch",
+     "url": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/"
+    }
+   ]
+  },
+  {
+   "id": "stat-karlawish-dementia-problem-of-the-mind-dec-29",
+   "area": "mind",
+   "kind": "debate",
+   "title": "A STAT opinion piece says dementia should be framed as a problem of the mind",
+   "where": "STAT",
+   "signal": "STAT opinion piece by Jason Karlawish, 29 December 2026",
+   "gist": "The author argues we are getting closer to talking about dementia for what it is, a problem of the mind. Only the feed summary was read, so the argument is not detailed here.",
+   "sources": [
+    {
+     "label": "STAT opinion",
+     "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/"
+    }
+   ]
+  },
+  {
+   "id": "stat-pmos-electrolysis-insurance-opinion-dec-28",
+   "area": "women",
+   "kind": "debate",
+   "title": "A STAT opinion piece says insurers still treat hirsutism treatment as cosmetic",
+   "where": "STAT",
+   "signal": "STAT opinion piece, 28 December 2026",
+   "gist": "The headline says PCOS is now called PMOS, and the piece argues that electrolysis for unwanted hair growth should not depend on financial privilege. Only the feed summary was read.",
+   "sources": [
+    {
+     "label": "STAT opinion",
+     "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/"
+    }
+   ]
+  },
+  {
+   "id": "mastodon-methylphenidate-enhancement-healthy-adults-dec-28",
+   "area": "mind",
+   "kind": "debate",
+   "title": "A neuroscience post raises the ethics of methylphenidate as a performance enhancer",
+   "where": "Mastodon #neuroscience",
+   "signal": "1 favourite and 5 boosts on Mastodon (#neuroscience), 28 December",
+   "gist": "The post says methylphenidate seems to give some cognitive enhancement in adults without ADHD, at the cost of other adverse effects, which makes its use as an enhancer an ethical question. I did not read the linked paper.",
+   "sources": [
+    {
+     "label": "Mastodon post",
+     "url": "https://mastodon.world/@ombialik/117862692251571846"
+    }
+   ]
+  }
+ ],
+ "curiosity": {
+  "id": "twixmas-losing-track-of-days-conversation",
+  "area": "curiosity",
+  "title": "Between Christmas and New Year, many people lose track of which day it is",
+  "gist": "A Conversation article reviews why the days between Christmas and New Year blur. It cites a 2015 survey in which the felt day was wrong in almost 38% of answers in a normal week, and over 52% in a bank holiday week.",
+  "body": [
+   "The author says days of the week have psychological identities built from work and social routines. Mondays and Fridays drew the most word associations. When routines vanish, a Monday loses what makes it a Monday.",
+   "The article adds a body clock angle. A study of 368 Australian adults over a year found people slept more and did less light activity over the holidays. A study of over 500 Seattle students linked less winter daylight with a later body clock. These are the author's summaries of studies I did not read."
+  ],
+  "evidence": {
+   "type": "commentary",
+   "limitation": "A popular article summarising earlier studies. I did not read the studies themselves, so the figures are as the article reports them."
+  },
+  "terms": [
+   {
+    "term": "body clock",
+    "def": "The internal timing system that sets daily rhythms of sleep, hormones and temperature."
+   }
+  ],
+  "sources": [
+   {
+    "label": "The Conversation",
+    "url": "https://theconversation.com/what-day-is-it-the-science-of-losing-track-of-time-between-christmas-and-new-year-297773"
+   }
+  ]
+ },
+ "jobs": [],
+ "note": "The sweep brief was missing, so the run swept first (about 2 minutes). Paper facts come from PubMed abstracts. No funding calls or jobs could be verified, so those lists are empty."
+}
