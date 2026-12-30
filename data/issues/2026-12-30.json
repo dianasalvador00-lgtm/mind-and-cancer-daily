@@ -1,0 +1,807 @@
+{
+ "date": "2026-12-30",
+ "number": 44,
+ "title": "Vitamin D and cancer deaths, a menopause insulin spike, and a lung cancer T cell signal",
+ "dek": "Also today: breast tumours that resist CDK4/6 drugs, MDMA therapy in a small depression trial, a probiotic that clears brain tumour bacteria, a paper chip for tumour spheroids, and two trials that posted results.",
+ "palette": "berry-green",
+ "tldr": [
+  {
+   "text": "Mimicking two vitamin D trials in UK Biobank, a rise in vitamin D went with 13 percent lower cancer deaths, only in deficient people.",
+   "area": "cancer"
+  },
+  {
+   "text": "Insulin resistance rose 4.3 percent a year across the menopause transition in 1,315 women, against about 1 percent before and after.",
+   "area": "women"
+  },
+  {
+   "text": "A T cell state seen in both tumour and blood expanded more in lung cancer patients who benefited from immunotherapy.",
+   "area": "cancer"
+  },
+  {
+   "text": "In 12 adults with depression, two MDMA sessions with therapy were followed by more self-compassion and well-being. There was no control group.",
+   "area": "mind"
+  },
+  {
+   "text": "A hairy cell leukaemia trial posted results: 32 evaluable people, complete remission proportion 0.97.",
+   "area": "rare"
+  }
+ ],
+ "top": [
+  {
+   "id": "tpex-clonotypes-nsclc-immunotherapy-response",
+   "area": "cancer",
+   "title": "A blood and tumour T cell signal tracks who benefits from immunotherapy in lung cancer",
+   "gist": "In 100 lung samples plus blood drawn before and after treatment, one cytotoxic T cell state linked to Tpex cells expanded more in patients who benefited from immune checkpoint blockade.",
+   "evidence": {
+    "type": "peer-reviewed",
+    "n": "100 lung samples, plus blood cohorts",
+    "model": "Single-cell and spatial profiling of non-small cell lung cancer",
+    "limitation": "The abstract gives no response rates or effect sizes. The work shows association in patient samples, not that the signal predicts response in new patients.",
+    "conflicts": "Several authors are inventors on a patent application on a gene signature for predicting response."
+   },
+   "why": "Many lung cancer patients get no benefit from checkpoint drugs, and blood is easier to sample than tumour. A blood marker of T cell renewal could help researchers test who is likely to respond.",
+   "details": [
+    "The team profiled 100 lung samples at single-cell level and added spatial analysis of tumour tissue. They found a cytotoxic-biased CD8 T cell state that is related to Tpex cells and is found in both tumour and blood.",
+    "The two states share clonotypes. In blood drawn before and after treatment, clonotypes tied to Tpex cells expanded more in the cytotoxic-biased state in patients with clinical benefit.",
+    "In a separate spatial cohort, Tpex-linked signals and B cell signals appeared together more often in tumours from patients who benefited."
+   ],
+   "didNotShow": "It did not show that this blood signal can pick responders before treatment, and the abstract gives no accuracy figures. The authors call for further evaluation.",
+   "terms": [
+    {
+     "term": "Tpex",
+     "def": "A type of CD8 T cell that keeps some stem-like ability and can renew the pool of cells that attack tumours."
+    },
+    {
+     "term": "immune checkpoint blockade",
+     "def": "Drugs that release natural brakes on immune cells so they can attack tumours."
+    },
+    {
+     "term": "single-cell",
+     "def": "Measuring genes or proteins in each cell on its own instead of averaging a whole sample."
+    },
+    {
+     "term": "clonotypes",
+     "def": "Groups of T cells that descend from one parent cell and carry the same receptor."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Cancer Cell (Choi et al.)",
+     "url": "https://doi.org/10.1016/j.ccell.2026.12.002",
+     "doi": "10.1016/j.ccell.2026.12.002"
+    }
+   ],
+   "forYou": "Relevant to circulating immune markers and to tumour immune architecture in solid tumours."
+  },
+  {
+   "id": "fosl1-esr1-erk-vulnerability-cdk46-resistant-breast",
+   "area": "cancer",
+   "title": "Breast tumours resistant to CDK4/6 drugs showed an ERK dependence in cell and mouse models",
+   "gist": "Breast cancer resistant to CDK4/6 inhibitors had high FOSL1 and low ESR1. ERK inhibition slowed such tumours in mice. A high FOSL1 to ESR1 ratio went with shorter progression-free survival.",
+   "evidence": {
+    "type": "animal",
+    "model": "Patient biopsies, resistant cell models, patient-derived xenograft mice",
+    "limitation": "The abstract gives no sample sizes. Mouse benefit was shown in one FRA1-high model and not in an FRA1-low model, and no patients received ERK inhibitors.",
+    "conflicts": "Partly funded by US cancer research agencies and a Texas cancer research institute."
+   },
+   "why": "CDK4/6 drugs are a standard treatment for hormone receptor positive breast cancer, but resistance is common. A marker that points to ERK-targeted drugs could guide trial design.",
+   "details": [
+    "Single-cell sequencing of biopsies found fewer ESR1-positive tumour cells and more FOSL1-high, ESR1-low cells in tumours that progressed on a CDK4/6 inhibitor.",
+    "In resistant cell models, ERK was active and FOSL1 was switched on. ERK inhibition cut FRA1 and cyclin A, slowed the cell cycle and restored oestrogen receptor and GATA3.",
+    "In mice, an ERK inhibitor suppressed tumour growth and prolonged survival in the FRA1-high, ER-low model but not in a FRA1-low model."
+   ],
+   "didNotShow": "It did not show that the ratio can choose patients for ERK inhibitors, and no cut-off for a clinical test was set. Safety of combined use still needs study.",
+   "terms": [
+    {
+     "term": "CDK4/6 inhibitor",
+     "def": "A drug that blocks two enzymes which push cells through the division cycle."
+    },
+    {
+     "term": "ERK",
+     "def": "A signalling enzyme that passes growth messages to the cell nucleus."
+    },
+    {
+     "term": "FOSL1",
+     "def": "A gene that makes the protein FRA1, which helps cells keep dividing."
+    },
+    {
+     "term": "ESR1",
+     "def": "The gene that makes the oestrogen receptor."
+    },
+    {
+     "term": "patient-derived xenograft",
+     "def": "A mouse model made by implanting a patient's tumour tissue into a mouse."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Cancer Research (Li et al.)",
+     "url": "https://doi.org/10.1158/0008-5472.can-26-1730",
+     "doi": "10.1158/0008-5472.can-26-1730"
+    },
+    {
+     "label": "ScienceDaily summary",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm"
+    }
+   ],
+   "forYou": "Relevant to resistance biology and to biomarker-selected combinations in solid tumours."
+  },
+  {
+   "id": "vitamin-d-uk-biobank-trial-emulation-cancer-mortality",
+   "area": "cancer",
+   "title": "Vitamin D rises were tied to 13 percent lower cancer mortality only in deficient people, in a trial emulation",
+   "gist": "Mimicking two vitamin D trials in UK Biobank, a trial-sized rise went with a hazard ratio of 0.87 for cancer death in deficient people. Others showed no link.",
+   "evidence": {
+    "type": "human-observational",
+    "model": "UK Biobank analysis built to mirror the VITAL and D-Health trials",
+    "limitation": "This is observational data with a modelled vitamin D rise, not a new trial. The abstract gives no sample sizes.",
+    "conflicts": "The authors declare no competing interests."
+   },
+   "why": "Two large trials found no cancer benefit from vitamin D, but they enrolled mostly people with enough vitamin D. This points to testing supplements in people who are deficient.",
+   "details": [
+    "The team applied the eligibility rules of the VITAL and D-Health trials to UK Biobank. They assumed the blood 25(OH)D rises seen in those trials (30 and 38 nmol/L) and weighted people to match each trial's starting levels.",
+    "With trial-like starting levels, no link with cancer incidence or death appeared. In people with insufficient levels (below 50 nmol/L), hazard ratios for cancer death were 0.93 (95% CI 0.86 to 1.02) and 0.92 (0.85 to 0.99) in the two cohorts.",
+    "In deficient people (below 30 nmol/L), the hazard ratios were 0.87 (0.77 to 0.97) and 0.87 (0.80 to 0.96). The institute's release rounds this to about 13 percent fewer cancer deaths."
+   ],
+   "didNotShow": "It did not run a trial in deficient people, so it cannot show that supplements lower cancer deaths. It found no link with cancer incidence.",
+   "terms": [
+    {
+     "term": "UK Biobank",
+     "def": "A research resource holding health records, scans and blood samples from half a million volunteers in the UK."
+    },
+    {
+     "term": "hazard ratio",
+     "def": "A number comparing how often an event happens in two groups over time. Below 1 means less often."
+    },
+    {
+     "term": "25(OH)D",
+     "def": "The form of vitamin D measured in blood to show a person's vitamin D level."
+    }
+   ],
+   "sources": [
+    {
+     "label": "European Journal of Cancer (Wang et al.)",
+     "url": "https://doi.org/10.1016/j.ejca.2026.118142",
+     "doi": "10.1016/j.ejca.2026.118142"
+    },
+    {
+     "label": "ScienceDaily summary",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm"
+    }
+   ],
+   "forYou": "Relevant to reading null trials in populations that were not at risk and to emulating trials with cohort data."
+  },
+  {
+   "id": "mdma-assisted-therapy-depression-self-compassion-12",
+   "area": "mind",
+   "title": "Two MDMA sessions with therapy raised self-compassion and well-being in 12 adults with depression",
+   "gist": "In 12 adults with moderate to severe depression, MDMA-assisted therapy was followed by higher self-compassion and well-being, and fewer problems naming feelings, for at least 3 months. There was no control group.",
+   "evidence": {
+    "type": "clinical-trial",
+    "n": "12 adults with depression",
+    "model": "Open-label proof of principle trial",
+    "status": "Open label, no control group",
+    "limitation": "Only 12 people, no placebo or comparison group, and gains were driven by the 9 who responded to therapy.",
+    "conflicts": "MDMA was supplied by Lykos Therapeutics, and some authors declare industry ties."
+   },
+   "why": "Most psychedelic trials track symptom scores. This one looks at how people relate to themselves, a possible mechanism, but the small open design limits what it can say.",
+   "details": [
+    "Each person received two MDMA sessions with manualised psychotherapy: three preparation sessions and six integration sessions. Outcomes were measured at baseline, 8 weeks and at least 3 months later.",
+    "The alexithymia score (TAS-20) fell by 11.75 points at 8 weeks and 16.42 at follow-up. Self-compassion rose by 0.73 and then 1.07 points. Well-being rose by 17.30 points at both times.",
+    "Eight people had at least borderline alexithymia at baseline and none did at follow-up. Self-compassion went from seven low and one high to seven high and one low."
+   ],
+   "didNotShow": "It did not show that MDMA caused the change rather than the therapy or time, and it cannot compare MDMA with placebo.",
+   "terms": [
+    {
+     "term": "MDMA-assisted therapy",
+     "def": "Psychotherapy in which a person takes the drug MDMA during sessions with a therapist."
+    },
+    {
+     "term": "alexithymia",
+     "def": "Difficulty identifying and describing one's own feelings."
+    },
+    {
+     "term": "open-label",
+     "def": "Describes a trial in which everyone knows what treatment is given."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Journal of Psychiatric Research (Berthold-Losleben et al.)",
+     "url": "https://doi.org/10.1016/j.jpsychires.2026.11.014",
+     "doi": "10.1016/j.jpsychires.2026.11.014"
+    }
+   ],
+   "forYou": "Relevant to mechanism measures in psychotherapy trials and to the design limits of open-label pilots."
+  },
+  {
+   "id": "adolescent-cognition-personality-mental-health-abcd",
+   "area": "mind",
+   "title": "Links between traits and teen mental health differed across brain and family profiles in 4,501 adolescents",
+   "gist": "In 4,501 adolescents, links from thinking and personality traits to mental health symptoms varied with brain structure, family conflict and weekend screen use. Impulsivity mattered more than cognition.",
+   "evidence": {
+    "type": "human-observational",
+    "n": "4,501 youths, 280 in a second cohort",
+    "model": "ABCD Study data with longitudinal and mediation models",
+    "limitation": "Associations only, and only 7 of the behavioural pairs could be mapped in the independent cohort, mostly by proxy."
+   },
+   "why": "Averages hide who is vulnerable. Looking at individual brain and environment profiles may help prevention research find which traits matter for whom.",
+   "details": [
+    "The team screened 16,610 brain, environment and puberty measures against 165 pairs linking 6 cognitive abilities and 9 personality-related traits with 11 symptoms.",
+    "Pairs with mediation effects mostly had longitudinal links too. They tied to frontal and temporal brain regions for control and emotion regulation, and to family conflict and weekend screen use.",
+    "After allowing for differences between individuals, impulsivity and inhibition or activation traits stood out more than cognition. All 7 mappable pairs in the second cohort pointed the same way."
+   ],
+   "didNotShow": "It did not show that any trait or exposure causes symptoms, and the abstract does not name a clinical use.",
+   "terms": [
+    {
+     "term": "ABCD Study",
+     "def": "A large US study that follows thousands of children with brain scans and surveys as they grow up."
+    },
+    {
+     "term": "mediation",
+     "def": "A statistical test of whether one factor explains part of the link between two others."
+    },
+    {
+     "term": "psychopathology",
+     "def": "The study of mental illness and its symptoms."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Biological Psychiatry (Yan et al.)",
+     "url": "https://doi.org/10.1016/j.biopsych.2026.12.015",
+     "doi": "10.1016/j.biopsych.2026.12.015"
+    }
+   ],
+   "forYou": "Relevant to heterogeneity in cohort analyses and to individual-level modelling."
+  },
+  {
+   "id": "rcscl-multimodal-mri-depression-classification",
+   "area": "mind",
+   "title": "A model that links brain structure and resting activity scans improved depression classification",
+   "gist": "A model combining structural and resting-state scans raised AUC from 0.805 to 0.855 in 500 people. On a public multi-site dataset it rose from 0.736 to 0.766.",
+   "evidence": {
+    "type": "computational",
+    "n": "500 people, plus a public multi-site set",
+    "model": "ROI-informed contrastive learning on rs-fMRI and T1 MRI",
+    "limitation": "The gains are modest, rest on one in-house centre and one public set, and the salient-region maps are model-internal indices."
+   },
+   "why": "Brain scans vary a lot between people with depression, so classifiers often fail. Region-aware fusion of two scan types is one way to cope, though accuracy is still far from a clinical test.",
+   "details": [
+    "The model reads each scan region by region, using a 3D ResNet-18 for structure and a graph attention network for activity, then aligns the two in a shared space.",
+    "Salient regions included default mode, limbic and prefrontal areas, in line with earlier depression imaging work."
+   ],
+   "didNotShow": "It did not show that the model can diagnose depression in a clinic or across new sites, and it does not say what the regions mean biologically.",
+   "terms": [
+    {
+     "term": "AUC",
+     "def": "A score from 0.5 (chance) to 1 (perfect) for how well a test separates two groups."
+    },
+    {
+     "term": "resting-state fMRI",
+     "def": "A brain scan that tracks blood flow changes at rest to show which regions work together."
+    },
+    {
+     "term": "contrastive learning",
+     "def": "A way of training a model to place similar examples close together and different ones far apart."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Medical Image Analysis (Byeon et al.)",
+     "url": "https://doi.org/10.1016/j.media.2026.104350",
+     "doi": "10.1016/j.media.2026.104350"
+    },
+    {
+     "label": "Medical Xpress summary",
+     "url": "https://medicalxpress.com/news/2026-12-ai-link-brain-depression-classification.html"
+    }
+   ],
+   "forYou": "Relevant to multimodal imaging models and to how classifier gains are reported."
+  },
+  {
+   "id": "insulin-resistance-accelerates-menopause-transition-swan",
+   "area": "women",
+   "title": "Insulin resistance rose fastest across the menopause transition in 1,315 women, beyond weight gain",
+   "gist": "In 1,315 women followed for up to 23 years, insulin resistance rose 4.3 percent a year across the 4-year transition. It rose 1.2 percent before and 0.9 percent after.",
+   "evidence": {
+    "type": "human-observational",
+    "n": "1,315 women followed 1995 to 2018",
+    "model": "SWAN cohort, mixed-effects spline models",
+    "limitation": "Rates are for a reference woman and adjusted for BMI change. The study could not say what drives the rise.",
+    "conflicts": "Funded by NIH. The authors declare no conflict."
+   },
+   "why": "Insulin resistance can lead to type 2 diabetes and heart disease. Showing that menopause itself adds to it points to when to look for prevention.",
+   "details": [
+    "The team used up to 12 measurements of HOMA-IR per woman and the date of the final menstrual period, which was recorded prospectively.",
+    "HOMA-IR rose faster from 1.5 years before to 2.5 years after that date than before or after (P below 0.0001 for both slope changes). Rates came from a reference woman with a BMI of 25.6 kg/m2 at baseline.",
+    "Because the model adjusted for BMI change, the authors read this as an effect of the transition itself, apart from weight gain."
+   ],
+   "didNotShow": "It did not find the mechanism, and it did not test whether lifestyle changes or hormone therapy dampen the rise.",
+   "terms": [
+    {
+     "term": "insulin resistance",
+     "def": "A state in which cells respond poorly to insulin, so the body needs more of it to control blood sugar."
+    },
+    {
+     "term": "HOMA-IR",
+     "def": "A score estimated from fasting blood glucose and insulin that shows how poorly cells respond to insulin."
+    },
+    {
+     "term": "SWAN",
+     "def": "The Study of Women's Health Across the Nation, a US cohort that has followed women through menopause since 1995."
+    }
+   ],
+   "diagram": {
+    "layout": "compare",
+    "nodes": [
+     {
+      "label": "1.2%",
+      "note": "Before the transition"
+     },
+     {
+      "label": "4.3%",
+      "note": "During the 4 years",
+      "key": true
+     },
+     {
+      "label": "0.9%",
+      "note": "After the transition"
+     }
+    ],
+    "caption": "Yearly rise in insulin resistance for a reference woman, adjusted for BMI change. It peaked across the menopause transition."
+   },
+   "sources": [
+    {
+     "label": "JCI Insight (Karlamangla et al.)",
+     "url": "https://doi.org/10.1172/jci.insight.206342",
+     "doi": "10.1172/jci.insight.206342"
+    },
+    {
+     "label": "Medical Xpress summary",
+     "url": "https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html"
+    }
+   ],
+   "forYou": "Relevant to sex differences in metabolic risk and to spline models of time around an event."
+  }
+ ],
+ "bench": [
+  {
+   "id": "sik-suppression-pka-stk11-pdac-stress-resilience",
+   "area": "cancer",
+   "title": "SIK suppression links PKA activation and STK11 loss in a shared stress-resilience program",
+   "headline": "In pancreatic cancer models, two common changes both worked by switching off SIK enzymes. Switching SIK back on damaged tumour cells and slowed tumours in mice.",
+   "authors": "Kato H, Wan J, Kondo H, et al.",
+   "venue": "Cancer Discovery",
+   "published": "2026-12-28",
+   "evidence": {
+    "type": "animal",
+    "model": "Mouse and human pancreatic cancer models",
+    "limitation": "The abstract gives no sample sizes or effect sizes. Findings come from cell and mouse models, not from patients.",
+    "conflicts": "None stated in the abstract."
+   },
+   "question": "Mutant KRAS stresses cells, and tumours often gain PKA-activating changes or lose STK11. Do these two events share a core mechanism that lets cells cope?",
+   "approach": "The team combined a genome-wide CRISPR screen with phosphoproteomic, transcriptomic and metabolomic analyses to find what the two changes have in common.",
+   "model": "Mouse and human pancreatic cancer models, with tumour growth tested in vivo.",
+   "result": "PKA activation and STK11 loss showed functional epistasis for growth. Both converged on a SIK-off state that kept redox balance, protected membranes and blunted cell-cycle checkpoints. SIK reactivation caused oxidative damage and suppressed tumour growth in vivo.",
+   "limitations": "No numbers are given in the abstract. It is unclear how often this program occurs in patient tumours, or whether SIK can be targeted safely.",
+   "meaning": "It suggests a shared weak spot in KRAS-driven cancers, and a reason to look for ways to restore SIK activity or to exploit the oxidative stress that follows.",
+   "terms": [
+    {
+     "term": "SIK",
+     "def": "Salt-inducible kinases, enzymes that switch other proteins on or off by adding phosphate groups."
+    },
+    {
+     "term": "STK11",
+     "def": "A tumour suppressor gene, also called LKB1, whose loss helps cancers cope with stress."
+    },
+    {
+     "term": "PKA",
+     "def": "An enzyme that relays signals from a small messenger molecule inside the cell."
+    },
+    {
+     "term": "functional epistasis",
+     "def": "A case where two genetic changes act together on growth in a way that is not just the sum of each."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Cancer Discovery (Kato et al.)",
+     "url": "https://doi.org/10.1158/2159-8290.cd-26-0326",
+     "doi": "10.1158/2159-8290.cd-26-0326"
+    }
+   ],
+   "forYou": "Relevant to pancreatic cancer biology and to redox stress as a therapeutic angle."
+  },
+  {
+   "id": "probiotic-mno2-self-destruct-glioblastoma-radioresistance",
+   "area": "cancer",
+   "title": "Programmed probiotic self-destruction depletes intratumoral bacteria and alleviates hypoxia to overcome glioblastoma radioresistance",
+   "headline": "A bacterial carrier coated with catalase and manganese dioxide made oxygen in brain tumours in mice, cleared tumour bacteria and made radiotherapy work better.",
+   "authors": "Xu P, Wu Y, Ji W, et al.",
+   "venue": "Biomaterials",
+   "published": "2026-12-27",
+   "evidence": {
+    "type": "animal",
+    "model": "Orthotopic glioblastoma mouse model",
+    "limitation": "The abstract gives no sample sizes or effect sizes. Results come from mice, and the safety of live bacteria in the brain is not addressed.",
+    "conflicts": "The authors declare no conflict of interest."
+   },
+   "question": "Glioblastoma is low in oxygen and holds bacteria that may help it evade immunity and resist radiotherapy. Can a nanomaterial-bacteria hybrid fix both?",
+   "approach": "The team coated Bifidobacterium longum with catalase biomineralised in manganese dioxide, attached by bioorthogonal click chemistry. The bacteria home to hypoxic tumour regions.",
+   "model": "Orthotopic glioblastoma mouse model.",
+   "result": "In the acidic, hydrogen peroxide-rich tumour, the coating made oxygen and triggered carrier self-destruction. This depleted intratumoral bacteria, eased hypoxia and raised radiosensitivity. Released Mn2+ activated the cGAS-STING pathway. Tumour growth was suppressed with local and systemic immune responses.",
+   "limitations": "No numbers are given in the abstract. Live bacterial carriers and manganese raise safety and regulatory questions that mice cannot answer.",
+   "meaning": "It shows a way to combine oxygen generation, immune activation and microbiome targeting in one nanomaterial-bacteria platform for tumours that resist radiotherapy.",
+   "terms": [
+    {
+     "term": "intratumoral bacteria",
+     "def": "Bacteria that live inside tumour tissue and may shape how it responds to treatment."
+    },
+    {
+     "term": "bioorthogonal click chemistry",
+     "def": "Chemical reactions that join molecules in living systems without harming them."
+    },
+    {
+     "term": "orthotopic",
+     "def": "Describes a tumour grown in the organ where it normally arises, not under the skin."
+    },
+    {
+     "term": "cGAS-STING pathway",
+     "def": "An alarm system in cells that senses stray DNA and triggers an immune response."
+    }
+   ],
+   "diagram": {
+    "layout": "flow",
+    "nodes": [
+     {
+      "label": "Probiotic carrier",
+      "note": "Homes in on hypoxic tumour"
+     },
+     {
+      "label": "Makes oxygen",
+      "note": "Triggered by acid and peroxide"
+     },
+     {
+      "label": "Self-destructs",
+      "note": "Intratumoral bacteria depleted"
+     },
+     {
+      "label": "Radiosensitivity up",
+      "note": "Mn2+ also primes immunity"
+     }
+    ],
+    "links": [
+     "homes in",
+     "triggers",
+     "relieves"
+    ],
+    "caption": "The carrier makes oxygen in the tumour, destroys itself and clears tumour bacteria, which eases radioresistance in the mouse model."
+   },
+   "sources": [
+    {
+     "label": "Biomaterials (Xu et al.)",
+     "url": "https://doi.org/10.1016/j.biomaterials.2026.124895",
+     "doi": "10.1016/j.biomaterials.2026.124895"
+    }
+   ],
+   "forYou": "Relevant to nanoparticle-assisted oxygenation of hypoxic tumours and to radiotherapy sensitisers."
+  },
+  {
+   "id": "ivf-icsi-preterm-birth-diabetes-pregnancy-cohort",
+   "area": "women",
+   "title": "Association of IVF/ICSI conception with preterm birth in singleton pregnancies complicated by diabetes",
+   "headline": "In pregnancies with diabetes, preterm birth was more common after IVF or ICSI, 20.3 percent versus 8.9 percent, mostly medically indicated births.",
+   "authors": "Chen Y, Wei J, Zhu H, et al.",
+   "venue": "Frontiers in Endocrinology",
+   "published": "2026-12-28",
+   "evidence": {
+    "type": "human-observational",
+    "n": "1,095 pregnancies, 148 after IVF/ICSI",
+    "model": "Single-centre retrospective cohort, 2021 to 2023",
+    "limitation": "One centre, 148 IVF or ICSI pregnancies, and covariates were imputed. Association only."
+   },
+   "question": "Do pregnancies with gestational or pre-existing diabetes face more preterm birth when conceived by IVF or ICSI than when conceived spontaneously?",
+   "approach": "The team compared singleton pregnancies ending at 28 weeks or later in 2021 to 2023, using modified Poisson regression for adjusted risk ratios and multiple imputation of missing covariates.",
+   "model": "Retrospective cohort at one centre, 148 conceived by IVF/ICSI with embryo transfer and 947 spontaneously.",
+   "result": "Preterm birth occurred in 20.3 percent versus 8.9 percent. The adjusted risk ratio was 1.76 (95% CI 1.15 to 2.70). It was 3.66 (1.88 to 7.13) for medically indicated preterm birth and 1.15 (0.61 to 2.17) for spontaneous preterm birth.",
+   "limitations": "A single-centre retrospective design cannot separate IVF itself from the reasons for needing it, or from how closely these pregnancies were monitored.",
+   "meaning": "The excess looks driven by medically indicated births, which suggests a question of monitoring and decisions as much as biology. Larger multi-centre data are needed.",
+   "terms": [
+    {
+     "term": "IVF/ICSI",
+     "def": "Fertility treatments in which eggs are fertilised outside the body, by mixing with sperm or by injecting one sperm into an egg."
+    },
+    {
+     "term": "adjusted risk ratio",
+     "def": "How many times more likely an outcome is in one group after allowing for other factors."
+    },
+    {
+     "term": "medically indicated preterm birth",
+     "def": "An early delivery planned by clinicians because of risk to the mother or baby."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Frontiers in Endocrinology (Chen et al.)",
+     "url": "https://doi.org/10.3389/fendo.2026.2030240",
+     "doi": "10.3389/fendo.2026.2030240"
+    }
+   ],
+   "forYou": "Relevant to confounding by indication in registry and cohort analyses."
+  }
+ ],
+ "method": {
+  "id": "spheromatrix-paper-chip-3d-tumour-spheroids-bioprotocol",
+  "title": "Growing 3D tumour spheroids on wax-patterned paper chips",
+  "gist": "A Bio-protocol method that grows tumour spheroids in an array of 224 paper wells and tests drug response with metabolic and live or dead readouts.",
+  "field": "cancer",
+  "useWhen": "You want many uniform 3D tumour spheroids on one low-cost chip for drug response tests, shown here with cancer cell lines and U87 glioblastoma cells.",
+  "steps": [
+   {
+    "title": "Print the wax wells",
+    "text": "Autoclave Whatman Grade 2 paper, tape it flat to an A4 sheet and print the U-well array with a wax printer. Heat on a 120 °C hot plate for 90 s so wax runs through the paper. The protocol starts with 264 μm wax lines and 1.0 mm wells."
+   },
+   {
+    "title": "Test and treat the chips",
+    "text": "Dye-test one chip per batch and reject leaking batches. Treat chips with air plasma at 700 mTorr for 60 s, then laminate each between two PET layers with matching openings at 110 °C."
+   },
+   {
+    "title": "Print the Spherobox",
+    "text": "Print the top and bottom parts in resin, wash with isopropyl alcohol, finish hardening per the resin maker, and check that ports and channels are open. Expose each side to UV light for 30 min."
+   },
+   {
+    "title": "Prepare the cells",
+    "text": "Detach cells at about 80% confluence with TrypLE, count with Trypan Blue exclusion and resuspend at 100,000 cells/mL. For one 14 by 16 chip, make 100 μL and deliver 50 μL, which is 5,000 cells."
+   },
+   {
+    "title": "Load the chip",
+    "text": "Seal the chip in the Spherobox and check alignment. Pump 50 μL at 5 μL/min (about 10 min), rest 5 to 10 min, then move the chip to a dish with 10 to 15 mL of warm complete medium."
+   },
+   {
+    "title": "Culture the spheroids",
+    "text": "Incubate at 37 °C and 5% CO2. Replace the medium every 3 days along the dish wall, not onto the wells. Culture for 3 weeks, or 4 weeks for selected cultures."
+   },
+   {
+    "title": "Read out viability",
+    "text": "For Live/Dead, add 100 μL working solution, wait 30 min in the dark and image with identical settings. For WST-1, add 1:10, incubate 2 to 4 h, read 440 nm with 640 nm as reference and subtract a cell-free blank."
+   }
+  ],
+  "pitfalls": [
+   "Misaligned Spherobox parts give uneven loading, so confirm alignment before adding cells.",
+   "Too much plasma weakens the wax barriers and causes leaks. Use the shortest exposure that wets the wells reproducibly.",
+   "Cell clumps block the device, and faster flow can push cells out of the wells.",
+   "The full cryopreservation and drug test workflow was shown on U87 spheroids only, and is not covered in these steps."
+  ],
+  "safety": "Follow your institution's rules for resin printing, isopropyl alcohol, UV light, hot plates, paraformaldehyde, cytotoxic drugs and cell culture. Uncured resin and isopropyl alcohol are hazardous.",
+  "source": {
+   "label": "Bio-protocol (Spheromatrix paper chips for 3D spheroids)",
+   "url": "https://doi.org/10.21769/bioprotoc.5896",
+   "doi": "10.21769/bioprotoc.5896",
+   "access": "open"
+  },
+  "terms": [
+   {
+    "term": "spheroid",
+    "def": "A ball of cultured cells that mimics some features of a small tumour."
+   },
+   {
+    "term": "WST-1",
+    "def": "A reagent that living cells turn into a coloured product in proportion to their metabolic activity."
+   },
+   {
+    "term": "Trypan Blue exclusion",
+    "def": "A counting method in which dead cells take up a blue dye and living cells stay clear."
+   }
+  ],
+  "forYou": "Relevant to 3D tumour models for drug penetration and response testing."
+ },
+ "learn": {
+  "question": "What does it mean to emulate a trial with cohort data?",
+  "answer": "Researchers write down the trial they wish they could run, then pick cohort data and rules that mimic it. The result is closer to a causal estimate, but only as good as the matching.",
+  "analogy": "Like rehearsing a play from the script: you can copy the lines, but the audience in the rehearsal was not chosen at random.",
+  "body": [
+   "A randomised trial gives a fair comparison because chance decides who gets the treatment. Cohort data has no such shield, and people who take a treatment often differ in other ways, which is called confounding.",
+   "In target trial emulation, the team first writes the trial protocol: who is eligible, what the treatment is, when follow-up starts and what is measured. They then build the same rules into the cohort analysis and adjust for differences at the start.",
+   "Today's vitamin D study applied two trials' eligibility rules to UK Biobank. It weighted people to match the trials' starting vitamin D levels, then asked what the same rise would do in deficient people."
+  ],
+  "diagram": {
+   "layout": "flow",
+   "nodes": [
+    {
+     "label": "Write the trial plan",
+     "note": "Eligibility, treatment, follow-up"
+    },
+    {
+     "label": "Pick matching data",
+     "note": "People who fit the plan"
+    },
+    {
+     "label": "Adjust the start",
+     "note": "Weight to match the trial"
+    },
+    {
+     "label": "Compare outcomes",
+     "note": "Estimate the effect"
+    }
+   ],
+   "links": [
+    "guides",
+    "weights",
+    "gives"
+   ],
+   "caption": "Emulation starts from a written trial plan, then builds the same rules into cohort data before comparing outcomes."
+  },
+  "terms": [
+   {
+    "term": "target trial emulation",
+    "def": "Designing a cohort analysis to copy the protocol of a randomised trial that was not or could not be run."
+   },
+   {
+    "term": "confounding",
+    "def": "A mix-up in which a third factor linked to both the treatment and the outcome distorts their link."
+   }
+  ],
+  "seenIn": [
+   "vitamin-d-uk-biobank-trial-emulation-cancer-mortality"
+  ],
+  "sources": [
+   {
+    "label": "American Journal of Epidemiology (Hernan and Robins)",
+    "url": "https://doi.org/10.1093/aje/kwv254",
+    "doi": "10.1093/aje/kwv254"
+   },
+   {
+    "label": "European Journal of Cancer (Wang et al.)",
+    "url": "https://doi.org/10.1016/j.ejca.2026.118142",
+    "doi": "10.1016/j.ejca.2026.118142"
+   }
+  ]
+ },
+ "trials": {
+  "trials": [
+   {
+    "id": "guanfacine-down-syndrome-hyperactivity-nct06042257",
+    "area": "rare",
+    "title": "Guanfacine for hyperactivity and inattention in children with Down syndrome (HYPEbeGONE_DS)",
+    "nct": "NCT06042257",
+    "phase": "2",
+    "status": "Terminated",
+    "change": "terminated",
+    "what": "Stopped early by the sponsor, citing manufacturing needs, resources and enrolment. Only 3 children joined (2 on guanfacine, 1 on placebo). Results were posted on 28 December 2026 without formal statistics.",
+    "who": "Children aged 6 to 12 years with Down syndrome, given guanfacine immediate release or placebo for 8 weeks.",
+    "sponsor": "Duke University (Rachel G. Greenberg)",
+    "sources": [
+     {
+      "label": "ClinicalTrials.gov NCT06042257",
+      "url": "https://clinicaltrials.gov/study/NCT06042257"
+     }
+    ]
+   },
+   {
+    "id": "encorafenib-binimetinib-hairy-cell-leukaemia-nct04324112",
+    "area": "cancer",
+    "title": "Encorafenib plus binimetinib for BRAF V600 mutated relapsed or refractory hairy cell leukaemia",
+    "nct": "NCT04324112",
+    "phase": "2",
+    "status": "Active, not recruiting",
+    "change": "results-posted",
+    "what": "Results posted on 29 December 2026. The complete remission proportion was posted as 0.97 in 32 evaluable people. The proportion with complete remission and no measurable residual disease was 0.19 by Kaplan-Meier estimate.",
+    "who": "33 people enrolled with relapsed or refractory hairy cell leukaemia carrying a BRAF V600 mutation. One was not treated.",
+    "sponsor": "National Cancer Institute (NCI)",
+    "sources": [
+     {
+      "label": "ClinicalTrials.gov NCT04324112",
+      "url": "https://clinicaltrials.gov/study/NCT04324112"
+     }
+    ]
+   }
+  ],
+  "funding": []
+ },
+ "chatter": [
+  {
+   "id": "rw-economist-third-retraction-replication-dec-29",
+   "area": "other",
+   "kind": "retraction",
+   "title": "A third retraction for an economist whose studies a replication group is reviewing",
+   "where": "Retraction Watch",
+   "signal": "Retraction Watch report of 29 December 2026",
+   "gist": "The work on mental health and education in poor countries was retracted for data discrepancies and implausible patterns. The replication team says a fourth retraction was spared after lawyers intervened.",
+   "sources": [
+    {
+     "label": "Retraction Watch",
+     "url": "https://retractionwatch.com/2026/12/29/group-says-legal-interference-blocked-retraction-monash-economist-asad-islam/"
+    }
+   ]
+  },
+  {
+   "id": "aacr-editors-picks-pancreatic-vaccine-fungus-dec-29",
+   "area": "cancer",
+   "kind": "debate",
+   "title": "AACR editors pick a first-in-human pancreatic precancer vaccine and a fungus tied to some cancers",
+   "where": "AACR blog",
+   "signal": "AACR editors' picks roundup, 29 December 2026",
+   "gist": "The roundup highlights first-in-human results for a vaccine to intercept precancerous pancreatic lesions and a fungus that may promote certain oral and skin cancers. Only the summary was read.",
+   "sources": [
+    {
+     "label": "AACR blog",
+     "url": "https://www.aacr.org/blog/2026/12/29/editors-picks-december-2026-a-vaccine-for-pancreatic-cancer-a-fungus-that-may-drive-cancer-development-and-more/"
+    }
+   ]
+  },
+  {
+   "id": "stat-three-drug-addiction-policy-questions-2027",
+   "area": "mind",
+   "kind": "debate",
+   "title": "STAT lists three drug and addiction policy questions to watch in 2027",
+   "where": "STAT",
+   "signal": "STAT feature of 29 December 2026",
+   "gist": "The piece says overdoses are back to pre-pandemic levels, but addiction experts worry about treatment cuts and new trends in the drug supply. Only the feed summary was read.",
+   "sources": [
+    {
+     "label": "STAT",
+     "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/"
+    }
+   ]
+  },
+  {
+   "id": "science-in-vivo-sickle-cell-editing-trial-plan-dec-24",
+   "area": "rare",
+   "kind": "tool",
+   "title": "A US firm plans a trial of gene editing inside the body for sickle cell disease",
+   "where": "Science news",
+   "signal": "Science news item of 24 December 2026",
+   "gist": "The item says the proposed trial would test a method that edits the faulty gene inside the body, which could make treatment cheaper and easier. Only the summary was read.",
+   "sources": [
+    {
+     "label": "Science",
+     "url": "https://doi.org/10.1126/science.aep2560"
+    }
+   ]
+  },
+  {
+   "id": "endpoints-moderna-patent-appeal-roivant-arbutus-dec-29",
+   "area": "other",
+   "kind": "debate",
+   "title": "Moderna wins an appeal in its patent case against Roivant and Arbutus",
+   "where": "Endpoints News",
+   "signal": "Endpoints News report of 29 December 2026",
+   "gist": "An appeals court sided with Moderna, which may be done paying settlement money to the two firms, Endpoints reports. Only the feed summary was read.",
+   "sources": [
+    {
+     "label": "Endpoints News",
+     "url": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/"
+    }
+   ]
+  }
+ ],
+ "curiosity": {
+  "id": "cold-water-swimming-pregnancy-evidence-gap-conversation",
+  "area": "curiosity",
+  "title": "No study has tested full-body cold water swimming in pregnancy, only leg soaks",
+  "gist": "A Conversation article says the only related study had pregnant women soak their legs in cold water. Ten minutes a night for two weeks eased their restless legs.",
+  "body": [
+   "The authors say there has been little research on cold water swimming in pregnancy and none on full-body immersion. Current guidance rests on expert opinion, drawing on cold water swimming outside pregnancy and on staying active while pregnant.",
+   "Work is now under way to measure how women and their unborn babies respond to water immersion, tracking the baby's heart rate alongside maternal temperature, blood pressure and breathing. The group also runs a survey and hopes to publish both in late 2027."
+  ],
+  "evidence": {
+   "type": "commentary",
+   "limitation": "A popular article by researchers describing their field. I did not read the restless legs study or the guidance itself, so the details are as the article reports them."
+  },
+  "terms": [
+   {
+    "term": "restless legs syndrome",
+    "def": "A condition that causes an urge to move the legs, often worse at night."
+   }
+  ],
+  "sources": [
+   {
+    "label": "The Conversation",
+    "url": "https://theconversation.com/cold-water-swimming-while-pregnant-what-the-limited-research-says-298521"
+   }
+  ]
+ },
+ "jobs": [],
+ "note": "The sweep brief was missing, so the run swept first (about 3 minutes). Facts come from PubMed abstracts and registry records. No funding calls or jobs could be verified, so those lists are empty."
+}
