@@ -1,0 +1,767 @@
+{
+  "date": "2026-12-31",
+  "number": 45,
+  "title": "Strength training and depression, STING and T-DXd, gene therapy for Sandhoff mice",
+  "dek": "Also today: family therapy for youth at risk of psychosis, an ultrasound nanoparticle that releases carbon monoxide, a blood-brain barrier map across brain tumours, and four trials that posted results.",
+  "palette": "ocean-ember",
+  "tldr": [
+    {
+      "text": "A pooled analysis of 80 trials (6,123 people) found strength training eased depression symptoms slightly more than other activities, including aerobic exercise.",
+      "area": "mind"
+    },
+    {
+      "text": "In mice, the breast cancer drug T-DXd needed immune cells and tumour STING signalling to work, and checkpoint blockers raised complete responses.",
+      "area": "cancer"
+    },
+    {
+      "text": "One injection of an engineered gene therapy into the spinal fluid of Sandhoff mice extended median survival from 4 months to about 2 years.",
+      "area": "rare"
+    },
+    {
+      "text": "In 198 youth at risk of psychosis, family therapy did not change positive symptoms but improved negative symptoms and daily functioning.",
+      "area": "mind"
+    },
+    {
+      "text": "A phase 1b/2 pancreatic cancer trial posted results: 42.1 percent of 900 µg/kg patients responded to mitazalimab plus chemotherapy.",
+      "area": "cancer"
+    }
+  ],
+  "top": [
+    {
+      "id": "resistance-training-depression-meta-analysis-80-trials",
+      "area": "mind",
+      "title": "Strength training eased depression symptoms a little more than other activities in 80 trials",
+      "gist": "Across 80 randomised trials with 6,123 people, strength training lowered depression symptoms slightly more than active comparisons such as aerobic exercise (effect size 0.21) and more than no treatment (0.54).",
+      "evidence": {
+        "type": "meta-analysis",
+        "n": "80 trials, 6,123 people",
+        "model": "Pooled randomised trials, mean age 57 years, 67 percent women",
+        "limitation": "Results varied a lot between trials. The shortest-session estimate has a very wide interval (0.97 to 2.54)."
+      },
+      "why": "Exercise is often advised for low mood, but the best type is unclear. This pooled analysis separates strength training against no treatment from strength training against other active options.",
+      "details": [
+        "The authors searched five databases up to 7 July 2025 and pooled 176 effect sizes. Overall, strength training had a small antidepressant effect of 0.32 (95% CI 0.25 to 0.39). Against no treatment it was 0.54 (0.39 to 0.68). Against active options it was 0.21 (0.14 to 0.27).",
+        "Against active options, the effect was larger in people with a mental illness (0.40) than in people without one (0.11). Against no treatment, it was larger in all-female groups (0.87), with sessions of 30 minutes or less (1.75) and with training on at least 4 days a week (0.46).",
+        "Trials with concealed allocation, a safeguard against bias, showed a smaller effect (0.32). A co-author's article in The Conversation reports remission in 51.6 percent of people lifting weights versus 33.9 percent with other activities, from far fewer participants, and urges caution."
+      ],
+      "didNotShow": "It did not show that strength training beats antidepressants or talking therapy, or which schedule works best. The authors say more research on schedules is needed.",
+      "terms": [
+        {
+          "term": "effect size",
+          "def": "A number that says how big a difference between groups is, in standard units instead of raw scores."
+        },
+        {
+          "term": "meta-regression",
+          "def": "A method that tests whether study features, such as session length, explain why results differ between trials."
+        },
+        {
+          "term": "concealed allocation",
+          "def": "Hiding the next group assignment from the people enrolling participants, so they cannot steer who gets which treatment."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "0.54",
+            "note": "vs no treatment",
+            "key": true
+          },
+          {
+            "label": "0.21",
+            "note": "vs other active options"
+          }
+        ],
+        "caption": "Effect size of strength training on depression symptoms, compared with no treatment and with other active options."
+      },
+      "sources": [
+        {
+          "label": "JAMA Network Open (meta-analysis)",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.44254",
+          "doi": "10.1001/jamanetworkopen.2026.44254",
+          "access": "open"
+        },
+        {
+          "label": "The Conversation (author article)",
+          "url": "https://theconversation.com/lifting-weights-may-be-more-effective-than-aerobic-exercise-for-easing-depression-297553"
+        }
+      ],
+      "forYou": "Relevant to exercise as an adjunct in mental health research and to how meta-analyses separate active from inactive controls."
+    },
+    {
+      "id": "tdxd-sting-immune-remodeling-breast-mouse",
+      "area": "cancer",
+      "title": "In mice, T-DXd needed immune cells and tumour STING signalling to work against breast tumours",
+      "gist": "In mouse breast tumours, the drug T-DXd needed T cells and tumour STING signalling. Checkpoint blockers raised complete responses. High tumour STING1 went with better outcomes in over 500 patients.",
+      "evidence": {
+        "type": "animal",
+        "n": "Over 500 patients in the human data",
+        "model": "Immunocompetent mouse breast cancer platform, plus patient tumour data",
+        "limitation": "The abstract gives no mouse numbers. The patient data show correlation between STING1 level and outcome, not that STING drives response in people."
+      },
+      "why": "T-DXd is widely used in HER2-expressing breast cancer, yet who responds and what to combine it with are still open. The work points to checkpoint drugs and STING activators as combinations to test.",
+      "details": [
+        "T-DXd produced an inflamed tumour environment: more T cells and dendritic cells, fewer suppressive myeloid cells, and a lasting CD8 T cell memory response.",
+        "Treated T cells carried more checkpoint proteins. Blocking PD-1, TIM-3 or LAG-3 increased complete responses. T-DXd also switched on tumour-intrinsic cGAS-STING signalling.",
+        "Removing STING genetically weakened T-DXd. A drug that activates STING improved tumour responses after one combination treatment. In over 500 metastatic breast cancer patients given this type of drug, high pretreatment tumour STING1 went with better outcomes."
+      ],
+      "didNotShow": "It did not show that adding checkpoint or STING drugs helps patients. Those combinations were tested in mice only, and safety in people is untested.",
+      "terms": [
+        {
+          "term": "antibody-drug conjugate",
+          "def": "A drug that links an antibody to a chemotherapy chemical so the chemical goes to cells that carry the antibody's target."
+        },
+        {
+          "term": "STING",
+          "def": "A signalling pathway that senses stray DNA inside a cell and sets off an immune alarm."
+        },
+        {
+          "term": "PD-1",
+          "def": "A protein on T cells that acts as a brake on their activity. Drugs that block it release the brake."
+        },
+        {
+          "term": "complete response",
+          "def": "A result in which the tumour can no longer be detected after treatment."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Discovery (Steele et al.)",
+          "url": "https://doi.org/10.1158/2159-8290.cd-26-1448",
+          "doi": "10.1158/2159-8290.cd-26-1448",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to antibody-drug conjugates, tumour immune microenvironment and combination design in solid tumours."
+    },
+    {
+      "id": "aav-hexa-linked-sandhoff-mice-lifespan",
+      "area": "rare",
+      "title": "One gene therapy injection extended survival of Sandhoff disease mice from 4 months to about 2 years",
+      "gist": "One injection of a fused two-part enzyme gene cleared stored fat from the brains of severely affected Sandhoff mice. Median survival rose from 4 months to about 2 years.",
+      "evidence": {
+        "type": "animal",
+        "model": "Severely affected Sandhoff mice, male and female",
+        "limitation": "Mouse study. The abstract gives no group sizes, and nothing was tested in people."
+      },
+      "why": "Sandhoff and Tay-Sachs diseases have no approved treatment that reverses them. The fused-enzyme design tackles a known gene therapy problem: getting both enzyme halves made in the same cell.",
+      "details": [
+        "The enzyme HEXA is built from two different parts. The team joined the alpha and beta parts with a short flexible peptide of 12, 20 or 33 amino acids, so one gene makes both together.",
+        "In the mice, one injection into the spinal fluid with the 12 or 20 amino acid versions gave widespread enzyme activity. Stored GM2 ganglioside and extra cholesterol were cleared from the brain, and markers of cell recycling, myelin and inflammation returned to normal.",
+        "The virus also reached the blood and liver, which raised enzyme activity in the circulation and corrected storage outside the brain."
+      ],
+      "didNotShow": "It did not show benefit in people, long-term safety or effects in Tay-Sachs disease. The authors suggest the approach may carry over to related disorders.",
+      "terms": [
+        {
+          "term": "adeno-associated viral vector",
+          "def": "A small harmless virus used as a delivery truck to carry a gene into cells."
+        },
+        {
+          "term": "GM2 ganglioside",
+          "def": "A fatty molecule that builds up in nerve cells when the HEXA enzyme is missing."
+        },
+        {
+          "term": "cerebrospinal fluid",
+          "def": "The clear fluid that surrounds the brain and spinal cord."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Brain (Marcó et al.)",
+          "url": "https://doi.org/10.1093/brain/awag463",
+          "doi": "10.1093/brain/awag463",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to gene therapy design for multi-subunit proteins and to delivery into the central nervous system."
+    },
+    {
+      "id": "family-focused-therapy-psychosis-risk-youth-rct",
+      "area": "mind",
+      "title": "Family therapy did not change early psychosis symptoms but improved negative symptoms and daily functioning",
+      "gist": "In 198 youth at high risk of psychosis, family therapy did not beat usual care on positive symptoms. It did better on negative symptoms and functioning over 6 months.",
+      "evidence": {
+        "type": "human-rct",
+        "n": "198 youth aged 12 to 25",
+        "model": "Randomised trial at 7 centres in the US and Canada",
+        "limitation": "Follow-up was 6 months. Retention was 66.7 percent with family therapy and 76.0 percent with usual care."
+      },
+      "why": "Few treatments exist for people at high risk of psychosis. The trial shows what family therapy did not change and where it may help, and points to who benefits most.",
+      "details": [
+        "Participants were randomised to 6 months of family-focused therapy (family education, communication and problem-solving training) or enhanced usual care (3 family education sessions plus 5 monthly support sessions).",
+        "The main outcome, positive symptoms such as unusual thoughts, did not differ between groups (P = .53). Negative symptoms (P = .03) and social and work functioning (P = .008) improved more with family therapy.",
+        "The benefits looked greatest in youth with more impairment at the start. The authors suggest baseline negative symptoms and functioning could help pick who gets an intensive family programme."
+      ],
+      "didNotShow": "It did not show that family therapy prevents a first psychosis, or that benefits last beyond 6 months. The primary outcome was not met.",
+      "terms": [
+        {
+          "term": "clinical high risk for psychosis",
+          "def": "A state with mild or brief psychosis-like symptoms that raises the chance of later psychosis but does not always lead to it."
+        },
+        {
+          "term": "positive symptoms",
+          "def": "Experiences added to normal life, such as hearing voices or unusual beliefs."
+        },
+        {
+          "term": "negative symptoms",
+          "def": "Losses of normal drive and expression, such as low motivation, flat mood or withdrawal."
+        }
+      ],
+      "sources": [
+        {
+          "label": "JAMA Psychiatry (Miklowitz et al.)",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2026.4453",
+          "doi": "10.1001/jamapsychiatry.2026.4453"
+        }
+      ],
+      "forYou": "Relevant to psychosocial intervention trials and to how null primary outcomes are reported alongside secondary gains."
+    },
+    {
+      "id": "znp-co-sonosensitizer-nir-ii-sono-immunotherapy-mouse",
+      "area": "cancer",
+      "title": "An ultrasound-triggered nanoparticle released carbon monoxide and slowed breast tumours in mice",
+      "gist": "A porphyrin nanoparticle that glows in NIR-II light made reactive oxygen under ultrasound and released carbon monoxide. It slowed both treated and distant 4T1 breast tumours in mice.",
+      "evidence": {
+        "type": "animal",
+        "model": "Mice with two 4T1 breast tumours (one treated, one distant)",
+        "limitation": "The abstract gives no tumour sizes, group sizes or survival. One mouse tumour model, so no sign yet of how it works in human tumours."
+      },
+      "why": "Low oxygen in tumours limits therapies that need oxygen. This design tries to turn that weakness into an advantage and adds imaging to time the treatment.",
+      "details": [
+        "The particle (ZnP-CO) glows in the second near-infrared window, which allows fluorescence and photoacoustic imaging of the tumour and helps decide when to treat.",
+        "Under ultrasound, it makes reactive oxygen species and releases carbon monoxide. The authors say the gas blocks cell oxygen use by binding a respiratory enzyme and widens blood vessels, so more oxygen is left to feed the reaction.",
+        "Treatment also triggered immunogenic cell death, with more mature dendritic cells and more cytotoxic T cells in the tumour. Tumours on the untreated side were also slowed."
+      ],
+      "didNotShow": "It did not show safety, dosing or benefit beyond one mouse model. The oxygen and immune mechanisms are the authors' interpretation of mouse data.",
+      "terms": [
+        {
+          "term": "sonodynamic therapy",
+          "def": "A treatment in which ultrasound switches on a drug so it damages tumour cells."
+        },
+        {
+          "term": "NIR-II",
+          "def": "The second near-infrared light window, which passes through tissue better than visible light."
+        },
+        {
+          "term": "reactive oxygen species",
+          "def": "Short-lived, highly reactive oxygen molecules that can damage cell parts and kill cells."
+        },
+        {
+          "term": "immunogenic cell death",
+          "def": "A way cells die that alerts the immune system to attack similar cells."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Ultrasound hits particle"
+          },
+          {
+            "label": "Gas and ROS released"
+          },
+          {
+            "label": "Oxygen use falls"
+          },
+          {
+            "label": "Immune cells attack"
+          }
+        ],
+        "links": [
+          "triggers",
+          "lowers",
+          "primes"
+        ],
+        "caption": "How the authors describe the particle working: ultrasound releases carbon monoxide, which keeps oxygen available and primes immune attack."
+      },
+      "sources": [
+        {
+          "label": "Biomaterials (Hu et al.)",
+          "url": "https://doi.org/10.1016/j.biomaterials.2026.124890",
+          "doi": "10.1016/j.biomaterials.2026.124890",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to oxygen-independent and oxygen-boosting strategies in phototherapy and sonodynamic nanomedicine."
+    },
+    {
+      "id": "sperm-dna-fragmentation-lifestyle-rct-protocol-denmark",
+      "area": "women",
+      "title": "A Danish study will test whether a lifestyle programme lowers sperm DNA damage in men having IVF",
+      "gist": "A published plan describes a study of about 800 men in IVF or ICSI treatment, with a randomised trial of a 3-month lifestyle programme against standard fertility care. No results yet.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "n": "About 800 men planned",
+        "model": "Study protocol: cross-sectional, cohort and embedded randomised trial",
+        "limitation": "A protocol only, so there are no results yet. Single clinic in Denmark."
+      },
+      "why": "Half of infertility involves male factors, yet standard semen tests miss many sperm defects. This trial aims to show whether changing lifestyle can lower DNA damage in sperm.",
+      "details": [
+        "The programme has three parts: the share of men with high sperm DNA fragmentation, links between fragmentation and reproductive outcomes, and an embedded trial. Men with fragmentation of 20 percent or more are randomised 1:1.",
+        "The intervention is personalised counselling on diet, activity, smoking, alcohol, sleep, stress and antioxidant supplements for 3 months. The primary outcome is total sperm DNA fragmentation afterwards. Live birth and early pregnancy loss are secondary outcomes."
+      ],
+      "didNotShow": "It has no findings yet. The authors say strong randomised evidence that lifestyle lowers sperm DNA damage is currently lacking.",
+      "terms": [
+        {
+          "term": "sperm DNA fragmentation",
+          "def": "Breaks in the DNA strands of sperm, measured as the share of sperm affected."
+        },
+        {
+          "term": "IVF",
+          "def": "In vitro fertilisation, in which eggs are fertilised outside the body and the embryo is placed in the womb."
+        },
+        {
+          "term": "ICSI",
+          "def": "A form of IVF in which a single sperm is injected into an egg."
+        }
+      ],
+      "sources": [
+        {
+          "label": "BMJ Open (Nielsen et al.)",
+          "url": "https://doi.org/10.1136/bmjopen-2026-127440",
+          "doi": "10.1136/bmjopen-2026-127440",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to protocol design for lifestyle trials and to male factor markers in fertility research."
+    }
+  ],
+  "bench": [
+    {
+      "id": "kras-inhibitor-trike-nk-cells-pdac-preprint",
+      "area": "cancer",
+      "title": "KRAS inhibition with NK-cell engager immunotherapy overcome spatial exclusion and resistance to natural cytotoxicity in pancreatic cancer",
+      "headline": "In pancreatic tumour models, natural killer cells got stuck in collagen-rich stroma. A KRAS inhibitor plus an NK-cell engager drew them in and killed more tumour cells.",
+      "authors": "Dodhiawala PB, Zahm CD, Zhang B, et al.",
+      "venue": "bioRxiv (preprint)",
+      "published": "2026-12-28",
+      "evidence": {
+        "type": "preprint",
+        "model": "Patient data, live imaging, spheroids, organoids, resistant models",
+        "limitation": "Not peer reviewed. The abstract gives no sample sizes or effect sizes, and does not name the animal model."
+      },
+      "question": "Why does natural killer (NK) cell immunotherapy struggle in pancreatic cancer, where KRAS mutations occur in over 90 percent of tumours, and can a KRAS drug help?",
+      "approach": "The team looked at NK cell infiltration against patient survival, imaged NK cells in tumour tissue, then combined a KRAS inhibitor with a B7-H3-targeted tri-specific killer engager (TriKE) that links NK cells to tumour cells.",
+      "model": "Patient survival data, spatial and live imaging, tumour spheroids, patient-derived organoids and resistant tumour models (the abstract does not name the species).",
+      "result": "More NK cell infiltration went with better patient survival, but NK cells were sequestered in collagen-rich stroma. KRAS inhibition raised CXCL10/11 and NKG2D ligands and drew in NK cells, yet some resistance remained. Adding the TriKE gave maximal killing of spheroids and organoids and, in resistant models, more NK infiltration, less metastasis and sustained control.",
+      "limitations": "A preprint with no numbers in the abstract. Spheroid and organoid killing is a lab result, and the in vivo models are not described in the abstract.",
+      "meaning": "It frames two separate barriers to NK therapy in dense stroma, physical exclusion and intrinsic resistance, and suggests a combination to test. The authors say the work informs a monotherapy trial.",
+      "terms": [
+        {
+          "term": "NK cell",
+          "def": "A natural killer cell, an immune cell that can destroy tumour or infected cells without prior training."
+        },
+        {
+          "term": "KRAS inhibitor",
+          "def": "A drug that blocks a mutated growth-signalling protein found in most pancreatic tumours."
+        },
+        {
+          "term": "TriKE",
+          "def": "A protein with three binding arms that links an NK cell to a tumour cell and boosts the NK cell."
+        },
+        {
+          "term": "stroma",
+          "def": "The scar-like supporting tissue around tumour cells, made of collagen and other cells."
+        },
+        {
+          "term": "organoid",
+          "def": "A small three-dimensional tissue culture grown from a patient's tumour cells."
+        }
+      ],
+      "sources": [
+        {
+          "label": "bioRxiv (Dodhiawala et al.)",
+          "url": "https://doi.org/10.64898/2026.12.22.776204",
+          "doi": "10.64898/2026.12.22.776204"
+        }
+      ],
+      "forYou": "Relevant to immune cell penetration of dense stroma in pancreatic cancer and to organoid-based testing."
+    },
+    {
+      "id": "bbb-stability-states-gliomas-metastases-cancer-cell",
+      "area": "cancer",
+      "title": "Spatially resolved blood-brain barrier stability states across gliomas and brain metastases",
+      "headline": "Brain metastases mostly have leaky, low-stability blood vessels. Glioblastomas keep barrier features, but unevenly within one tumour.",
+      "authors": "Forero, Pirani, De, et al.",
+      "venue": "Cancer Cell",
+      "published": "2026-12-30",
+      "evidence": {
+        "type": "peer-reviewed",
+        "model": "Human single-cell and spatial transcriptomics",
+        "limitation": "The abstract gives no sample sizes. It describes association with leakage, and does not test drug delivery."
+      },
+      "question": "How do brain tumours reshape the blood-brain barrier from place to place, and what does that mean for getting drugs in?",
+      "approach": "The team combined single-cell and spatial transcriptomics across glioblastoma, low-grade diffuse gliomas and brain metastases to define tumour-associated neurovascular states, and scored a blood-brain barrier stability axis.",
+      "model": "Human glioblastoma, low-grade diffuse glioma and brain metastasis tissue. The abstract does not say which system was used for the VEGF-A test.",
+      "result": "Endothelial cells formed a continuum from barrier-specialised to vascular-remodelling states, with matching pericyte and glial programmes. Brain metastases converged on low-stability endothelium with MFSD2A loss and PLVAP gain. Low-stability regions showed more plasma protein leakage. VEGF-A blockade moved vessels toward a barrier state, but only for a time.",
+      "limitations": "Transcriptomic states are not direct measures of drug uptake. The abstract gives no cohort sizes, and the VEGF-A effect was transient.",
+      "meaning": "A map of barrier stability inside a tumour could help explain uneven drug access and guide when and where to deliver drugs. That use is still untested.",
+      "terms": [
+        {
+          "term": "blood-brain barrier",
+          "def": "A tightly sealed lining of brain blood vessels that limits which molecules enter the brain."
+        },
+        {
+          "term": "endothelial cells",
+          "def": "The cells that line the inside of blood vessels."
+        },
+        {
+          "term": "spatial transcriptomics",
+          "def": "A method that measures which genes are active at each location in a tissue slice."
+        },
+        {
+          "term": "VEGF-A",
+          "def": "A signal protein that makes new blood vessels grow and makes them leakier."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Cell (Forero et al.)",
+          "url": "https://doi.org/10.1016/j.ccell.2026.12.003",
+          "doi": "10.1016/j.ccell.2026.12.003",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to barrier permeability, nanoparticle delivery and vascular heterogeneity in brain tumours."
+    },
+    {
+      "id": "alzheimers-genetic-risk-peripheral-tissues-biopsych",
+      "area": "mind",
+      "title": "Tissue-resolved genetic mapping reveals a peripheral architecture distinguishing Alzheimer's disease from canonical brain disorders",
+      "headline": "Inherited Alzheimer's risk points to tissues outside the brain, mainly immune ones. Most other brain disorders in the comparison pointed to brain tissue.",
+      "authors": "Cao Q, Su K, Yuan W, et al.",
+      "venue": "Biological Psychiatry",
+      "published": "2026-12-28",
+      "evidence": {
+        "type": "computational",
+        "n": "Three GWAS of 63,926 to 487,511 people",
+        "model": "Genetic association studies across 54 tissues",
+        "limitation": "Genetic inference only. It does not show how the proteins act in disease."
+      },
+      "question": "In which tissues does inherited risk for Alzheimer's disease act, and is that different from other brain disorders?",
+      "approach": "The team ran two tissue-enrichment methods (DESE and MAGMA) over 54 tissues on three Alzheimer's genome-wide association studies, three brain pathology traits and seven comparison traits. Mendelian randomization and colocalization then prioritised proteins.",
+      "model": "Published genome-wide association summary data, with gene expression and protein level genetics from blood and brain.",
+      "result": "Both methods supported non-brain tissue links for Alzheimer's. Multiple sclerosis looked similar, but most comparison traits pointed to brain tissue. The links held in 27 of 30 myeloid and 19 of 20 microglia conditioning comparisons. Seven plasma proteins were prioritised: CR1, C1R, C1S, CTSH, GRN, LGALS3 and SIGLEC9.",
+      "limitations": "These are statistical links from summary data. Prioritised proteins are candidates, and the abstract does not give effect sizes for them.",
+      "meaning": "It supports an immune and complement view of inherited Alzheimer's risk and gives a short list of blood proteins for follow-up work.",
+      "terms": [
+        {
+          "term": "genome-wide association study",
+          "def": "A study that scans DNA variants across many people to find those linked to a disease."
+        },
+        {
+          "term": "Mendelian randomization",
+          "def": "A method that uses inherited DNA variants as natural experiments to test whether a factor may cause a disease."
+        },
+        {
+          "term": "colocalization",
+          "def": "A test of whether a disease signal and a gene or protein signal in the same DNA region share one cause."
+        },
+        {
+          "term": "microglia",
+          "def": "The immune cells that live in the brain."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Biological Psychiatry (Cao et al.)",
+          "url": "https://doi.org/10.1016/j.biopsych.2026.12.014",
+          "doi": "10.1016/j.biopsych.2026.12.014",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to complement and myeloid biology in neurodegeneration and to genetic prioritisation of protein targets."
+    }
+  ],
+  "method": {
+    "id": "native-eccdna-isolation-nanopore-bioprotocol",
+    "title": "Isolating circular DNA in its native state, without amplification",
+    "gist": "A Bio-protocol method that enriches extrachromosomal circular DNA from tissue, body fluids or cells, then checks purity by qPCR and reads it with short or long reads.",
+    "field": "cancer",
+    "useWhen": "You want circular DNA with its true abundance, size and base modifications, which amplification-based methods distort.",
+    "steps": [
+      {
+        "title": "Lyse with spike-in controls",
+        "text": "Homogenise 50 mg tissue in 1 mL buffer P1, or use 1 mL semen, or 20 million cells in 4 mL P1. Add 1 ng each of spike-in plasmids pUC18 and linearised pEGFP-C1. For tissue and semen, add 2.85 mL lysis buffer and 200 µL proteinase K, incubate at 37 °C overnight, then RNase A at 55 °C for 1 h."
+      },
+      {
+        "title": "Trap circular DNA with alkali",
+        "text": "Add 4 mL buffer P2, invert and keep at room temperature for no more than 5 min. Add 4 mL ice-cold buffer P3, invert at least 10 times and keep on ice for 15 min. Spin at 10,000 x g for 10 min at 4 °C, move the supernatant and spin again."
+      },
+      {
+        "title": "Capture and precipitate",
+        "text": "Load the supernatant on a QIAGEN column, wash twice with 10 mL buffer QC and elute with 5 mL buffer QF prewarmed to 50 °C. Add glycogen and 3.5 mL cold isopropanol, spin at 14,000 x g for 40 min at 4 °C, wash with 70 percent ethanol and dissolve in 100 µL low-EDTA TE."
+      },
+      {
+        "title": "Digest leftover linear DNA",
+        "text": "Treat up to 500 ng of crude eccDNA with plasmid-safe ATP-dependent DNase in a 300 µL reaction (10 µL 25 mM ATP, 25 µL 10x buffer, 5 µL enzyme) at 37 °C overnight. Inactivate at 70 °C for 30 min and clean up by phenol/chloroform extraction."
+      },
+      {
+        "title": "Check enrichment by qPCR",
+        "text": "Measure circular targets (mitochondrial DNA, pUC18) against linear targets (a chromosome 17 segment, linearised pEGFP-C1) in quadruplicate against a genomic DNA standard curve. The circular to linear ratio should usually exceed 1,000 before you sequence."
+      },
+      {
+        "title": "Sequence short or long reads",
+        "text": "For Illumina short reads, build libraries with the NEBNext Ultra II FS kit. For Oxford Nanopore long reads, at least 100 ng of DNA is recommended, so scale up the input or pool replicates."
+      }
+    ],
+    "pitfalls": [
+      "Yield is low: about 20 ng from over 20 million mammalian germ cells.",
+      "The pellet after the isopropanol spin is visible but unstable. Take care when removing the supernatant.",
+      "Shallow sequencing is enough for multi-copy regions only. Single-copy regions need much deeper reads.",
+      "Cell line eccDNA pools are dominated by circular mitochondrial DNA."
+    ],
+    "safety": "Phenol and chloroform are hazardous: work in a fume hood and dispose of waste as hazardous liquid. Follow your institution's rules for human samples such as semen, for chemicals and for sequencing.",
+    "source": {
+      "label": "Bio-protocol (Mouakkad et al.)",
+      "url": "https://doi.org/10.21769/bioprotoc.5935",
+      "doi": "10.21769/bioprotoc.5935",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "eccDNA",
+        "def": "Extrachromosomal circular DNA, a ring of DNA that sits apart from the chromosomes in the cell nucleus."
+      },
+      {
+        "term": "spike-in",
+        "def": "A known amount of control material added to a sample to check how well a method works."
+      },
+      {
+        "term": "qPCR",
+        "def": "A test that copies a chosen DNA stretch and measures how much of it was present."
+      }
+    ],
+    "forYou": "Relevant to circular DNA profiling in tumour and body fluid samples."
+  },
+  "learn": {
+    "question": "How does an antibody-drug conjugate hit cancer cells and their neighbours?",
+    "answer": "An antibody finds a protein on tumour cells and carries a chemotherapy chemical inside on a breakable linker. Once released, some of that chemical can also harm nearby cells.",
+    "analogy": "It is like a parcel with an address and a lock: the antibody is the address label, the linker is the lock, and the contents are the payload.",
+    "body": [
+      "The drug has three parts: an antibody that targets a protein on tumour cells, a potent cell-killing payload, and a linker that joins them. After injection the antibody binds its target, and the cell takes the whole complex in.",
+      "Inside the cell, a cleavable linker breaks, or the antibody is digested in the cell's recycling compartments, and the payload is set free. It then damages DNA or blocks the building of microtubules, the cell's internal scaffolding, and the cell dies.",
+      "Some payloads can slip through cell membranes into neighbours. That bystander effect needs a cleavable linker, because non-cleavable ones usually lack it. It can reach nearby cells that lack the target, which matters when the target is unevenly present."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Antibody binds target"
+        },
+        {
+          "label": "Cell takes it in"
+        },
+        {
+          "label": "Linker is cut"
+        },
+        {
+          "label": "Payload kills cell"
+        },
+        {
+          "label": "Neighbours also hit"
+        }
+      ],
+      "links": [
+        "docks",
+        "inside",
+        "releases",
+        "spreads"
+      ],
+      "caption": "Steps of an antibody-drug conjugate, from binding the tumour cell to the bystander effect on neighbouring cells."
+    },
+    "terms": [
+      {
+        "term": "payload",
+        "def": "The cell-killing chemical carried by the drug."
+      },
+      {
+        "term": "linker",
+        "def": "A chemical bridge that holds the killing chemical to the antibody and breaks inside the target cell."
+      },
+      {
+        "term": "bystander effect",
+        "def": "Harm to nearby cells that lack the target, caused by killing chemical that leaks out of the first cell."
+      }
+    ],
+    "seenIn": [
+      "tdxd-sting-immune-remodeling-breast-mouse"
+    ],
+    "sources": [
+      {
+        "label": "Cancer Medicine review (open access)",
+        "url": "https://doi.org/10.1002/cam4.4052",
+        "doi": "10.1002/cam4.4052",
+        "access": "open"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "mitazalimab-mfolfirinox-pdac-nct04888312",
+        "area": "cancer",
+        "title": "Mitazalimab with mFOLFIRINOX in metastatic pancreatic cancer",
+        "nct": "NCT04888312",
+        "phase": "1/2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 22 December 2026. 95 enrolled. Response rate was 42.1 percent (90% CI from 33.2) at 900 µg/kg and 22.7 percent (9.4 to 42.0) at 450 µg/kg. Dose-limiting toxicity: none at 450, one at 900.",
+        "who": "Adults with metastatic pancreatic ductal adenocarcinoma, given mitazalimab (an antibody) plus mFOLFIRINOX chemotherapy, open label.",
+        "sponsor": "Alligator Bioscience AB",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT04888312",
+            "url": "https://clinicaltrials.gov/study/NCT04888312"
+          }
+        ]
+      },
+      {
+        "id": "ct-155-digital-therapeutic-negative-symptoms-nct05838625",
+        "area": "mind",
+        "title": "CT-155 digital therapeutic for negative symptoms of schizophrenia",
+        "nct": "NCT05838625",
+        "phase": "n/a",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 29 December 2026. 464 enrolled. Motivation and pleasure scores (CAINS-MAP) fell 6.8 points with CT-155 and 4.2 with a look-alike app at week 16 (difference 2.6, 95% CI 1.2 to 4.0).",
+        "who": "Adults and late adolescents on antipsychotics with experiential negative symptoms, in a sham-controlled, double-blind 16-week trial.",
+        "sponsor": "Click Therapeutics, Inc.",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05838625",
+            "url": "https://clinicaltrials.gov/study/NCT05838625"
+          }
+        ]
+      },
+      {
+        "id": "plx038-platinum-resistant-ovarian-nct05465941",
+        "area": "cancer",
+        "title": "PLX038 in platinum-resistant ovarian, peritoneal and fallopian tube cancer",
+        "nct": "NCT05465941",
+        "phase": "2",
+        "status": "Terminated",
+        "change": "results-posted",
+        "what": "Results posted 29 December 2026. Stopped for the sponsor's strategic priorities with 20 enrolled. No confirmed tumour responses at either dose. Median progression-free survival 3.4 months (original dose) and 6.9 months (reduced dose).",
+        "who": "Women with metastatic platinum-resistant ovarian, primary peritoneal or fallopian tube cancer given pegylated SN-38 (PLX038).",
+        "sponsor": "Mayo Clinic",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05465941",
+            "url": "https://clinicaltrials.gov/study/NCT05465941"
+          }
+        ]
+      },
+      {
+        "id": "flutamide-pcos-gonadotropin-nct04597099",
+        "area": "women",
+        "title": "Flutamide and progesterone-induced FSH release in polycystic ovary syndrome",
+        "nct": "NCT04597099",
+        "phase": "1",
+        "status": "Terminated",
+        "change": "results-posted",
+        "what": "Results posted 28 December 2026. Stopped for lack of funding and personnel with only 2 participants enrolled, so it cannot answer its question.",
+        "who": "Women with PCOS in a randomised, placebo-controlled crossover study of flutamide, a drug that blocks testosterone.",
+        "sponsor": "University of Virginia",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT04597099",
+            "url": "https://clinicaltrials.gov/study/NCT04597099"
+          }
+        ]
+      }
+    ],
+    "funding": [
+      {
+        "id": "nih-ignite-par-25-059-expiry-notice",
+        "area": "mind",
+        "title": "NIH IGNITE assay development call PAR-25-059 expires, replaced by PAR-28-054",
+        "funder": "NIH, National Institute of Neurological Disorders and Stroke",
+        "deadline": "2027-02-19",
+        "eligibility": "The notice does not restate eligibility. It says no more applications are accepted after 19 February 2027 and points to the new call, PAR-28-054, for current requirements.",
+        "sources": [
+          {
+            "label": "NIH Guide notice NOT-NS-27-005",
+            "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-005.html"
+          }
+        ]
+      }
+    ]
+  },
+  "chatter": [
+    {
+      "id": "rw-lifeguard-attention-retraction-dec-30",
+      "area": "mind",
+      "kind": "retraction",
+      "title": "A lifeguard attention study was retracted after a reader found numbers that contradicted its conclusions",
+      "where": "Retraction Watch",
+      "signal": "Retraction Watch report of 30 December 2026",
+      "gist": "A 2024 paper said experienced lifeguards hold their gaze longer, but its numbers pointed the other way. The journal retracted it on 23 November, and publishers are now checking the author's other work.",
+      "sources": [
+        {
+          "label": "Retraction Watch",
+          "url": "https://retractionwatch.com/2026/12/30/lifeguard-attention-study-benjamin-sharpe-retracted-publishers-investigate-other-work/"
+        }
+      ]
+    },
+    {
+      "id": "rw-database-passes-70000-retractions-dec-30",
+      "area": "other",
+      "kind": "dataset",
+      "title": "The Retraction Watch Database has passed 70,000 retractions",
+      "where": "Retraction Watch",
+      "signal": "Year-end post of 30 December 2026: over 70,000 retractions",
+      "gist": "The team says its open database now lists more than 70,000 retractions. It also reports over 500 entries in its Hijacked Journal Checker and more than 50 papers citing the database in the fourth quarter of 2026.",
+      "sources": [
+        {
+          "label": "Retraction Watch",
+          "url": "https://retractionwatch.com/2026/12/30/einstein-award-hidden-death-revealed-70000-retractions-look-back-at-2026/"
+        }
+      ]
+    },
+    {
+      "id": "daraxonrasib-rasolute-302-durability-reanalysis-medrxiv",
+      "area": "cancer",
+      "kind": "preprint-buzz",
+      "title": "An outside reanalysis suggests the daraxonrasib survival benefit may fade over time",
+      "where": "medRxiv",
+      "signal": "medRxiv preprint of 28 December 2026, a secondary analysis of the phase 3 RASolute 302 trial",
+      "gist": "Using public data to rebuild patient-level data, the authors found the benefit shrank after 4 months (progression-free) and 8 months (overall survival). The 18-month survival gain was 3.06 months. Exploratory and not peer reviewed.",
+      "sources": [
+        {
+          "label": "medRxiv preprint",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26370869v1",
+          "doi": "10.64898/2026.12.23.26370869"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "bills-of-mortality-london-teeth-lights-st-vitus",
+    "area": "curiosity",
+    "title": "In early modern London, babies died of \"teeth\" and adults of \"rising of the lights\"",
+    "gist": "London's weekly death records from the 16th to 19th centuries used lay terms. A historian lists ten, including \"teeth\" for teething deaths and \"St Vitus' dance\", now linked to Sydenham's chorea.",
+    "body": [
+      "The Bills of Mortality listed causes of death reported by two parish searchers, usually elderly women who were not trained physicians. \"Teeth\" mostly meant infants aged 6 to 18 months who died while teething, a period when weaning also brought infection risk. \"Rising of the lights\" meant breathing trouble, as lights was a word for lungs.",
+      "\"Falling sickness\" meant epilepsy, and \"planet struck\" meant sudden death blamed on the planets. By the 17th century the physician Thomas Sydenham had described the dance-like movements of St Vitus' dance as chorea, now known as an autoimmune disorder after a bacterial infection."
+    ],
+    "evidence": {
+      "type": "commentary",
+      "limitation": "A popular history article. I did not read the primary records, so the meanings are as the author gives them."
+    },
+    "terms": [
+      {
+        "term": "Sydenham's chorea",
+        "def": "An autoimmune disorder after a bacterial infection that causes fast, involuntary movements, mostly in children."
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Conversation (Alex Brown, Durham University)",
+        "url": "https://theconversation.com/ten-unusual-ways-to-die-in-early-modern-london-and-what-they-reveal-about-how-people-explained-death-297770"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first (about 3 minutes). Medical Xpress blocked bots, so its items were skipped. No jobs could be verified today."
+}
