@@ -1,0 +1,782 @@
+{
+  "date": "2027-01-01",
+  "number": 46,
+  "title": "UK tobacco phase-out starts, most suicides lack disclosed intent, autism reviews vary",
+  "dek": "Also today: a liver cancer trial with ctDNA, ultrasound that predicts barrier opening in children, a chip that separates two rare cancers, PCOS dosing, and two newly posted trial results.",
+  "palette": "slate-gold",
+  "tldr": [
+    {
+      "text": "From 1 January 2027, no one born in 2009 or later can legally be sold tobacco in the UK, says Cancer Research UK.",
+      "area": "cancer"
+    },
+    {
+      "text": "Among 438,571 US suicide deaths, 21.0% had documented disclosure of intent, and the 2003 to 2023 rise came mostly from deaths without it.",
+      "area": "mind"
+    },
+    {
+      "text": "Only 7 of 122 autism meta-analyses including adults reported prediction intervals, and 66% of significant treatment effects could be null.",
+      "area": "mind"
+    },
+    {
+      "text": "In 37 people with liver cancer, lenvatinib plus pembrolizumab around surgery gave a major pathological response in 37.8%.",
+      "area": "cancer"
+    },
+    {
+      "text": "In 1,825 women with PCOS, 2.5 mg letrozole went with 31.8% pregnancy versus 26.5% at 5.0 mg in a retrospective cohort.",
+      "area": "women"
+    }
+  ],
+  "top": [
+    {
+      "id": "uk-tobacco-generation-law-starts",
+      "area": "cancer",
+      "title": "UK law ends tobacco sales to anyone born on or after 1 January 2009",
+      "gist": "From today, no one born in 2009 or later can legally be sold tobacco in the UK, at any age. Cancer Research UK says this should prevent thousands of future cancers.",
+      "evidence": {
+        "type": "news"
+      },
+      "why": "A generational ban is a population-scale cancer prevention policy. Its effect on smoking and cancer rates will take decades to measure, and enforcement will decide how much it achieves.",
+      "details": [
+        "The law follows the Tobacco and Vapes Act. It covers cigarettes, cigars, shisha, heated tobacco, herbal smoking products and papers. It also makes it an offence for anyone aged 18 or over to buy tobacco for a person born on or after that date. It does not criminalise smoking itself.",
+        "Cancer Research UK reports that 71% of the UK public support gradually raising the age of sale, based on its polling with Action on Smoking and Health. It also cites University College London estimates that 360 people aged 18 to 25 start smoking each day in the UK, or 132,900 a year."
+      ],
+      "didNotShow": "This is a news report from a cancer charity that campaigned for the law. It gives no measured effect on smoking or cancer yet, and the polling and estimates are as reported by the charity.",
+      "terms": [
+        {
+          "term": "Tobacco and Vapes Act",
+          "def": "The UK law that sets the rising age of sale for tobacco."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cancer Research UK news, 1 January 2027",
+          "url": "https://news.cancerresearchuk.org/2027/01/01/uk-begins-phasing-out-legal-sale-of-tobacco/"
+        }
+      ],
+      "forYou": "Relevant to cancer prevention policy and how long it takes for population measures to show in incidence data."
+    },
+    {
+      "id": "autism-meta-analyses-prediction-intervals",
+      "area": "mind",
+      "title": "Most autism meta-analyses with adults hide how much results vary between studies",
+      "gist": "In 122 meta-analyses of autism research including adults, only 7 (6%) reported prediction intervals. Where the authors recalculated them, about two thirds of significant treatment effects could be null.",
+      "evidence": {
+        "type": "review",
+        "n": "122 meta-analyses, 8 domains",
+        "limitation": "Only some domains were recalculated. The search ran in May 2025 in PubMed alone, and the abstract gives no per-domain numbers beyond treatment and cognition."
+      },
+      "why": "A tidy pooled number can suggest that a finding holds for all autistic people. The wide ranges suggest it may not, which matters for how trials and reviews are read.",
+      "details": [
+        "The team searched PubMed and kept meta-analyses that included autistic adults. They recorded how often authors reported heterogeneity, sample details and moderator analyses, and recalculated prediction intervals for the treatment, comorbidity and cognition domains.",
+        "Among treatment effects with a significant summary estimate, 33 of 50 (66%) had a prediction interval that included the null. For cognition, it was 22 of 29 (76%). Subtype, symptom severity, age at diagnosis and comorbidity were rarely reported or tested as moderators."
+      ],
+      "didNotShow": "It did not show that the individual findings are wrong. It shows that the reported precision overstates how well they generalise across samples and settings.",
+      "terms": [
+        {
+          "term": "prediction interval",
+          "def": "A range that shows where the true effect of a new similar study is expected to fall."
+        },
+        {
+          "term": "meta-analysis",
+          "def": "A study that pools the results of many earlier studies into one estimate."
+        },
+        {
+          "term": "moderator",
+          "def": "A trait of people or studies, such as age, that changes the size of an effect."
+        }
+      ],
+      "sources": [
+        {
+          "label": "JAMA Psychiatry: Heterogeneity of meta-analyses in autism research",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2026.4407",
+          "doi": "10.1001/jamapsychiatry.2026.4407"
+        }
+      ],
+      "forYou": "Relevant to reading pooled effects in any heterogeneous diagnostic category."
+    },
+    {
+      "id": "exosome-gadolinium-prussian-blue-glioblastoma",
+      "area": "cancer",
+      "title": "Exosome-coated Prussian blue nanoparticles heat brain tumours in mice and show up on MRI",
+      "gist": "In mice with glioma, nanoparticles coated in tumour-cell vesicles reached the tumour and heated it under near-infrared light. Gadolinium doping cut tumour volume 2.1-fold more than plain particles.",
+      "evidence": {
+        "type": "animal",
+        "model": "Orthotopic glioma mice, U251 cells",
+        "limitation": "Mouse and cell-line work. The abstract gives no animal numbers or survival data, and the heating was local."
+      },
+      "why": "Near-infrared heating with an imaging agent that shows where it sits is a route to treating brain tumours near sensitive regions. Brain targeting by coated particles still needs human data.",
+      "details": [
+        "The particles are Prussian blue (an iron cyanide pigment that absorbs near-infrared light) doped with gadolinium and wrapped in exosomes made from U251 glioblastoma cells. The exosome coat is meant to guide them to the brain tumour.",
+        "In cells, laser exposure at 808 nm killed 59.1% of cells in the exposed area. In mice, the gadolinium-doped particles gave stronger MRI and photoacoustic signals than plain particles and than the clinical contrast agent Dotarem, and cleaved caspase-3 staining showed early cell death after heating."
+      ],
+      "didNotShow": "It did not show survival benefit, safety over time, or whether the coat works on human tumours. It used one human glioma cell line for the exosomes.",
+      "terms": [
+        {
+          "term": "photothermal therapy",
+          "def": "A treatment that uses light-absorbing particles to turn laser light into heat and kill tumour cells."
+        },
+        {
+          "term": "exosome",
+          "def": "A tiny membrane bubble that cells release, carrying proteins and RNA."
+        },
+        {
+          "term": "photoacoustic imaging",
+          "def": "An imaging method that detects sound waves made when light heats tissue."
+        },
+        {
+          "term": "glioblastoma",
+          "def": "The most common aggressive brain cancer in adults."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ChemBioChem: Exosome-coated Prussian blue nanoparticles, glioblastoma",
+          "url": "https://doi.org/10.1002/cbic.70653",
+          "doi": "10.1002/cbic.70653",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to photothermal agents, nanoparticle targeting and imaging-guided dosimetry."
+    },
+    {
+      "id": "wearable-microneedle-qled-ferroptosis-pdt-melanoma",
+      "area": "cancer",
+      "title": "A smartphone-controlled wearable patch combines iron platinum particles and light against melanoma",
+      "gist": "Engineers built a skin patch with microneedles that deliver FePt particles and a photosensitizer into melanoma, plus a flexible light source set by smartphone. It is a device demonstration.",
+      "evidence": {
+        "type": "peer-reviewed",
+        "limitation": "The abstract does not state the model or sample sizes. The authors say use in deep tumours needs more study."
+      },
+      "why": "It links drug delivery, oxygen supply and programmable light in one wearable device. If it works in vivo, light dose could be changed at home, though only for tumours near the skin.",
+      "details": [
+        "Hyaluronic acid microneedles carry FePt nanoparticles and protoporphyrin IX, a photosensitizer. Quantum-dot light-emitting diodes on a flexible circuit activate the dye and generate singlet oxygen. The FePt particles have enzyme-like activity that eases hypoxia, which the authors link to HIF-1 alpha driven resistance.",
+        "They report that the combination induces ferroptosis through reactive oxygen species and glutathione loss. The abstract gives no effect sizes."
+      ],
+      "didNotShow": "It did not show results in deep tumours, long-term safety, or any comparison with standard melanoma treatment.",
+      "terms": [
+        {
+          "term": "photosensitizer",
+          "def": "A molecule that produces reactive oxygen when it absorbs light."
+        },
+        {
+          "term": "ferroptosis",
+          "def": "A form of cell death driven by iron and damage to cell membrane fats."
+        },
+        {
+          "term": "hypoxia",
+          "def": "Low oxygen levels in a tissue."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Advanced Science: Wearable ferroptosis-photodynamic microneedle device",
+          "url": "https://doi.org/10.1002/advs.79519",
+          "doi": "10.1002/advs.79519",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to photodynamic dosimetry, hypoxia and programmable light delivery."
+    },
+    {
+      "id": "tfe3-rcc-on-a-chip-pericytes-tgf-beta",
+      "area": "rare",
+      "title": "Two genetically similar rare cancers build blood vessels differently on a chip",
+      "gist": "On a microfluidic chip, a rare kidney cancer needed supporting cells called pericytes to grow blood vessels, while a related soft-tissue cancer did not. Blocking TGF-beta increased vessel growth.",
+      "evidence": {
+        "type": "in-vitro",
+        "model": "Microfluidic chip, mouse tumour cells plus human endothelial cells and pericytes",
+        "limitation": "A chip model with mouse tumour cells, not patient tissue. The abstract reports no treatment test."
+      },
+      "why": "Both cancers carry TFE3 fusion genes and are hard to study because patient samples are scarce. A chip lets researchers compare how each one recruits blood vessels.",
+      "details": [
+        "A ScienceDaily report on the paper says the team grew tumour cells, endothelial cells and pericytes together for nine days. TFE3-rearranged kidney cancer needed pericytes for strong vessel growth, while alveolar soft part sarcoma could drive vessel growth alone.",
+        "Public data showed more TGFB2 gene activity in the kidney cancer than in normal kidney. Pericytes lowered TGF-beta 2 in the liquid around the cells, and antibodies that block TGF-beta increased vessel formation. So TGF-beta acts as a brake that pericytes help release."
+      ],
+      "didNotShow": "It did not test a drug, use patient tumours, or show the same effect in animals.",
+      "terms": [
+        {
+          "term": "pericyte",
+          "def": "A cell that wraps around small blood vessels and helps support them."
+        },
+        {
+          "term": "angiogenesis",
+          "def": "The growth of new blood vessels from existing ones."
+        },
+        {
+          "term": "TGF-beta",
+          "def": "A signalling protein that controls cell growth and many tissue processes."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Advanced Science: Vascularized TFE3-RCC-on-a-Chip, pericytes and TGF-beta",
+          "url": "https://doi.org/10.1002/advs.78944",
+          "doi": "10.1002/advs.78944",
+          "access": "open"
+        },
+        {
+          "label": "ScienceDaily report",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm"
+        }
+      ],
+      "forYou": "Relevant to tumour vasculature and stroma models that affect nanoparticle delivery."
+    },
+    {
+      "id": "letrozole-2-5-mg-pcos-retrospective-cohort",
+      "area": "women",
+      "title": "In PCOS, a lower letrozole dose went with more pregnancies in a retrospective cohort",
+      "gist": "Among 1,825 women with PCOS infertility (3,112 cycles), clinical pregnancy was 31.8% with 2.5 mg letrozole versus 26.5% with 5.0 mg. The design cannot prove the dose caused the difference.",
+      "evidence": {
+        "type": "human-observational",
+        "n": "1,825 patients, 3,112 cycles",
+        "limitation": "Retrospective, with baseline differences between dose groups. Some sensitivity analyses were underpowered. It needs a prospective trial."
+      },
+      "why": "Letrozole with FSH is a standard way to trigger ovulation in PCOS. If a lower dose is better, it is a cheap change, but only a randomised trial can show that.",
+      "details": [
+        "The authors compared two letrozole doses given before FSH. They adjusted for 15 baseline factors with a model that accounts for several cycles per patient. The adjusted odds ratio was 0.829 (95% CI 0.696 to 0.987, P = 0.035) for the 5.0 mg group.",
+        "The lower dose also had more single mature follicles (79.4% versus 64.7%). The benefit looked larger in overweight or obese women. A machine learning model using only baseline traits reached an AUC of 0.700."
+      ],
+      "didNotShow": "It did not show that lowering the dose causes more pregnancies. The authors call the findings hypothesis-generating.",
+      "terms": [
+        {
+          "term": "PCOS",
+          "def": "Polycystic ovary syndrome, a common hormone condition that often stops regular ovulation."
+        },
+        {
+          "term": "letrozole",
+          "def": "A drug that lowers oestrogen and is used to trigger ovulation."
+        },
+        {
+          "term": "odds ratio",
+          "def": "A number that compares the odds of an outcome between two groups."
+        },
+        {
+          "term": "AUC",
+          "def": "A score from 0.5 to 1 for how well a model separates two outcomes."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Frontiers in Endocrinology: Lower-dose letrozole in PCOS infertility",
+          "url": "https://doi.org/10.3389/fendo.2026.2009562",
+          "doi": "10.3389/fendo.2026.2009562",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to reading retrospective cohorts and machine learning claims in reproductive medicine."
+    },
+    {
+      "id": "plcz-deficiency-sperm-dna-damage-review",
+      "area": "women",
+      "title": "A review proposes that sperm PLC-zeta loss and DNA damage combine to fail early embryos",
+      "gist": "A narrative review argues that two sperm defects, a missing egg-activating enzyme and DNA fragmentation, often coexist in male infertility. It calls the evidence mostly associative and not ready for routine use.",
+      "evidence": {
+        "type": "review",
+        "limitation": "A narrative review based on searches to June 2026. The authors say human data are limited, heterogeneous and not standardised."
+      },
+      "why": "Failed fertilisation after ICSI is often treated as an egg problem. A shared paternal cause could change which couples get sperm selection or assisted egg activation.",
+      "details": [
+        "PLC-zeta is the sperm enzyme that triggers calcium waves that activate the egg. Sperm DNA fragmentation is damage to sperm DNA linked to poor blastocysts, failed implantation and miscarriage.",
+        "The authors propose a double jeopardy model: low PLC-zeta weakens the activation and metabolic support that zygotes need for DNA repair, while damaged sperm DNA adds to the repair load. Limited human data show an inverse link, mainly with oxidative stress."
+      ],
+      "didNotShow": "It did not show that the two defects cause embryo failure together, or that testing both improves live birth rates.",
+      "terms": [
+        {
+          "term": "PLC-zeta",
+          "def": "An enzyme in sperm that starts the calcium signal that activates the egg."
+        },
+        {
+          "term": "ICSI",
+          "def": "A fertility procedure in which one sperm is injected directly into an egg."
+        },
+        {
+          "term": "sperm DNA fragmentation",
+          "def": "Breaks in the DNA of sperm, measured with lab assays."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Human Reproduction Update: When the spark fails",
+          "url": "https://doi.org/10.1093/humupd/dmag038",
+          "doi": "10.1093/humupd/dmag038"
+        }
+      ],
+      "forYou": "Relevant to reproductive medicine evidence synthesis."
+    }
+  ],
+  "bench": [
+    {
+      "id": "suicide-mortality-disclosed-intent-nvdrs",
+      "area": "mind",
+      "title": "Trends in Suicide Mortality by Documented Disclosure of Suicidal Intent",
+      "headline": "Most US suicide deaths had no documented warning, and that group drove the rise from 2003 to 2023.",
+      "authors": "Zhang Z, Keyes KM, Sarker A, et al.",
+      "venue": "JAMA Psychiatry",
+      "published": "2026-12-30",
+      "evidence": {
+        "type": "human-observational",
+        "n": "438,571 suicide deaths",
+        "limitation": "Documented disclosure depends on what investigators recorded, and only participating US jurisdictions are included."
+      },
+      "question": "Did US suicide deaths rise because more people disclosed intent before dying, or because more did not?",
+      "approach": "A serial cross-sectional study of National Violent Death Reporting System data, 2003 to 2023. The age-adjusted rate was split into deaths with and without documented disclosure within one month before death, with joinpoint regression.",
+      "model": "438,571 decedents, mean age 46.5 years, 78.5% male. Disclosure was documented for 92,256 (21.0%).",
+      "result": "The suicide rate rose from 11.6 to 15.9 per 100,000. With disclosure it barely changed (-0.41% a year); without disclosure it rose 1.69% a year. Steepest without disclosure: girls and young women aged 10 to 19 (4.85% a year).",
+      "limitations": "Not every disclosure or warning is recorded. Jurisdictions joined the system over time, and the data cannot show why patterns differ.",
+      "meaning": "Screening that relies on people saying they are at risk will miss most deaths. The authors suggest testing screening, firearm storage and broader upstream measures.",
+      "terms": [
+        {
+          "term": "cross-sectional study",
+          "def": "A study that looks at data collected over time without following the same people."
+        },
+        {
+          "term": "joinpoint regression",
+          "def": "A method that finds where a trend changes slope and gives an average yearly change."
+        },
+        {
+          "term": "age-adjusted rate",
+          "def": "A death rate standardised so that differences in age mix do not distort comparisons."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "1.69% a year",
+            "note": "Rise, no disclosure",
+            "key": true
+          },
+          {
+            "label": "-0.41% a year",
+            "note": "Change, disclosure"
+          },
+          {
+            "label": "<5%",
+            "note": "Disclosed to clinicians"
+          }
+        ],
+        "caption": "Average yearly change in suicide rate by disclosure, and how few disclosures went to health workers."
+      },
+      "sources": [
+        {
+          "label": "JAMA Psychiatry",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2026.4317",
+          "doi": "10.1001/jamapsychiatry.2026.4317"
+        }
+      ],
+      "forYou": "Relevant to population-level screening limits and evidence for upstream prevention."
+    },
+    {
+      "id": "neoleap-lenvatinib-pembrolizumab-hcc-ctdna",
+      "area": "cancer",
+      "title": "Perioperative treatment in resectable hepatocellular carcinoma with lenvatinib plus pembrolizumab: a phase 2 multicentre prospective clinical trial with exploratory ctDNA biomarker analyses",
+      "headline": "Before and after liver cancer surgery, a two-drug combination gave a major response in 37.8% of 37 patients, and ctDNA clearance tracked outcomes.",
+      "authors": "He T, Zhu X, Yang Z, et al.",
+      "venue": "Gut",
+      "published": "2026-12-30",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "2",
+        "status": "Reported, NCT05389527",
+        "n": "37 patients",
+        "limitation": "Single arm, so there is no control group. It is small, and the ctDNA and tissue analyses are exploratory."
+      },
+      "question": "Does lenvatinib plus pembrolizumab before and after surgery help people with resectable liver cancer, and can ctDNA predict who benefits?",
+      "approach": "NeoLEAP is an open-label, multicentre, single-arm phase 2 trial. Patients had three cycles before surgery, then the same drugs after surgery for up to a year. Methylated ctDNA was measured at baseline, before surgery and one month after.",
+      "model": "37 patients with pathologically confirmed resectable hepatocellular carcinoma. 33 had evaluable blood samples.",
+      "result": "14 of 37 (37.8%) had a major pathological response. Disease-free survival was 62.2% at 1 year and 59.5% at 2 years; overall survival 86.5% and 78.4%. ctDNA cleared in 21 of 33 before surgery and 27 of 33 after, and clearance went with longer survival.",
+      "limitations": "No comparison arm, 37 patients, and the mechanism work (sequencing and CODEX imaging) is exploratory. Safety was reported as manageable without numbers in the abstract.",
+      "meaning": "It supports testing this combination in a randomised trial, and supports ctDNA as a marker for whether a tumour responds.",
+      "terms": [
+        {
+          "term": "ctDNA",
+          "def": "Tumour DNA that circulates in the blood and can be measured with a blood test."
+        },
+        {
+          "term": "major pathological response",
+          "def": "A result in which surgery specimens show very little living tumour after treatment."
+        },
+        {
+          "term": "lenvatinib",
+          "def": "A drug that blocks signals tumours use to grow and build blood vessels."
+        },
+        {
+          "term": "pembrolizumab",
+          "def": "An antibody drug that lifts the brakes on immune T cells."
+        }
+      ],
+      "diagram": {
+        "layout": "timeline",
+        "nodes": [
+          {
+            "label": "Baseline",
+            "note": "First ctDNA test"
+          },
+          {
+            "label": "3 cycles",
+            "note": "Before surgery"
+          },
+          {
+            "label": "Surgery",
+            "note": "Resection"
+          },
+          {
+            "label": "Up to 1 year",
+            "note": "Same drugs after"
+          }
+        ],
+        "caption": "The NeoLEAP schedule: ctDNA was tested at baseline, before surgery and one month after surgery."
+      },
+      "sources": [
+        {
+          "label": "Gut",
+          "url": "https://doi.org/10.1136/gutjnl-2026-340382",
+          "doi": "10.1136/gutjnl-2026-340382"
+        },
+        {
+          "label": "ClinicalTrials.gov NCT05389527",
+          "url": "https://clinicaltrials.gov/study/NCT05389527"
+        }
+      ],
+      "forYou": "Relevant to ctDNA as a response marker in perioperative immunotherapy."
+    },
+    {
+      "id": "fus-bbb-opening-ml-pediatric-dmg",
+      "area": "cancer",
+      "title": "Machine Learning Models Using Passive Acoustic Mapping and B-Mode Imaging to Predict Focused Ultrasound-Mediated Blood-Brain Barrier Opening in Pediatric Diffuse Midline Glioma",
+      "headline": "In children with a deadly brain tumour, ultrasound signals alone predicted whether the blood-brain barrier opened, before any MRI.",
+      "authors": "Tsitsos FN, Bae S, Jimenez-Gambin S, et al.",
+      "venue": "Advanced Science",
+      "published": "2026-12-31",
+      "evidence": {
+        "type": "human-observational",
+        "n": "27 sessions",
+        "limitation": "Only the abstract was read. It gives no patient count, and the model was built and tested on a small set of sessions."
+      },
+      "question": "Can ultrasound data from the treatment itself show whether the blood-brain barrier opened, without contrast MRI?",
+      "approach": "Children with diffuse midline glioma received focused ultrasound with microbubbles, guided by passive acoustic mapping, outside the MRI suite, to deliver panobinostat or etoposide. The team built classifiers from cavitation and imaging metrics.",
+      "model": "Children with diffuse midline glioma, 27 treatment sessions, with a check on unseen glioma and Alzheimer's data.",
+      "result": "Successful sessions had 7.6 times more harmonic, 17.7 times more ultraharmonic and 17.2 times more broadband cavitation (p < 0.01). The best model reached 96% accuracy and an AUC of 0.99.",
+      "limitations": "A small number of sessions, and the model was tested on unseen data from the same technique. Whether drugs reached the tumour or helped patients was not shown in the abstract.",
+      "meaning": "If confirmed, repeated contrast MRI could be avoided and the procedure moved to cheaper, portable settings.",
+      "terms": [
+        {
+          "term": "blood-brain barrier",
+          "def": "The tight lining of brain blood vessels that keeps most drugs out of the brain."
+        },
+        {
+          "term": "cavitation",
+          "def": "The vibration of microbubbles in an ultrasound field, which helps open the barrier."
+        },
+        {
+          "term": "diffuse midline glioma",
+          "def": "An aggressive childhood brain tumour in the brainstem and other central structures."
+        },
+        {
+          "term": "B-mode imaging",
+          "def": "A standard ultrasound that shows tissue as a grey image."
+        }
+      ],
+      "diagram": {
+        "layout": "compare",
+        "nodes": [
+          {
+            "label": "7.6x",
+            "note": "Harmonic signal"
+          },
+          {
+            "label": "17.7x",
+            "note": "Ultraharmonic"
+          },
+          {
+            "label": "17.2x",
+            "note": "Broadband",
+            "key": true
+          }
+        ],
+        "caption": "Cavitation signal in successful versus failed sessions for three types of microbubble activity."
+      },
+      "sources": [
+        {
+          "label": "Advanced Science",
+          "url": "https://doi.org/10.1002/advs.79187",
+          "doi": "10.1002/advs.79187"
+        }
+      ],
+      "forYou": "Relevant to barrier opening, delivery to brain tumours and acoustic feedback."
+    }
+  ],
+  "method": {
+    "id": "tail-vein-catheter-awake-mouse-isotope-infusion",
+    "title": "Infusing stable isotope tracers into awake mice through a tail-vein catheter",
+    "gist": "A protocol places a tail-vein catheter in 5 to 10 minutes under brief isoflurane, then infuses a labelled nutrient into a freely moving mouse, without surgery or long sedation.",
+    "field": "other",
+    "useWhen": "You need in vivo metabolic flux data and want to avoid surgical jugular catheters or long anaesthesia, for example in aged or tumour-bearing mice.",
+    "steps": [
+      {
+        "title": "Prepare the tracer",
+        "text": "Dissolve the labelled tracer in sterile 0.9% saline. Example parameters from the paper: 13C cystine at 10 mg/mL or 13C glutamine at 15 mg/mL, infused at 2 microlitres per minute for 4 hours."
+      },
+      {
+        "title": "Build the infusion line",
+        "text": "Connect PE30 tubing to a 3 mL syringe through a blunted needle. Fill the line without bubbles, thread it through the harness tether and set the pump with an empty syringe."
+      },
+      {
+        "title": "Prepare the catheter",
+        "text": "Cut the wings off a 27G butterfly catheter and flush it with saline from a 1 mL syringe. Total saline per mouse should not exceed 0.3 mL."
+      },
+      {
+        "title": "Fit the harness",
+        "text": "Anaesthetise with 2% to 3% isoflurane, then keep 1.5% to 2% on a nose cone and fit the harness. Lubricate the eyes."
+      },
+      {
+        "title": "Insert the catheter",
+        "text": "Warm the tail at 37 to 40 degrees C and clean it. Insert the catheter bevel up into a lateral tail vein at about 10 to 15 degrees, toward the head, and check that saline flows freely."
+      },
+      {
+        "title": "Secure and route",
+        "text": "Glue the catheter with cyanoacrylate, tape it, and run the tubing through a subcutaneous tunnel made with a 16G cannula. Check patency at each stage, connect the infusion line and stop isoflurane."
+      },
+      {
+        "title": "Recover and infuse",
+        "text": "Move the mouse to an infusion cage, clip the tether to the swivel and wait 20 to 30 minutes for normal behaviour. Then start the tracer and monitor for leaks."
+      },
+      {
+        "title": "Collect samples",
+        "text": "Near the end of infusion, take about 6 to 8 drops of blood by submandibular bleed into serum tubes for about 90 microlitres of serum, then collect tissues."
+      }
+    ],
+    "pitfalls": [
+      "Limit attempts to three across both lateral tail veins.",
+      "A bleb under the skin means the catheter is not in the vein.",
+      "Confirm the syringe volume dispensed matches the expected volume, with no leakage."
+    ],
+    "safety": "Follow your institution's animal care approvals and rules for anaesthesia, sharps and stable isotope handling. Monitor the animal throughout the infusion.",
+    "source": {
+      "label": "Bio-protocol: Tail-vein catheterization for tracer infusion in awake mice",
+      "url": "https://doi.org/10.21769/BioProtoc.5931",
+      "doi": "10.21769/BioProtoc.5931",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "stable isotope tracer",
+        "def": "A nutrient with a heavy but harmless atom variant, used to follow where it goes in metabolism."
+      },
+      {
+        "term": "metabolic flux",
+        "def": "The speed at which molecules move through a metabolic pathway."
+      },
+      {
+        "term": "isoflurane",
+        "def": "A gas used to anaesthetise animals."
+      }
+    ],
+    "forYou": "Relevant to metabolic tracing in tumour-bearing animals."
+  },
+  "learn": {
+    "question": "What is a prediction interval, and how is it different from a confidence interval?",
+    "answer": "A confidence interval shows how sure we are of the average effect across studies. A prediction interval shows the range in which a new study's true effect is likely to fall, so it is usually wider.",
+    "analogy": "A confidence interval is the aim of the average shot. A prediction interval is where the next single arrow is likely to land.",
+    "body": [
+      "In a meta-analysis, studies differ in people, methods and settings. Pooling them gives one average effect with a confidence interval, which gets narrower as more studies are added.",
+      "That narrow range says little about any single new study. The prediction interval adds the variation between studies, and it does not shrink to nothing as studies accumulate. If it includes zero, a new study could find no effect even when the average looks significant.",
+      "A 2016 analysis of 479 significant Cochrane meta-analyses with heterogeneity found that in 72.4% the prediction interval reached no effect or the opposite direction. Today's autism paper found a similar gap."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Many studies",
+          "note": "They differ"
+        },
+        {
+          "label": "One average",
+          "note": "Pooled effect"
+        },
+        {
+          "label": "Confidence interval",
+          "note": "Range for the average"
+        },
+        {
+          "label": "Prediction interval",
+          "note": "Range for a new study",
+          "key": true
+        }
+      ],
+      "links": [
+        "pooled into",
+        "bounded by",
+        "widened to"
+      ],
+      "caption": "The prediction interval adds between-study variation to the confidence interval."
+    },
+    "terms": [
+      {
+        "term": "confidence interval",
+        "def": "A range around an estimate that shows how precisely it was measured."
+      },
+      {
+        "term": "heterogeneity",
+        "def": "Real differences in results between studies in the same analysis."
+      }
+    ],
+    "seenIn": [
+      "autism-meta-analyses-prediction-intervals"
+    ],
+    "sources": [
+      {
+        "label": "BMJ Open: Plea for routinely presenting prediction intervals in meta-analysis",
+        "url": "https://doi.org/10.1136/bmjopen-2015-010247",
+        "doi": "10.1136/bmjopen-2015-010247"
+      },
+      {
+        "label": "JAMA Psychiatry: Heterogeneity of meta-analyses in autism research",
+        "url": "https://doi.org/10.1001/jamapsychiatry.2026.4407",
+        "doi": "10.1001/jamapsychiatry.2026.4407"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "avapritinib-pediatric-kit-pdgfra-nct04773782",
+        "area": "rare",
+        "title": "Avapritinib in children with solid tumours driven by KIT or PDGFRA",
+        "nct": "NCT04773782",
+        "phase": "1/2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 29 December 2026. 29 enrolled. In part 2, 0 of 5 children at 80% of the adult dose and 0 of 2 adolescents at 100% responded (objective response rate 0%). Serious adverse events in part 1 arms: 3 of 8, 6 of 8 and 2 of 4.",
+        "who": "Children and adolescents aged 2 to under 18 with relapsed solid tumours, including brain tumours, with KIT or PDGFRA changes, in a single-arm trial.",
+        "sponsor": "Blueprint Medicines, a Sanofi Company",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT04773782",
+            "url": "https://clinicaltrials.gov/study/NCT04773782"
+          }
+        ]
+      },
+      {
+        "id": "lenrispodun-parkinson-motor-fluctuations-nct05766813",
+        "area": "mind",
+        "title": "Lenrispodun added to levodopa for Parkinson's motor fluctuations",
+        "nct": "NCT05766813",
+        "phase": "2",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 28 December 2026. 79 enrolled. Daily ON time without troublesome dyskinesia rose 1.27 hours with lenrispodun and 0.54 hours with placebo at day 29. The model difference was 0.4 hours (95% CI -0.68 to 1.48, P = 0.47).",
+        "who": "Adults aged 40 and over with Parkinson's disease and motor fluctuations on stable levodopa, in a placebo-controlled trial.",
+        "sponsor": "Intra-Cellular Therapies, Inc.",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05766813",
+            "url": "https://clinicaltrials.gov/study/NCT05766813"
+          }
+        ]
+      }
+    ],
+    "funding": [
+      {
+        "id": "nih-ignite-par-25-225-expiry",
+        "area": "mind",
+        "title": "NIH IGNITE neurotherapeutic characterisation and in vivo efficacy grants (R61/R33) expire early",
+        "funder": "NIH, National Institute of Neurological Disorders and Stroke",
+        "deadline": "2027-02-19",
+        "eligibility": "No applications are accepted to PAR-25-225 after 19 February 2027. The notice points applicants to the new announcement PAR-28-053. Clinical trials are not allowed under this mechanism.",
+        "sources": [
+          {
+            "label": "NIH Guide notice NOT-NS-27-006",
+            "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-NS-27-006.html"
+          }
+        ]
+      }
+    ]
+  },
+  "chatter": [
+    {
+      "id": "lancet-psychiatry-diagnosis-prevalence-debate",
+      "area": "mind",
+      "kind": "debate",
+      "title": "A Lancet Psychiatry Comment defends better diagnosis in the UK debate on rising youth mental health",
+      "where": "The Lancet Psychiatry",
+      "signal": "Comment by one of 120 contributors to a UK government report, 30 December 2026",
+      "gist": "The UK Government asked for a report on the apparent global rise in young people's mental health conditions, autism and ADHD. The author, one of 120 contributors, argues that better diagnosis will help, not hinder, the response.",
+      "sources": [
+        {
+          "label": "The Lancet Psychiatry Comment",
+          "url": "https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(26)00341-X/fulltext"
+        }
+      ]
+    },
+    {
+      "id": "hn-adhd-two-brain-profiles-science-bulletin",
+      "area": "mind",
+      "kind": "preprint-buzz",
+      "title": "Hacker News discusses a study that splits children with ADHD into two brain profiles",
+      "where": "Hacker News, via a Mastodon digest",
+      "signal": "15 points and 1 comment on Hacker News, 1 January 2027",
+      "gist": "A digest says a Science Bulletin study of 270 children aged 6 to 17 scored scans against brain charts and found a smaller-volume and a larger-volume group. I did not read the paper, and a commentary urges caution before clinical use.",
+      "sources": [
+        {
+          "label": "HN digest summary on Mastodon",
+          "url": "https://welley.social/g/hndigest/@best/posts/pt_01mb7tgtpretgt4btemj2gwp00"
+        }
+      ]
+    },
+    {
+      "id": "endpoints-zepbound-price-cut-glemway",
+      "area": "other",
+      "kind": "debate",
+      "title": "Lilly cuts the Zepbound price as Novo launches a new obesity drug",
+      "where": "Endpoints News",
+      "signal": "Endpoints News report of 31 December 2026: $100 off for the first two months",
+      "gist": "Endpoints reports that Eli Lilly is cutting the price of Zepbound by $100 for two months, a move that could curb sales of Novo Nordisk's new rival drug Glemway. Only the article preview was readable.",
+      "sources": [
+        {
+          "label": "Endpoints News",
+          "url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "mdma-alcohol-preferring-rats-central-amygdala",
+    "area": "curiosity",
+    "title": "MDMA cut drinking in alcohol-preferring rats, and a brain region may explain why",
+    "gist": "In rats bred to drink heavily, five daily MDMA doses lowered alcohol intake from the first day, without changing anxiety-like behaviour. MDMA injected into the central amygdala also lowered drinking.",
+    "body": [
+      "The study used Marchigian Sardinian alcohol-preferring rats. Repeated injections of 8 mg/kg MDMA for 5 days reduced ethanol drinking without changing anxiety-like behaviour. In the amygdala and the ventral tegmental area, MDMA lowered dynorphin and Oprk1 gene activity and changed the nociceptin system.",
+      "MDMA microinjected into the central amygdala reduced intake 24 hours later, but injection into the ventral tegmental area had no effect in the tested condition. A PsyPost report adds that the drug also raised activity and reduced food intake, and that the alcohol-drinking groups were small."
+    ],
+    "evidence": {
+      "type": "animal",
+      "model": "Alcohol-preferring msP rats, male",
+      "n": "64 male rats in the first experiment",
+      "limitation": "Small groups of male rats of one bred strain. The dose was repeated and raised activity and cut food intake, so it is not shown to be a selective effect."
+    },
+    "terms": [
+      {
+        "term": "amygdala",
+        "def": "A brain region involved in emotion and stress responses."
+      },
+      {
+        "term": "dynorphin",
+        "def": "A brain peptide that acts on opioid receptors and is linked to stress and low mood."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Neuropharmacology: MDMA and ethanol drinking in alcohol-preferring rats",
+        "url": "https://doi.org/10.1016/j.neuropharm.2026.111187",
+        "doi": "10.1016/j.neuropharm.2026.111187"
+      },
+      {
+        "label": "PsyPost report",
+        "url": "https://www.psypost.org/why-does-mdma-make-heavy-drinking-rats-cut-back-neuroscientists-point-to-the-amygdala/"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first. It was thin on jobs and chatter. Abstracts were read through PubMed; no helpers used and no jobs verified."
+}
