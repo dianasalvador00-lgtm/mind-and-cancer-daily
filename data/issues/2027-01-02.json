@@ -1,0 +1,660 @@
+{
+  "date": "2027-01-02",
+  "number": 47,
+  "title": "A ROS1 lung cancer drug, CAR-T for pancreatic tumours, and what nanocarriers add",
+  "dek": "A phase 1 to 2 study of zidesamtinib reports responses in pretreated ROS1 lung cancer, CAR-T cells target a heat shock protein in pancreatic cancer mice, and a review asks what nanocarriers add to immunotherapy. A quiet holiday day for news.",
+  "palette": "teal-amber",
+  "tldr": [
+    {
+      "text": "Zidesamtinib produced responses in 47 percent of 118 people with ROS1 lung cancer who had already had a ROS1 drug.",
+      "area": "cancer"
+    },
+    {
+      "text": "CAR-T cells that target Hsp70 on pancreatic cancer cells slowed tumours in mice and passed early safety checks in three monkeys.",
+      "area": "cancer"
+    },
+    {
+      "text": "A review of nanocarrier immunotherapy says tumour accumulation does not prove the active cargo reaches the cells that matter.",
+      "area": "cancer"
+    },
+    {
+      "text": "A systematic review of 162 cases finds gastric cancer in pregnancy is often advanced when found, and symptoms were often put down to pregnancy.",
+      "area": "women"
+    },
+    {
+      "text": "A Neuron review argues Alzheimer's disease should be read as a brain and body disease, including how blood biomarkers are interpreted.",
+      "area": "mind"
+    }
+  ],
+  "top": [
+    {
+      "id": "zidesamtinib-ros1-nsclc-nejm",
+      "area": "cancer",
+      "title": "Zidesamtinib gave responses in 47% of people with ROS1 lung cancer after earlier treatment",
+      "gist": "In 118 people with ROS1 lung cancer already treated with a ROS1 drug, 47 percent responded to zidesamtinib. Of 56 treated earlier with crizotinib or entrectinib, 54 percent responded.",
+      "evidence": {
+        "type": "clinical-trial",
+        "phase": "1/2",
+        "status": "Published",
+        "n": "118 evaluable patients",
+        "limitation": "No comparison group, so it cannot show zidesamtinib beats other ROS1 drugs. Median follow-up was 16.8 months."
+      },
+      "why": "People whose ROS1 lung cancer stops responding to a first ROS1 drug have few options. This study gives response, brain and resistance data for a new drug in exactly that group.",
+      "details": [
+        "The study (ARROS-1) gave zidesamtinib at 100 mg daily. Among 118 people who had at least one earlier ROS1 drug, 47 percent (95% confidence interval 37 to 56) had a response. Half of them had also had lorlatinib, repotrectinib or taletrectinib.",
+        "In 56 people previously treated with crizotinib or entrectinib, 54 percent (40 to 67) responded. An estimated 83 percent of those responses were still going at 18 months, and median progression-free survival was 23.8 months (11.1 to not estimable).",
+        "Among those 56 people, 59 percent had a response in the brain (complete in 34 percent). Five of 6 people whose tumours carried the G2032R resistance mutation responded. Across 481 people treated at 100 mg daily, the most common side effect was swelling of the limbs (40 percent, serious in 1 percent)."
+      ],
+      "didNotShow": "It did not compare zidesamtinib with another drug, and it does not show longer survival. The interval for median progression-free survival is wide at the top.",
+      "terms": [
+        {
+          "term": "ROS1 fusion",
+          "def": "A cancer change in which the ROS1 gene joins another gene and drives tumour growth."
+        },
+        {
+          "term": "ROS1 drug",
+          "def": "A targeted medicine that blocks the ROS1 protein, such as crizotinib or entrectinib."
+        },
+        {
+          "term": "progression-free survival",
+          "def": "The time from starting treatment until the cancer grows or the person dies."
+        },
+        {
+          "term": "G2032R",
+          "def": "A mutation in ROS1 that often makes earlier drugs stop working."
+        }
+      ],
+      "sources": [
+        {
+          "label": "New England Journal of Medicine: zidesamtinib in ROS1 lung cancer",
+          "url": "https://doi.org/10.1056/nejmoa2511031",
+          "doi": "10.1056/nejmoa2511031",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to resistance to targeted drugs and brain penetration of kinase inhibitors."
+    },
+    {
+      "id": "lox1-car-t-mhsp70-pancreatic-cancer-mice",
+      "area": "cancer",
+      "title": "CAR-T cells built on LOX1 target a heat shock protein on pancreatic cancer cells in mice",
+      "gist": "T cells carrying a LOX1 receptor to find Hsp70 on tumour cell surfaces killed cancer cell lines and slowed pancreatic tumours in mice. Early safety checks in three monkeys were acceptable.",
+      "evidence": {
+        "type": "animal",
+        "model": "Xenograft and metastasis mouse models, 3 monkeys",
+        "limitation": "Only the abstract was read: group sizes are not stated, and mouse tumours do not reproduce human stroma or immune suppression."
+      },
+      "why": "Solid tumours such as pancreatic cancer resist CAR-T cells, and few surface targets are shared across them. Hsp70 on the cell surface is an unusual target, so its safety in primates matters.",
+      "details": [
+        "The receptor part of the CAR is the extracellular domain of LOX1, a protein that can bind heat shock proteins. Tumour cells can move Hsp70 to their surface, and a higher amount of it has been linked to spread and drug resistance.",
+        "The CAR-T cells killed several Hsp70-positive cell lines and cancer stem-like cells in dishes. They slowed growth of pancreatic cancer xenografts and reduced circulating tumour cells in a spontaneous metastasis model. The authors report basic safety in mice and three nonhuman primates."
+      ],
+      "didNotShow": "It did not test people. A primary safety check in three monkeys cannot show how often serious side effects would occur in patients.",
+      "terms": [
+        {
+          "term": "LOX1",
+          "def": "A cell surface protein that can bind heat shock proteins, used here as the tumour-finding part of the CAR."
+        },
+        {
+          "term": "CAR-T cell",
+          "def": "A patient's T cell engineered to carry a receptor that recognises a chosen target on cancer cells."
+        },
+        {
+          "term": "Hsp70",
+          "def": "A heat shock protein that helps cells cope with stress and sometimes sits on the surface of tumour cells."
+        },
+        {
+          "term": "xenograft",
+          "def": "A human tumour or cell line grown in an animal, usually a mouse."
+        },
+        {
+          "term": "circulating tumour cells",
+          "def": "Cancer cells found travelling in the blood."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Int Immunopharmacology: LOX1 CAR-T cells against membrane Hsp70",
+          "url": "https://doi.org/10.1016/j.intimp.2026.117886",
+          "doi": "10.1016/j.intimp.2026.117886"
+        }
+      ],
+      "forYou": "Relevant to cell therapy for dense-stroma tumours and new surface targets in pancreatic cancer."
+    },
+    {
+      "id": "nanocarrier-cancer-immunotherapy-translation-review",
+      "area": "cancer",
+      "title": "Review: nanocarriers must show they fix a defined delivery barrier in cancer immunotherapy",
+      "gist": "A narrative review compares lab delivery studies with clinical trials of nanoparticle vaccines and argues that tumour accumulation alone does not show the active cargo reaches its target cells.",
+      "evidence": {
+        "type": "review",
+        "n": "Narrative review",
+        "limitation": "A narrative review with no stated method for selecting studies, so its picture of the field may be incomplete."
+      },
+      "why": "Nanoparticle work often reports where particles end up, not whether the drug acts there. The review lists what evidence would close that gap, which helps when judging any delivery claim.",
+      "details": [
+        "The authors cover lipid, polymer, protein, membrane-coated, inorganic and carbon-based carriers used with checkpoint blockade, cancer vaccines and tumour microenvironment drugs.",
+        "Two clinical examples are given. In resected high-risk melanoma, a descriptive five-year analysis of a randomised phase IIb trial favoured an individualised vaccine plus pembrolizumab over pembrolizumab alone, but the trial did not isolate the role of the lipid carrier. In unresectable stage III lung cancer, a phase III trial of a liposomal vaccine found no significant gain in overall survival."
+      ],
+      "didNotShow": "The review is not a new experiment and does not rank carrier types. It does not show that any nanocarrier improves patient survival.",
+      "terms": [
+        {
+          "term": "nanocarrier",
+          "def": "A particle of nanometre size that carries a drug or vaccine ingredient through the body."
+        },
+        {
+          "term": "checkpoint blockade",
+          "def": "A treatment that releases the brakes on T cells so they attack tumours."
+        },
+        {
+          "term": "liposomal",
+          "def": "Carried in liposomes, which are tiny fat-based bubbles."
+        },
+        {
+          "term": "narrative review",
+          "def": "A review that discusses the field in prose without a fixed protocol for finding studies."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Clin Transl Med: translating nanocarrier cancer immunotherapy",
+          "url": "https://doi.org/10.1002/ctm2.70950",
+          "doi": "10.1002/ctm2.70950",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to evidence standards for nanoparticle delivery and matched comparators."
+    },
+    {
+      "id": "gastric-cancer-during-pregnancy-systematic-review",
+      "area": "women",
+      "title": "Gastric cancer found in pregnancy is often advanced, and symptoms were often blamed on pregnancy",
+      "gist": "A systematic review of 162 published cases found gastric cancer diagnosed at a mean of 24 weeks of pregnancy, often at an advanced stage, with preterm birth and low birth weight common.",
+      "evidence": {
+        "type": "review",
+        "n": "130 publications, 162 cases",
+        "limitation": "Built from case reports, which favour unusual or severe cases and have no comparison group, so it cannot give rates or compare treatments."
+      },
+      "why": "Nausea and stomach pain are common in pregnancy, so a serious cause can be missed. The review supports testing symptoms that persist or look unusual.",
+      "details": [
+        "Mean maternal age was 31.6 years. Among 116 people with a known gestational age, diagnosis came at a mean of 24.2 weeks, most often in the second trimester. Most tumours were adenocarcinoma, often poorly differentiated or signet-ring cell.",
+        "Advanced or metastatic disease was often documented, including spread to the ovary, peritoneum, liver, bone and placenta. Treatment varied (surgery, chemotherapy, radiotherapy). Preterm delivery and low birth weight recurred, and no consistent pattern of birth defects was found."
+      ],
+      "didNotShow": "It cannot say how common the disease is or which treatment is best. It does not show that earlier testing would change outcomes.",
+      "terms": [
+        {
+          "term": "systematic review",
+          "def": "A review that searches databases by a fixed method and combines all studies that meet set criteria."
+        },
+        {
+          "term": "signet-ring cell",
+          "def": "A type of tumour cell pushed to one side by a large droplet of mucus."
+        },
+        {
+          "term": "gestational age",
+          "def": "How many weeks a pregnancy has lasted."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Frontiers in Oncology: gastric cancer in pregnancy, systematic review",
+          "url": "https://europepmc.org/article/PMC/PMC13927034",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to cancer in pregnancy and diagnostic delay when symptoms overlap."
+    },
+    {
+      "id": "pesticide-products-485-breast-cancer-chemicals",
+      "area": "cancer",
+      "title": "Mapping study flags 485 chemicals in pesticide products as possible breast cancer risks",
+      "gist": "Silent Spring Institute matched a list of chemicals linked to breast cancer with pesticide formulations and found 485. About a third are registered active ingredients, and the rest are other ingredients.",
+      "evidence": {
+        "type": "news",
+        "limitation": "Read from a press summary only. The list flags hazard from animal and hormone data, and the paper was not read."
+      },
+      "why": "Pesticide safety testing focuses on the active ingredient, yet people are exposed to the whole product. The work points to a gap in what is tested for breast effects.",
+      "details": [
+        "The chemical list comes from a 2024 analysis by the same group of more than 900 chemicals that caused mammary tumours in animals or disturbed hormone pathways. The new study traced where people may meet them, using more than a dozen US federal databases.",
+        "Of the 485 found in pesticide formulations, 145 are registered active ingredients with the US EPA. Other sources included consumer products (500 chemicals), food (462) and drinking water (162). A national survey detected 84 of them in human bodies."
+      ],
+      "didNotShow": "It does not show that any product causes breast cancer in people, and it does not measure dose or risk. Flags come from animal and lab data.",
+      "terms": [
+        {
+          "term": "inert ingredients",
+          "def": "The parts of a pesticide product that are not the active chemical, such as solvents and carriers."
+        },
+        {
+          "term": "active ingredient",
+          "def": "The chemical in a pesticide that is meant to kill the pest."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ScienceDaily report on the Silent Spring Institute study",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm"
+        }
+      ],
+      "forYou": "Relevant to environmental exposure and hazard screening in breast cancer."
+    },
+    {
+      "id": "alzheimers-brain-body-neuron-perspective",
+      "area": "mind",
+      "title": "Neuron perspective: Alzheimer's disease studied as a brain and body disease",
+      "gist": "A review in Neuron argues that immune, metabolic, vascular and lymphatic changes in the body modify how Alzheimer's disease starts and progresses, and proposes a model for reading blood biomarkers.",
+      "evidence": {
+        "type": "review",
+        "n": "Narrative perspective",
+        "limitation": "A perspective that mixes clinical, epidemiological and preclinical evidence, and the authors label some links as speculative."
+      },
+      "why": "Blood tests for Alzheimer's are entering use, and their levels depend on the body as well as the brain. The proposed model helps read them.",
+      "details": [
+        "The authors propose an aging, genetics and environment (AGE) framework and treat systemic factors as modifiers of the disease course, not proven starting causes. They rate the support for each link, from clinical data to speculation.",
+        "Their three-module model of blood biomarkers covers production in the brain, transport from brain to blood, and production and clearance in the body. They also compare systemic influences across Parkinson's disease, amyotrophic lateral sclerosis and frontotemporal dementia."
+      ],
+      "didNotShow": "It reports no new data and does not show that treating peripheral systems slows Alzheimer's disease.",
+      "terms": [
+        {
+          "term": "blood biomarkers",
+          "def": "Molecules measured in blood that signal disease, such as amyloid and tau fragments in Alzheimer's."
+        },
+        {
+          "term": "amyloid-beta",
+          "def": "A sticky protein that builds up as plaques in the Alzheimer's brain."
+        },
+        {
+          "term": "net-balance model",
+          "def": "A model in which a blood level equals what is made minus what is cleared."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Neuron: brain-body interactions in Alzheimer's disease",
+          "url": "https://doi.org/10.1016/j.neuron.2026.12.007",
+          "doi": "10.1016/j.neuron.2026.12.007",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to interpreting blood biomarkers across peripheral and central pathways."
+    }
+  ],
+  "bench": [
+    {
+      "id": "hyperpolarized-pyruvate-acid-adapted-panc02-advs",
+      "area": "cancer",
+      "title": "Hyperpolarized 13C-Pyruvate Reveals Enhanced Metabolic Activity in Acid-Adapted Pancreatic Tumors in Vivo",
+      "headline": "Pancreatic cancer cells kept in acid for a long time burn more fuel once returned to normal pH, and tumours grown from them show faster pyruvate-to-lactate conversion in mice.",
+      "authors": "Fries LM, Mitrega J, Hune TLK, et al.",
+      "venue": "Advanced Science",
+      "published": "2026-12-31",
+      "evidence": {
+        "type": "animal",
+        "model": "Orthotopic Panc02 tumours, C57BL/6 mice",
+        "n": "4 control and 6 acid-adapted mice",
+        "limitation": "One mouse cell line. The MRS slice (12 mm) also caught liver, kidney and gut signal, and the molecular cause was not found."
+      },
+      "question": "Does long-term life in an acidic tumour environment leave pancreatic cancer cells with a lasting change in metabolism?",
+      "approach": "Panc02 cells were adapted to pH 6.7, then returned to pH 7.4 to mimic spread or new blood supply. Glycolysis and respiration were measured in dishes. Cells were then implanted in the pancreas and tumours scanned with hyperpolarized 13C magnetic resonance spectroscopy.",
+      "model": "Mouse Panc02 pancreatic cancer cells in culture, then orthotopic tumours in syngeneic C57BL/6 mice (4 control, 6 acid-adapted).",
+      "result": "Acid exposure lowered glycolysis, but on return to pH 7.4 adapted cells had higher glycolytic capacity and respiration than controls. In mice, pyruvate-to-lactate (P < 0.01) and pyruvate-to-alanine (P < 0.05) conversion rates were higher in adapted tumours. Tumour volume at 3 weeks did not differ (337 versus 283 cubic mm).",
+      "limitations": "The authors note the cultured cells do not represent varied pancreatic cancer genotypes, several results come from 2D culture, and one assay had no non-glycolytic baseline. Group sizes are small.",
+      "meaning": "Acid exposure may leave a lasting metabolic imprint that shows when cells reach better-supplied tissue. Imaging of metabolic flux could be tested as a way to find tumours that depend on it.",
+      "terms": [
+        {
+          "term": "hyperpolarized 13C MRS",
+          "def": "A scan that boosts the signal of a labelled molecule so its conversion in tissue can be watched in real time."
+        },
+        {
+          "term": "orthotopic",
+          "def": "Placed in the organ where the tumour normally grows, here the pancreas."
+        },
+        {
+          "term": "glycolysis",
+          "def": "The breakdown of sugar into lactate or pyruvate to make energy."
+        },
+        {
+          "term": "syngeneic",
+          "def": "From the same genetic background as the host, so the mouse has an intact immune system."
+        }
+      ],
+      "diagram": {
+        "layout": "flow",
+        "nodes": [
+          {
+            "label": "Acid adapted",
+            "note": "Weeks at pH 6.7"
+          },
+          {
+            "label": "Back to pH 7.4",
+            "note": "Like spread or new supply"
+          },
+          {
+            "label": "Faster metabolism",
+            "note": "More glycolysis, respiration"
+          },
+          {
+            "label": "Lactate signal up",
+            "note": "In mouse tumours",
+            "key": true
+          }
+        ],
+        "links": [
+          "then",
+          "raises",
+          "seen as"
+        ],
+        "caption": "The study reports that past acid exposure changes how fast cells burn fuel after a return to normal pH."
+      },
+      "sources": [
+        {
+          "label": "Advanced Science: hyperpolarized 13C-pyruvate in acid-adapted pancreatic tumours",
+          "url": "https://doi.org/10.1002/advs.79222",
+          "doi": "10.1002/advs.79222",
+          "access": "open"
+        }
+      ],
+      "forYou": "Relevant to the acidic tumour microenvironment in pancreatic cancer and metabolic imaging."
+    },
+    {
+      "id": "pmsc-nir-polymer-nanoparticles-lewis-lung-carcinoma-imaging",
+      "area": "cancer",
+      "title": "Systemically injected human mesenchymal stem cells loaded with fluorescent core-shell polymeric nanoparticles: Towards tumor and metastases in a mouse Lewis lung carcinoma model",
+      "headline": "Stem cells that swallowed fluorescent polymer nanoparticles could be tracked in mice, and the signal showed up in the lungs and in tumours.",
+      "authors": "Golovynska I, Bari RZA, Stepanov YV, et al.",
+      "venue": "Nanomedicine: Nanotechnology, Biology and Medicine",
+      "published": "2026-12-31",
+      "evidence": {
+        "type": "animal",
+        "model": "Lewis lung carcinoma mouse model",
+        "limitation": "Only the abstract was read: it gives no group sizes or measured tumour uptake, and only imaging was tested, not a treatment."
+      },
+      "question": "Can stem cells loaded with fluorescent nanoparticles act as tumour-seeking carriers that can be followed in the body?",
+      "approach": "Human placenta-derived stem cells took up core-shell polymer nanoparticles holding near-infrared or visible dyes. Cells were injected into mice with Lewis lung carcinoma and imaged over time. Tissue slides were checked with H&E staining.",
+      "model": "Human placenta-derived mesenchymal stem cells (PMSCs) in culture, then mice with Lewis lung carcinoma and healthy mice.",
+      "result": "PMSCs took up the nanoparticles with viability and migration kept in the dish. In tumour mice, near-infrared signal appeared in the lungs and in tumour-associated regions. Free nanoparticles went mainly to the liver, and cell-carried ones were first held in the lungs.",
+      "limitations": "Lung trapping of injected stem cells limits delivery, and the abstract reports no numbers for tumour versus lung signal. Nothing shows a drug or therapeutic effect.",
+      "meaning": "Cell-carried particles change where a nanomaterial goes, compared with free particles. A therapeutic cargo would need separate tests of dose and safety.",
+      "terms": [
+        {
+          "term": "mesenchymal stem cell",
+          "def": "A cell type from tissues such as placenta that can migrate toward injury and tumours."
+        },
+        {
+          "term": "core-shell nanoparticle",
+          "def": "A particle with an inner core surrounded by a different outer layer."
+        },
+        {
+          "term": "near-infrared",
+          "def": "Light just beyond red, which passes through tissue better than visible light."
+        },
+        {
+          "term": "H&E",
+          "def": "A standard stain that colours cell nuclei and tissue so pathology slides can be read."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nanomedicine: stem cells loaded with core-shell polymeric nanoparticles",
+          "url": "https://doi.org/10.1016/j.nano.2026.103091",
+          "doi": "10.1016/j.nano.2026.103091",
+          "access": "paywall"
+        }
+      ],
+      "forYou": "Relevant to nanoparticle biodistribution, cell carriers and near-infrared imaging."
+    }
+  ],
+  "method": {
+    "id": "nanobit-split-luciferase-ppi-lamp-assay",
+    "title": "Measuring protein interactions and kinase activity in live cells with NanoBiT",
+    "gist": "A Bio-protocol method uses a split luciferase in 96-well plates to read protein-protein interactions, and a phosphorylation sensor (LAMP) that dims when a kinase acts.",
+    "field": "other",
+    "useWhen": "You want a plate-reader readout of two proteins meeting, or of kinase and phosphatase activity in living cells, without fluorescence imaging.",
+    "steps": [
+      {
+        "title": "Plate the cells",
+        "text": "Coat white, clear-bottom 96-well plates with 1% collagen in 30% ethanol for 5 min, dry them, then UV-irradiate for 5 min. Seed HEK293 cells at 4 x 10^4 per well (130 microlitres of 3 x 10^5 per mL) so they are about 70% confluent at transfection."
+      },
+      {
+        "title": "Choose the reporter layout",
+        "text": "Fuse the two split luciferase parts (LgBiT and SmBiT) to the N or C end of each protein. The best layout depends on the protein pair, so test the feasible layouts before the real experiment."
+      },
+      {
+        "title": "Transfect",
+        "text": "Make 4 ng per microlitre DNA in Opti-MEM with equal mass of LgBiT and SmBiT plasmids. Dilute reporters 1:3 to 1:20 with an unrelated expression plasmid. Mix with an equal volume of 0.8% Lipofectamine 2000, add 60 microlitres per well, and change medium after 3 to 6 h. Use 6 to 8 replicate wells."
+      },
+      {
+        "title": "Read basal light",
+        "text": "About 36 to 48 h after transfection, replace medium with 50 microlitres per well of 1/10th Cos medium holding 100 micromolar FFz substrate. Read luminescence at 0, 5 and 10 min with 200 ms integration."
+      },
+      {
+        "title": "Normalise with HiBiT",
+        "text": "Optionally add 10 microlitres per well of 12 micrograms per mL HiBiT peptide, which gives an estimate of maximal complementation. Read every 5 min for 30 min until a plateau."
+      },
+      {
+        "title": "Run the LAMP kinase assay",
+        "text": "Serum-starve cells in Opti-MEM for 4 to 6 h, add FFz (final 20.5 micromolar) and wait 5 min. Read a basal signal, add agonist (for example isoproterenol) or vehicle, and keep reading. Each well is normalised to its own pre-treatment baseline."
+      }
+    ],
+    "pitfalls": [
+      "Use white-walled plates. Black walls cut signal, and clear walls let light leak between wells.",
+      "Edge wells dry out faster: fill the gaps between wells with 100 to 130 microlitres of sterile water.",
+      "Dilute reporters with a plasmid that expresses a protein, because an empty vector competes less well.",
+      "Very bright complementation can saturate the detector and use up substrate."
+    ],
+    "safety": "Follow your institution's rules for cell culture, genetically modified cells, transfection reagents and waste disposal.",
+    "source": {
+      "label": "Bio-protocol: NanoBiT split-luciferase assays in living cells",
+      "url": "https://doi.org/10.21769/BioProtoc.5916",
+      "doi": "10.21769/BioProtoc.5916",
+      "access": "open"
+    },
+    "terms": [
+      {
+        "term": "split luciferase",
+        "def": "A light-producing enzyme cut into two parts that glow only when brought together."
+      },
+      {
+        "term": "kinase",
+        "def": "An enzyme that adds phosphate groups to proteins to change their activity."
+      },
+      {
+        "term": "phosphorylation",
+        "def": "The addition of a phosphate group to a protein, which switches its behaviour."
+      }
+    ],
+    "forYou": "Relevant to live-cell signalling readouts in tumour and neuronal cell lines."
+  },
+  "learn": {
+    "question": "What does a response rate tell you, and what does it leave out?",
+    "answer": "A response rate is the share of patients whose tumours shrink by a set amount. It says a drug is active, but not how long it works, whether people live longer, or how it compares with other drugs.",
+    "analogy": "A response rate is like counting how many runners left the starting line. It does not say who finished or how fast.",
+    "body": [
+      "In the zidesamtinib study, 47 percent of 118 people had a response. The 95 percent confidence interval was 37 to 56, so the true rate could plausibly sit anywhere in that range.",
+      "Response is only the first question. How long it lasts matters too: an estimated 83 percent of responses in one group were still going at 18 months, and median progression-free survival was 23.8 months.",
+      "With no comparison group, the rate cannot show the drug is better than another. Only a randomised comparison, with survival or quality of life as the outcome, can do that."
+    ],
+    "diagram": {
+      "layout": "flow",
+      "nodes": [
+        {
+          "label": "Patients treated",
+          "note": "118 in the study"
+        },
+        {
+          "label": "Tumours shrink",
+          "note": "Response: 47 percent"
+        },
+        {
+          "label": "Responses last",
+          "note": "Duration and PFS"
+        },
+        {
+          "label": "Compare drugs",
+          "note": "Needs a control arm",
+          "key": true
+        }
+      ],
+      "links": [
+        "some show",
+        "then check",
+        "before judging"
+      ],
+      "caption": "A response rate is the first step, and duration and a comparison come before any claim of benefit."
+    },
+    "terms": [
+      {
+        "term": "response rate",
+        "def": "The share of patients whose tumours shrink by at least a set amount."
+      },
+      {
+        "term": "confidence interval",
+        "def": "A range of values that the true effect probably lies within."
+      }
+    ],
+    "seenIn": [
+      "zidesamtinib-ros1-nsclc-nejm"
+    ],
+    "sources": [
+      {
+        "label": "NEJM: zidesamtinib in ROS1 lung cancer",
+        "url": "https://doi.org/10.1056/nejmoa2511031",
+        "doi": "10.1056/nejmoa2511031",
+        "access": "open"
+      }
+    ]
+  },
+  "trials": {
+    "trials": [
+      {
+        "id": "tdcs-test-treatment-resistant-depression-nct05172271",
+        "area": "mind",
+        "title": "Low-current transcranial stimulation (TEST) compared with sham in treatment-resistant depression",
+        "nct": "NCT05172271",
+        "phase": "n/a",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 16 December 2026. 10 enrolled (6 active, 4 sham). Change in verbal memory retention was -10.17 with TEST and -12.50 with sham. No participant had a seizure during TEST.",
+        "who": "Adults aged 25 to 64 with major depression that had not responded to treatment.",
+        "sponsor": "National Institute of Mental Health",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT05172271",
+            "url": "https://clinicaltrials.gov/study/NCT05172271"
+          }
+        ]
+      },
+      {
+        "id": "ccr2-pet-pancreatic-cancer-nct03851237",
+        "area": "cancer",
+        "title": "CCR2 PET scan tracer for pancreatic cancer imaging and response prediction",
+        "nct": "NCT03851237",
+        "phase": "1",
+        "status": "Completed",
+        "change": "results-posted",
+        "what": "Results posted 4 December 2026. 69 participants started across three cohorts. Tracer uptake (SUVmax) was similar in responders (3.3 to 3.8) and non-responders (3.5 to 3.6) in the posted tables.",
+        "who": "People with pancreatic ductal adenocarcinoma on standard chemotherapy, surgery or a CCR2-targeted therapy.",
+        "sponsor": "Washington University School of Medicine",
+        "sources": [
+          {
+            "label": "ClinicalTrials.gov NCT03851237",
+            "url": "https://clinicaltrials.gov/study/NCT03851237"
+          }
+        ]
+      }
+    ],
+    "funding": []
+  },
+  "chatter": [
+    {
+      "id": "cell-preview-pan-cancer-gut-microbiome-cohort",
+      "area": "cancer",
+      "kind": "dataset",
+      "title": "A Cell preview welcomes a large real-world pan-cancer gut microbiome cohort",
+      "where": "Cell",
+      "signal": "Preview published online 24 December 2026 by Elkrief and Routy",
+      "gist": "The preview says the Yang et al. cohort separates shared from cancer-specific microbial changes and goes beyond checkpoint inhibitors. It calls for prospective studies. Both authors declare ties to microbiome companies.",
+      "sources": [
+        {
+          "label": "Cell preview: the gut microbiome, a window to the cancer-bearing host",
+          "url": "https://doi.org/10.1016/j.cell.2026.11.040",
+          "doi": "10.1016/j.cell.2026.11.040"
+        }
+      ]
+    },
+    {
+      "id": "lancet-oncology-uk-cancer-vaccine-ai-project-comment",
+      "area": "cancer",
+      "kind": "debate",
+      "title": "Lancet Oncology Comment backs a UK AI and supercomputing project for cancer vaccines",
+      "where": "The Lancet Oncology",
+      "signal": "Comment listed in the journal feed on 2 January 2027",
+      "gist": "The Comment describes a UK project that uses sovereign AI infrastructure and supercomputing to aim for safer and more effective personalised neoantigen vaccines. Only the opening text was read.",
+      "sources": [
+        {
+          "label": "The Lancet Oncology Comment",
+          "url": "https://doi.org/10.1016/S1470-2045(26)00487-0",
+          "doi": "10.1016/S1470-2045(26)00487-0"
+        }
+      ]
+    },
+    {
+      "id": "lancet-correspondence-autism-clinical-assessment",
+      "area": "mind",
+      "kind": "debate",
+      "title": "Psychiatrists reply in The Lancet on how autism is clinically assessed",
+      "where": "The Lancet",
+      "signal": "Correspondence listed in the journal feed on 2 January 2027",
+      "gist": "A group of psychiatrists respond to a paper by Doherty and colleagues, saying they may or may not agree with all its arguments and that several points need clarification. Only the opening text was read.",
+      "sources": [
+        {
+          "label": "The Lancet Correspondence",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02453-0",
+          "doi": "10.1016/S0140-6736(26)02453-0"
+        }
+      ]
+    }
+  ],
+  "curiosity": {
+    "id": "breathing-timing-heartbeat-touch-active-sensing",
+    "area": "curiosity",
+    "title": "People time their breathing to expected heartbeat and touch tests, and do better on the out breath",
+    "gist": "In 41 healthy adults, breathing shifted in amplitude and phase to match cued tests of heartbeat and touch detection, and accuracy was higher during exhalation than inhalation.",
+    "body": [
+      "Volunteers did two tasks in one session: telling whether a tone matched their heartbeat, and spotting faint touches. Breathing was recorded with a chest belt and the heart with an electrocardiogram.",
+      "Before the cued onset of each stimulus, people changed how and when they breathed, in both tasks. Performance was better on the out breath. This extends the idea of active sensing, known for touch and sight, to sensing the body's own signals."
+    ],
+    "evidence": {
+      "type": "peer-reviewed",
+      "model": "Human volunteers",
+      "n": "41 healthy adults (25 women)",
+      "limitation": "Young healthy volunteers, one session, lab tasks. It shows a link between breath timing and accuracy, not that the changes are intentional."
+    },
+    "terms": [
+      {
+        "term": "interoception",
+        "def": "The sense of the body's internal state, such as heartbeat and breathing."
+      },
+      {
+        "term": "active sensing",
+        "def": "Moving or timing the body to sample the world at the best moment."
+      },
+      {
+        "term": "exhalation",
+        "def": "The out breath."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Journal of Neuroscience: breathing strategies to influence perception",
+        "url": "https://doi.org/10.1523/JNEUROSCI.0994-25.2026",
+        "doi": "10.1523/JNEUROSCI.0994-25.2026"
+      },
+      {
+        "label": "PsyPost report",
+        "url": "https://www.psypost.org/people-naturally-time-their-breathing-to-sense-both-heartbeats-and-light-touch/"
+      }
+    ]
+  },
+  "jobs": [],
+  "note": "The sweep brief was missing, so the run swept first (19 of 112 sources failed). STAT and one Medical Xpress page were unreadable. No helpers used; no jobs or funding verified."
+}
